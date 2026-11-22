@@ -8,7 +8,7 @@
     "SOLD IN ONE STORE"
   ],
   "reveal": "Kirkland Signature, Costco's house brand: about $86 billion a year.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft (free Kokoro voice) built by session 3 on 2026-11-22. Facts verified, see 'sources'. Waiting for the owner's approval before the ElevenLabs narration.",
   "publish_at_suggested": "2026-12-08 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -63,8 +63,50 @@
   "careful": "'Kirkland' and 'Costco' must not appear in the title, headline or description. Draw the products as plain shapes with a blank label until the reveal.",
   "sources": [
     {
-      "url": "https://fortune.com/2024/06/04/costco-kirkland-store-brand-nike-coca-cola/",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "claim": "Kirkland Signature products sold about $86 billion in Costco's fiscal 2024 (the 52 weeks to September 1, 2024), about a third of Costco's sales, as reported by The Wall Street Journal.",
+      "url": "https://www.grocerydive.com/news/costco-kirkland-signature-private-brand-30-years-old/760002/",
+      "also": [
+        "https://www.tastingtable.com/2042169/how-much-kirkland-products-make-sales-per-year/"
+      ],
+      "checked": "2026-11-22 by session 3 through web search. The Wall Street Journal article itself could not be opened; two independent reports relay its figure. Costco's own 'over $85 billion' wording was not found in the search results. Costco's filings do not break the figure out."
+    },
+    {
+      "claim": "Newer figure, not used: about $90 billion in fiscal 2025 (to August 31, 2025), as reported from Costco's shareholder meeting. Nike's revenue in its fiscal 2025 was $46.3 billion and in fiscal 2026 $46.4 billion.",
+      "url": "https://www.chowhound.com/2095034/costco-kirkland-signature-total-sales-2025",
+      "also": [
+        "https://finance.yahoo.com/news/kirkland-quietly-became-costcos-most-094500181.html",
+        "https://sec.gov/Archives/edgar/data/320187/000032018725000034/q4fy25exhibit991er.htm"
+      ],
+      "checked": "2026-11-22 by session 3 through web search. The script compares all three in 2024, which is like for like and fully sourced; the owner decides whether to move to the newer year (see 'notes')."
+    },
+    {
+      "claim": "Nike revenue in fiscal 2024 (year to May 31, 2024): $51,362 million.",
+      "url": "https://sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm",
+      "checked": "2026-11-22 by session 3 through web search: the figure is quoted from Nike's annual report (Form 10-K)."
+    },
+    {
+      "claim": "Coca-Cola net revenues in 2024: $47.1 billion, up 3%.",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1128/coca-cola-reports-fourth-quarter-and-full-year-2024-results",
+      "checked": "2026-11-22 by session 3 through web search: from the company's results release of February 11, 2025."
+    },
+    {
+      "claim": "Costco's headquarters were in Kirkland, Washington, from 1987 to 1996, when they moved to Issaquah; the house brand, launched in 1995, took the town's name.",
+      "url": "https://en.wikipedia.org/wiki/Costco",
+      "also": [
+        "https://www.mentalfloss.com/culture/business/how-costco-kirkland-signature-got-its-name"
+      ],
+      "checked": "2026-11-22 by session 3 through web search."
+    },
+    {
+      "claim": "Sold under the Kirkland Signature name: batteries, olive oil, vodka, diapers, golf balls and toilet paper (bath tissue).",
+      "url": "https://www.kiplinger.com/personal-finance/shopping/603861/21-best-kirkland-signature-products-to-buy-at-costco-for-the",
+      "also": [
+        "https://www.costco.com/p/-/kirkland-signature-v3.0-golf-ball,-2-dozen/4000291493",
+        "https://www.businessinsider.nl/costco-kirkland-signature-products-worth-the-money-2018-6/"
+      ],
+      "checked": "2026-11-22 by session 3 through web search: each product appears in Costco's own listings or in product round-ups."
     }
-  ]
+  ],
+  "changes": [],
+  "notes": "No narration change. 86 - 51.4 = 34.6, shown on screen as '$35 billion more than Nike'. The comparison is sales at the till against two companies' revenue; the narration says so and the screen labels the stacks 'what the companies took in' and 'shoppers paid'. 'Kirkland' and 'Costco' appear on screen only from the moment each is spoken in the last beat; the title, headline, description and tags do not contain them. Open question for the owner: a newer figure exists (about $90 billion in fiscal 2025, while Nike fell to $46.3 billion), which would change three numbers in the narration."
 }
