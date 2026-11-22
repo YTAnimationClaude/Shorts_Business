@@ -1,6 +1,6 @@
 # Project instructions
 
-**Channel:** Follow That Dollar (@followthatdollar, slug `follow-that-dollar`): animated Shorts about business and money. Look, character, question frame and voice: `channels/follow-that-dollar/BRAND.md`. Research and the idea list: `research/FINDINGS.md`, `research/IDEAS.md`. Still open from the `new-channel` skill: the owner's choice of voice, the accounts and the publishing keys (`channels/follow-that-dollar/YOUTUBE-SETUP.md`).
+**Channel:** Follow That Dollar (@followthatdollar, slug `follow-that-dollar`): animated Shorts about business and money. Look, character, question frame and voice: `channels/follow-that-dollar/BRAND.md`. Research and the idea list: `research/FINDINGS.md`, `research/IDEAS.md`. YouTube is connected for publishing (channel id in `publish/config.json`, verified 2026-11-22); Instagram and TikTok are not connected, so they are skipped.
 
 ## Models (owner's standing instruction, 2026-11-16)
 - Every subagent and workflow agent runs on **Opus 5.5 at high effort**: pass `model: 'opus', effort: 'high'` on every `agent()` call in a Workflow script and on every Agent tool call.
