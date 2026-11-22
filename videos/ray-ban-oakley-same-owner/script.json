@@ -8,15 +8,17 @@
     "SAME OWNER"
   ],
   "reveal": "The same company also owns the vision insurer, EyeMed.",
-  "status": "Phase 1 draft built 2026-11-22 by session 4 with the free local voice. Facts checked (see 'sources' and 'changes'). Waiting for the owner's approval before the ElevenLabs voice.",
+  "status": "Phase 2: final voice (Brian, one take) generated 2026-11-22 after the owner's yes. Waiting for the owner's review of the final video; not approved for publishing.",
   "publish_at_suggested": "2026-12-11 19:00",
-  "engine": "kokoro",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
   "voice": "am_michael",
-  "voice_note": "Free local draft voice. The channel voice is Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4); only the main session generates it, after the owner agrees to the credits. The scene re-times itself from timing.json.",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (see final_voice.history_id): rebuild from it for free instead of generating again.",
   "target_wpm": 184,
   "takes": 1,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.1,
   "beats": [
     {
       "id": "hook",
@@ -78,5 +80,17 @@
       "url": "https://visionmonday.com/latest-news/article/chanel-and-luxottica-announce-renewed-license-agreement/",
       "checked": "2026-11-22 through search results; the 2026 mention is from the company's results as summarised in search, and the current Wikipedia list of its licences includes Chanel. No announcement of the 2025 to 2027 extension was found."
     }
-  ]
+  ],
+  "max_pause": 0.3,
+  "keep_pause": 0.22,
+  "keep_sentence_pause": 0.42,
+  "pause_note": "Pauses are trimmed less than the default so this take lands on 185 words per minute with no tempo change at all (the default trimming needed a 9% slow-down).",
+  "final_voice": {
+    "voice": "Brian (ElevenLabs)",
+    "takes": 1,
+    "history_id": "ac0mLJfqwu1QaMXWrNH8",
+    "credits": 257,
+    "generated": "2026-11-22, after the owner's yes in chat",
+    "rebuild_free": "HISTORY_ID=ac0mLJfqwu1QaMXWrNH8 pipeline/build.sh videos/ray-ban-oakley-same-owner"
+  }
 }

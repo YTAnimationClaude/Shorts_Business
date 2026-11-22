@@ -8,15 +8,17 @@
     "MORE THAN CHAMPAGNE"
   ],
   "reveal": "What the ink costs: $13 an ounce for the cheapest, more than twice fine champagne, and $95 for the most expensive (Consumer Reports).",
-  "status": "Phase 1 draft built 2026-11-22 by session 4 with the free local voice. Facts checked (see 'sources' and 'changes'). Waiting for the owner's approval before the ElevenLabs voice.",
+  "status": "Phase 2: final voice (Brian, one take) generated 2026-11-22 after the owner's yes. Waiting for the owner's review of the final video; not approved for publishing.",
   "publish_at_suggested": "2026-12-10 19:00",
-  "engine": "kokoro",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
   "voice": "am_michael",
-  "voice_note": "Free local draft voice. The channel voice is Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4); only the main session generates it, after the owner agrees to the credits. The scene re-times itself from timing.json.",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (see final_voice.history_id): rebuild from it for free instead of generating again.",
   "target_wpm": 184,
   "takes": 1,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.05,
   "beats": [
     {
       "id": "hook",
@@ -88,5 +90,13 @@
       "url": "https://www.hp.com/learn/ds",
       "checked": "2026-11-22, HP's own page read through search results"
     }
-  ]
+  ],
+  "final_voice": {
+    "voice": "Brian (ElevenLabs)",
+    "takes": 1,
+    "history_id": "wu5vxi5hWmXShGoWCZ1i",
+    "credits": 304,
+    "generated": "2026-11-22, after the owner's yes in chat",
+    "rebuild_free": "HISTORY_ID=wu5vxi5hWmXShGoWCZ1i pipeline/build.sh videos/ink-vs-champagne"
+  }
 }

@@ -112,8 +112,8 @@ module.exports = ({ timing }) => {
     const flash = bump(t, T.n204, 0.6) + bump(t, T.board, 0.6);
     bulbs.forEach(([bx, by], i) => { const on = ((i * 0.37 + t * 2.2) % 1) < 0.5 ? 1 : 0.28; ctx.beginPath(); ctx.arc(bx, by, 7, 0, 7); ctx.fillStyle = C.gold; ctx.globalAlpha = Math.min(1, on + flash); ctx.fill(); }); ctx.globalAlpha = 1;
     // the number board says what the narrator says
-    const board = t < T.thirty - 0.15 ? ["$2,040,000,000", C.gold] : t < T.cashB + 0.1 ? [paid(t) < 30 ? `${2022 + Math.min(29, Math.floor(paid(t)))} · PAYMENT ${Math.max(1, Math.min(30, Math.ceil(paid(t))))} OF 30` : "30 PAYMENTS · 29 YEARS", C.white] : t < T.irs + 0.05 ? ["THE CASH OPTION", C.green] : t < T.ca + 0.05 ? ["FEDERAL TAX: 37%", C.red] : t < T.reveal + 0.05 ? ["CALIFORNIA TAX: $0", C.green] : t < T.number - 0.1 ? ["WHAT HE KEPT", C.gold] : ["$2,040,000,000", C.gold];
-    const swaps = [T.thirty - 0.15, payEnd, T.cashB + 0.1, T.irs + 0.05, T.ca + 0.05, T.reveal + 0.05, T.number - 0.1], sw = swaps.reduce((m, s) => Math.max(m, bump(t, s, 0.3)), 0);
+    const board = t < T.thirty - 0.15 ? ["$2,040,000,000", C.gold] : t < T.cashB + 0.1 ? [paid(t) < 30 ? `${2022 + Math.min(29, Math.floor(paid(t)))} · PAYMENT ${Math.max(1, Math.min(30, Math.ceil(paid(t))))} OF 30` : "30 PAYMENTS · 29 YEARS", C.white] : t < T.irs + 0.05 ? ["THE CASH OPTION", C.green] : t < T.ca + 0.05 ? ["FEDERAL TAX: 37%", C.red] : t < cut ? ["CALIFORNIA TAX: $0", C.green] : t < T.number - 0.1 ? ["WHAT HE KEPT", C.gold] : ["$2,040,000,000", C.gold];
+    const swaps = [T.thirty - 0.15, payEnd, T.cashB + 0.1, T.irs + 0.05, T.ca + 0.05, cut, T.number - 0.1], sw = swaps.reduce((m, s) => Math.max(m, bump(t, s, 0.3)), 0);
     rrect(ctx, TX, fy + 26, TW, 104, 12); ctx.fillStyle = C.ink; ctx.fill();
     const bstr = board[0];
     ctx.save(); ctx.translate(540, fy + 80); ctx.scale(1, 1 - 0.9 * sw);
