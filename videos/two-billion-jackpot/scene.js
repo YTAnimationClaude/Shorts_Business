@@ -82,13 +82,14 @@ module.exports = ({ timing }) => {
   }
 
   function buck(ctx, t) {
-    const s = 0.3, foot = 277 * s;
+    // inside the tank he is smaller and stands at the right edge (IN_X), so the centred numbers stay clear of him
+    const IN_X = 872, s = lerp(0.3, 0.24, tw(t, T.notPile, T.pile + 0.3)), foot = 277 * s;
     let x, y = yOf(surface(t)) - foot, run = false, look = [0.6, 0.4], flip = false;
     if (t < T.notPile) { // runs along the top of the billboard, then looks down at the number
       y = TY - 148 - foot + 4; x = t < T.not2 ? lerp(250, 760, tw(t, 0, T.n204 + 0.4, ease.easeCubicOut)) : 760; run = t < T.n204 + 0.4; look = t < T.n204 ? [0.7, 0.2] : [-0.5, 0.9];
       y -= 60 * bump(t, T.one, 0.45); if (t > T.ticket) x = lerp(760, 850, tw(t, T.ticket, T.ticket + 0.5));
-    } else if (t < T.thirty - 0.2) { const k = tw(t, T.notPile, T.pile + 0.3, ease.easeCubicIn); x = 850; y = lerp(TY - 148 - foot + 4, TB - foot, k); look = [-0.4, 0.8];
-    } else { x = 850; y = lerp(y, TY - 148 - foot + 4, tw(surface(t), 1500, 1950)); // near the top he climbs onto the frame, clear of the number board
+    } else if (t < T.thirty - 0.2) { const k = tw(t, T.notPile, T.pile + 0.3, ease.easeCubicIn); x = lerp(850, IN_X, k); y = lerp(TY - 148 - foot + 4, TB - foot, k); look = [-0.4, 0.8];
+    } else { x = IN_X; y = lerp(y, TY - 148 - foot + 4, tw(surface(t), 1500, 1950)); // near the top he climbs onto the frame, clear of the number board
       if (t < T.cashB) { run = t < payEnd; look = [-0.6, -0.4]; } else look = [-0.7, 0.6]; y -= 40 * bump(t, T.n37, 0.4) + 50 * bump(t, cut + 0.5, 0.5); flip = t > T.cashB; }
     drawBuck(ctx, x, y, { s, t, run, look, flip });
   }
@@ -116,7 +117,7 @@ module.exports = ({ timing }) => {
     const swaps = [T.thirty - 0.15, payEnd, T.cashB + 0.1, T.irs + 0.05, T.ca + 0.05, cut, T.number - 0.1], sw = swaps.reduce((m, s) => Math.max(m, bump(t, s, 0.3)), 0);
     rrect(ctx, TX, fy + 26, TW, 104, 12); ctx.fillStyle = C.ink; ctx.fill();
     const bstr = board[0];
-    ctx.save(); ctx.translate(540, fy + 80); ctx.scale(1, 1 - 0.9 * sw);
+    ctx.save(); ctx.translate(TX + TW / 2, fy + 80); ctx.scale(1, 1 - 0.9 * sw);
     text(ctx, bstr, 0, 2, { font: FONT, size: Math.min(76, 76 * (TW - 50) / measure(ctx, bstr, FONT, 76)), fill: board[1], shadow: { color: board[1], blur: 18, y: 0 } });
     ctx.restore();
     const strike = tw(t, T.not2 - 0.05, T.n2 + 0.1) * (1 - tw(t, T.ticket, T.ticket + 0.3));
@@ -137,7 +138,7 @@ module.exports = ({ timing }) => {
       ctx.save(); ctx.translate(-off * 900, -off * 60); ctx.rotate(-off * 0.12); ctx.globalAlpha = taxA;
       ctx.fillStyle = RED; ctx.fillRect(TX, y0, TW, hh);
       ctx.strokeStyle = "rgba(0,0,0,.22)"; ctx.lineWidth = 8; ctx.beginPath(); for (let xx = TX - 120; xx < TX + TW; xx += 34) { ctx.moveTo(xx, y0 + hh); ctx.lineTo(xx + hh, y0); } ctx.save(); ctx.beginPath(); ctx.rect(TX, y0, TW, hh); ctx.clip(); ctx.stroke(); ctx.restore();
-      text(ctx, "37% FEDERAL INCOME TAX", TX + TW / 2 - 40, y0 + hh / 2 + 2, { font: FONT, size: 42 * (0.8 + 0.2 * pop(t, T.n37 - 0.05, 0.25)), fill: C.white, alpha: clamp((t - T.n37 + 0.05) / 0.1), stroke: C.ink, sw: 8 });
+      text(ctx, "37% FEDERAL INCOME TAX", TX + TW / 2, y0 + hh / 2 + 2, { font: FONT, size: 42 * (0.8 + 0.2 * pop(t, T.n37 - 0.05, 0.25)), fill: C.white, alpha: clamp((t - T.n37 + 0.05) / 0.1), stroke: C.ink, sw: 8 });
       ctx.restore();
     }
     ctx.restore();
@@ -165,30 +166,30 @@ module.exports = ({ timing }) => {
     }
 
     // ----- what the empty part of the tank says -----
-    const cA = win(t, T.n997 - 0.15, cut + 0.1, 0.15, 0.2), LX = TX + 270;
+    const cA = win(t, T.n997 - 0.15, cut + 0.1, 0.15, 0.2), LX = TX + TW / 2; // everything inside the tank is centred on it
     if (cA > 0) {
       const v = lerp(0, CASH, tw(t, T.n997 - 0.15, T.mil, ease.easeCubicOut)), k = 1 + 0.1 * bump(t, T.mil, 0.35);
       ctx.save(); ctx.translate(LX, TY + 120); ctx.scale(k, k);
-      text(ctx, `$${v.toFixed(1)}`, 0, 0, { font: FONT, size: 124, fill: C.green, alpha: cA, stroke: C.ink, sw: 16 });
-      text(ctx, "MILLION", 0, 92, { font: FONT, size: 56, fill: C.green, alpha: cA, stroke: C.ink, sw: 12, ls: 2 });
+      text(ctx, `$${v.toFixed(1)}`, 0, 0, { font: FONT, size: 108, fill: C.green, alpha: cA, stroke: C.ink, sw: 16 });
+      text(ctx, "MILLION", 0, 84, { font: FONT, size: 56, fill: C.green, alpha: cA, stroke: C.ink, sw: 12, ls: 2 });
       ctx.restore();
     }
     // (California's tax of $0 is said on the number board only: nothing comes off the cash)
     const kA = clamp((t - T.n630 + 0.08) / 0.12);
     if (kA > 0) {
       const k = 0.7 + 0.3 * pop(t, T.n630 - 0.08, 0.32);
-      text(ctx, "ABOUT", LX, TY + 56, { font: FONT, size: 40, alpha: kA, stroke: C.ink, sw: 10, ls: 2 });
-      ctx.save(); ctx.translate(LX, TY + 178); ctx.scale(k, k);
-      text(ctx, "$630", 0, 0, { font: FONT, size: 168, fill: C.gold, alpha: kA, stroke: C.ink, sw: 20 });
-      text(ctx, "MILLION", 0, 116, { font: FONT, size: 66, fill: C.gold, alpha: kA, stroke: C.ink, sw: 13, ls: 2 });
+      text(ctx, "ABOUT", LX, TY + 74, { font: FONT, size: 40, alpha: kA, stroke: C.ink, sw: 10, ls: 2 });
+      ctx.save(); ctx.translate(LX, TY + 194); ctx.scale(k, k);
+      text(ctx, "$630", 0, 0, { font: FONT, size: 156, fill: C.gold, alpha: kA, stroke: C.ink, sw: 20 });
+      text(ctx, "MILLION", 0, 110, { font: FONT, size: 66, fill: C.gold, alpha: kA, stroke: C.ink, sw: 13, ls: 2 });
       ctx.restore();
       const tA = clamp((t - T.less) / 0.15), ky = yOf(KEPT);
-      text(ctx, "LESS THAN A THIRD", TX + 320, ky + 90, { font: FONT, size: 54 * (0.8 + 0.2 * pop(t, T.third - 0.05, 0.28)), fill: C.ink, alpha: tA });
+      text(ctx, "LESS THAN A THIRD", TX + TW / 2, ky + 90, { font: FONT, size: 54 * (0.8 + 0.2 * pop(t, T.third - 0.05, 0.28)), fill: C.ink, alpha: tA });
     }
 
     // ----- the one ticket -----
     const tkIn = tw(t, T.ticket, T.ticket + 0.45, ease.easeBackOut), tkOut = tw(t, T.annuity - 0.1, T.annuity + 0.35, ease.easeCubicIn);
-    if (t > T.ticket && tkOut < 1) ticket(ctx, lerp(-400, 540, tkIn) + tkOut * 1100, 1040 - tkOut * 200 + Math.sin(t * 1.7) * 6, 1.02 + 0.05 * bump(t, T.calif, 0.4), -0.06 + 0.02 * Math.sin(t * 1.3) + tkOut * 0.5, 1, t);
+    if (t > T.ticket && tkOut < 1) ticket(ctx, lerp(-400, TX + TW / 2, tkIn) + tkOut * 1100, 1040 - tkOut * 200 + Math.sin(t * 1.7) * 6, 1.02 + 0.05 * bump(t, T.calif, 0.4), -0.06 + 0.02 * Math.sin(t * 1.3) + tkOut * 0.5, 1, t);
 
     buck(ctx, t);
     ctx.restore();
