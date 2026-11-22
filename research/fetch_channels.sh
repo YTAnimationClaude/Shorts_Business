@@ -7,7 +7,7 @@ cd "$(dirname "$0")/data"
 CHANNELS="$(grep -v '^#' ../channels.txt | tr '\n' ' ')"
 fetch() {
   h="$1"; tab="$2"
-  timeout 120 yt-dlp --flat-playlist --playlist-end 80 \
+  timeout 120 "${YTDLP:-yt-dlp}" --flat-playlist --playlist-end 80 \
     --print "%(id)s	%(title)s	%(view_count)s	%(duration)s" \
     "https://www.youtube.com/@$h/$tab" > "$h.$tab.tsv" 2>/dev/null
   [ -s "$h.$tab.tsv" ] || rm -f "$h.$tab.tsv"
