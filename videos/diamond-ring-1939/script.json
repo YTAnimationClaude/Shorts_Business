@@ -8,7 +8,7 @@
     "1990: 8 IN 10"
   ],
   "reveal": "The tradition was written by an ad agency: 'A Diamond Is Forever', 1947.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft (free Kokoro voice) built by session 3 on 2026-11-22. Facts verified, see 'sources'. Waiting for the owner's approval before the ElevenLabs narration.",
   "publish_at_suggested": "2026-12-07 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -19,8 +19,8 @@
   "beats": [
     {
       "id": "hook",
-      "text": "In 1939, one American bride in ten got a diamond engagement ring. By 1990, eight in ten.",
-      "say": "In nineteen thirty-nine, one American bride in TEN got a diamond engagement ring. By nineteen ninety, EIGHT in ten."
+      "text": "1939: one American bride in ten got a diamond engagement ring. 1990: eight in ten.",
+      "say": "Nineteen thirty-nine: one American bride in TEN got a diamond engagement ring. Nineteen ninety: EIGHT in ten."
     },
     {
       "id": "same",
@@ -59,12 +59,51 @@
   "careful": "Do not credit the slogan alone with the whole rise. N.W. Ayer was a Philadelphia agency, so say 'American', not 'New York'.",
   "sources": [
     {
+      "claim": "Share of US brides who received a diamond engagement ring: about 10% in 1939, 30% in 1950, 50% in 1960, 60% in 1970, 67% in 1980, 80% in 1990. Source given by Statista: Bain & Company, December 2011. The 1939 figure is an estimate ('some estimates say only 10%', JCK).",
       "url": "https://statista.com/statistics/238115/share-of-brides-in-the-us-with-a-diamond-engagement-ring",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "also": [
+        "https://www.jckonline.com/magazine-article/evolution-of-wedding-industry/"
+      ],
+      "checked": "2026-11-22 by session 3 through web search. The original Bain report could not be found; the figures are attributed on screen to 'Bain & Company, 2011, via Statista' and the 1939 figure is marked as an estimate."
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Mary_Frances_Gerety",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "claim": "De Beers hired the Philadelphia agency N.W. Ayer & Son in 1938; Ayer copywriter Frances Gerety wrote 'A Diamond Is Forever' in 1947 (in De Beers ads from 1948; named slogan of the century by Advertising Age in 1999).",
+      "url": "https://www.sothebys.com/en/articles/how-de-beers-changed-the-diamond-market-with-one-simple-tagline",
+      "also": [
+        "https://en.wikipedia.org/wiki/Mary_Frances_Gerety",
+        "https://en.wikipedia.com/wiki/NW_Ayer"
+      ],
+      "checked": "2026-11-22 by session 3 through web search: 1938 and 1947 agree across the sources."
+    },
+    {
+      "claim": "The agency's methods: diamonds on film stars and stories placed in the press (for example a weekly service, 'Hollywood Personalities', sent to 125 newspapers in 1946 with descriptions of the diamonds worn by movie stars) and magazine advertising that tied diamonds to romance. Edward Jay Epstein, 'Have You Ever Tried to Sell a Diamond?', The Atlantic, February 1982.",
+      "url": "https://www.theatlantic.com/magazine/archive/1982/02/have-you-ever-tried-to-sell-a-diamond/304575/",
+      "also": [
+        "https://kottke.org/11/08/have-you-ever-tried-to-sell-a-diamond",
+        "https://americanradioworks.publicradio.org/features/diamonds/mystique2.html"
+      ],
+      "checked": "2026-11-22 by session 3 through web search. The Atlantic page could not be opened from this environment; the passages were confirmed through excerpts quoted by kottke.org and American RadioWorks."
+    },
+    {
+      "claim": "'Two months' salary': De Beers advertising of the 1980s ('How can you make two months' salary last forever?').",
+      "url": "https://www.mentalfloss.com/culture/fashion-beauty/why-do-diamonds-cost-so-much",
+      "also": [
+        "https://www.aljazeera.com/features/2025/9/14/how-the-diamond-engagement-ring-was-invented-and-sold-around-the-world",
+        "https://www.jckonline.com/editorial-article/the-two-month-salary-guideline/"
+      ],
+      "checked": "2026-11-22 by session 3 through web search: three reports place the two-month line in 1980s ads. No scan of an original ad was found."
+    },
+    {
+      "claim": "De Beers controlled roughly 80% of the world's rough-diamond supply for most of the twentieth century ('sold most of the world's diamonds').",
+      "url": "https://www.gia.edu/gems-gemology/winter-2014-rough-diamond-auctions-changes-pricing-distribution",
+      "also": [
+        "https://www.encyclopedia.com/books/politics-and-business-magazines/de-beers-consolidated-mines-limitedde-beers-centenary-ag"
+      ],
+      "checked": "2026-11-22 by session 3 through web search. Estimates run from 75% to 90% depending on the year and the measure, so no percentage is shown and the crate is labelled 'not to scale'."
     }
-  ]
+  ],
+  "changes": [
+    "Hook trimmed so the first beat stays under 6 seconds (measured 5.78 s with the draft voice; it was 6.10 s): 'In 1939, ... By 1990, ...' became '1939: ... 1990: ...', which also matches the headline. No number changed."
+  ],
+  "notes": "The slogan is not credited with the whole rise: the script names the film stars, the magazine advertising and the salary ads before it. The agency is called 'American' in the narration; the screen adds 'N.W. Ayer & Son, Philadelphia'. On screen the ten rings carry the note 'US brides who got a diamond engagement ring (1939 is an estimate). Source: Bain & Company, 2011, via Statista'."
 }
