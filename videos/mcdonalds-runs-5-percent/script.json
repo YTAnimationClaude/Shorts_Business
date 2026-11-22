@@ -8,7 +8,7 @@
     "ONLY 5% OF THESE"
   ],
   "reveal": "Franchisees paid McDonald's $10.4 billion in rent in 2025, against $6.0 billion in royalties.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 1 with the free placeholder voice. Facts verified (see 'sources'); narration unchanged. Waiting for the owner's approval before the ElevenLabs voice.",
   "publish_at_suggested": "2026-11-28 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -58,8 +58,11 @@
   "careful": "Shorts search is full of copies of this story; ours stands on the exact split. The 56% and 80% are for its consolidated markets, not every restaurant in the world.",
   "sources": [
     {
+      "claim": "McDonald's 10-K, fiscal 2025: 45,356 restaurants at year-end, approximately 95% franchised. Revenues from franchised restaurants $16,548 million, of which rents $10,442 million and royalties $6,018 million (10,442 / 6,018 = 1.735). The company owns approximately 56% of the land and approximately 80% of the buildings for restaurants in its consolidated markets (the same shares as 2024). 'Last year' is 2025.",
       "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22. The filing could not be opened directly from this environment; the restaurant count, the 95%, the rent and royalty lines (with their 2024 and 2023 comparisons: 10,017 and 5,606; 9,840 and 5,531) and the 56% / 80% wording were read from the filing's text as returned by web search of the SEC copy. The restaurant count also matches McDonald's own 'Restaurants by Market 2025' table."
     }
-  ]
+  ],
+  "changes": [],
+  "notes": "The 56% and 80% are for McDonald's consolidated markets, not every restaurant in the world; the scene says so on screen and the narration says 'in its main markets'. Rent and royalties are revenue lines, not profit."
 }
