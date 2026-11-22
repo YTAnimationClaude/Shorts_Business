@@ -8,8 +8,7 @@
     "IN UNSPENT COFFEE"
   ],
   "reveal": "Starbucks booked $222 million of never-spent balances as revenue in fiscal 2026 (breakage).",
-  "status": "Phase 2: final version with the channel voice, built 2026-11-22 by session 1 after the owner's notes on the draft (no source lines or small print on screen, fewer labels). Not approved for publishing.",
-  "publish_at_suggested": "2026-11-29 19:00",
+  "status": "Approved by the owner in chat on 2026-11-22 (title, description, thumbnail frame and schedule). Scheduled for 2026-11-25 03:00 Central European time.",
   "engine": "elevenlabs",
   "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-22 after the owner's yes in session 1 (259 credits). It is saved in narration/ and in the account history as KbqnfpNF123j7lHMl31C: rebuild with `pipeline/build.sh videos/starbucks-unspent-coffee --no-tts`, or for free from the history with `HISTORY_ID=KbqnfpNF123j7lHMl31C pipeline/build.sh videos/starbucks-unspent-coffee`. Do not generate it again.",
   "target_wpm": 184,

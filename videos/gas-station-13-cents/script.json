@@ -8,8 +8,7 @@
     "IS ALL IT KEEPS"
   ],
   "reveal": "61% of a gas station's gross profit is made inside the store.",
-  "status": "Phase 2: final version with the channel voice, built 2026-11-22 by session 1 after the owner's notes on the draft (no source lines or small print on screen, fewer labels). Not approved for publishing.",
-  "publish_at_suggested": "2026-11-27 19:00",
+  "status": "Approved by the owner in chat on 2026-11-22 (title, description, thumbnail frame and schedule). Scheduled for 2026-11-24 11:00 Central European time.",
   "engine": "elevenlabs",
   "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-22 after the owner's yes in session 1 (262 credits). It is saved in narration/ and in the account history as o9C8tMiOD28NCVSD2Tr3: rebuild with `pipeline/build.sh videos/gas-station-13-cents --no-tts`, or for free from the history with `HISTORY_ID=o9C8tMiOD28NCVSD2Tr3 pipeline/build.sh videos/gas-station-13-cents`. Do not generate it again.",
   "target_wpm": 184,
