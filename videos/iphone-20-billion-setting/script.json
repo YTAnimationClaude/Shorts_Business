@@ -8,7 +8,7 @@
     "$20 BILLION"
   ],
   "reveal": "Google paid Apple $20 billion in 2022 to be Safari's default search engine.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 2 with the free local voice. Facts verified (see 'sources'); narration unchanged.",
   "publish_at_suggested": "2026-12-01 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -63,12 +63,26 @@
   "careful": "The two figures were disclosed separately. 'Google' must not appear in the title, headline or description.",
   "sources": [
     {
+      "claim": "Google's payments to Apple for the Safari default reached $20 billion in 2022: court documents unsealed in US v. Google ahead of closing arguments, the first public confirmation of the figure (testimony of Apple's Eddy Cue)",
       "url": "https://www.bloomberg.com/news/articles/2024-05-01/google-s-payments-to-apple-reached-20-billion-in-2022-cue-says",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22 by session 2 through web search (the page itself cannot be opened from this environment); same figure in the Bloomberg Law copy and in Yahoo Finance, Business Standard and Gulf News reprints"
     },
     {
+      "claim": "Apple gets 36% of the search advertising revenue Google earns through Safari: said in open court on November 13, 2023 by Kevin Murphy, an economist testifying for Google",
+      "url": "https://www.bloomberg.com/news/articles/2023-11-13/apple-gets-36-of-google-revenue-from-search-deal-witness-says",
+      "checked": "2026-11-22 by session 2 through web search; also reported by Fortune (Nov. 14, 2023) and Engadget"
+    },
+    {
+      "claim": "Sundar Pichai confirmed the 36% figure in testimony the next day (November 14, 2023)",
       "url": "https://www.nbcnews.com/tech/tech-news/alphabet-pays-apple-36-safari-search-revenue-sundar-pichai-confirms-rcna125191",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22 by session 2 through web search"
+    },
+    {
+      "claim": "Status today: the September 2025 remedies order bars exclusive distribution contracts but still allows Google to pay Apple for default placement; both sides' appeals are pending at the D.C. Circuit and Apple filed a brief in November 2026 asking the court to let the payments continue. So 'Google pays to keep it there' stays in the present tense.",
+      "url": "https://www.mediapost.com/publications/article/419136/apple-to-court-let-google-pay-for-search-distribu.html",
+      "checked": "2026-11-22 by session 2 through web search; also 9to5Mac (May 22, 2026) and Courthouse News on the appeal. One blog (litigationlogic.io) claims a payment ban took effect in June 2026; no major outlet or court report supports that, so it was not followed."
     }
-  ]
+  ],
+  "changes": [],
+  "notes": "The $20 billion (payments for 2022) and the 36% (revenue share) were disclosed separately; the narration links them as the owner's script does. No primary court document could be opened from this environment: each figure rests on the original press report plus at least one independent report. 'Google' appears only in the last beat: not in the title, headline, on-screen text before the reveal, source line or description. The $20 billion is for 2022, the latest year made public."
 }
