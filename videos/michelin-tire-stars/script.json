@@ -8,7 +8,7 @@
     "RATES RESTAURANTS"
   ],
   "reveal": "The guide was created in 1900 to make people drive more and wear out tires.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft (free Kokoro voice) built by session 3 on 2026-11-22. Facts verified, see 'sources'. Waiting for the owner's approval before the ElevenLabs narration.",
   "publish_at_suggested": "2026-12-06 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -57,12 +57,31 @@
   "careful": "Avoid the 'guide propping up a workbench' anecdote.",
   "sources": [
     {
+      "claim": "The guide was created in 1900 by the brothers André and Édouard Michelin to get motorists driving, when France had fewer than 3,000 cars. It held maps, how to change a tire, where to find fuel and mechanics, and places to eat or stay, and it was free for about twenty years. The first stars were awarded in 1926 (one star only; the scale of one to three stars followed in 1931).",
       "url": "https://guide.michelin.com/kr/en/article/features/history-michelin-guide",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "also": [
+        "https://www.nationalgeographic.com/travel/article/whats-the-story-behind-the-michelin-stars-after-100-years-longest-cheapest-stars",
+        "https://www.michelin.co.uk/blog/articles/history-of-the-michelin-guide"
+      ],
+      "checked": "2026-11-22 by session 3 through web search: Michelin's own history of the guide, confirmed by National Geographic and Michelin UK. The pages could not be downloaded directly from this environment; they were read through search results."
     },
     {
+      "claim": "Nearly 35,000 copies of the first edition were given away free (shown on screen as a small note, not spoken).",
       "url": "https://en.wikipedia.org/wiki/Michelin_Guide",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "also": [
+        "https://www.finedininglovers.com/index%2ephp/explore/articles/who-invented-michelin-restaurant-guide-full-story"
+      ],
+      "checked": "2026-11-22 by session 3 through web search: two reports give 35,000 free copies."
+    },
+    {
+      "claim": "Colour of the first cover: most accounts say the guides were blue until 1931, when the cover became red; Michelin's heritage site (laventure.michelin.com) describes the 1900 guide as red.",
+      "url": "https://en.wikipedia.org/wiki/Michelin_Guide",
+      "also": [
+        "https://laventure.michelin.com/en/?p=5749"
+      ],
+      "checked": "2026-11-22 by session 3 through web search. The sources disagree, so the 1900 guide is drawn with a plain cream cover and no colour is claimed."
     }
-  ]
+  ],
+  "changes": [],
+  "notes": "No narration change. 'The stars arrived in 1926' is accurate for the first stars; the three-star scale dates from 1931 and the script does not say otherwise. The workbench anecdote is not used. The tread wearing down is labelled on screen as an illustration, not to scale. No Michelin logo and no Bibendum: the tire is generic and the stars are plain five-point stars."
 }
