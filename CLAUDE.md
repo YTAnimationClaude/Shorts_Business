@@ -1,6 +1,6 @@
 # Project instructions
 
-**Channel:** _not set up yet_. If this line still says that, this repository was just created from the Shorts template: run the `new-channel` skill before making any video.
+**Channel:** Follow That Dollar (@followthatdollar, slug `follow-that-dollar`): animated Shorts about business and money. Look, character, question frame and voice: `channels/follow-that-dollar/BRAND.md`. Research and the idea list: `research/FINDINGS.md`, `research/IDEAS.md`. Still open from the `new-channel` skill: the owner's choice of voice, the accounts and the publishing keys (`channels/follow-that-dollar/YOUTUBE-SETUP.md`).
 
 ## Models (owner's standing instruction, 2026-11-16)
 - Every subagent and workflow agent runs on **Opus 5.5 at high effort**: pass `model: 'opus', effort: 'high'` on every `agent()` call in a Workflow script and on every Agent tool call.

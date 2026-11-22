@@ -20,7 +20,8 @@ function chunkWords(timing, { maxWords = 3, maxChars = 17 } = {}) {
   return chunks;
 }
 
-function drawCaptions(ctx, t, chunks, { x = 540, y = 1490, size = 104, font = "Anton", active = "#FFD23F", idle = "#FFFFFF", stroke = "#0A1024", sw = 22, upper = true } = {}) {
+/** Channel captions: white words on a black label, the active word in yellow. Set box to null for outlined words without a label. */
+function drawCaptions(ctx, t, chunks, { x = 540, y = 1470, size = 96, font = "Anton", active = "#FFDD1F", idle = "#FFFFFF", stroke = "#111111", sw = 22, upper = true, box = { fill: "#111111", padX: 34, padY: 22, r: 20 } } = {}) {
   const c = chunks.find((c) => t >= c.start - 0.03 && t < c.hold);
   if (!c) return;
   const words = c.words.map((w) => ({ ...w, s: (upper ? w.w.toUpperCase() : w.w).replace(/[.,]$/, "") }));
@@ -30,8 +31,12 @@ function drawCaptions(ctx, t, chunks, { x = 540, y = 1490, size = 104, font = "A
   const k = 0.86 + 0.14 * pop(t, c.start - 0.03, 0.16);
   ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
   let cx = -total / 2;
+  if (box) {
+    ctx.save(); ctx.shadowColor = "rgba(0,0,0,.25)"; ctx.shadowBlur = 18; ctx.shadowOffsetY = 8;
+    ctx.beginPath(); ctx.roundRect(cx - box.padX, -fs * 0.5 - box.padY, total + box.padX * 2, fs + box.padY * 2, box.r); ctx.fillStyle = box.fill; ctx.fill(); ctx.restore();
+  }
   // strokes first so a neighbour's outline never covers a letter
-  for (let pass = 0; pass < 2; pass++) {
+  for (let pass = box ? 1 : 0; pass < 2; pass++) {
     let px = cx;
     words.forEach((w, i) => {
       const on = t >= w.t - 0.03 && t < w.end;

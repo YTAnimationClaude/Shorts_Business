@@ -45,7 +45,19 @@ description: Produce one original animated YouTube Short (9:16, 25-45s) with thi
 - Flags (`drawFlag`) must be right for the place (territory, not just nearest country) and labelled when not obvious. Antarctica's flag is unofficial.
 
 ## Niche rules
-_Filled in by the `new-channel` skill for this channel (what must be checked in this niche, how dates/numbers/sources are shown, visual conventions)._
+Follow That Dollar: business and money (set 2026-11-22; research in `research/FINDINGS.md`).
+
+- **Format.** Every video is "Follow the dollar": one thing the viewer already knows, one number that does not add up, the money followed on screen, and where it really goes as the last line. Each video belongs to one of the five series in `BRAND.md` (`"series"` in `script.json`).
+- **Topics.** Start from `research/IDEAS.md` and read the idea's "Careful" line. Skip advice, tips, news, market commentary and predictions.
+- **Numbers.** Every figure comes from a primary source: an annual report, a court record, a government or central-bank page, or the original press report. Note the fiscal year. Recompute every percentage and ratio yourself and leave the arithmetic in a scene comment. Market values, share prices and records are refreshed on the day the script is written.
+- **Estimates and legends.** An estimate is called one ("an estimated", "by most estimates") with whose it is. A story that rests on one person's memory is told as theirs ("he said", "reportedly") or not told.
+- **Never advice.** The narrator tells what happened and how the money moved. No "you should", no recommendation of a product, stock, coin or strategy, no forecast, and no named expert persona. YouTube does not monetise AI narrators that give financial guidance.
+- **On screen.** Money as "$1.50", "$9.2 billion", always with its year; captions spell it the same way and `say` respells it for the voice. One small source line (Inter) for the key number, for example "Source: Costco annual report, fiscal 2026". Converting old money to today's dollars needs a named source (the Bureau of Labor Statistics inflation calculator).
+- **True scale.** Bars, slices, stacks and cubes are drawn in proportion to the numbers. If a drawing is not to scale, say so on screen.
+- **The hidden slice.** The reveal is on screen as a "?" from early in the video and is named only in the last line. The title, headline, description and thumbnail frame never name it.
+- **Buck.** The dollar-bill character (`engine/lib/buck.js`) appears in every video and goes where the money goes. He never speaks and is never presented as an expert.
+- **Brands and people.** Company names appear as plain text; draw products as generic shapes; no logos, trademarked characters or photos. Say about a company or a living person only what a filing, a court finding or a named report documents.
+- **Post file.** YouTube category 27 (Education), `"synthetic_media": false` (the video is animation, not realistic footage), tags from `channels/follow-that-dollar/keywords.txt` plus the video's own.
 
 ## Never
 - Copy another channel's script, characters, art, thumbnails or voice.
