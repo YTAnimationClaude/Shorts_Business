@@ -7,7 +7,7 @@
     "YOU SPEND $100",
     "WALMART KEEPS ?"
   ],
-  "reveal": "About $3 of every $100: $713 billion in sales, $22 billion in profit (fiscal 2026).",
+  "reveal": "About $3 of every $100 ($3.07; fiscal 2026). It is the last thing said and the video ends on it.",
   "status": "Phase 1 draft built 2026-11-22 by session 4 with the free local voice. Facts checked (see 'sources' and 'changes'). Waiting for the owner's approval before the ElevenLabs voice.",
   "publish_at_suggested": "2026-12-12 19:00",
   "engine": "kokoro",
@@ -19,8 +19,8 @@
   "beats": [
     {
       "id": "hook",
-      "text": "Spend $100 at Walmart. Guess how much of it Walmart gets to keep.",
-      "say": "Spend a hundred dollars at Walmart. Guess how much of it Walmart gets to keep."
+      "text": "How much does Walmart keep from your $100?",
+      "say": "How much does Walmart keep from your hundred dollars?"
     },
     {
       "id": "mean",
@@ -41,14 +41,14 @@
       "text": "Then come interest and taxes."
     },
     {
-      "id": "left",
-      "text": "What is left of your hundred dollars is about three.",
-      "say": "What is left of your hundred dollars is about THREE."
+      "id": "scale",
+      "text": "And it does this seven billion times a year: $713 billion in revenue.",
+      "say": "And it does this seven BILLION times a year: seven hundred thirteen billion dollars in revenue."
     },
     {
       "id": "reveal",
-      "text": "The trick is doing it seven billion times a year: $713 billion in sales, $22 billion in profit.",
-      "say": "The trick is doing it seven BILLION times a year: seven hundred thirteen billion dollars in sales, twenty-two billion in profit.",
+      "text": "So after everyone else is paid, Walmart gets to keep about $3.",
+      "say": "So after everyone else is paid, Walmart gets to keep about THREE dollars.",
       "gap": 0
     }
   ],
@@ -67,6 +67,7 @@
     "sum": "75.07 + 20.74 + 1.12 + 3.07 = 100.00",
     "baskets": "713,163 million / $100 = 7.13 billion"
   },
+  "owner_feedback": "2026-11-22, on draft 1: open on the question 'How much does Walmart keep from your $100?'; no source line on screen; the $3 is revealed at the very end and the video ends there. Draft 2 does that: the 'seven billion times' line moved ahead of the reveal and now says 'revenue'; the $22 billion profit figure is no longer spoken or shown (it would give the answer away).",
   "changes": [
     "Narration unchanged. The script's 'about $75' and 'around $21' match the filing ($75.07 and $20.74), so the spoken words stay and the screen shows the exact shares.",
     "Open question for the owner: the last line says '$713 billion in sales'. $713.2 billion is Walmart's total revenue (net sales $706.4 billion plus $6.75 billion of membership and other income). The screen says 'REVENUE'. Suggested for phase 2: say 'in revenue'."

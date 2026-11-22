@@ -32,19 +32,20 @@ module.exports = ({ timing }) => {
   const wt = (id, re, nth = 0) => { const ws = B[id].words.filter((w) => re.test(w.w)); return (ws[nth] || ws[ws.length - 1] || { t: B[id].start }).t; };
   const chunks = chunkWords(timing), D = timing.duration;
   const T = {
-    n100: wt("hook", /\$100/), guess: wt("hook", /Guess/), keep: wt("hook", /keep/),
+    n100: wt("hook", /\$100/), guess: wt("hook", /Walmart/), keep: wt("hook", /keep/),
     not: B.mean.start, price: wt("mean", /price/), left1: wt("mean", /left/), everyone: wt("mean", /everyone/),
     n75: wt("goods", /\$75/), out: wt("goods", /out/), companies: wt("goods", /companies/), cart: wt("goods", /cart/),
     n21: wt("ops", /\$21/), workers: wt("ops", /2\.1/), stores: wt("ops", /stores/), trucks: wt("ops", /trucks/), lights: wt("ops", /lights/),
     interest: wt("tax", /interest/), taxes: wt("tax", /taxes/),
-    leftB: B.left.start, three: wt("left", /three/),
-    trick: B.reveal.start, seven: wt("reveal", /seven/), times: wt("reveal", /times/), n713: wt("reveal", /\$713/), n22: wt("reveal", /\$22/), profit: wt("reveal", /profit/),
+    scale: B.scale.start, seven: wt("scale", /seven/), times: wt("scale", /times/), n713: wt("scale", /\$713/),
+    leftB: B.reveal.start, three: wt("reveal", /\$3/), // the answer is the last thing said, and the video ends on it
+    trick: D + 9, n22: D + 9, // nothing happens after the reveal
   };
   const bump = (t, t0, d = 0.4) => (t < t0 ? 0 : (1 - clamp((t - t0) / d)) ** 2);
 
   // The bill from left to right: what Walmart keeps, interest and taxes, running the place, the goods. Cut from the right.
   const P = {
-    keep: { v: KEEP, x: BX, row: 1225, cut: T.three - 0.3, land: T.three + 0.12 },
+    keep: { v: KEEP, x: BX, row: 1225, cut: T.three - 0.5, land: T.three - 0.04 },
     tax: { v: TAX, x: BX + px(KEEP), row: 1096, cut: T.interest, land: T.taxes + 0.1 },
     ops: { v: OPS, x: BX + px(KEEP + TAX), row: 974, cut: T.n21 + 0.1, land: T.n21 + 0.85 },
     goods: { v: GOODS, x: BX + px(KEEP + TAX + OPS), row: 852, cut: T.n75 + 0.1, land: T.n75 + 0.9 },
@@ -102,7 +103,6 @@ module.exports = ({ timing }) => {
   const usd = (v) => `$${v.toFixed(2)}`;
 
   // ---------- Buck goes where the money goes ----------
-  const stackK = (t) => tw(t, T.seven - 0.1, T.n713 + 0.5, ease.easeCubicOut), SH = 350, SB = 1296;
   function buck(ctx, t) {
     const hop = (t0) => 46 * Math.sin(Math.PI * clamp((t - t0) / 0.5));
     let x, y, s = 0.26, run = false, look = [-0.7, 0.1], flip = false;
@@ -113,9 +113,8 @@ module.exports = ({ timing }) => {
       const rows = [[P.goods, 830], [P.ops, 952], [P.tax, 1074], [P.keep, 1196]]; let i = 0;
       for (let j = 1; j < rows.length; j++) if (t >= rows[j][0].land - 0.35) i = j;
       const t0 = rows[i][0].land - 0.35, k = i ? tw(t, t0, t0 + 0.5) : 1; x = 905; y = lerp(rows[Math.max(0, i - 1)][1], rows[i][1], k) - (i ? hop(t0) : 0) - 40 * bump(t, T.three, 0.5); look = [-0.8, 0.2];
-    } else { // runs along the top of the year's stack as it grows
-      const k = tw(t, T.trick, T.seven), top = SB - SH * stackK(t); x = lerp(905, 760, k) - 160 * tw(t, T.seven, T.n22); y = Math.min(lerp(1196, 1160, k), top - 104) - 34 * bump(t, T.n22, 0.5); s = lerp(0.26, 0.36, k); run = t < T.n22; flip = true; look = [0.6, 0.6];
-    }
+    } else { x = 905; y = 1196; }
+    y -= 30 * bump(t, T.seven, 0.4);
     drawBuck(ctx, x, y, { s, t, run, look, flip, streaks: run && s > 0.4 });
   }
 
@@ -129,7 +128,7 @@ module.exports = ({ timing }) => {
 
     // ----- headline: the "?" is answered only when the narrator says it -----
     const solved = t >= T.three;
-    headline(ctx, "YOU SPEND $100", solved ? `WALMART KEEPS ${usd(KEEP)}` : "WALMART KEEPS ?", 1, { k2: 1 + 0.1 * bump(t, T.keep) + 0.16 * bump(t, T.three, 0.5) });
+    headline(ctx, "YOU SPEND $100", solved ? `WALMART KEEPS ${usd(KEEP)}` : "WALMART KEEPS ?", 1, { k2: 1 + 0.08 * bump(t, T.keep) + 0.04 * bump(t, T.three, 0.5) });
 
     // ----- the cart: "not the price of what you bought" -----
     const cA = 1 - tw(t, T.everyone - 0.1, T.everyone + 0.45), cx = lerp(120, 610, tw(t, 0, 1.2, ease.easeCubicOut)) - 900 * ease.easeCubicIn(clamp((t - T.everyone + 0.1) / 0.55));
@@ -209,44 +208,14 @@ module.exports = ({ timing }) => {
       text(ctx, "WALMART", nw + 26, 26, { font: FONT, size: 40, align: "left", alpha: a, stroke: C.ink, sw: 10 });
       ctx.restore();
     }
-    // the four amounts add up to the bill
-    const sumA = win(t, T.three + 0.45, T.trick + 0.1, 0.25, 0.2);
-    if (sumA > 0) {
-      const s = `${usd(GOODS)} + ${usd(OPS)} + ${usd(TAX)} + ${usd(KEEP)}`, size = Math.min(44, 44 * 820 / measure(ctx, s, FONT, 44));
-      text(ctx, s, 540, BY + BH / 2 - 26 + float, { font: FONT, size, alpha: sumA, stroke: C.ink, sw: 10 });
-      text(ctx, "= $100.00", 540, BY + BH / 2 + 44 + float, { font: FONT, size: 64, fill: C.green, alpha: sumA, stroke: C.ink, sw: 12 });
-    }
-    const srcA = win(t, P.goods.land, T.trick, 0.3, 0.25);
-    text(ctx, "Source: Walmart annual report, fiscal 2026 (year ended January 31, 2026). Widths to scale.", 540, 1338, { font: "Inter", size: 24, fill: C.white, alpha: 0.62 * srcA });
-
-    // ----- seven billion times a year: the same bill, stacked a year high -----
-    const sk = stackK(t);
-    if (sk > 0) {
-      const h = SH * sk, top = SB - h, strip = px(KEEP), glow = bump(t, T.n22, 0.6) + 0.5 * clamp((t - T.n22) / 0.3) * (0.6 + 0.4 * Math.sin(t * 6));
-      ctx.save();
-      ctx.shadowColor = "rgba(0,0,0,.5)"; ctx.shadowBlur = 30; ctx.shadowOffsetY = 14; rrect(ctx, BX, top, BW, h, 12); ctx.fillStyle = C.green; ctx.fill(); ctx.shadowColor = "transparent";
-      rrect(ctx, BX, top, BW, h, 12); ctx.clip();
-      ctx.fillStyle = C.gold; ctx.fillRect(BX, top, strip, h); // 3.07% of the width
-      ctx.strokeStyle = "rgba(3,16,11,.22)"; ctx.lineWidth = 2; for (let y = SB - 6; y > top; y -= 7) { ctx.beginPath(); ctx.moveTo(BX, y); ctx.lineTo(BX + BW, y); ctx.stroke(); }
-      ctx.restore();
-      if (glow > 0) { ctx.save(); ctx.globalAlpha = clamp(glow); ctx.shadowColor = C.gold; ctx.shadowBlur = 50; ctx.strokeStyle = C.gold; ctx.lineWidth = 6; rrect(ctx, BX - 3, top - 3, strip + 6, h + 6, 10); ctx.stroke(); ctx.restore(); }
-      if (sk < 1) for (let i = 0; i < 4; i++) { // bills still landing
-        const k = ((t - T.seven) * 2.2 + i / 4) % 1, y = lerp(BY + BH + 20, top - 8, ease.easeQuadIn(k));
-        ctx.save(); ctx.globalAlpha = clamp(k * 5) * 0.9; rrect(ctx, BX, y, BW, 9, 4); ctx.fillStyle = C.green; ctx.fill(); ctx.fillStyle = C.gold; ctx.fillRect(BX, y, strip, 9); ctx.restore();
-      }
-      const tA = clamp((h - 262) / 60), n = (TIMES * tw(t, T.seven - 0.1, T.times + 0.3, ease.easeCubicOut)).toFixed(2);
-      if (tA > 0) {
-        const mid = top + h / 2;
-        text(ctx, `× ${n} BILLION`, 560, mid - 78, { font: FONT, size: 86, fill: C.ink, alpha: tA });
-        text(ctx, "TIMES A YEAR", 560, mid - 6, { font: FONT, size: 38, fill: C.ink, alpha: tA, ls: 2 });
-        const rA = clamp((t - T.n713 + 0.05) / 0.15), rk = 0.8 + 0.2 * pop(t, T.n713 - 0.05, 0.28);
-        ctx.save(); ctx.translate(560, mid + 86); ctx.scale(rk, rk); text(ctx, "= $713 BILLION REVENUE", 0, 0, { font: FONT, size: 54, fill: C.ink, alpha: tA * rA }); ctx.restore();
-      }
-      const pA = clamp((t - T.n22 + 0.05) / 0.15), pk = 0.75 + 0.25 * pop(t, T.n22 - 0.05, 0.3);
-      if (pA > 0) {
-        ctx.save(); ctx.fillStyle = C.gold; ctx.globalAlpha = pA; ctx.beginPath(); ctx.moveTo(BX + strip / 2, SB + 10); ctx.lineTo(BX + strip / 2 + 20, SB + 40); ctx.lineTo(BX + strip / 2 - 20, SB + 40); ctx.closePath(); ctx.fill(); ctx.restore();
-        ctx.save(); ctx.translate(BX + 52, SB + 50); ctx.scale(pk, pk); text(ctx, "$22 BILLION PROFIT", 0, 0, { font: FONT, size: 64, fill: C.gold, align: "left", alpha: pA, stroke: C.ink, sw: 14 }); ctx.restore();
-      }
+    // ----- seven billion times a year: written in the space the paid-out pieces left (713,163 million / $100 = 7.13 billion) -----
+    const scA = clamp((t - T.seven + 0.1) / 0.15);
+    if (scA > 0) {
+      const n = (TIMES * tw(t, T.seven - 0.1, T.times + 0.3, ease.easeCubicOut)).toFixed(2), cx = BX + px(KEEP) + (BW - px(KEEP)) / 2 + 10, cy = BY + BH / 2 + float;
+      const k1 = 0.8 + 0.2 * pop(t, T.seven - 0.1, 0.28), rA = clamp((t - T.n713 + 0.05) / 0.15), k2 = 0.8 + 0.2 * pop(t, T.n713 - 0.05, 0.28);
+      ctx.save(); ctx.translate(cx, cy - 58); ctx.scale(k1, k1); text(ctx, `× ${n} BILLION`, 0, 0, { font: FONT, size: 80, alpha: scA, stroke: C.ink, sw: 14 }); ctx.restore();
+      text(ctx, "TIMES A YEAR", cx, cy + 4, { font: FONT, size: 34, fill: C.paper, alpha: scA, stroke: C.ink, sw: 9, ls: 2 });
+      ctx.save(); ctx.translate(cx, cy + 70); ctx.scale(k2, k2); text(ctx, "= $713 BILLION", 0, 0, { font: FONT, size: 64, fill: C.green, alpha: scA * rA, stroke: C.ink, sw: 13 }); ctx.restore();
     }
 
     buck(ctx, t);
@@ -262,7 +231,7 @@ module.exports = ({ timing }) => {
     { t: P.ops.cut - 0.12, type: "swish" }, { t: P.ops.land - 0.05, type: "thud" }, { t: T.workers, type: "pop" }, { t: T.stores, type: "pop" }, { t: T.trucks, type: "pop" }, { t: T.lights, type: "beep" },
     { t: P.tax.cut - 0.12, type: "swish" }, { t: P.tax.land - 0.05, type: "pop" },
     { t: T.leftB, type: "rise", dur: Math.max(0.4, T.three - T.leftB - 0.1) }, { t: T.three, type: "thud" }, { t: T.three + 0.08, type: "ding" },
-    { t: T.trick + 0.05, type: "whoosh", dur: 0.6 }, { t: T.seven - 0.1, type: "rise", dur: Math.max(0.5, T.n713 - T.seven) }, { t: T.n713 - 0.05, type: "pop" }, { t: T.n22 - 0.05, type: "ding" },
+    { t: T.seven - 0.1, type: "swish" }, { t: T.seven, type: "rise", dur: Math.max(0.5, T.n713 - T.seven) }, { t: T.n713 - 0.05, type: "pop" },
   ];
   return { width: W, height: H, fps: 30, duration: D, draw, sfx };
 };

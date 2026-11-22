@@ -29,7 +29,7 @@ module.exports = ({ timing }) => {
   const wt = (id, re, nth = 0) => { const ws = B[id].words.filter((w) => re.test(w.w)); return (ws[nth] || ws[ws.length - 1] || { t: B[id].start }).t; };
   const chunks = chunkWords(timing), D = timing.duration;
   const T = {
-    n204: wt("hook", /\$2\.04/), not2: wt("notone", /not/, 0), n2: wt("notone", /\$2/), one: wt("notone", /one/),
+    bil: wt("hook", /billion-dollar/), n204: wt("big", /\$2\.04/), not2: wt("notone", /not/, 0), n2: wt("notone", /\$2/), one: wt("notone", /one/),
     ticket: B.ticket.start, nov: wt("ticket", /November/), oneT: wt("ticket", /one/), sold: wt("ticket", /sold/), alta: wt("ticket", /Altadena/), calif: wt("ticket", /California/),
     annuity: B.annuity.start, notPile: wt("annuity", /not/), pile: wt("annuity", /pile/), thirty: wt("annuity", /thirty/), years: wt("annuity", /years/),
     cashB: B.cash.start, takes: wt("cash", /takes/), instead: wt("cash", /instead/), n997: wt("cash", /\$997/), mil: wt("cash", /million/),
@@ -100,7 +100,7 @@ module.exports = ({ timing }) => {
     background(ctx, t);
     ctx.save(); ctx.translate(540 + sx, 960 + sy - 30 * closer); ctx.scale(z, z); ctx.translate(-540, -960);
 
-    headline(ctx, "$2.04 BILLION", "JACKPOT", 1, { k2: 1 + 0.1 * bump(t, T.n204), size: 112, y: 246 });
+    headline(ctx, "NOBODY HAS EVER WON", "A BILLION-DOLLAR JACKPOT", 1, { k2: 1 + 0.06 * bump(t, T.bil), size: 112, y: 246 });
 
     // ----- the billboard: a frame of chasing bulbs, a number board, and the tank -----
     const fx = TX - 20, fy = TY - 150, fw = TW + 40, fh = TH + 170;
@@ -148,33 +148,32 @@ module.exports = ({ timing }) => {
     // ----- the scale down the left side -----
     const rail = (v, label, a, color = C.white, dash = true) => {
       if (a <= 0) return; const y = yOf(v);
-      ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = color; ctx.lineWidth = 4; if (dash) ctx.setLineDash([14, 10]); ctx.beginPath(); ctx.moveTo(TX - 22, y); ctx.lineTo(TX + TW, y); ctx.stroke(); ctx.restore();
-      text(ctx, label, TX - 32, y, { font: FONT, size: 34, fill: color, align: "right", alpha: a, stroke: C.ink, sw: 9 });
+      ctx.save(); ctx.globalAlpha = a; if (dash) ctx.setLineDash([18, 12]);
+      [[C.ink, 12], [color, 6]].forEach(([c, w]) => { ctx.strokeStyle = c; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(TX - 22, y); ctx.lineTo(TX + TW, y); ctx.stroke(); }); ctx.restore(); // dark edge so it reads on the green
+      text(ctx, label, TX - 32, y, { font: FONT, size: 40, fill: color, align: "right", alpha: a, stroke: C.ink, sw: 10 });
     };
     text(ctx, "$2.04B", TX - 32, TY + 4, { font: FONT, size: 34, align: "right", stroke: C.ink, sw: 9 });
-    rail(1000, "$1B", clamp((t - T.n2) / 0.15) * (1 - 0.6 * win(t, T.ticket, T.annuity, 0.3, 0.3)) * (1 - tw(t, cut, cut + 0.4)), t >= T.one && t < T.one + 0.5 ? C.red : C.white);
+    // the billion-dollar line is there from frame 0: the whole video is about staying under it
+    rail(1000, "$1B", (1 - 0.6 * win(t, T.ticket, T.annuity, 0.3, 0.3)) * (1 - tw(t, cut, cut + 0.4)), t >= T.one && t < T.one + 0.5 ? C.red : t < T.n2 ? C.gold : C.white);
     rail(JACKPOT / 3, "1/3", clamp((t - T.less + 0.05) / 0.2), C.gold);
     // the hidden slice: a gold "?" rides the scale until the last line names it
-    const qA = win(t, T.one - 0.05, cut + 0.45, 0.15, 0.15);
+    const qA = win(t, T.bil - 0.05, cut + 0.45, 0.15, 0.15);
     if (qA > 0) {
-      const qy = lerp(yOf(900), yOf(140), 0.5 + 0.5 * Math.sin(t * 1.3));
+      const qy = lerp(yOf(740), yOf(140), 0.5 + 0.5 * Math.sin(t * 1.3));
       ctx.save(); ctx.globalAlpha = qA; ctx.fillStyle = C.gold; ctx.beginPath(); ctx.moveTo(TX - 24, qy); ctx.lineTo(TX - 50, qy - 18); ctx.lineTo(TX - 50, qy + 18); ctx.closePath(); ctx.fill(); ctx.restore();
-      text(ctx, "?", TX - 100, qy, { font: FONT, size: 92 * (0.7 + 0.3 * pop(t, T.one - 0.05, 0.3)), fill: C.gold, alpha: qA, stroke: C.ink, sw: 14 });
+      text(ctx, "?", TX - 100, qy, { font: FONT, size: 92 * (0.7 + 0.3 * pop(t, T.bil - 0.05, 0.3)), fill: C.gold, alpha: qA, stroke: C.ink, sw: 14 });
     }
 
     // ----- what the empty part of the tank says -----
     const cA = win(t, T.n997 - 0.15, cut + 0.1, 0.15, 0.2), LX = TX + 270;
     if (cA > 0) {
       const v = lerp(0, CASH, tw(t, T.n997 - 0.15, T.mil, ease.easeCubicOut)), k = 1 + 0.1 * bump(t, T.mil, 0.35);
-      text(ctx, "THE CASH", LX, TY + 52, { font: FONT, size: 38, alpha: cA, stroke: C.ink, sw: 10, ls: 2 });
-      ctx.save(); ctx.translate(LX, TY + 150); ctx.scale(k, k);
+      ctx.save(); ctx.translate(LX, TY + 120); ctx.scale(k, k);
       text(ctx, `$${v.toFixed(1)}`, 0, 0, { font: FONT, size: 124, fill: C.green, alpha: cA, stroke: C.ink, sw: 16 });
       text(ctx, "MILLION", 0, 92, { font: FONT, size: 56, fill: C.green, alpha: cA, stroke: C.ink, sw: 12, ls: 2 });
       ctx.restore();
     }
-    // California: a tax of zero takes nothing off the cash
-    const zA = win(t, T.notTax - 0.1, cut + 0.1, 0.12, 0.2);
-    if (zA > 0) { const k = 0.8 + 0.2 * pop(t, T.notTax - 0.1, 0.28); ctx.save(); ctx.translate(TX + 300, yOf(KEPT) + 62); ctx.scale(k, k); text(ctx, "CALIFORNIA TAX: $0", 0, 0, { font: FONT, size: 50, fill: C.ink, alpha: zA }); text(ctx, "NOTHING COMES OFF HERE", 0, 54, { font: FONT, size: 26, fill: C.ink, alpha: zA, ls: 1 }); ctx.restore(); }
+    // (California's tax of $0 is said on the number board only: nothing comes off the cash)
     const kA = clamp((t - T.n630 + 0.08) / 0.12);
     if (kA > 0) {
       const k = 0.7 + 0.3 * pop(t, T.n630 - 0.08, 0.32);
@@ -184,11 +183,8 @@ module.exports = ({ timing }) => {
       text(ctx, "MILLION", 0, 116, { font: FONT, size: 66, fill: C.gold, alpha: kA, stroke: C.ink, sw: 13, ls: 2 });
       ctx.restore();
       const tA = clamp((t - T.less) / 0.15), ky = yOf(KEPT);
-      text(ctx, "LESS THAN A THIRD", TX + 320, ky + 66, { font: FONT, size: 48 * (0.8 + 0.2 * pop(t, T.third - 0.05, 0.28)), fill: C.ink, alpha: tA });
-      text(ctx, `${(KEPT / JACKPOT * 100).toFixed(1)}% OF THE BILLBOARD`, TX + 300, ky + 124, { font: FONT, size: 34, fill: C.ink, alpha: clamp((t - T.number + 0.1) / 0.15), ls: 1 });
+      text(ctx, "LESS THAN A THIRD", TX + 320, ky + 90, { font: FONT, size: 54 * (0.8 + 0.2 * pop(t, T.third - 0.05, 0.28)), fill: C.ink, alpha: tA });
     }
-    const srcA = win(t, T.n997, D + 1, 0.3, 0.3);
-    text(ctx, t < T.reveal ? "Source: Powerball and California Lottery, drawing of November 7, 2022" : "Press estimate: $997.6 million cash less 37% federal tax = $628.5 million. To scale.", 540, 1378, { font: "Inter", size: 24, fill: C.white, alpha: 0.62 * srcA });
 
     // ----- the one ticket -----
     const tkIn = tw(t, T.ticket, T.ticket + 0.45, ease.easeBackOut), tkOut = tw(t, T.annuity - 0.1, T.annuity + 0.35, ease.easeCubicIn);

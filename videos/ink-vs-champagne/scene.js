@@ -25,16 +25,18 @@ module.exports = ({ timing }) => {
   const chunks = chunkWords(timing), D = timing.duration;
   const T = {
     more: wt("hook", /more/), champ: wt("hook", /champagne/),
-    cr: B.cr.start, n13: wt("cr", /\$13/), n95: wt("cr", /\$95/), ounce: wt("cr", /ounce/),
+    // the price is the reveal: it is spoken, and the stacks are drawn, only in the last beat
     cheapB: B.cheap.start, cheap1: wt("cheap", /cheap/, 0), susp: wt("cheap", /Suspiciously/), cheap2: wt("cheap", /cheap/, 1),
     notAcc: wt("plan", /not/), business: wt("plan", /business/),
     every: B.page.start, payment: wt("page", /payment/), owned: wt("page", /owned/),
     chipB: B.chip.start, chipW: wt("chip", /chip/), reject: wt("chip", /reject/), own: wt("chip", /own/),
     tvB: B.tv.start, y2024: wt("tv", /2024/), chief: wt("tv", /chief/), hp: wt("tv", /HP/), explained: wt("tv", /explained/), tele: wt("tv", /television/),
-    rev: B.reveal.start, loses: wt("reveal", /loses/), printerW: wt("reveal", /printer/), makes: wt("reveal", /makes/), inkW: wt("reveal", /ink\./), customer: wt("reveal", /customer/), someone: wt("reveal", /someone/), bad: wt("reveal", /bad/), invest: wt("reveal", /investment/),
+    rev: B.quote.start, loses: wt("quote", /loses/), printerW: wt("quote", /printer/), makes: wt("quote", /makes/), inkW: wt("quote", /ink\./), customer: wt("quote", /customer/), someone: wt("quote", /someone/), bad: wt("quote", /bad/), invest: wt("quote", /investment/),
+    fin: B.reveal.start, cost: wt("reveal", /cost/), cheapest: wt("reveal", /cheapest/), twice: wt("reveal", /twice/), champ2: wt("reveal", /champagne/), n13: wt("reveal", /\$13/), most: wt("reveal", /most/), n95: wt("reveal", /\$95/),
   };
   const bump = (t, t0, d = 0.4) => (t < t0 ? 0 : (1 - clamp((t - t0) / d)) ** 2);
-  const inkV = (t) => lerp(lerp(CHAMP, LOW, tw(t, 0.15, T.more + 0.45)), HIGH, tw(t, T.n95 - 0.15, T.n95 + 0.95, ease.easeCubicOut));
+  const champV = (t) => CHAMP * tw(t, T.twice - 0.25, T.champ2 + 0.1, ease.easeCubicOut); // nothing is stacked until the last beat
+  const inkV = (t) => lerp(LOW * tw(t, T.twice - 0.25, T.n13, ease.easeCubicOut), HIGH, tw(t, T.most - 0.05, T.n95 + 0.12, ease.easeCubicIn));
   const PAGE = 0.42, pages = (t) => clamp(Math.floor((t - T.every) / PAGE) + 1, 0, 99) * (t < T.every ? 0 : 1);
 
   // ---------- props ----------
@@ -106,40 +108,38 @@ module.exports = ({ timing }) => {
   }
 
   // ---------- the three scenes ----------
-  const aOut = (t) => tw(t, T.cheapB - 0.15, T.cheapB + 0.4), cIn = (t) => tw(t, T.tvB - 0.1, T.tvB + 0.45);
+  const aOut = (t) => tw(t, T.cheapB - 0.15, T.cheapB + 0.4), cIn = (t) => tw(t, T.tvB - 0.1, T.tvB + 0.45), fIn = (t) => tw(t, T.fin - 0.12, T.fin + 0.4);
   const PRX = 530, PRY = 1010;
 
-  function sceneStacks(ctx, t) { // one ounce of each, on what it costs
-    const o = aOut(t); if (o >= 1) return;
-    ctx.save(); ctx.globalAlpha = 1 - o; ctx.translate(-760 * ease.easeCubicIn(o), 0);
+  function sceneStacks(ctx, t) { // one ounce of each: side by side at the start, on what it costs at the end
+    const o = aOut(t), back = fIn(t); if (o >= 1 && back <= 0) return;
+    ctx.save(); ctx.globalAlpha = back > 0 ? back : 1 - o; ctx.translate(back > 0 ? -760 * (1 - ease.easeCubicOut(back)) : -760 * ease.easeCubicIn(o), 0);
     ctx.fillStyle = "rgba(255,255,255,.2)"; ctx.fillRect(90, BASE, 860, 5);
-    const iv = inkV(t), iy = BASE - iv * PX, cy = BASE - CHAMP * PX;
-    stack(ctx, CX, CHAMP); stack(ctx, IX, iv);
-    // the two ounces start large, side by side, then settle on their stacks when the prices come
-    const hs = lerp(2.2, 1, tw(t, T.cr - 0.1, T.cr + 0.55)), bob = Math.sin(t * 2.2) * 5 * (hs - 1);
+    const cv = champV(t), iv = inkV(t), iy = BASE - iv * PX, cy = BASE - cv * PX;
+    stack(ctx, CX, cv); stack(ctx, IX, iv);
+    // large while the price is a question, small once they sit on their stacks
+    const hs = lerp(2.2, 1, tw(t, T.most - 0.1, T.most + 0.4)), bob = Math.sin(t * 2.2) * 5 * (hs - 1);
     flute(ctx, CX, cy + bob, t, hs);
-    cartridge(ctx, IX, iy - bob, 1.05 * hs, true, 1, 0.03 * Math.sin(t * 9) * (iv > LOW + 1 && iv < HIGH - 1 ? 1 : 0));
+    cartridge(ctx, IX, iy - bob, 1.05 * hs, true, 1, 0.03 * Math.sin(t * 40) * (iv > LOW + 1 && iv < HIGH - 1 ? 1 : 0));
     text(ctx, "CHAMPAGNE", CX, BASE + 38, { font: FONT, size: 36, stroke: C.ink, sw: 9, ls: 1 });
     text(ctx, "PRINTER INK", IX, BASE + 38, { font: FONT, size: 36, stroke: C.ink, sw: 9, ls: 1 });
     const oz = 30 * Math.min(hs, 1.7);
     text(ctx, "1 OZ", CX + 86 * hs, cy - 118 * hs + bob, { font: FONT, size: oz, fill: C.paper, stroke: C.ink, sw: 8 });
-    text(ctx, "1 OZ", IX - (hs > 1.05 ? 0 : 118), iy - (hs > 1.05 ? 185 * hs : 70) - bob, { font: FONT, size: oz, fill: C.paper, stroke: C.ink, sw: 8 });
-    // champagne: under $6.50 an ounce
-    const chA = clamp((t - T.champ + 0.1) / 0.15);
-    text(ctx, "UNDER $6.50", CX, cy - 170 * hs - 82, { font: FONT, size: 50 * (0.8 + 0.2 * pop(t, T.champ - 0.1, 0.25)), alpha: chA, stroke: C.ink, sw: 12 });
-    text(ctx, "AN OUNCE", CX, cy - 170 * hs - 34, { font: FONT, size: 30, fill: C.paper, alpha: chA, stroke: C.ink, sw: 8, ls: 1 });
-    // ink: $13 to $95 an ounce, marked on the stack itself
-    const mark = (v, a, big) => {
-      if (a <= 0) return; const y = BASE - v * PX, k = 0.75 + 0.25 * pop(t, big ? T.n95 + 0.55 : T.n13 - 0.05, 0.28);
+    text(ctx, "1 OZ", IX + (hs > 1.05 ? 0 : 124), iy - (hs > 1.05 ? 185 * hs : 70) - bob, { font: FONT, size: oz, fill: C.paper, stroke: C.ink, sw: 8 });
+    // the hidden slice: what an ounce of ink costs
+    const qA = 1 - clamp((t - T.n13 + 0.12) / 0.1);
+    if (qA > 0) text(ctx, "$ ?", IX, iy - 185 * hs - 96 - bob, { font: FONT, size: 120 * (0.9 + 0.1 * Math.sin(t * 5)) * (0.7 + 0.3 * pop(t, T.more - 0.05, 0.3)) * Math.min(1, 0.45 + hs / 2.2), fill: C.gold, alpha: qA * clamp((t - T.more + 0.05) / 0.1), stroke: C.ink, sw: 16 });
+    // champagne: under $6.50 an ounce (the report says $13 is more than twice a fine champagne)
+    const chA = clamp((t - T.champ2 + 0.1) / 0.15);
+    text(ctx, "UNDER $6.50", CX, cy - 170 * hs - 60, { font: FONT, size: 50 * (0.8 + 0.2 * pop(t, T.champ2 - 0.1, 0.25)), alpha: chA, stroke: C.ink, sw: 12 });
+    // ink: $13 for the cheapest, $95 for the most expensive, marked on the stack itself
+    const mark = (v, a, big, t0) => {
+      if (a <= 0) return; const y = BASE - v * PX, k = 0.75 + 0.25 * pop(t, t0, 0.28);
       ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = C.gold; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(IX - SW / 2 - 70, y); ctx.lineTo(IX - SW / 2 - 8, y); ctx.stroke(); ctx.restore();
-      ctx.save(); ctx.translate(IX - SW / 2 - 84, y); ctx.scale(k, k); text(ctx, `$${v}`, 0, 0, { font: FONT, size: big ? 120 : 76, fill: C.gold, align: "right", alpha: a, stroke: C.ink, sw: big ? 18 : 14 }); ctx.restore();
+      ctx.save(); ctx.translate(IX - SW / 2 - 84, y); ctx.scale(k, k); text(ctx, `$${v}`, 0, 0, { font: FONT, size: big ? 150 : 76, fill: C.gold, align: "right", alpha: a, stroke: C.ink, sw: big ? 20 : 14 }); ctx.restore();
     };
-    mark(LOW, clamp((t - T.n13 + 0.05) / 0.1), false);
-    mark(HIGH, clamp((t - T.n95 - 0.5) / 0.15), true);
-    const ozA = clamp((t - T.ounce + 0.1) / 0.15);
-    text(ctx, "AN OUNCE", IX - SW / 2 - 84, BASE - HIGH * PX + 84, { font: FONT, size: 38, align: "right", alpha: ozA, stroke: C.ink, sw: 10, ls: 1 });
-    text(ctx, "1 bill = $1", IX - SW / 2 - 84, BASE - HIGH * PX + 134, { font: "Inter", size: 26, fill: C.paper, align: "right", alpha: 0.75 * ozA });
-    text(ctx, "Consumer Reports: ink at $13 an ounce costs over twice a fine champagne. Stacks to scale.", 540, 1378, { font: "Inter", size: 23, fill: C.white, alpha: 0.62 * clamp((t - T.cr) / 0.3) });
+    mark(LOW, clamp((t - T.n13 + 0.05) / 0.1), false, T.n13 - 0.05);
+    mark(HIGH, clamp((t - T.n95 + 0.03) / 0.08), true, T.n95 - 0.03);
     ctx.restore();
   }
 
@@ -150,9 +150,9 @@ module.exports = ({ timing }) => {
     printer(ctx, PRX, PRY + Math.sin(t * 1.6) * 4, 1, t, { display: t >= T.reject + 0.25 && t < T.tvB ? "REJECTED" : t >= T.every && t < T.chipB ? "PRINTING" : "READY", dcol: t >= T.reject + 0.25 && t < T.tvB ? C.red : C.green, out: ease.easeCubicOut(clamp(pk * 1.6)), tray: Math.max(0, n - 1) });
     const still = t >= T.owned - 0.05;
     tag(ctx, PRX + 250, PRY - 82, 0.06 * Math.sin(t * 3) + 0.3 * bump(t, T.susp, 0.5) * Math.sin(t * 30) + 0.25 * bump(t, T.owned - 0.05, 0.4), still ? "STILL PAYING" : "CHEAP", still ? RED : C.ink);
-    // the hidden slice: what does the maker earn on the printer?
+    // the hidden slice stays in view: what does the ink cost?
     const qk = pop(t, T.cheap2 - 0.05, 0.3);
-    chip(ctx, "PROFIT ON THE PRINTER: ?", PRX, 1296, qk * (1 + 0.04 * Math.sin(t * 5)), { size: 42, ...CHIP.gold });
+    chip(ctx, "INK: $ ? AN OUNCE", PRX, 1296, qk * (1 + 0.04 * Math.sin(t * 5)), { size: 46, ...CHIP.gold });
     // the words over the printer
     const top = (str, a, color, size, y = 620, rot = 0, k = 1) => { if (a > 0) { ctx.save(); ctx.translate(540, y); ctx.rotate(rot); ctx.scale(k, k); text(ctx, str, 0, 0, { font: FONT, size: Math.min(size, size * 900 / measure(ctx, str, FONT, size)), fill: color, alpha: a, stroke: C.ink, sw: 16 }); ctx.restore(); } };
     top("CHEAP.", win(t, T.cheap1 - 0.05, T.susp - 0.05, 0.1, 0.12), C.white, 150, 620, 0, 0.8 + 0.2 * pop(t, T.cheap1 - 0.05, 0.25));
@@ -184,8 +184,8 @@ module.exports = ({ timing }) => {
   }
 
   function sceneTV(ctx, t) { // the chief executive explains it on television
-    const i = cIn(t); if (i <= 0) return;
-    ctx.save(); ctx.globalAlpha = i; ctx.translate(0, 500 * (1 - ease.easeBackOut(i)) * 0.4);
+    const i = cIn(t) * (1 - fIn(t)); if (i <= 0) return;
+    ctx.save(); ctx.globalAlpha = i; ctx.translate(900 * ease.easeCubicIn(fIn(t)), 500 * (1 - ease.easeBackOut(cIn(t))) * 0.4);
     const sx = 100, sy = 470, sw = 880, sh = 440;
     ctx.shadowColor = "rgba(0,0,0,.55)"; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18; rrect(ctx, sx, sy, sw, sh, 34); ctx.fillStyle = C.paper; ctx.fill(); ctx.shadowColor = "transparent";
     rrect(ctx, sx + 22, sy + 22, sw - 44, sh - 44, 18); ctx.fillStyle = "#06150F"; ctx.fill();
@@ -222,32 +222,31 @@ module.exports = ({ timing }) => {
     cartridge(ctx, cx + 400 * ease.easeCubicIn(swap), by + 96 + Math.sin(t * 2) * 4, 1.45, true, 1 - swap, 0, bump(t, T.inkW, 0.8));
     cartridge(ctx, cx - 30, lerp(by - 500, by + 96, ease.easeBounceOut(swap)), 1.45, false, clamp(swap * 3));
     const lossK = pop(t, T.loses + 0.15, 0.3), profK = pop(t, T.inkW - 0.05, 0.3) * (1 - swap);
-    chip(ctx, "?", px, 1296, (1 - clamp(lossK)) * i, { size: 50, ...CHIP.gold });
     chip(ctx, "SOLD AT A LOSS", px, 1296, lossK, { size: 40, ...CHIP.red });
-    chip(ctx, "?", cx, 1296, (1 - clamp(profK)) * (1 - swap) * i, { size: 50, ...CHIP.gold });
     chip(ctx, "THE PROFIT", cx, 1296, profK, { size: 40, ...CHIP.green });
     stamp(ctx, "BAD INVESTMENT", cx - 42, by + 58, -0.1, t >= T.bad - 0.05 ? clamp((t - T.bad + 0.05) / 0.14) : 0, RED, 33);
-    text(ctx, "As reported from a CNBC interview, January 2024. HP does not publish these amounts.", 540, 1378, { font: "Inter", size: 23, fill: C.white, alpha: 0.62 * clamp((t - T.loses) / 0.3) });
     ctx.restore();
   }
 
   function buck(ctx, t) {
     let x, y, s = 0.3, run = false, look = [0.6, -0.5], flip = false;
-    if (t < T.cheapB) { // between the stacks, watching the ink climb
-      x = lerp(-60, 96, tw(t, 0, 1.1, ease.easeCubicOut)); if (t < 0.05) x = 40; y = BASE - 277 * s - 60 * bump(t, T.n95 + 0.75, 0.5); run = t < 1.1; look = [0.7, -0.4 - 0.5 * tw(t, T.n95, T.n95 + 0.8)];
+    if (t < T.cheapB) { // beside the two ounces
+      x = lerp(-60, 96, tw(t, 0, 1.1, ease.easeCubicOut)); if (t < 0.05) x = 40; y = BASE - 277 * s; run = t < 1.1; look = [0.8, -0.5];
       x -= 760 * ease.easeCubicIn(aOut(t));
     } else if (t < T.tvB) { // beside the printer, paying for every page
       const k = tw(t, T.cheapB, T.cheapB + 0.6); s = 0.36; x = lerp(-200, 135, k) - 60 * bump(t, T.reject + 0.28, 0.6); y = 1190 - 277 * s - 50 * bump(t, T.susp, 0.45) - 40 * bump(t, T.reject + 0.28, 0.5); run = k < 1; look = t > T.chipB ? [0.8, -0.7] : [0.8, -0.2];
-    } else { // with the printer when it loses, with the ink when it earns, back away from the other ink
-      const k = tw(t, T.makes - 0.1, T.inkW), b = tw(t, T.someone, T.someone + 0.4); s = 0.3; x = lerp(lerp(505, 600, k), 462, b); y = 1250 - 277 * s - 50 * bump(t, T.inkW, 0.45) - 60 * bump(t, T.bad, 0.5) + 400 * (1 - cIn(t)); run = (k > 0 && k < 1) || (b > 0 && b < 1); flip = b > 0 && b < 1; look = k < 0.5 ? [-0.8, 0.1] : [0.8, 0.1];
+    } else if (t < T.fin + 0.1) { // with the printer when it loses, with the ink when it earns, back away from the other ink
+      const k = tw(t, T.makes - 0.1, T.inkW), b = tw(t, T.someone, T.someone + 0.4); s = 0.3; x = lerp(lerp(505, 600, k), 462, b) - 700 * ease.easeCubicIn(fIn(t)); y = 1250 - 277 * s - 50 * bump(t, T.inkW, 0.45) - 60 * bump(t, T.bad, 0.5) + 400 * (1 - cIn(t)); run = (k > 0 && k < 1) || (b > 0 && b < 1) || fIn(t) > 0; flip = (b > 0 && b < 1) || fIn(t) > 0; look = k < 0.5 ? [-0.8, 0.1] : [0.8, 0.1];
+    } else { // back beside the two ounces, watching the ink's stack climb
+      const k = tw(t, T.fin + 0.1, T.fin + 0.6); x = lerp(-80, 96, k); y = BASE - 277 * s - 50 * bump(t, T.n13, 0.4) - 70 * bump(t, T.n95, 0.5); run = k < 1; look = [0.8, -0.4 - 0.5 * tw(t, T.most, T.n95)];
     }
     drawBuck(ctx, x, y, { s, t, run, look, flip, streaks: false });
   }
 
   function draw(ctx, t) {
-    const shake = bump(t, T.n95 + 0.6, 0.5) + 0.5 * tw(t, T.n95 - 0.1, T.n95 + 0.5) * (1 - tw(t, T.n95 + 0.5, T.n95 + 0.9)) + bump(t, T.reject + 0.28, 0.4) + bump(t, T.bad, 0.35);
+    const shake = 0.5 * tw(t, T.most, T.n95) * (1 - bump(t, T.n95, 0.01)) + bump(t, T.n95, 0.4) + bump(t, T.reject + 0.28, 0.4) + bump(t, T.bad, 0.35);
     const sx = Math.sin(t * 90) * 10 * shake, sy = Math.cos(t * 70) * 8 * shake;
-    const z = 1 + 0.015 * Math.sin(t * 0.7) + 0.035 * (1 - tw(t, 0, 1.4, ease.easeCubicOut)) + 0.045 * (bump(t, T.n13) + bump(t, T.n95 + 0.6, 0.5) + bump(t, T.susp) + bump(t, T.business) + bump(t, T.chipW) + bump(t, T.loses) + bump(t, T.inkW) + bump(t, T.bad, 0.5));
+    const z = 1 + 0.015 * Math.sin(t * 0.7) + 0.035 * (1 - tw(t, 0, 1.4, ease.easeCubicOut)) + 0.045 * (bump(t, T.more) + bump(t, T.n13) + bump(t, T.n95, 0.5) + bump(t, T.susp) + bump(t, T.business) + bump(t, T.chipW) + bump(t, T.loses) + bump(t, T.inkW) + bump(t, T.bad, 0.5));
     background(ctx, t);
     ctx.save(); ctx.translate(540 + sx, 960 + sy); ctx.scale(z, z); ctx.translate(-540, -960);
     headline(ctx, "PRINTER INK COSTS", "MORE THAN CHAMPAGNE", 1, { k2: 1 + 0.08 * bump(t, T.more), size: 104, y: 244 });
@@ -259,8 +258,8 @@ module.exports = ({ timing }) => {
   }
 
   const sfx = [
-    { t: 0.02, type: "whoosh", dur: 0.6 }, { t: 0.2, type: "rise", dur: Math.max(0.5, T.more + 0.3) }, { t: T.champ - 0.1, type: "pop" },
-    { t: T.n13 - 0.05, type: "pop" }, { t: T.n95 - 0.15, type: "rise", dur: 1.0 }, { t: T.n95 + 0.6, type: "thud" }, { t: T.n95 + 0.7, type: "ding" },
+    { t: 0.02, type: "whoosh", dur: 0.6 }, { t: T.more - 0.05, type: "pop" }, { t: T.champ, type: "ding" },
+    { t: T.fin - 0.12, type: "whoosh", dur: 0.5 }, { t: T.twice - 0.25, type: "rise", dur: Math.max(0.5, T.n13 - T.twice + 0.2) }, { t: T.champ2 - 0.1, type: "pop" }, { t: T.n13 - 0.05, type: "ding" }, { t: T.most - 0.05, type: "rise", dur: Math.max(0.5, T.n95 - T.most + 0.1) }, { t: T.n95 - 0.03, type: "thud" }, { t: T.n95, type: "ding" },
     { t: T.cheapB - 0.15, type: "whoosh", dur: 0.5 }, { t: T.cheap1 - 0.05, type: "pop" }, { t: T.susp - 0.05, type: "swish" }, { t: T.cheap2 - 0.05, type: "pop" },
     { t: T.notAcc - 0.05, type: "pop" }, { t: T.business - 0.05, type: "thud" },
     ...Array.from({ length: Math.max(0, Math.floor((T.chipB - T.every) / PAGE)) }, (_, i) => ({ t: T.every + i * PAGE + 0.3, type: i % 2 ? "beep" : "pop" })),

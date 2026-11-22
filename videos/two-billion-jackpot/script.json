@@ -4,8 +4,8 @@
   "idea": 15,
   "agent": "D",
   "headline": [
-    "$2.04 BILLION",
-    "JACKPOT"
+    "NOBODY HAS EVER WON",
+    "A BILLION-DOLLAR JACKPOT"
   ],
   "reveal": "After the cash option and federal tax the winner kept about $630 million: less than a third.",
   "status": "Phase 1 draft built 2026-11-22 by session 4 with the free local voice. Facts checked (see 'sources' and 'changes'). Waiting for the owner's approval before the ElevenLabs voice.",
@@ -19,8 +19,13 @@
   "beats": [
     {
       "id": "hook",
-      "text": "The biggest lottery jackpot in history was $2.04 billion.",
-      "say": "The biggest lottery jackpot in history was two point oh four BILLION dollars."
+      "text": "Nobody has ever won a billion-dollar jackpot.",
+      "say": "NOBODY has ever won a billion-dollar jackpot."
+    },
+    {
+      "id": "big",
+      "text": "The biggest in history was $2.04 billion.",
+      "say": "The biggest in history was two point oh four BILLION dollars."
     },
     {
       "id": "notone",
@@ -70,6 +75,7 @@
     "kept_estimate": "997.6 - 369.1 = 628.5 (said as 'about $630 million'); 628.5 / 2,040 = 30.8%, a third would be 680.0",
     "annuity_layers": "30 payments, each 5% larger: first = 2,040 x 0.05 / (1.05^30 - 1) = 30.7, thirtieth = 126.4, sum 2,040"
   },
+  "owner_feedback": "2026-11-22, on draft 1: the hook should be the title, 'Nobody has ever won a billion-dollar jackpot'. Draft 2 opens on that line; the headline says it too; no source line on screen.",
   "changes": [
     "Narration unchanged: every number in it checked out.",
     "For the owner to decide: almost every report gives the winner's take as about $628.5 million (the cash less 37%). One later report differs: the Wall Street Journal (October 13, 2025) is quoted by other outlets as saying he 'walked away with $768 million', without showing how. The article itself could not be opened here. On that figure the take would be 37.6% of the billboard, so 'less than a third' would not hold. The script keeps 'by most estimates', which is true as written, and the screen shows the estimate's arithmetic."

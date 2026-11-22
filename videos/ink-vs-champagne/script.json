@@ -7,7 +7,7 @@
     "PRINTER INK COSTS",
     "MORE THAN CHAMPAGNE"
   ],
-  "reveal": "HP's chief executive: the printer is sold at a loss and the money is made on the ink.",
+  "reveal": "What the ink costs: $13 an ounce for the cheapest, more than twice fine champagne, and $95 for the most expensive (Consumer Reports).",
   "status": "Phase 1 draft built 2026-11-22 by session 4 with the free local voice. Facts checked (see 'sources' and 'changes'). Waiting for the owner's approval before the ElevenLabs voice.",
   "publish_at_suggested": "2026-12-10 19:00",
   "engine": "kokoro",
@@ -19,12 +19,7 @@
   "beats": [
     {
       "id": "hook",
-      "text": "Ounce for ounce, the ink in your printer costs more than champagne."
-    },
-    {
-      "id": "cr",
-      "text": "Consumer Reports found cartridge ink selling for $13 to $95 an ounce.",
-      "say": "Consumer Reports found cartridge ink selling for thirteen to ninety-five dollars an ounce."
+      "text": "Printer ink costs more than champagne."
     },
     {
       "id": "cheap",
@@ -48,9 +43,14 @@
       "say": "In twenty twenty-four, the chief executive of H P explained it on television."
     },
     {
-      "id": "reveal",
+      "id": "quote",
       "text": "HP loses money on the printer, he said, and makes it back on the ink. A customer who buys someone else's ink is a bad investment.",
-      "say": "H P LOSES money on the printer, he said, and makes it back on the INK. A customer who buys someone else's ink is a bad investment.",
+      "say": "H P LOSES money on the printer, he said, and makes it back on the INK. A customer who buys someone else's ink is a bad investment."
+    },
+    {
+      "id": "reveal",
+      "text": "So what does the ink cost? Consumer Reports found the cheapest at more than twice the price of fine champagne: $13 an ounce. The most expensive: $95.",
+      "say": "So what does the ink cost? Consumer Reports found the cheapest at more than TWICE the price of fine champagne: thirteen dollars an ounce. The most expensive: NINETY-FIVE.",
       "gap": 0
     }
   ],
@@ -65,6 +65,7 @@
     "champagne_on_screen": "Consumer Reports says $13 an ounce is more than twice a fine champagne, so champagne is under 13 / 2 = $6.50 an ounce. The screen says 'UNDER $6.50'; the narration gives no champagne price.",
     "stacks": "one $1 bill per dollar: 6.5 bills against 13 and 95 bills, drawn to scale"
   },
+  "owner_feedback": "2026-11-22, on draft 1: open with 'Printer ink costs more than champagne' (no 'ounce for ounce'); no Consumer Reports line on screen; do not give the ink's price early, reveal it at the end by showing the comparison with champagne again. Draft 2 does that: the price moved to the last beat and the video ends on the $95 stack. The spoken 'Consumer Reports found' was kept so the price has a named source; it can be cut if the owner meant the narration too.",
   "changes": [
     "Narration unchanged: every claim in it checked out.",
     "On screen only the three words 'a bad investment' are in quotation marks; they are his. The rest of the last beat is shown as reported speech, because the CNBC interview itself could not be opened and outlets word it slightly differently.",
