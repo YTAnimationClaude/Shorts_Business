@@ -8,7 +8,7 @@
     "THE PROFIT IS ELSEWHERE"
   ],
   "reveal": "Amazon Web Services: 18% of sales, 57% of operating profit (2025).",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 2 with the free local voice. Facts verified (see 'sources'); narration unchanged.",
   "publish_at_suggested": "2026-12-02 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -63,8 +63,21 @@
   "careful": "Operating income, not net income: the source line says so.",
   "sources": [
     {
+      "claim": "2025: net sales $716.9 billion; AWS segment sales $128.7 billion (128.7 / 716.9 = 17.95%, said as 18%); operating income $80.0 billion; AWS segment operating income $45.6 billion (45.6 / 80.0 = 57.0%)",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx",
+      "checked": "2026-11-22 by session 2 through web search: Amazon's own fourth-quarter 2025 results release (February 5, 2026; also on Business Wire and Nasdaq) gives all four figures. The 10-K page itself (next entry) cannot be opened from this environment."
+    },
+    {
+      "claim": "The same figures in the annual report (Form 10-K for 2025, Item 8, segment information)",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "first check 2026-11-22 by a research agent; sec.gov is blocked here, so session 2 confirmed the figures in Amazon's results release instead"
+    },
+    {
+      "claim": "Amazon Web Services began selling its computing to other companies in 2006: S3 storage launched March 14, 2006, EC2 computing in August 2006",
+      "url": "https://aws.amazon.com/about-aws/our-origins/",
+      "checked": "2026-11-22 by session 2 through web search; dates also in the AWS News Blog (twenty years of Amazon S3) and TechCrunch (2021) on EC2"
     }
-  ]
+  ],
+  "changes": [],
+  "notes": "Profit means operating income, and the source line and the grid note say so. '$717 billion' is $716.9 billion rounded and '$129 billion' is $128.7 billion rounded, as in the owner's script. 'Thin margins' is not given a number, so the store's costs are shown as icons, not as a bar. The two grids each stand for 100% of their own total and say so on screen. The reveal (57% of operating profit) is a '?' on the rack and then on the profit grid until the last beat; the title, headline and description do not give it."
 }
