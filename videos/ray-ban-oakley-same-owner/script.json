@@ -8,7 +8,7 @@
     "SAME OWNER"
   ],
   "reveal": "The same company also owns the vision insurer, EyeMed.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 4 with the free local voice. Facts checked (see 'sources' and 'changes'). Waiting for the owner's approval before the ElevenLabs voice.",
   "publish_at_suggested": "2026-12-11 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -55,10 +55,26 @@
     "That it makes lenses (Essilor)"
   ],
   "careful": "It runs Target Optical but does not own Target. State no price mark-up without a source. Brand names as plain text only, no logos.",
+  "changes": [
+    "Narration unchanged: every claim in it checked out.",
+    "No amounts are shown anywhere: the picture is a receipt that lists who gets paid, and it says on screen that it shows who is paid, not how much.",
+    "Weakest check: the Chanel licence. The last public announcement (2019) covered 2020 to 2024 with an option to the end of 2027; no announcement of the extension was found, but the company's 2026 results still name Chanel among its licensed brands."
+  ],
   "sources": [
     {
+      "claim": "EssilorLuxottica owns Ray-Ban and Oakley, the retailers LensCrafters, Sunglass Hut and Pearle Vision, and the vision insurer EyeMed; Target Optical is one of the store chains it operates (it does not own Target); Essilor brought the lens business",
       "url": "https://www.essilorluxottica.com/en/brands/direct-to-consumer",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22. The company's site is blocked from this environment. Confirmed on https://en.wikipedia.org/wiki/EssilorLuxottica (read directly: brands, the store list with Target Optical, EyeMed) and https://en.wikipedia.org/wiki/Pearle_Vision (owned by EssilorLuxottica since 2018). EyeMed's own pages are signed 'Luxottica EyeMed' and list LensCrafters, Pearle Vision and Target Optical in its network: https://eyemed.com/en-us/about-us"
+    },
+    {
+      "claim": "Prada eyewear is made under licence: agreement renewed in December 2024 to the end of 2030, renewable to 2035 (covers Prada, Prada Linea Rossa and Miu Miu)",
+      "url": "https://live.euronext.com/en/products/equities/company-news/2024-12-19-essilorluxottica-prada-group-and-essilorluxottica",
+      "checked": "2026-11-22, the joint press release through search results; also https://fashionunited.com/news/business/prada-and-essilorluxottica-renew-eyewear-licensing-agreement/2024121963602"
+    },
+    {
+      "claim": "Chanel eyewear is made under licence: renewed in 2019 for 2020 to 2024 with an option for 2025 to 2027; Chanel is named among the company's licensed brands in its third-quarter 2026 results",
+      "url": "https://visionmonday.com/latest-news/article/chanel-and-luxottica-announce-renewed-license-agreement/",
+      "checked": "2026-11-22 through search results; the 2026 mention is from the company's results as summarised in search, and the current Wikipedia list of its licences includes Chanel. No announcement of the 2025 to 2027 extension was found."
     }
   ]
 }
