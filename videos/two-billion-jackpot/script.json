@@ -12,8 +12,8 @@
   "publish_at_suggested": "2026-12-09 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
-  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
-  "target_wpm": 216,
+  "voice_note": "Free local draft voice. The channel voice is Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4); only the main session generates it, after the owner agrees to the credits. The scene re-times itself from timing.json.",
+  "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.15,
   "beats": [

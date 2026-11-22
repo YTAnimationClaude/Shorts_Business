@@ -94,7 +94,7 @@ Sources for this section: [YouTube Shorts monetisation policies](https://support
 
 **The promise every video keeps:** one thing you already know, one number that does not add up, and where the money really goes.
 
-**Shape of a video (28 to 38 seconds, 100 to 135 words at 216 words per minute):**
+**Shape of a video (33 to 40 seconds, 100 to 120 words at 184 words per minute, the pace the owner chose on 2026-11-22):**
 
 | Part | Seconds | What happens |
 |---|---|---|

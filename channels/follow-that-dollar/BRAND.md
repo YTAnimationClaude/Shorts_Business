@@ -5,7 +5,7 @@
 **Question frame:** one thing you already know, one number that does not add up, and where the money really goes (the last line of every video).
 **Rejected names and why:** "Follow the Money" (an economics channel and a long-running finance podcast already use it); "Follow the Dollar", "Dollar Trail", "Money Says So", "Cent by Cent", "Where the Dollar Goes" (YouTube handles taken on 2026-11-22). Spare handles that were free on YouTube that day: @followthebuck, @thedollargoes.
 
-**Status (2026-11-22):** the owner chose the Vault look. The name, the handle and Buck were proposed by Claude and are in use; the voice is not chosen.
+**Status (2026-11-22):** the owner chose the Vault look. The name, the handle and Buck were proposed by Claude and are in use. The owner chose the voice (Brian) and the pace (184 words per minute).
 
 ## Series (each is a YouTube playlist; every video belongs to one)
 | Series | The question |
@@ -26,10 +26,12 @@
 - Channel art: `channels/follow-that-dollar/assets/` (`profile-*.png`, `banner.png`, `watermark.png`; rendered by `art.js`). Upload these original files, never a screenshot or re-saved copy.
 - Reference frame for the look: `assets/look-sample-frame.png`.
 
-## Voice
-Not chosen yet: the owner decides (the same voice as another channel, or a new one). Until then, do not pick one. When chosen, write here: ElevenLabs voice name and id, model, style tag. Stressed words in CAPITALS, 216 words per minute. Every credit-spending ElevenLabs call needs the owner's explicit consent in chat first (see `CLAUDE.md`).
+## Voice (owner's choice, 2026-11-22)
+ElevenLabs "Brian - Deep, Resonant and Comforting" (voice id `nPczCjzI2devNBz1zQrb`), model `eleven_v4`, no style tag yet (set one only if the owner asks for a different delivery). Stressed words in CAPITALS. **184 words per minute**: Brian reads at about 173 on his own, so the speed-up is a light 6%. Every credit-spending ElevenLabs call needs the owner's explicit consent in chat first (see `CLAUDE.md`).
 
 Delivery to aim for: dry and exact, a little amused. The number is the punchline; no outrage and no hype.
+
+Auditioned and not chosen: Liam, Chris.
 
 ## Channel description and keywords
 `description.txt` and `keywords.txt` in this folder. Everything to paste into YouTube, TikTok and Instagram: `YOUTUBE-SETUP.md`.

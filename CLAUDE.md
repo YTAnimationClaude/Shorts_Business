@@ -13,7 +13,7 @@
 - `pipeline/eleven.py` refuses to generate speech unless `ELEVENLABS_CONSENT=yes` is set for that command. Set it only after the owner has said yes in chat for that specific generation.
 
 ## Narration (owner's standing instructions, 2026-11-16)
-- **216 words per minute is the standard pace** for every video (`"target_wpm": 216`). Reach it the approved way: the original take, pauses trimmed, then at most ONE light time-domain speed-up.
+- **184 words per minute is the pace for this channel** (`"target_wpm": 184`; owner's instruction, 2026-11-22: 15% slower than the 216 used on the other channels, so the same script runs about 17% longer). Reach it the approved way: the original take, pauses trimmed, then at most ONE light time-domain speed-up.
 - Do not spend ElevenLabs credits to change pace or re-time an approved narration. Every generated take stays in the ElevenLabs account history and can be downloaded again for free, untouched and with its word timings: rebuild from it with `HISTORY_ID=<id> TARGET_WPM=<pace> pipeline/build.sh videos/<slug>` (add `NO_STRETCH=1` to leave the voice completely unprocessed).
 - Never speed-process a narration twice. Two passes made the voice sound robotic and metallic (2026-11-16). Always go back to the original take and apply at most one light, time-domain adjustment; `pipeline/retime.py` is a last resort.
 

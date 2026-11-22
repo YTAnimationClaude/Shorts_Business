@@ -8,8 +8,8 @@ What the owner decided on 2026-11-22, and the brief for the agents that make the
 - **Videos:** ideas 1 to 18 of `research/IDEAS.md`, in list order (the owner's choice).
 - **Pilot first:** idea 1 (`videos/costco-hot-dog/`) is made by the main session. The other 17 start only after the owner has approved the pilot.
 - **Four agents, one session:** the owner asked for four subagents working side by side. This replaces the "one video per session" rule for this batch only.
-- **Voice:** not chosen. All drafts use the free local voice. The final narration is generated later by the main session, after the owner has chosen the voice and agreed to the credits. Scenes re-time themselves from `timing.json`, so nothing is rebuilt by hand.
-- **Narration:** the title, headline and narration of every video are already written in its `script.json`. They are what the owner was shown.
+- **Voice:** Brian (ElevenLabs), chosen by the owner on 2026-11-22, at 184 words per minute. Drafts still use the free local voice: only the main session generates the Brian narration, and only after the owner has agreed to the credits for it. Scenes re-time themselves from `timing.json`, so nothing is rebuilt by hand.
+- **Narration:** the title, headline and narration of every video are already written in its `script.json`. They are what the owner was shown. The first beat stays under 6 seconds (18 spoken words at this pace).
 
 ## Who makes what
 
@@ -40,8 +40,8 @@ The pilot shows the quality bar and how the engine is used. It is not a template
 1. **Verify.** Open the primary source for every item under `"verify"` in `script.json` (annual report, court record, government page, the original press report) and recompute every percentage. Write what you found into `"sources"`: the URL, the exact figure, the date you read it.
    - A number differs: correct the number in `text` and `say`, keep the sentence, and list the change under `"changes"`.
    - A claim cannot be verified, or is false: stop work on that video and say so in your report. Do not invent a replacement story.
-   - Otherwise leave the narration as written. Keep it between 100 and 135 spoken words.
-2. **Voice (free).** `.venv/bin/python pipeline/tts.py videos/<slug>`. The printed pace must be 216 words per minute within 2%, and the length between 25 and 40 seconds.
+   - Otherwise leave the narration as written. Keep it between 90 and 125 spoken words.
+2. **Voice (free).** `.venv/bin/python pipeline/tts.py videos/<slug>`. The printed pace must be 184 words per minute within 2%, and the length between 28 and 42 seconds.
 3. **Scene.** Write `videos/<slug>/scene.js`.
    - Frame 0 shows the headline from `script.json`, the subject and its number, already in motion. No fade-in.
    - One new picture per beat, triggered on the word that names it. Every time comes from `timing.json`; no seconds are typed in.
