@@ -20,8 +20,8 @@ function chunkWords(timing, { maxWords = 3, maxChars = 17 } = {}) {
   return chunks;
 }
 
-/** Channel captions: white words on a black label, the active word in yellow. Set box to null for outlined words without a label. */
-function drawCaptions(ctx, t, chunks, { x = 540, y = 1470, size = 96, font = "Anton", active = "#FFDD1F", idle = "#FFFFFF", stroke = "#111111", sw = 22, upper = true, box = { fill: "#111111", padX: 34, padY: 22, r: 20 } } = {}) {
+/** Channel captions: white words with a dark outline, the active word in bright green. Pass box: { fill, padX, padY, r } to put them on a label instead. */
+function drawCaptions(ctx, t, chunks, { x = 540, y = 1470, size = 92, font = "Archivo Black", active = "#2BE38A", idle = "#FFFFFF", stroke = "#03100B", sw = 22, upper = true, box = null } = {}) {
   const c = chunks.find((c) => t >= c.start - 0.03 && t < c.hold);
   if (!c) return;
   const words = c.words.map((w) => ({ ...w, s: (upper ? w.w.toUpperCase() : w.w).replace(/[.,]$/, "") }));

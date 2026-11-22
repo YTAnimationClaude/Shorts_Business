@@ -19,7 +19,7 @@ The handle was free on YouTube and on TikTok when checked on November 22, 2026. 
 
 | What | File | Notes |
 |---|---|---|
-| Profile picture | `profile-2-face.png` | Recommended: it stays readable at comment size. Alternatives: `profile-1-running.png`, `profile-3-face-black.png`. Compare them in `profile-options.png`. |
+| Profile picture | `profile-1-face-gold.png` | Recommended: the gold disc stands out on YouTube's dark and light pages and stays readable at comment size. Alternatives: `profile-2-face-vault.png`, `profile-3-running-vault.png`. Compare them in `profile-options.png`. |
 | Banner | `banner.png` | 2560 x 1440. The name and tagline sit in the area every device shows (`banner-preview-safe-areas.png` shows the crops). |
 | Video watermark | `watermark.png` | 150 x 150. Display time: entire video. Shown on long videos only. |
 
@@ -76,9 +76,9 @@ business, money, finance, economics, "business stories", "money explained", "bus
 | The Scheme | Scams, loopholes and blunders, with the exact amount. |
 | To Scale | How big the number really is. |
 
-## 6. TikTok and Instagram
+## 6. TikTok and Instagram (optional, can wait)
 
-Create both with the same handle and the same profile picture.
+YouTube is all that is needed to start. The publishing workflow can also post each video to Instagram Reels and send it to TikTok as a draft; a platform that is not connected is simply skipped. If you want them later, create both with the same handle and the same profile picture.
 
 | | TikTok | Instagram |
 |---|---|---|
@@ -107,7 +107,6 @@ Follow "One-time setup for this channel" in `publish/README.md`: the GitHub toke
 ## 8. Still to decide
 
 - **The voice.** The same ElevenLabs voice as another channel, or a new one. Auditioning new voices spends credits, so Claude will ask first.
-- **Confirm the name, the look and Buck.** They are built but nothing has been posted, so changing them now costs one re-render.
 
 ## 9. Text for each video
 
