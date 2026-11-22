@@ -9,6 +9,7 @@
 ## Voice and ElevenLabs credits (owner's standing instructions, 2026-11-16)
 - **One voice per channel, always the same:** the channel voice is written in `channels/<slug>/BRAND.md` (ElevenLabs voice name and id, model, style tag). Do not switch voice, model or service unless the owner asks. Until the owner has chosen a voice for this channel, ask; do not pick one.
 - **Ask before spending credits:** before ANY call to ElevenLabs that uses credits (generating speech, sound effects, music, voice design or cloning), ask the owner in chat for explicit consent and wait for a yes. State what will be generated and roughly how many credits it will cost (about 1 credit per character per take). One yes covers only the use it was given for; ask again next time. Subagents must never call ElevenLabs.
+- **One take (owner's standing instruction, 2026-11-22):** every ElevenLabs narration is generated as a single take (`"takes": 1`, the default in `pipeline/tts_eleven.py`). Never plan several takes up front. Only if that take has a real problem (a garbled or mispronounced word, wrong stress), ask the owner before generating one more.
 - Free calls (checking the credit balance, listing voices or models) need no consent.
 - `pipeline/eleven.py` refuses to generate speech unless `ELEVENLABS_CONSENT=yes` is set for that command. Set it only after the owner has said yes in chat for that specific generation.
 
