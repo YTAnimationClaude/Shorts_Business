@@ -24,6 +24,10 @@
 - When the US and Europe change clocks on different dates (about two weeks in March, one week around the start of November) the gap is 5 hours: post one hour earlier in CET.
 - **Scripts and captions** are written for Americans: miles first (km may follow in captions), US reference points ("the size of Texas", "New York to LA"), American spelling, dates as "April 13, 2029".
 
+## On-screen text (owner's standing instruction, 2026-11-22)
+- **Keep the frame clean.** No source lines, no small print (no thin white or grey notes), and no label chip under the headline. Only the few labels the picture needs to be understood, in the channel type.
+- Sources and caveats stay in `script.json` (`"sources"`, `"notes"`), not on screen.
+
 ## Production rules
 - Video production follows the `make-short` skill in `.claude/skills/`. Niche-specific rules for this channel go in its "Niche rules" section.
 - Channel look and voice: `channels/<slug>/BRAND.md` and the palette in `engine/lib/style.js`. Do not vary them between videos.

@@ -1,0 +1,582 @@
+{
+ "duration": 36.072,
+ "wpm": 181,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "h795AXJFCmU1jwK7L8Jn",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "McDonald's has 45,000 restaurants. It runs about 5% of them.",
+   "start": 0.1,
+   "end": 4.89,
+   "words": [
+    {
+     "w": "McDonald's",
+     "t": 0.1,
+     "end": 0.9
+    },
+    {
+     "w": "has",
+     "t": 0.9,
+     "end": 1.58
+    },
+    {
+     "w": "45,000",
+     "t": 1.58,
+     "end": 2.26
+    },
+    {
+     "w": "restaurants.",
+     "t": 2.26,
+     "end": 3.09
+    },
+    {
+     "w": "It",
+     "t": 3.09,
+     "end": 3.33
+    },
+    {
+     "w": "runs",
+     "t": 3.33,
+     "end": 3.65
+    },
+    {
+     "w": "about",
+     "t": 3.65,
+     "end": 4.07
+    },
+    {
+     "w": "5%",
+     "t": 4.07,
+     "end": 4.49
+    },
+    {
+     "w": "of",
+     "t": 4.49,
+     "end": 4.61
+    },
+    {
+     "w": "them.",
+     "t": 4.61,
+     "end": 4.89
+    }
+   ]
+  },
+  {
+   "id": "franch",
+   "text": "The rest belong to franchisees: local owners who hire the crew, buy the food and flip the burgers.",
+   "start": 5.01,
+   "end": 10.53,
+   "words": [
+    {
+     "w": "The",
+     "t": 5.01,
+     "end": 5.17
+    },
+    {
+     "w": "rest",
+     "t": 5.17,
+     "end": 5.49
+    },
+    {
+     "w": "belong",
+     "t": 5.49,
+     "end": 5.81
+    },
+    {
+     "w": "to",
+     "t": 5.81,
+     "end": 5.89
+    },
+    {
+     "w": "franchisees:",
+     "t": 5.89,
+     "end": 6.93
+    },
+    {
+     "w": "local",
+     "t": 6.93,
+     "end": 7.33
+    },
+    {
+     "w": "owners",
+     "t": 7.33,
+     "end": 7.73
+    },
+    {
+     "w": "who",
+     "t": 7.73,
+     "end": 7.89
+    },
+    {
+     "w": "hire",
+     "t": 7.89,
+     "end": 8.13
+    },
+    {
+     "w": "the",
+     "t": 8.13,
+     "end": 8.21
+    },
+    {
+     "w": "crew,",
+     "t": 8.21,
+     "end": 8.77
+    },
+    {
+     "w": "buy",
+     "t": 8.77,
+     "end": 8.97
+    },
+    {
+     "w": "the",
+     "t": 8.97,
+     "end": 9.09
+    },
+    {
+     "w": "food",
+     "t": 9.09,
+     "end": 9.57
+    },
+    {
+     "w": "and",
+     "t": 9.57,
+     "end": 9.73
+    },
+    {
+     "w": "flip",
+     "t": 9.73,
+     "end": 9.97
+    },
+    {
+     "w": "the",
+     "t": 9.97,
+     "end": 10.05
+    },
+    {
+     "w": "burgers.",
+     "t": 10.05,
+     "end": 10.53
+    }
+   ]
+  },
+  {
+   "id": "royalty",
+   "text": "For the name and the menu they pay McDonald's a royalty on every sale: $6 billion last year.",
+   "start": 10.66,
+   "end": 16.61,
+   "words": [
+    {
+     "w": "For",
+     "t": 10.66,
+     "end": 10.86
+    },
+    {
+     "w": "the",
+     "t": 10.86,
+     "end": 10.98
+    },
+    {
+     "w": "name",
+     "t": 10.98,
+     "end": 11.26
+    },
+    {
+     "w": "and",
+     "t": 11.26,
+     "end": 11.34
+    },
+    {
+     "w": "the",
+     "t": 11.34,
+     "end": 11.46
+    },
+    {
+     "w": "menu",
+     "t": 11.46,
+     "end": 12.1
+    },
+    {
+     "w": "they",
+     "t": 12.1,
+     "end": 12.34
+    },
+    {
+     "w": "pay",
+     "t": 12.34,
+     "end": 12.54
+    },
+    {
+     "w": "McDonald's",
+     "t": 12.54,
+     "end": 13.02
+    },
+    {
+     "w": "a",
+     "t": 13.02,
+     "end": 13.14
+    },
+    {
+     "w": "royalty",
+     "t": 13.14,
+     "end": 13.7
+    },
+    {
+     "w": "on",
+     "t": 13.7,
+     "end": 13.86
+    },
+    {
+     "w": "every",
+     "t": 13.86,
+     "end": 14.18
+    },
+    {
+     "w": "sale:",
+     "t": 14.18,
+     "end": 14.715
+    },
+    {
+     "w": "$6",
+     "t": 14.715,
+     "end": 15.25
+    },
+    {
+     "w": "billion",
+     "t": 15.25,
+     "end": 16.05
+    },
+    {
+     "w": "last",
+     "t": 16.05,
+     "end": 16.37
+    },
+    {
+     "w": "year.",
+     "t": 16.37,
+     "end": 16.61
+    }
+   ]
+  },
+  {
+   "id": "second",
+   "text": "But there is a second bill, and it is bigger.",
+   "start": 16.7,
+   "end": 19.09,
+   "words": [
+    {
+     "w": "But",
+     "t": 16.7,
+     "end": 16.94
+    },
+    {
+     "w": "there",
+     "t": 16.94,
+     "end": 17.06
+    },
+    {
+     "w": "is",
+     "t": 17.06,
+     "end": 17.18
+    },
+    {
+     "w": "a",
+     "t": 17.18,
+     "end": 17.42
+    },
+    {
+     "w": "second",
+     "t": 17.42,
+     "end": 17.74
+    },
+    {
+     "w": "bill,",
+     "t": 17.74,
+     "end": 18.17
+    },
+    {
+     "w": "and",
+     "t": 18.17,
+     "end": 18.29
+    },
+    {
+     "w": "it",
+     "t": 18.29,
+     "end": 18.41
+    },
+    {
+     "w": "is",
+     "t": 18.41,
+     "end": 18.65
+    },
+    {
+     "w": "bigger.",
+     "t": 18.65,
+     "end": 19.09
+    }
+   ]
+  },
+  {
+   "id": "owns",
+   "text": "In its main markets, McDonald's owns the building at 8 out of 10 restaurants, and the land under more than half.",
+   "start": 19.29,
+   "end": 25.48,
+   "words": [
+    {
+     "w": "In",
+     "t": 19.29,
+     "end": 19.45
+    },
+    {
+     "w": "its",
+     "t": 19.45,
+     "end": 19.69
+    },
+    {
+     "w": "main",
+     "t": 19.69,
+     "end": 20.01
+    },
+    {
+     "w": "markets,",
+     "t": 20.01,
+     "end": 20.69
+    },
+    {
+     "w": "McDonald's",
+     "t": 20.69,
+     "end": 21.33
+    },
+    {
+     "w": "owns",
+     "t": 21.33,
+     "end": 21.53
+    },
+    {
+     "w": "the",
+     "t": 21.53,
+     "end": 21.77
+    },
+    {
+     "w": "building",
+     "t": 21.77,
+     "end": 22.01
+    },
+    {
+     "w": "at",
+     "t": 22.01,
+     "end": 22.25
+    },
+    {
+     "w": "8",
+     "t": 22.25,
+     "end": 22.49
+    },
+    {
+     "w": "out",
+     "t": 22.49,
+     "end": 22.65
+    },
+    {
+     "w": "of",
+     "t": 22.65,
+     "end": 22.97
+    },
+    {
+     "w": "10",
+     "t": 22.97,
+     "end": 23.29
+    },
+    {
+     "w": "restaurants,",
+     "t": 23.29,
+     "end": 23.8
+    },
+    {
+     "w": "and",
+     "t": 23.8,
+     "end": 23.92
+    },
+    {
+     "w": "the",
+     "t": 23.92,
+     "end": 24.04
+    },
+    {
+     "w": "land",
+     "t": 24.04,
+     "end": 24.44
+    },
+    {
+     "w": "under",
+     "t": 24.44,
+     "end": 24.76
+    },
+    {
+     "w": "more",
+     "t": 24.76,
+     "end": 24.92
+    },
+    {
+     "w": "than",
+     "t": 24.92,
+     "end": 25.08
+    },
+    {
+     "w": "half.",
+     "t": 25.08,
+     "end": 25.48
+    }
+   ]
+  },
+  {
+   "id": "tenant",
+   "text": "So almost every franchisee is also a tenant.",
+   "start": 25.66,
+   "end": 28.76,
+   "words": [
+    {
+     "w": "So",
+     "t": 25.66,
+     "end": 25.9
+    },
+    {
+     "w": "almost",
+     "t": 25.9,
+     "end": 26.38
+    },
+    {
+     "w": "every",
+     "t": 26.38,
+     "end": 26.7
+    },
+    {
+     "w": "franchisee",
+     "t": 26.7,
+     "end": 27.58
+    },
+    {
+     "w": "is",
+     "t": 27.58,
+     "end": 27.98
+    },
+    {
+     "w": "also",
+     "t": 27.98,
+     "end": 28.22
+    },
+    {
+     "w": "a",
+     "t": 28.22,
+     "end": 28.5
+    },
+    {
+     "w": "tenant.",
+     "t": 28.5,
+     "end": 28.76
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Last year they paid McDonald's $10.4 billion in rent. The world's most famous burger chain is a landlord.",
+   "start": 28.89,
+   "end": 36.21,
+   "words": [
+    {
+     "w": "Last",
+     "t": 28.89,
+     "end": 29.33
+    },
+    {
+     "w": "year",
+     "t": 29.33,
+     "end": 29.53
+    },
+    {
+     "w": "they",
+     "t": 29.53,
+     "end": 29.69
+    },
+    {
+     "w": "paid",
+     "t": 29.69,
+     "end": 29.89
+    },
+    {
+     "w": "McDonald's",
+     "t": 29.89,
+     "end": 30.71
+    },
+    {
+     "w": "$10.4",
+     "t": 30.71,
+     "end": 31.53
+    },
+    {
+     "w": "billion",
+     "t": 31.53,
+     "end": 32.25
+    },
+    {
+     "w": "in",
+     "t": 32.25,
+     "end": 32.41
+    },
+    {
+     "w": "rent.",
+     "t": 32.41,
+     "end": 32.93
+    },
+    {
+     "w": "The",
+     "t": 32.93,
+     "end": 33.09
+    },
+    {
+     "w": "world's",
+     "t": 33.09,
+     "end": 33.53
+    },
+    {
+     "w": "most",
+     "t": 33.53,
+     "end": 33.81
+    },
+    {
+     "w": "famous",
+     "t": 33.81,
+     "end": 34.21
+    },
+    {
+     "w": "burger",
+     "t": 34.21,
+     "end": 34.53
+    },
+    {
+     "w": "chain",
+     "t": 34.53,
+     "end": 35.01
+    },
+    {
+     "w": "is",
+     "t": 35.01,
+     "end": 35.17
+    },
+    {
+     "w": "a",
+     "t": 35.17,
+     "end": 35.33
+    },
+    {
+     "w": "landlord.",
+     "t": 35.33,
+     "end": 36.21
+    }
+   ]
+  }
+ ],
+ "tail_note": "trailing silence cut to 0.15 s after the last audible sound (35.92 s)"
+}
