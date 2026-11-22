@@ -1,0 +1,85 @@
+{
+  "title": "A movie theater keeps only half of your ticket",
+  "series": "The Real Business",
+  "idea": 2,
+  "agent": "A",
+  "headline": [
+    "THE THEATER KEEPS",
+    "HALF YOUR TICKET"
+  ],
+  "reveal": "Food and drink cost the theater about 18 cents per dollar sold: the business is the popcorn.",
+  "status": "Approved by the owner in chat on 2026-11-22 (title, description, thumbnail frame and schedule). Scheduled for 2026-11-24 03:00 Central European time.",
+  "engine": "elevenlabs",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-22 after the owner's yes in session 1 (268 credits). It is saved in narration/ and in the account history as p3v81AXLlXo6Dc0bq7jq: rebuild with `pipeline/build.sh videos/movie-theater-popcorn --no-tts`, or for free from the history with `HISTORY_ID=p3v81AXLlXo6Dc0bq7jq pipeline/build.sh videos/movie-theater-popcorn`. Do not generate it again.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Buy a movie ticket, and the theater hands about half of it straight to the studio."
+    },
+    {
+      "id": "amc",
+      "text": "At AMC, America's biggest theater chain, film costs took 51 cents of every ticket dollar last year.",
+      "say": "At A M C, America's biggest theater chain, film costs took FIFTY-ONE cents of every ticket dollar last year."
+    },
+    {
+      "id": "left",
+      "text": "The other 49 cents has to cover the building, the projectors, the staff and the power.",
+      "say": "The other forty-nine cents has to cover the building, the projectors, the staff and the power."
+    },
+    {
+      "id": "turn",
+      "text": "That is not where a theater makes its living."
+    },
+    {
+      "id": "counter",
+      "text": "Walk to the counter instead. For every dollar you spend on popcorn and soda, the food costs the theater 18 cents.",
+      "say": "Walk to the counter instead. For every dollar you spend on popcorn and soda, the food costs the theater EIGHTEEN cents."
+    },
+    {
+      "id": "keeps",
+      "text": "It keeps the other 82.",
+      "say": "It keeps the other EIGHTY-TWO."
+    },
+    {
+      "id": "beats",
+      "text": "Dollar for dollar, the popcorn machine beats the screen."
+    },
+    {
+      "id": "reveal",
+      "text": "The movie is only the reason you came. The business is the popcorn.",
+      "say": "The movie is only the reason you came. The business is the POPCORN.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "AMC 2025 annual report: US film exhibition costs 51.2% of US admissions revenue; US food and beverage costs 18.1% of food and beverage revenue ('last year' = 2025)",
+    "That AMC is the largest theater chain in the United States",
+    "Cinemark 2025 as a cross-check: 56.8% and 19.6%"
+  ],
+  "careful": "About 80%, not the 85% often quoted, and it is before staff wages. Do not use 'studios take 90% on opening weekend'.",
+  "sources": [
+    {
+      "claim": "AMC, fiscal 2025, U.S. markets: film exhibition costs $1,020.5 million on admissions revenue of $1,992.0 million (1,020.5 / 1,992.0 = 51.2%); food and beverage costs $241.2 million on food and beverage revenue of $1,335.5 million (241.2 / 1,335.5 = 18.1%, so 81.9% is left before wages and rent). 'Last year' is 2025.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411579/000141157926000016/amc-20251231x10k.htm",
+      "checked": "2026-11-22. The filing could not be opened directly from this environment (downloads are blocked); the four dollar figures were read from the filing's U.S. markets table as returned by web search of the SEC and AMC investor-relations copies, and the percentages were recomputed here."
+    },
+    {
+      "claim": "AMC is the largest movie theater chain in the United States: AMC's fourth-quarter 2025 results release (February 2026) describes it as 'the largest movie exhibitor in the U.S.', about 860 theatres and 9,600 screens worldwide.",
+      "url": "https://investor.amctheatres.com/news-events/press-releases/detail/414/amc-entertainment-holdings-inc-reports-fourth-quarter-and-full-year-2025-results",
+      "checked": "2026-11-22, via web search"
+    },
+    {
+      "claim": "Cross-check, Cinemark fiscal 2025, U.S.: film rentals and advertising 58.0% of admissions revenue; concession supplies 18.9% of concession revenue. (The brief's first-check figures of 56.8% and 19.6% did not match the filing; neither is used in the video. The pattern is the same: more than half of the ticket goes to film costs, under a fifth of concession sales goes to supplies.)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385280/000119312526056015/cnk-20251231.htm",
+      "checked": "2026-11-22, via web search of the filing text"
+    }
+  ],
+  "changes": [],
+  "notes": "The 82 cents is what is left of a food-and-drink dollar after the food itself, before wages, rent and other costs. The 51 and 18 are AMC's U.S. theaters only. No '85%' and no 'studios take 90% on opening weekend'. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the sources are listed here only.",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "history_id": "p3v81AXLlXo6Dc0bq7jq"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "McDonald's runs only 5% of its restaurants",
+  "series": "The Real Business",
+  "idea": 4,
+  "agent": "A",
+  "headline": [
+    "McDONALD'S RUNS",
+    "ONLY 5% OF THESE"
+  ],
+  "reveal": "Franchisees paid McDonald's $10.4 billion in rent in 2025, against $6.0 billion in royalties.",
+  "status": "Approved by the owner in chat on 2026-11-22 (title, description, thumbnail frame and schedule). Scheduled for 2026-11-24 19:00 Central European time.",
+  "engine": "elevenlabs",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-22 after the owner's yes in session 1 (271 credits). It is saved in narration/ and in the account history as h795AXJFCmU1jwK7L8Jn: rebuild with `pipeline/build.sh videos/mcdonalds-runs-5-percent --no-tts`, or for free from the history with `HISTORY_ID=h795AXJFCmU1jwK7L8Jn pipeline/build.sh videos/mcdonalds-runs-5-percent`. Do not generate it again.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "McDonald's has 45,000 restaurants. It runs about 5% of them.",
+      "say": "McDonald's has forty-five thousand restaurants. It runs about FIVE percent of them."
+    },
+    {
+      "id": "franch",
+      "text": "The rest belong to franchisees: local owners who hire the crew, buy the food and flip the burgers."
+    },
+    {
+      "id": "royalty",
+      "text": "For the name and the menu they pay McDonald's a royalty on every sale: $6 billion last year.",
+      "say": "For the name and the menu they pay McDonald's a royalty on every sale: six billion dollars last year."
+    },
+    {
+      "id": "second",
+      "text": "But there is a second bill, and it is bigger."
+    },
+    {
+      "id": "owns",
+      "text": "In its main markets, McDonald's owns the building at 8 out of 10 restaurants, and the land under more than half.",
+      "say": "In its main markets, McDonald's owns the building at eight out of ten restaurants, and the land under more than half."
+    },
+    {
+      "id": "tenant",
+      "text": "So almost every franchisee is also a tenant."
+    },
+    {
+      "id": "reveal",
+      "text": "Last year they paid McDonald's $10.4 billion in rent. The world's most famous burger chain is a landlord.",
+      "say": "Last year they paid McDonald's ten point four BILLION dollars in RENT. The world's most famous burger chain is a LANDLORD.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "McDonald's 2025 annual report: 45,356 restaurants, about 95% franchised; franchised revenues: rents $10,442 million, royalties $6,018 million",
+    "The filing's wording: owns about 56% of the land and about 80% of the buildings 'for restaurants in its consolidated markets'"
+  ],
+  "careful": "Shorts search is full of copies of this story; ours stands on the exact split. The 56% and 80% are for its consolidated markets, not every restaurant in the world.",
+  "sources": [
+    {
+      "claim": "McDonald's 10-K, fiscal 2025: 45,356 restaurants at year-end, approximately 95% franchised. Revenues from franchised restaurants $16,548 million, of which rents $10,442 million and royalties $6,018 million (10,442 / 6,018 = 1.735). The company owns approximately 56% of the land and approximately 80% of the buildings for restaurants in its consolidated markets (the same shares as 2024). 'Last year' is 2025.",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+      "checked": "2026-11-22. The filing could not be opened directly from this environment; the restaurant count, the 95%, the rent and royalty lines (with their 2024 and 2023 comparisons: 10,017 and 5,606; 9,840 and 5,531) and the 56% / 80% wording were read from the filing's text as returned by web search of the SEC copy. The restaurant count also matches McDonald's own 'Restaurants by Market 2025' table."
+    }
+  ],
+  "changes": [],
+  "notes": "The 56% and 80% are for McDonald's consolidated markets, not every restaurant in the world; the narration says 'in its main markets'. Rent and royalties are revenue lines, not profit. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the sources are listed here only.",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "history_id": "h795AXJFCmU1jwK7L8Jn"
+}

@@ -1,0 +1,88 @@
+{
+  "title": "A gas station keeps about 13 cents a gallon",
+  "series": "The Real Business",
+  "idea": 3,
+  "agent": "A",
+  "headline": [
+    "13¢ A GALLON",
+    "IS ALL IT KEEPS"
+  ],
+  "reveal": "61% of a gas station's gross profit is made inside the store.",
+  "status": "Approved by the owner in chat on 2026-11-22 (title, description, thumbnail frame and schedule). Scheduled for 2026-11-24 11:00 Central European time.",
+  "engine": "elevenlabs",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-22 after the owner's yes in session 1 (262 credits). It is saved in narration/ and in the account history as o9C8tMiOD28NCVSD2Tr3: rebuild with `pipeline/build.sh videos/gas-station-13-cents --no-tts`, or for free from the history with `HISTORY_ID=o9C8tMiOD28NCVSD2Tr3 pipeline/build.sh videos/gas-station-13-cents`. Do not generate it again.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "A gas station makes almost no profit selling gas. On every gallon, it keeps about 13 cents.",
+      "say": "A gas station makes almost NO profit selling gas. On every gallon, it keeps about THIRTEEN cents."
+    },
+    {
+      "id": "share",
+      "text": "Fuel is 65% of everything a station sells.",
+      "say": "Fuel is sixty-five percent of everything a station sells."
+    },
+    {
+      "id": "chain",
+      "text": "But most of what you pay at the pump goes to crude oil, refineries and taxes, long before it reaches the station."
+    },
+    {
+      "id": "fees",
+      "text": "From its small markup the station still pays rent, staff, and about 8 cents a gallon to the card companies.",
+      "say": "From its small markup the station still pays rent, staff, and about eight cents a gallon to the card companies."
+    },
+    {
+      "id": "left",
+      "text": "What is left after expenses is roughly 13 cents.",
+      "say": "What is left after expenses is roughly thirteen cents."
+    },
+    {
+      "id": "job",
+      "text": "So the pump has a different job. It gets you to stop the car."
+    },
+    {
+      "id": "reveal",
+      "text": "Because 61% of a gas station's profit is made inside, on coffee, snacks and drinks.",
+      "say": "Because SIXTY-ONE percent of a gas station's profit is made INSIDE, on coffee, snacks and drinks.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "NACS 2025 data: fuel 65.0% of sales dollars and 38.8% of gross profit dollars (so 61.2% inside)",
+    "NACS: a retailer keeps about a third of the fuel markup after expenses, roughly 13 cents a gallon before taxes; card fees 8.4 cents a gallon (2023)",
+    "EIA 'what we pay for in a gallon of gasoline' for the crude, refining and tax shares"
+  ],
+  "careful": "'Profit' here is gross profit: say so in the on-screen source line. Margins swing with wholesale prices; name the year.",
+  "sources": [
+    {
+      "claim": "NACS State of the Industry, 2025 data (released April 15, 2026): fuel was 65.0% of convenience-store sales dollars and 38.8% of gross profit dollars, so 100 - 38.8 = 61.2% of gross profit was made inside the store. In-store sales $341.2 billion; total sales including fuel $817.5 billion.",
+      "url": "https://www.convenience.org/stay-current/press-releases/2026-press-releases/u-s-convenience-in-store-sales-top-%24340-billion",
+      "checked": "2026-11-22. The page could not be opened directly from this environment; the figures were read from the NACS release through web search and match a second report (Petrosoft, 'Fuel is 65% of c-store sales but only 38.8% of gross profit')."
+    },
+    {
+      "claim": "NACS, 'Who makes money selling gas?': the markup on a gallon is about 35 cents (OPIS: 35.7 cents on January 30, 2025); credit card fees were 8.4 cents a gallon in 2023, the latest NACS figure; after selling expenses of about 22 cents a retailer keeps about a third of the markup, roughly 13 cents a gallon before income taxes (35 - 22 = 13). The scene draws this as 35 coins: 8 card fees, 14 other costs, 13 left.",
+      "url": "https://www.convenience.org/stay-current/conveniencecorner/who-makes-money-selling-gas",
+      "checked": "2026-11-22. The page could not be opened directly; the 35, 8.4 and one-third figures were read from the NACS page through web search, and the 22 and 13 cents are confirmed in two independent reports of the NACS arithmetic. Other NACS statements give a range (10 to 15 cents, or 15 to 20 cents before taxes when margins are wide), so the narration's 'about' and 'roughly' stay."
+    },
+    {
+      "claim": "EIA, 'Factors affecting gasoline prices': 2025 average retail price of regular gasoline $3.10 a gallon, of which crude oil 51.4%, refining 14.3%, distribution and marketing 17.8%, taxes 16.6% (3.10 x those shares = $1.59, 44 cents, 55 cents, 51 cents; crude + refining + taxes = 82.3%).",
+      "url": "https://www.eia.gov/energyexplained/gasoline/factors-affecting-gasoline-prices.php",
+      "checked": "2026-11-22, via web search of the EIA page; the dollar amounts were recomputed here"
+    }
+  ],
+  "changes": [
+    {
+      "beat": "hook",
+      "from": "A gas station sells mostly gas. And on every gallon, it keeps about 13 cents.",
+      "to": "A gas station makes almost no profit selling gas. On every gallon, it keeps about 13 cents.",
+      "why": "Owner's instruction, 2026-11-22: open on 'a gas station makes almost no profit selling gas'. The 13 cents that follows is the number behind it (NACS)."
+    }
+  ],
+  "notes": "'Profit' in the last line is gross profit. The 13 cents is NACS's estimate for a typical retailer, not a fixed number, and the card-fee figure is 2023 data; the 65% and 61% are 2025 data; the pump price on screen is EIA's 2025 average. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the sources are listed here only.",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "history_id": "o9C8tMiOD28NCVSD2Tr3"
+}
