@@ -8,7 +8,7 @@
     "MORE THAN CHAMPAGNE"
   ],
   "reveal": "HP's chief executive: the printer is sold at a loss and the money is made on the ink.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 4 with the free local voice. Facts checked (see 'sources' and 'changes'). Waiting for the owner's approval before the ElevenLabs voice.",
   "publish_at_suggested": "2026-12-10 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -60,14 +60,31 @@
     "Cartridge chips that block third-party ink (HP 'Dynamic Security')"
   ],
   "careful": "Cartridges only, not ink-tank printers. Lores spoke of many models, not every printer.",
+  "arithmetic": {
+    "ink": "$13 to $95 an ounce (Consumer Reports); its own example: 0.45 oz of black ink for $42 = $93 an ounce",
+    "champagne_on_screen": "Consumer Reports says $13 an ounce is more than twice a fine champagne, so champagne is under 13 / 2 = $6.50 an ounce. The screen says 'UNDER $6.50'; the narration gives no champagne price.",
+    "stacks": "one $1 bill per dollar: 6.5 bills against 13 and 95 bills, drawn to scale"
+  },
+  "changes": [
+    "Narration unchanged: every claim in it checked out.",
+    "On screen only the three words 'a bad investment' are in quotation marks; they are his. The rest of the last beat is shown as reported speech, because the CNBC interview itself could not be opened and outlets word it slightly differently.",
+    "He said it of a customer who 'doesn't print enough or doesn't use our supplies'; the narration's 'buys someone else's ink' is the second half of that."
+  ],
   "sources": [
     {
+      "claim": "Cartridge ink from about $13 an ounce (more than twice as much as a fine champagne, the report names Dom Perignon) to close to $95 an ounce; example: a 0.45 oz black cartridge at $42 is $93 an ounce",
       "url": "https://www.consumerreports.org/printers/the-high-cost-of-wasted-printer-ink/",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22, the page's own text read through search results (the site is blocked for direct download). Consumer Reports' 2013 press release makes the same champagne comparison: https://www.consumerreports.org/media-room/press-releases/2013/06/consumer-reports-finds-100-plus-of-wasted-printer-ink-a-year-may-never-hit-the-page/"
     },
     {
+      "claim": "HP chief executive Enrique Lores on CNBC, January 18, 2024: 'We lose money on the hardware, we make money on supplies'; 'every time a customer buys a printer, it's an investment for us... if that customer doesn't print enough or doesn't use our supplies, it's a bad investment'",
       "url": "https://www.theregister.com/2024/01/19/hps_ceo_spells_it_out/",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22 through search results; the same quotes in Ars Technica (republished by Yahoo), PetaPixel, HotHardware, TechSpot and TechFinitive. The CNBC video itself was not opened."
+    },
+    {
+      "claim": "Cartridge chips: HP printers with 'dynamic security' block cartridges using non-HP chips or modified or non-HP electronic circuitry",
+      "url": "https://www.hp.com/learn/ds",
+      "checked": "2026-11-22, HP's own page read through search results"
     }
   ]
 }
