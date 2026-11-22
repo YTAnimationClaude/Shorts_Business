@@ -8,7 +8,7 @@
     "IS ALL IT KEEPS"
   ],
   "reveal": "61% of a gas station's gross profit is made inside the store.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 1 with the free placeholder voice. Facts verified (see 'sources'); narration unchanged. Waiting for the owner's approval before the ElevenLabs voice.",
   "publish_at_suggested": "2026-11-27 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -60,12 +60,21 @@
   "careful": "'Profit' here is gross profit: say so in the on-screen source line. Margins swing with wholesale prices; name the year.",
   "sources": [
     {
-      "url": "https://www.convenience.org/stay-current/conveniencecorner/who-makes-money-selling-gas",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "claim": "NACS State of the Industry, 2025 data (released April 15, 2026): fuel was 65.0% of convenience-store sales dollars and 38.8% of gross profit dollars, so 100 - 38.8 = 61.2% of gross profit was made inside the store. In-store sales $341.2 billion; total sales including fuel $817.5 billion.",
+      "url": "https://www.convenience.org/stay-current/press-releases/2026-press-releases/u-s-convenience-in-store-sales-top-%24340-billion",
+      "checked": "2026-11-22. The page could not be opened directly from this environment; the figures were read from the NACS release through web search and match a second report (Petrosoft, 'Fuel is 65% of c-store sales but only 38.8% of gross profit')."
     },
     {
-      "url": "https://www.convenience.org/stay-current/press-releases/2026-press-releases/u-s-convenience-in-store-sales-top-%24340-billion",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "claim": "NACS, 'Who makes money selling gas?': the markup on a gallon is about 35 cents (OPIS: 35.7 cents on January 30, 2025); credit card fees were 8.4 cents a gallon in 2023, the latest NACS figure; after selling expenses of about 22 cents a retailer keeps about a third of the markup, roughly 13 cents a gallon before income taxes (35 - 22 = 13). The scene draws this as 35 coins: 8 card fees, 14 other costs, 13 left.",
+      "url": "https://www.convenience.org/stay-current/conveniencecorner/who-makes-money-selling-gas",
+      "checked": "2026-11-22. The page could not be opened directly; the 35, 8.4 and one-third figures were read from the NACS page through web search, and the 22 and 13 cents are confirmed in two independent reports of the NACS arithmetic. Other NACS statements give a range (10 to 15 cents, or 15 to 20 cents before taxes when margins are wide), so the narration's 'about' and 'roughly' stay."
+    },
+    {
+      "claim": "EIA, 'Factors affecting gasoline prices': 2025 average retail price of regular gasoline $3.10 a gallon, of which crude oil 51.4%, refining 14.3%, distribution and marketing 17.8%, taxes 16.6% (3.10 x those shares = $1.59, 44 cents, 55 cents, 51 cents; crude + refining + taxes = 82.3%).",
+      "url": "https://www.eia.gov/energyexplained/gasoline/factors-affecting-gasoline-prices.php",
+      "checked": "2026-11-22, via web search of the EIA page; the dollar amounts were recomputed here"
     }
-  ]
+  ],
+  "changes": [],
+  "notes": "'Profit' in the last line is gross profit; the source line on screen says so. The 13 cents is NACS's estimate for a typical retailer, not a fixed number, and the card-fee figure is 2023 data; the 65% and 61% are 2025 data; the pump price on screen is EIA's 2025 average."
 }
