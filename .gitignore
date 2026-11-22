@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+assets/models/
+videos/*/build/
+output/*.mp4
+__pycache__/
+output/*.mp3

@@ -1,0 +1,2 @@
+# Reference channels for this niche: one YouTube handle per line, without @.
+# Fill in with the new-channel skill.

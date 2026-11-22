@@ -1,0 +1,63 @@
+# Project instructions
+
+**Channel:** _not set up yet_. If this line still says that, this repository was just created from the Shorts template: run the `new-channel` skill before making any video.
+
+## Models (owner's standing instruction, 2026-11-16)
+- Every subagent and workflow agent runs on **Opus 5.5 at high effort**: pass `model: 'opus', effort: 'high'` on every `agent()` call in a Workflow script and on every Agent tool call.
+- Only the main session model is Fable.
+
+## Voice and ElevenLabs credits (owner's standing instructions, 2026-11-16)
+- **One voice per channel, always the same:** the channel voice is written in `channels/<slug>/BRAND.md` (ElevenLabs voice name and id, model, style tag). Do not switch voice, model or service unless the owner asks. Until the owner has chosen a voice for this channel, ask; do not pick one.
+- **Ask before spending credits:** before ANY call to ElevenLabs that uses credits (generating speech, sound effects, music, voice design or cloning), ask the owner in chat for explicit consent and wait for a yes. State what will be generated and roughly how many credits it will cost (about 1 credit per character per take). One yes covers only the use it was given for; ask again next time. Subagents must never call ElevenLabs.
+- Free calls (checking the credit balance, listing voices or models) need no consent.
+- `pipeline/eleven.py` refuses to generate speech unless `ELEVENLABS_CONSENT=yes` is set for that command. Set it only after the owner has said yes in chat for that specific generation.
+
+## Narration (owner's standing instructions, 2026-11-16)
+- **216 words per minute is the standard pace** for every video (`"target_wpm": 216`). Reach it the approved way: the original take, pauses trimmed, then at most ONE light time-domain speed-up.
+- Do not spend ElevenLabs credits to change pace or re-time an approved narration. Every generated take stays in the ElevenLabs account history and can be downloaded again for free, untouched and with its word timings: rebuild from it with `HISTORY_ID=<id> TARGET_WPM=<pace> pipeline/build.sh videos/<slug>` (add `NO_STRETCH=1` to leave the voice completely unprocessed).
+- Never speed-process a narration twice. Two passes made the voice sound robotic and metallic (2026-11-16). Always go back to the original take and apply at most one light, time-domain adjustment; `pipeline/retime.py` is a last resort.
+
+## Audience: US first (owner's standing instruction, 2026-11-17)
+- The primary audience is **US viewers**: once monetised, a US view earns several times more than the average view (ad rates, including the Shorts revenue pool, depend on the viewer's country).
+- **Posting times** (Central European Time; New York is 6 hours behind). One video a day: **19:00 CET** (13:00 New York). Two a day: **18:00 and 01:00 CET** (12:00 and 19:00 New York). The publishing workflow (`publish/`) schedules them, so nobody has to be awake.
+- When the US and Europe change clocks on different dates (about two weeks in March, one week around the start of November) the gap is 5 hours: post one hour earlier in CET.
+- **Scripts and captions** are written for Americans: miles first (km may follow in captions), US reference points ("the size of Texas", "New York to LA"), American spelling, dates as "April 13, 2029".
+
+## Production rules
+- Video production follows the `make-short` skill in `.claude/skills/`. Niche-specific rules for this channel go in its "Niche rules" section.
+- Channel look and voice: `channels/<slug>/BRAND.md` and the palette in `engine/lib/style.js`. Do not vary them between videos.
+- Work on one video per session; start a new session for the next video (a long session re-reads its whole history on every step and costs several times more).
+
+## Publishing (owner's standing instruction, 2026-11-19)
+- Videos go out through `publish/` (setup and details: `publish/README.md`): YouTube Shorts and Instagram Reels are posted automatically, TikTok gets a draft the owner posts from the app. Only this channel's accounts are used.
+- For every new video write `videos/<slug>/post.json` with `"approved": false`: YouTube title, description and tags; Instagram caption; TikTok caption; `publish_at` in Central European time following the posting times above. Run `python3 publish/publish.py check`.
+- **Video descriptions (owner's standing instruction, 2026-11-20): two parts only.** One short paragraph that tells the story in two or three sentences, then one line of hashtags. Nothing in between: no notes, no source list, no line about the animation or the voice. Sources stay in `script.json` (`"sources"`) and the notes in `upload.md`. Example:
+  ```
+  Napoleon died in 1821. A small piece of him, said to be his private part, then spent two centuries changing hands: a priest's family, a London bookshop, a Philadelphia book dealer, a New York exhibition, a failed London auction, and finally an American urologist in New Jersey.
+
+  #history #napoleon #ushistory
+  ```
+- **Publish only after the owner says yes in chat for that specific video.** Then run `publish/stage_media.sh <slug> <final.mp4>`, set `"approved": true`, commit and push to main. Never approve a video on your own, and never edit `published.json` (the workflow writes it).
+- Keys and tokens live only in the repository's GitHub secrets. Never put them in files, commits or chat.
+
+## Video catalog (owner's standing instruction, 2026-11-21)
+- `videos/CATALOG.md` on main is the channel's memory: one row per **posted** video, kept forever, so later sessions know what was made even after hundreds of videos and after their sessions are closed.
+- **Only videos that were actually posted go in** (status `published`). Drafts, finished-but-unposted videos, ideas and abandoned work get no row, even if they have a folder in `videos/` (a folder alone means a session started something).
+- **Before choosing a topic,** search the catalog (`grep -i <keyword> videos/CATALOG.md`): no repeats, and sequels build on what worked.
+- **Close-out, when a video is posted:** add its row: date, slug, title, the topic in one line, status, links. Links for videos published through the hub come from `videos/<slug>/published.json`; for videos uploaded by hand, ask the owner.
+- **When a branch is merged into main,** every posted video it brings gets a row, added in the merge commit (see "Merging a branch into main"). If unsure whether a video was posted, check the upload list or ask the owner.
+- Rows are never deleted. If a published video is taken down, its row stays with a note.
+
+## Merging a branch into main (owner's standing instruction, 2026-11-21)
+- Merge only when the owner asks. Before committing a merge, show the owner which videos come in and which stay behind.
+- **Videos: only the ones actually posted come to main.** A `videos/<slug>/` folder is merged only if that video is on the channel (check `videos/<slug>/published.json`, or the channel's upload list: Actions → Publish videos → mode `uploads`). Drafts, unfinished, rejected or not-yet-posted videos stay on their branch.
+- **Never merged: final video files** (`*.mp4`, `final-videos/`, `releases/`). They stay on their branch or `media/<slug>`; the posted video is on the platforms.
+- **Tools and rules are merged** (skills, `CLAUDE.md`, `engine/`, `pipeline/`, `publish/`, research scripts), so later sessions keep what was learned.
+- How: `git merge --no-commit <branch>`, then `git rm -r --cached` every unposted `videos/<slug>/` folder and every video file, check `git diff --cached --stat`, add the catalog rows for the posted videos, commit.
+
+## Retention: hold the reveal, end on the last word (owner's standing instruction, 2026-11-21)
+Applies to every new Short, where feasible.
+1. **Keep the main information for the end.** Open with the question or premise that promises it (frame 0 and the first line still state what the video is about), but hold back the main piece of information, or one key reveal, until the very end. The title, thumbnail, description and on-screen text must not give it away early. If a topic has no natural reveal, pick the most surprising fact and save it for last.
+2. **End the video on the last spoken word.** The video stops as soon as the last word finishes (cut about 0.1-0.2 s after it): no outro, no hold on the final frame, no fade, no music or effects tail, no tease for another video after it. YouTube then starts the Short again straight away, which counts as a replay and lifts engagement. Where possible, make the last line flow back into the first, so the loop feels seamless.
+3. **No closing question or call to action (owner's standing instruction, 2026-11-21).** Never end a Short with a filler question to the viewer ("What would you do?", "Would you survive?", "Did you know that?") or a call to action ("Follow for more", "Like and subscribe", "Comment below"). The last line is the fact itself: the reveal the video was building to. Where feasible, it is also the line that loops back into the opening.
+- Check all three before showing the owner a draft: say in the draft message where the reveal is and the gap between the last word and the end of the video.
