@@ -8,7 +8,7 @@
     "NOBODY A CENT"
   ],
   "reveal": "Visa keeps 51 cents of every dollar of revenue as profit (fiscal 2026).",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 2 with the free local voice. Facts verified (see 'sources'); narration unchanged.",
   "publish_at_suggested": "2026-12-03 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -56,8 +56,21 @@
   "careful": "'Does not', never 'has never': Visa began as a Bank of America card.",
   "sources": [
     {
+      "claim": "Fiscal 2026 (year ended September 30, 2026): net revenue $45,903 million; GAAP net income $23,504 million; 23,504 / 45,903 = 51.2%, said as 51 cents of every dollar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+      "checked": "2026-11-22 by session 2 through web search: Visa's fiscal fourth-quarter and full-year 2026 earnings release as filed with the SEC (Form 8-K, October 27, 2026) gives both figures. sec.gov pages cannot be opened directly from this environment."
+    },
+    {
+      "claim": "The same figures in the annual report (Form 10-K, fiscal 2026); it also reports about 281 billion transactions processed by Visa in the year, which supports 'billions of times a year'",
       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "first check 2026-11-22 by a research agent; session 2 saw the 10-K listed in search results with the same revenue and profit, and the transaction count in summaries of it (not on screen and not in the narration)"
+    },
+    {
+      "claim": "Visa's own wording: 'Visa is not a financial institution. We do not issue cards, extend credit or set rates and fees for account holders of Visa products', and it does not bear credit risk on them; the banks that issue the cards do",
+      "url": "https://s29.q4cdn.com/385744025/files/doc_downloads/2025/Visa-Fiscal-2025-Annual-Report.pdf",
+      "checked": "2026-11-22 by session 2 through web search: the sentence is in the fiscal 2025 annual report. The fiscal 2026 report could not be opened to confirm the sentence is unchanged; it is standing language and is not quoted in the video."
     }
-  ]
+  ],
+  "changes": [],
+  "notes": "'Does not', never 'has never' (Visa began as a Bank of America card). Profit is GAAP net income; fiscal 2026 included a $1.7 billion litigation provision, so the non-GAAP figure ($25.3 billion, 55%) is higher; the video uses the reported net income. On screen the kept part of the dollar is 51 cents and the remainder 49 cents (51.2% and 48.8%), cut to scale. 'Tolls' is the narration's word for Visa's fees; the number on screen is labelled 'Visa's revenue, fiscal 2026'. The reveal (51 cents) is a '?' in a chip under the headline from frame 0 and is named only in the last beat."
 }

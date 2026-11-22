@@ -8,7 +8,7 @@
     "MAKE RED BULL"
   ],
   "reveal": "The Thai Yoovidhya family owns 51% of Red Bull.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "STOPPED at verification, 2026-11-22, by session 2: the last line cannot be verified as written (see 'blocked'). No voice, scene or post file was made. Waiting for the owner's decision; the narration is unchanged.",
   "publish_at_suggested": "2026-12-04 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -58,12 +58,33 @@
   "careful": "The company is private, so ownership comes from reference sources: say so in the source line. Red Bull is a changed, carbonated recipe, not the same drink. Draw a plain can, not Red Bull's logo.",
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Red_Bull_GmbH",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "claim": "Chalerm Yoovidhya transferred his 2% of Red Bull GmbH to Fides Trustees SA (Geneva), effective May 2025, per an Austrian registry filing; the beneficiary is not named",
+      "url": "https://www.bloomberg.com/news/articles/2025-06-03/red-bull-heir-transfers-1-1-billion-stake-to-geneva-trust-firm",
+      "checked": "2026-11-22 by session 2 through web search; also Fortune (June 3, 2025)"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Rauch_(company)",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "claim": "Whether the Thai side still controls 51% is disputed and unconfirmed",
+      "url": "https://www.autosport.com/f1/news/the-2-club-has-there-been-a-hidden-power-shift-at-red-bull/10741283/",
+      "checked": "2026-11-22 by session 2 through web search; also PlanetF1 and Yahoo Sports/Motorsport ('The 2% that changed everything')"
+    },
+    {
+      "claim": "October 2026: dividend of 1.1 billion euros; Mark Mateschitz and the Yoovidhya family each received about 533 million euros on 49% stakes, Fides about 25 million euros",
+      "url": "https://www.bloomberg.com/news/articles/2026-10-09/red-bull-s-owners-cut-their-dividend-to-1-1-billion-despite-record-profit",
+      "checked": "2026-11-22 by session 2 through web search; also The Edge Malaysia reprint"
+    },
+    {
+      "claim": "Founding split (1984): 49% Dietrich Mateschitz, 49% Chaleo Yoovidhya, 2% Chaleo's son Chalerm: 51% for the Yoovidhya family until 2025",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_GmbH",
+      "checked": "2026-11-22 by session 2 through web search (reference source; the company is private)"
+    },
+    {
+      "claim": "Rauch has filled Red Bull since the first batches in spring 1987 and is described as its only bottler; plants in Austria, Switzerland (Widnau, since 2005), Germany (Baruth) and Arizona (joint venture with Red Bull and Ball)",
+      "url": "https://rauch.cc/company/100-x-rauch-1919-2019/posts/sure-we-can-do-cans",
+      "checked": "2026-11-22 by session 2 through web search; also en.wikipedia.org/wiki/Rauch_(company), Salzburger Nachrichten and inside.beer on the plants"
     }
+  ],
+  "blocked": [
+    "Last beat, 'His family still owns 51% of Red Bull. The company with the wings is majority Thai.': not supported today. Austrian company-register filings show Chalerm Yoovidhya's personal 2% went to Fides Trustees SA, a Geneva trust firm, in May 2025. The register now shows 49% Yoovidhya family (through TC Agro Trading), 49% Mark Mateschitz, 2% Fides. Who is behind the 2% is not public: PlanetF1 wrote the family is no longer the majority shareholder; Autosport and Yahoo Sports wrote it may still control the 2% through the trustee but could not confirm it; Red Bull said only that such arrangements are common. Bloomberg's October 9, 2026 dividend report pays the two families on 49% each and Fides on 2%.",
+    "First beat, 'Every can is filled by another company': Rauch has filled Red Bull since 1987 and is described as its only bottler, but Red Bull co-owns some of the plants (the Arizona plant is a joint venture of Rauch, Red Bull and the can maker Ball; Red Bull holds half of the Baruth site in Germany). 'Filled by another company' is true of who runs the lines; 'Red Bull does not make Red Bull' is stronger than the ownership supports."
   ]
 }
