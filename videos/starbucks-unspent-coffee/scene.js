@@ -141,15 +141,13 @@ module.exports = ({ timing }) => {
     ctx.save(); ctx.translate(540 + sx, 960 + sy); ctx.scale(z, z); ctx.translate(-540, -960);
 
     headline(ctx, "$1.7 BILLION", "IN UNSPENT COFFEE", 1, { k2: 1 + 0.1 * bump(t, T.n17) });
-    const named = t >= T.n222 - 0.05, qK = pop(t, T.prepaid + 0.1, 0.3) * (1 + 0.12 * bump(t, T.wordw, 0.5) + 0.2 * bump(t, T.n222 - 0.05, 0.5));
-    chip(ctx, named ? "COUNTED AS NEVER SPENT: $222 MILLION" : "COUNTED AS NEVER SPENT: ?", 540, 480, qK, { size: 34, ...(named ? CHIP.green : CHIP.gold) });
 
     // ===== the wall of cups =====
     const b = big(t), f = fin(t), wallA = t < T.reveal - 0.05 ? 1 - clamp(b / 0.5) : 0.5 * f + 0.5 * f * 0;
     wall(ctx, t, t < T.reveal - 0.05 ? wallA : lerp(0, 0.55, f));
     if (t < T.load + 0.3) {
       const cnt = HELD / 1000 * tw(t, -0.45, T.n17 + 0.3, ease.easeLinear), paidOn = t >= T.paid - 0.05;
-      chip(ctx, paidOn ? "PAID FOR. NOT ORDERED YET." : `$${cnt.toFixed(1)} BILLION  ·  1 CUP = $100 MILLION`, 540, 1014, (1 - b) * (1 + 0.12 * bump(t, T.paid - 0.05, 0.35)), { size: 30, ...(paidOn ? CHIP.green : CHIP.paper) });
+      chip(ctx, paidOn ? "PAID FOR. NOT ORDERED YET." : "1 CUP = $100 MILLION", 540, 1014, (1 - b) * (1 + 0.12 * bump(t, T.paid - 0.05, 0.35)), { size: 30, ...(paidOn ? CHIP.green : CHIP.paper) });
     }
 
     // ===== the phone: one customer's $25 =====
@@ -162,7 +160,6 @@ module.exports = ({ timing }) => {
       const lk = pop(t, T.n6 - 0.03, 0.3) * (1 - tw(t, T.interest - 0.05, T.interest + 0.3));
       if (lk > 0) { cup(ctx, 806, 842, 170, "gold", 1, lk); chip(ctx, `LATTE $${LATTE}`, 806, 990, lk, { size: 40, ...CHIP.red }); }
       chip(ctx, `$${STAY} STAYS WITH STARBUCKS`, 470, 1330, pop(t, T.behind - 0.05, 0.28) * (1 - a2), { size: 36, ...CHIP.gold });
-      text(ctx, "Starbucks Card terms, United States", 470, 1390, { font: "Inter", size: 26, fill: C.white, alpha: 0.6 * win(t, T.no, T.forgot, 0.3, 0.2) });
 
       // ===== the drawer =====
       const dA = clamp((t - T.forgot + 0.05) / 0.3) * (1 - g);
@@ -174,11 +171,9 @@ module.exports = ({ timing }) => {
           const k = tw(t, t0, t0 + 0.5, ease.easeBounceOut); if (t < t0) return;
           giftCard(ctx, cx, lerp(cy - 520, cy, k), 0.42, r + (1 - k) * 0.8, dim);
           const tk = pop(t, T.small - 0.03 + i * 0.12, 0.26);
-          if (tk > 0) text(ctx, amt, cx, cy - 78, { font: FONT, size: 46 * (0.8 + 0.2 * tk), fill: C.gold, alpha: dim, stroke: C.ink, sw: 10 });
         });
         ctx.save(); ctx.shadowColor = "rgba(0,0,0,.5)"; ctx.shadowBlur = 26; ctx.shadowOffsetY = 12; rrect(ctx, 384, 1090 - close, 552, 190, 14); ctx.fillStyle = "#D8C79A"; ctx.fill(); ctx.restore();
         rrect(ctx, 580, 1166 - close, 160, 30, 15); ctx.fillStyle = C.ink; ctx.fill();
-        text(ctx, "example balances", 660, 1318, { font: "Inter", size: 26, fill: C.paper, alpha: 0.75 * clamp((t - T.small) / 0.2) });
         ctx.restore();
       }
     }
@@ -213,10 +208,7 @@ module.exports = ({ timing }) => {
       }
       chip(ctx, "COUNTED AS REVENUE, FISCAL 2026", 600, 1250, pop(t, T.revenue - 0.05, 0.28), { size: 34, ...CHIP.paper });
       stamp(ctx, "NEVER POURED", 560, 770, pop(t, T.never2 - 0.05, 0.3), -0.07, C.gold, 84);
-      text(ctx, "1 cup = $100 million, same scale as the cups above", 620, 1334, { font: "Inter", size: 26, fill: C.paper, alpha: 0.75 * clamp((t - T.n222 - 0.4) / 0.3) });
     }
-    const srcA = win(t, T.sitting, T.load, 0.3, 0.2) + clamp((t - T.n222) / 0.3);
-    text(ctx, "Source: Starbucks annual report, fiscal 2026", 600, 1396, { font: "Inter", size: 26, fill: C.white, alpha: 0.55 * clamp(srcA) });
 
     buck(ctx, t);
     ctx.restore();

@@ -1,0 +1,605 @@
+{
+ "duration": 35.131,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "p3v81AXLlXo6Dc0bq7jq",
+ "tempo_factor": 0.962,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Buy a movie ticket, and the theater hands about half of it straight to the studio.",
+   "start": 0.1,
+   "end": 4.425,
+   "words": [
+    {
+     "w": "Buy",
+     "t": 0.1,
+     "end": 0.391
+    },
+    {
+     "w": "a",
+     "t": 0.391,
+     "end": 0.516
+    },
+    {
+     "w": "movie",
+     "t": 0.516,
+     "end": 0.849
+    },
+    {
+     "w": "ticket,",
+     "t": 0.849,
+     "end": 1.285
+    },
+    {
+     "w": "and",
+     "t": 1.285,
+     "end": 1.41
+    },
+    {
+     "w": "the",
+     "t": 1.41,
+     "end": 1.576
+    },
+    {
+     "w": "theater",
+     "t": 1.576,
+     "end": 1.909
+    },
+    {
+     "w": "hands",
+     "t": 1.909,
+     "end": 2.325
+    },
+    {
+     "w": "about",
+     "t": 2.325,
+     "end": 2.658
+    },
+    {
+     "w": "half",
+     "t": 2.658,
+     "end": 2.907
+    },
+    {
+     "w": "of",
+     "t": 2.907,
+     "end": 3.074
+    },
+    {
+     "w": "it",
+     "t": 3.074,
+     "end": 3.24
+    },
+    {
+     "w": "straight",
+     "t": 3.24,
+     "end": 3.614
+    },
+    {
+     "w": "to",
+     "t": 3.614,
+     "end": 3.739
+    },
+    {
+     "w": "the",
+     "t": 3.739,
+     "end": 3.822
+    },
+    {
+     "w": "studio.",
+     "t": 3.822,
+     "end": 4.425
+    }
+   ]
+  },
+  {
+   "id": "amc",
+   "text": "At AMC, America's biggest theater chain, film costs took 51 cents of every ticket dollar last year.",
+   "start": 4.498,
+   "end": 11.527,
+   "words": [
+    {
+     "w": "At",
+     "t": 4.498,
+     "end": 5.185
+    },
+    {
+     "w": "AMC,",
+     "t": 5.185,
+     "end": 5.871
+    },
+    {
+     "w": "America's",
+     "t": 5.871,
+     "end": 6.328
+    },
+    {
+     "w": "biggest",
+     "t": 6.328,
+     "end": 6.661
+    },
+    {
+     "w": "theater",
+     "t": 6.661,
+     "end": 6.994
+    },
+    {
+     "w": "chain,",
+     "t": 6.994,
+     "end": 7.545
+    },
+    {
+     "w": "film",
+     "t": 7.545,
+     "end": 7.878
+    },
+    {
+     "w": "costs",
+     "t": 7.878,
+     "end": 8.293
+    },
+    {
+     "w": "took",
+     "t": 8.293,
+     "end": 8.793
+    },
+    {
+     "w": "51",
+     "t": 8.793,
+     "end": 9.292
+    },
+    {
+     "w": "cents",
+     "t": 9.292,
+     "end": 9.624
+    },
+    {
+     "w": "of",
+     "t": 9.624,
+     "end": 9.874
+    },
+    {
+     "w": "every",
+     "t": 9.874,
+     "end": 10.207
+    },
+    {
+     "w": "ticket",
+     "t": 10.207,
+     "end": 10.539
+    },
+    {
+     "w": "dollar",
+     "t": 10.539,
+     "end": 10.914
+    },
+    {
+     "w": "last",
+     "t": 10.914,
+     "end": 11.122
+    },
+    {
+     "w": "year.",
+     "t": 11.122,
+     "end": 11.527
+    }
+   ]
+  },
+  {
+   "id": "left",
+   "text": "The other 49 cents has to cover the building, the projectors, the staff and the power.",
+   "start": 11.569,
+   "end": 16.664,
+   "words": [
+    {
+     "w": "The",
+     "t": 11.569,
+     "end": 11.694
+    },
+    {
+     "w": "other",
+     "t": 11.694,
+     "end": 12.109
+    },
+    {
+     "w": "49",
+     "t": 12.109,
+     "end": 12.525
+    },
+    {
+     "w": "cents",
+     "t": 12.525,
+     "end": 12.858
+    },
+    {
+     "w": "has",
+     "t": 12.858,
+     "end": 13.024
+    },
+    {
+     "w": "to",
+     "t": 13.024,
+     "end": 13.232
+    },
+    {
+     "w": "cover",
+     "t": 13.232,
+     "end": 13.44
+    },
+    {
+     "w": "the",
+     "t": 13.44,
+     "end": 13.732
+    },
+    {
+     "w": "building,",
+     "t": 13.732,
+     "end": 14.095
+    },
+    {
+     "w": "the",
+     "t": 14.095,
+     "end": 14.22
+    },
+    {
+     "w": "projectors,",
+     "t": 14.22,
+     "end": 15.104
+    },
+    {
+     "w": "the",
+     "t": 15.104,
+     "end": 15.229
+    },
+    {
+     "w": "staff",
+     "t": 15.229,
+     "end": 15.894
+    },
+    {
+     "w": "and",
+     "t": 15.894,
+     "end": 16.019
+    },
+    {
+     "w": "the",
+     "t": 16.019,
+     "end": 16.144
+    },
+    {
+     "w": "power.",
+     "t": 16.144,
+     "end": 16.664
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "text": "That is not where a theater makes its living.",
+   "start": 16.747,
+   "end": 19.076,
+   "words": [
+    {
+     "w": "That",
+     "t": 16.747,
+     "end": 17.038
+    },
+    {
+     "w": "is",
+     "t": 17.038,
+     "end": 17.246
+    },
+    {
+     "w": "not",
+     "t": 17.246,
+     "end": 17.579
+    },
+    {
+     "w": "where",
+     "t": 17.579,
+     "end": 17.703
+    },
+    {
+     "w": "a",
+     "t": 17.703,
+     "end": 17.828
+    },
+    {
+     "w": "theater",
+     "t": 17.828,
+     "end": 18.161
+    },
+    {
+     "w": "makes",
+     "t": 18.161,
+     "end": 18.411
+    },
+    {
+     "w": "its",
+     "t": 18.411,
+     "end": 18.577
+    },
+    {
+     "w": "living.",
+     "t": 18.577,
+     "end": 19.076
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "text": "Walk to the counter instead. For every dollar you spend on popcorn and soda, the food costs the theater 18 cents.",
+   "start": 19.201,
+   "end": 26.105,
+   "words": [
+    {
+     "w": "Walk",
+     "t": 19.201,
+     "end": 19.409
+    },
+    {
+     "w": "to",
+     "t": 19.409,
+     "end": 19.575
+    },
+    {
+     "w": "the",
+     "t": 19.575,
+     "end": 19.825
+    },
+    {
+     "w": "counter",
+     "t": 19.825,
+     "end": 20.074
+    },
+    {
+     "w": "instead.",
+     "t": 20.074,
+     "end": 20.896
+    },
+    {
+     "w": "For",
+     "t": 20.896,
+     "end": 21.104
+    },
+    {
+     "w": "every",
+     "t": 21.104,
+     "end": 21.395
+    },
+    {
+     "w": "dollar",
+     "t": 21.395,
+     "end": 21.769
+    },
+    {
+     "w": "you",
+     "t": 21.769,
+     "end": 21.894
+    },
+    {
+     "w": "spend",
+     "t": 21.894,
+     "end": 22.185
+    },
+    {
+     "w": "on",
+     "t": 22.185,
+     "end": 22.351
+    },
+    {
+     "w": "popcorn",
+     "t": 22.351,
+     "end": 22.809
+    },
+    {
+     "w": "and",
+     "t": 22.809,
+     "end": 23.017
+    },
+    {
+     "w": "soda,",
+     "t": 23.017,
+     "end": 23.557
+    },
+    {
+     "w": "the",
+     "t": 23.557,
+     "end": 23.724
+    },
+    {
+     "w": "food",
+     "t": 23.724,
+     "end": 24.098
+    },
+    {
+     "w": "costs",
+     "t": 24.098,
+     "end": 24.389
+    },
+    {
+     "w": "the",
+     "t": 24.389,
+     "end": 24.514
+    },
+    {
+     "w": "theater",
+     "t": 24.514,
+     "end": 24.992
+    },
+    {
+     "w": "18",
+     "t": 24.992,
+     "end": 25.471
+    },
+    {
+     "w": "cents.",
+     "t": 25.471,
+     "end": 26.105
+    }
+   ]
+  },
+  {
+   "id": "keeps",
+   "text": "It keeps the other 82.",
+   "start": 26.188,
+   "end": 27.821,
+   "words": [
+    {
+     "w": "It",
+     "t": 26.188,
+     "end": 26.354
+    },
+    {
+     "w": "keeps",
+     "t": 26.354,
+     "end": 26.646
+    },
+    {
+     "w": "the",
+     "t": 26.646,
+     "end": 26.77
+    },
+    {
+     "w": "other",
+     "t": 26.77,
+     "end": 27.295
+    },
+    {
+     "w": "82.",
+     "t": 27.295,
+     "end": 27.821
+    }
+   ]
+  },
+  {
+   "id": "beats",
+   "text": "Dollar for dollar, the popcorn machine beats the screen.",
+   "start": 27.862,
+   "end": 31.044,
+   "words": [
+    {
+     "w": "Dollar",
+     "t": 27.862,
+     "end": 28.153
+    },
+    {
+     "w": "for",
+     "t": 28.153,
+     "end": 28.361
+    },
+    {
+     "w": "dollar,",
+     "t": 28.361,
+     "end": 28.912
+    },
+    {
+     "w": "the",
+     "t": 28.912,
+     "end": 29.079
+    },
+    {
+     "w": "popcorn",
+     "t": 29.079,
+     "end": 29.744
+    },
+    {
+     "w": "machine",
+     "t": 29.744,
+     "end": 30.077
+    },
+    {
+     "w": "beats",
+     "t": 30.077,
+     "end": 30.368
+    },
+    {
+     "w": "the",
+     "t": 30.368,
+     "end": 30.659
+    },
+    {
+     "w": "screen.",
+     "t": 30.659,
+     "end": 31.044
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "The movie is only the reason you came. The business is the popcorn.",
+   "start": 31.085,
+   "end": 35.317,
+   "words": [
+    {
+     "w": "The",
+     "t": 31.085,
+     "end": 31.293
+    },
+    {
+     "w": "movie",
+     "t": 31.293,
+     "end": 31.668
+    },
+    {
+     "w": "is",
+     "t": 31.668,
+     "end": 31.876
+    },
+    {
+     "w": "only",
+     "t": 31.876,
+     "end": 32.167
+    },
+    {
+     "w": "the",
+     "t": 32.167,
+     "end": 32.375
+    },
+    {
+     "w": "reason",
+     "t": 32.375,
+     "end": 32.624
+    },
+    {
+     "w": "you",
+     "t": 32.624,
+     "end": 33.082
+    },
+    {
+     "w": "came.",
+     "t": 33.082,
+     "end": 33.321
+    },
+    {
+     "w": "The",
+     "t": 33.321,
+     "end": 33.862
+    },
+    {
+     "w": "business",
+     "t": 33.862,
+     "end": 34.236
+    },
+    {
+     "w": "is",
+     "t": 34.236,
+     "end": 34.361
+    },
+    {
+     "w": "the",
+     "t": 34.361,
+     "end": 34.486
+    },
+    {
+     "w": "popcorn.",
+     "t": 34.486,
+     "end": 35.317
+    }
+   ]
+  }
+ ],
+ "tail_note": "trailing silence cut to 0.15 s after the last audible sound (34.98 s)"
+}

@@ -8,19 +8,18 @@
     "IS ALL IT KEEPS"
   ],
   "reveal": "61% of a gas station's gross profit is made inside the store.",
-  "status": "Phase 1 draft built 2026-11-22 by session 1 with the free placeholder voice. Facts verified (see 'sources'); narration unchanged. Waiting for the owner's approval before the ElevenLabs voice.",
+  "status": "Phase 2: final version with the channel voice, built 2026-11-22 by session 1 after the owner's notes on the draft (no source lines or small print on screen, fewer labels). Not approved for publishing.",
   "publish_at_suggested": "2026-11-27 19:00",
-  "engine": "kokoro",
-  "voice": "am_michael",
-  "voice_note": "Free local draft voice. The channel voice is Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4); only the main session generates it, after the owner agrees to the credits. The scene re-times itself from timing.json.",
+  "engine": "elevenlabs",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-22 after the owner's yes in session 1 (262 credits). It is saved in narration/ and in the account history as o9C8tMiOD28NCVSD2Tr3: rebuild with `pipeline/build.sh videos/gas-station-13-cents --no-tts`, or for free from the history with `HISTORY_ID=o9C8tMiOD28NCVSD2Tr3 pipeline/build.sh videos/gas-station-13-cents`. Do not generate it again.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.15,
   "beats": [
     {
       "id": "hook",
-      "text": "A gas station sells mostly gas. And on every gallon, it keeps about 13 cents.",
-      "say": "A gas station sells mostly gas. And on every gallon, it keeps about THIRTEEN cents."
+      "text": "A gas station makes almost no profit selling gas. On every gallon, it keeps about 13 cents.",
+      "say": "A gas station makes almost NO profit selling gas. On every gallon, it keeps about THIRTEEN cents."
     },
     {
       "id": "share",
@@ -75,6 +74,16 @@
       "checked": "2026-11-22, via web search of the EIA page; the dollar amounts were recomputed here"
     }
   ],
-  "changes": [],
-  "notes": "'Profit' in the last line is gross profit; the source line on screen says so. The 13 cents is NACS's estimate for a typical retailer, not a fixed number, and the card-fee figure is 2023 data; the 65% and 61% are 2025 data; the pump price on screen is EIA's 2025 average."
+  "changes": [
+    {
+      "beat": "hook",
+      "from": "A gas station sells mostly gas. And on every gallon, it keeps about 13 cents.",
+      "to": "A gas station makes almost no profit selling gas. On every gallon, it keeps about 13 cents.",
+      "why": "Owner's instruction, 2026-11-22: open on 'a gas station makes almost no profit selling gas'. The 13 cents that follows is the number behind it (NACS)."
+    }
+  ],
+  "notes": "'Profit' in the last line is gross profit. The 13 cents is NACS's estimate for a typical retailer, not a fixed number, and the card-fee figure is 2023 data; the 65% and 61% are 2025 data; the pump price on screen is EIA's 2025 average. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the sources are listed here only.",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "history_id": "o9C8tMiOD28NCVSD2Tr3"
 }

@@ -146,9 +146,6 @@ module.exports = ({ timing }) => {
     ctx.save(); ctx.translate(540 + sx, 960 + sy); ctx.scale(z, z); ctx.translate(-540, -960);
 
     headline(ctx, "THE THEATER KEEPS", "HALF YOUR TICKET", 1, { k2: 1 + 0.1 * bump(t, T.half) });
-    // the hidden slice: a "?" from the second beat, named only on the last word
-    const named = t >= T.popcorn - 0.05, qK = pop(t, T.amc + 0.1, 0.3) * (1 + 0.12 * bump(t, T.where, 0.5) + 0.2 * bump(t, T.popcorn - 0.05, 0.5));
-    chip(ctx, named ? "THE REAL BUSINESS: THE POPCORN" : "THE REAL BUSINESS: ?", 540, 480, qK, { size: 36, ...(named ? CHIP.green : CHIP.gold) });
 
     // ===== the ticket (beats 1-4, and again at the end) =====
     const p = pan(t), f = fin(t), gx = -1250 * p * (1 - (t >= T.reveal ? 1 : 0));
@@ -163,7 +160,6 @@ module.exports = ({ timing }) => {
       const lcx = TK.x - TK.w / 2 + TK.w * FILM / 2 + lx, lcy = TK.y + ly;
       if (n51 > 0) text(ctx, `${cents(FILM)}¢`, lcx, lcy + 4, { font: FONT, size: 200 * ls * (0.7 + 0.3 * n51), fill: C.gold, alpha: 1 - 0.2 * k3, stroke: C.ink, sw: 16 });
       chip(ctx, "TO THE STUDIO", lcx, lcy - TK.h / 2 - 50, pop(t, T.studio - 0.05, 0.3) * (1 - k3), { size: 40, ...CHIP.paper });
-      chip(ctx, "AMC, 2025", lcx, lcy + TK.h / 2 + 52, pop(t, T.chain - 0.05, 0.3) * (1 - k3), { size: 38, ...CHIP.gold });
       // theater's half: stays, then comes to the centre and carries the costs
       const sag = 7 * (clamp((t - T.bldg) / 0.15) + clamp((t - T.proj) / 0.15) + clamp((t - T.staff) / 0.15) + clamp((t - T.power) / 0.15)) * (1 - toQ);
       const rx = lerp(lerp(38 * k1, 16, k2), -225, k3), ry = lerp(lerp(0, 74, k2), -60, k3) + drift * 0.8 + sag + lerp(0, -30, toQ), rs = lerp(lerp(1, 1.1, k3), 0.9, toQ);
@@ -203,7 +199,6 @@ module.exports = ({ timing }) => {
         if (n82 > 0) text(ctx, `${cents(1 - FOOD)}¢`, kx, by + 4, { font: FONT, size: 150 * (0.7 + 0.3 * n82) * (1 + 0.12 * bump(t, T.win, 0.45)), fill: C.green, stroke: C.ink, sw: 16 });
         chip(ctx, "ONE DOLLAR OF POPCORN + SODA", 596, lerp(by - 128, by - 124, c), pop(t, T.dollar + 0.1, 0.3), { size: 32, ...CHIP.paper });
         chip(ctx, "THE FOOD", fx + 22, by + 132, pop(t, T.food - 0.02, 0.28) * (1 - c), { size: 34, ...CHIP.red });
-        chip(ctx, "THE THEATER KEEPS", kx, by + 132, pop(t, T.keeps + 0.05, 0.28) * (1 - c), { size: 34, ...CHIP.green });
       }
       // dollar for dollar: the ticket dollar above it at the same scale (800 px = $1.00)
       if (c > 0) {
@@ -215,11 +210,8 @@ module.exports = ({ timing }) => {
         text(ctx, `${cents(1 - FILM)}¢`, a + ST.w * (1 + FILM) / 2 + 10, ST.y + 3, { font: FONT, size: 92, fill: C.white, stroke: C.ink, sw: 12, alpha: dimT });
         chip(ctx, "ONE DOLLAR OF TICKETS", 596 + sx2, ST.y - 104, c, { size: 32, ...CHIP.paper });
       }
-      text(ctx, "What is left after the film and the food, before wages and rent", 540, 1328, { font: "Inter", size: 27, fill: C.paper, alpha: 0.75 * clamp((t - T.d2) / 0.3) });
       ctx.restore();
     }
-    const srcA = win(t, T.n51 + 0.3, T.reveal, 0.3, 0.3) * (1 - win(t, T.where - 0.1, T.dollar, 0.15, 0.2));
-    text(ctx, "Source: AMC annual report, 2025 (U.S. theaters)", 540, 1396, { font: "Inter", size: 26, fill: C.white, alpha: 0.55 * srcA });
 
     // ===== the end: the ticket is only the reason you came; the business is the popcorn =====
     if (t >= T.reveal) {

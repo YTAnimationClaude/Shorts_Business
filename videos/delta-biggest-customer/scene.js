@@ -163,8 +163,6 @@ module.exports = ({ timing }) => {
     ctx.save(); ctx.translate(540 + sx, 960 + sy); ctx.scale(z, z); ctx.translate(-540, -960);
 
     headline(ctx, "DELTA'S BIGGEST", "CUSTOMER NEVER FLIES", 1, { k2: 1 + 0.1 * bump(t, T.never) });
-    const named = t >= T.amex - 0.05, qK = pop(t, T.one - 0.05, 0.3) * (1 + 0.12 * bump(t, T.own, 0.5) + 0.2 * bump(t, T.amex - 0.05, 0.5));
-    chip(ctx, named ? "ITS BIGGEST CUSTOMER: AMERICAN EXPRESS" : "ITS BIGGEST CUSTOMER: ?", 540, 480, qK, { size: 34, ...(named ? CHIP.green : CHIP.gold) });
 
     // ===== the boarding pass =====
     const aw = away(t);
@@ -191,7 +189,6 @@ module.exports = ({ timing }) => {
         ctx.save(); ctx.globalAlpha = a * (1 - sh); bundle(ctx, lerp(mx - 110, tx, k), lerp(my, ty, k) - Math.sin(Math.PI * k) * 70, frac); ctx.restore();
       }
       const lk = pop(t, T.n82 - 0.05, 0.3) * (1 - sh);
-      if (lk > 0) text(ctx, "1 bundle = $1 billion", 628, 1352, { font: "Inter", size: 24, fill: C.paper, alpha: 0.75 * clamp(lk) });
       // miles flow back
       const mA = win(t, T.miles, T.worth, 0.2, 0.3);
       if (mA > 0) for (let i = 0; i < 12; i++) {
@@ -204,7 +201,6 @@ module.exports = ({ timing }) => {
       }
       chip(ctx, t >= T.people - 0.05 ? "HANDED ON TO PEOPLE" : "MILES, BY THE BILLION", 556, 1040, pop(t, T.milesw - 0.05, 0.28) * (1 + 0.14 * bump(t, T.billion, 0.35) + 0.14 * bump(t, T.people - 0.05, 0.35)), { size: 32, ...CHIP.gold });
       mystery(ctx, mx, my + Math.sin(t * 1.6 + 1) * 4, 1 + 0.08 * bump(t, T.one, 0.35), t);
-      chip(ctx, "ONE CUSTOMER", mx, my - 122, pop(t, T.one - 0.05, 0.28) * (1 - clamp((t - T.miles + 0.2) / 0.2)), { size: 28, ...CHIP.paper });
       // it did not check a bag, it did not board
       const nA = win(t, T.nofly, T.miles - 0.05, 0.15, 0.2);
       if (nA > 0) { ctx.save(); ctx.globalAlpha = a * nA; icon(ctx, "bag", 596, 1130, 1.3 * pop(t, T.bag - 0.25, 0.26)); cross(ctx, 596, 1130, 38, pop(t, T.bag - 0.04, 0.22)); icon(ctx, "door", 596, 1262, 1.3 * pop(t, T.board - 0.25, 0.26)); cross(ctx, 596, 1262, 38, pop(t, T.board - 0.04, 0.22)); ctx.restore(); }
@@ -247,10 +243,6 @@ module.exports = ({ timing }) => {
         text(ctx, "ON THE STOCK MARKET", x2 + SIDE2 / 2, base - 34, { font: FONT, size: 21, fill: RED, alpha: clamp((t - T.stock + 0.1) / 0.15), ls: 1 });
         chip(ctx, "ABOUT TWICE", 300, base - SIDE1 - 36, pop(t, T.twice - 0.05, 0.28), { size: 38, ...CHIP.gold });
       }
-      const nA = 0.75 * clamp((t - T.n219) / 0.3);
-      text(ctx, "United's own valuation for a loan (it ignores debt). Market value at the", 540, 1158, { font: "Inter", size: 25, fill: C.paper, alpha: nA });
-      text(ctx, "June 15, 2020 close. Areas are to scale.", 540, 1190, { font: "Inter", size: 25, fill: C.paper, alpha: nA });
-      text(ctx, "Sources: United 8-K (June 15, 2020), closing price and share count", 540, 1222, { font: "Inter", size: 25, fill: C.white, alpha: nA * 0.8 });
       ctx.restore();
     }
 
@@ -264,11 +256,8 @@ module.exports = ({ timing }) => {
       rrect(ctx, x0, y, Math.max(h, wMax * PAID / GOAL * f), h, 16); ctx.fillStyle = C.green; ctx.shadowColor = C.green; ctx.shadowBlur = 20; ctx.fill(); ctx.shadowColor = "transparent";
       text(ctx, `$${PAID} BILLION IN 2025`, x0 + 28, y + h / 2 + 2, { font: FONT, size: 40, fill: C.ink, align: "left", alpha: clamp(f * 2 - 1) });
       if (goal > 0) text(ctx, `$${GOAL} BILLION A YEAR`, x0 + wMax, y + h + 56, { font: FONT, size: 58 * (0.8 + 0.2 * goal), fill: C.gold, align: "right", stroke: C.ink, sw: 12 });
-      text(ctx, "Delta's stated goal for its card deal", x0 + wMax, y + h + 112, { font: "Inter", size: 26, fill: C.paper, align: "right", alpha: 0.75 * clamp(goal) });
       ctx.restore();
     }
-    const srcA = win(t, T.n82 + 0.3, T.miles, 0.3, 0.2) + clamp((t - T.n10) / 0.3);
-    text(ctx, "Source: Delta annual report, 2025", 640, 1396, { font: "Inter", size: 26, fill: C.white, alpha: 0.55 * clamp(srcA) });
 
     buck(ctx, t);
     ctx.restore();

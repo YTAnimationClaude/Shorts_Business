@@ -26,7 +26,7 @@ module.exports = ({ timing }) => {
   const wt = (id, re, nth = 0) => { const ws = B[id].words.filter((w) => re.test(w.w)); return (ws[nth] || ws[ws.length - 1] || { t: B[id].start }).t; };
   const chunks = chunkWords(timing), D = timing.duration;
   const T = {
-    and: wt("hook", /And/), gallon: wt("hook", /gallon/), keeps: wt("hook", /keeps/), n13: wt("hook", /13/),
+    and: wt("hook", /^On$/), gallon: wt("hook", /gallon/), keeps: wt("hook", /keeps/), n13: wt("hook", /13/),
     share: B.share.start, n65: wt("share", /65/), sells: wt("share", /sells/),
     chain: B.chain.start, crude: wt("chain", /crude/), refin: wt("chain", /refineries/), taxes: wt("chain", /taxes/), long: wt("chain", /long/), reach: wt("chain", /station\./),
     fees: B.fees.start, markup: wt("fees", /markup/), rent: wt("fees", /rent/), staff: wt("fees", /staff/), n8: wt("fees", /8/), card: wt("fees", /card/),
@@ -169,18 +169,15 @@ module.exports = ({ timing }) => {
     const lit = { crude: clamp((t - T.crude + 0.05) / 0.2), refin: clamp((t - T.refin + 0.05) / 0.2), tax: clamp((t - T.taxes + 0.05) / 0.2), rest: clamp((t - T.long + 0.05) / 0.2) };
     Object.keys(lit).forEach((k) => { lit[k] *= 1 - 0.75 * f; });
     column(ctx, colX, t, { fill: tw(t, T.and + 0.2, T.keeps + 0.2, out), lit, sliver: clamp((t - T.n13 + 0.06) / 0.12) * (0.75 + 0.25 * Math.sin(t * 6) ** 2), band: 0.85 * f });
-    chip(ctx, `ONE GALLON, ${money(PRICE)}`, lerp(656, 250, c), 1192, pop(t, T.gallon, 0.3) * (1 - f), { size: 30, ...CHIP.paper });
     // the 13 cents, pointed out at the top of the column
     const kA = pop(t, T.n13 - 0.05, 0.3) * (1 - c);
     if (kA > 0) {
       ctx.save(); ctx.globalAlpha = clamp(kA); ctx.strokeStyle = C.gold; ctx.lineWidth = 6; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(660, 611); ctx.lineTo(716, 611); ctx.lineTo(742, 650); ctx.stroke(); ctx.restore();
       text(ctx, `${KEEP}¢`, 862, 680, { font: FONT, size: 170 * (0.7 + 0.3 * kA), fill: C.gold, alpha: clamp(kA), stroke: C.ink, sw: 18 });
-      chip(ctx, "THE STATION KEEPS", 846, 560, kA, { size: 32, ...CHIP.gold });
     }
     // what a station sells
     const sA = win(t, T.share, T.chain + 0.1, 0.2, 0.25);
     split(ctx, 1240, SALES_FUEL, `FUEL ${Math.round(SALES_FUEL * 100)}%`, `STORE ${Math.round((1 - SALES_FUEL) * 100)}%`, "rgba(255,255,255,.2)", tw(t, T.share + 0.05, T.n65 + 0.5, out), sA, C.white);
-    chip(ctx, "WHAT A STATION SELLS", 236, 1192, pop(t, T.share + 0.05, 0.28) * clamp((T.chain + 0.1 - t) / 0.2), { size: 28 });
     // where the price of the gallon goes: crude, refineries, taxes, then the rest
     const h = COL.bot - COL.top, rows = [["CRUDE OIL", SHARE.crude, T.crude, 0], ["REFINERIES", SHARE.refin, T.refin, SHARE.crude], ["TAXES", SHARE.tax, T.taxes, SHARE.crude + SHARE.refin], ["THE REST", SHARE.rest, T.long, 1 - SHARE.rest]];
     rows.forEach(([name, sh, t0, below], i) => {
@@ -190,9 +187,6 @@ module.exports = ({ timing }) => {
       text(ctx, name, 384, y, { font: FONT, size: 42 * (0.8 + 0.2 * k), align: "left", fill: i === 2 ? C.red : C.white, alpha: a, stroke: C.ink, sw: 12 });
       text(ctx, money(PRICE * sh), 856, y, { font: FONT, size: 52 * (0.8 + 0.2 * k), align: "right", fill: C.gold, alpha: a, stroke: C.ink, sw: 12 });
     });
-    const sumK = pop(t, T.taxes + 0.45, 0.3) * (1 - f);
-    chip(ctx, `${Math.round((SHARE.crude + SHARE.refin + SHARE.tax) * 100)}% OF THE PRICE`, 590, 1106, sumK, { size: 38, ...CHIP.gold });
-    text(ctx, "the rest: pipelines, trucks and the station", 384, 597, { font: "Inter", size: 27, fill: C.paper, align: "left", alpha: 0.8 * clamp((t - T.reach + 0.3) / 0.2) * (1 - f) });
     // the station's markup, one coin per cent
     if (f > 0) {
       const R = 30, G = 72, cx = 650, cy = 890, lk = tw(t, T.left, T.left + 0.3);
@@ -210,15 +204,11 @@ module.exports = ({ timing }) => {
       const oK = pop(t, T.staff + 0.12, 0.26), cK = pop(t, T.n8 - 0.03, 0.26);
       if (oK > 0) text(ctx, `RENT, STAFF + MORE: ${OTHER}¢`, cx, cy - 1.5 * G, { font: FONT, size: 36 * (0.8 + 0.2 * oK), fill: C.white, stroke: C.ink, sw: 12 });
       chip(ctx, `CARD FEES ${CARD}¢`, cx + 20, cy + 6, cK, { size: 40, ...CHIP.red });
-      text(ctx, "1 coin = 1 cent", cx, cy + 2 * G + R + 30, { font: "Inter", size: 26, fill: C.paper, alpha: 0.75 * f });
       const nK = pop(t, T.n13b - 0.05, 0.32);
       if (nK > 0) {
         text(ctx, `${KEEP}¢`, 640, 1206, { font: FONT, size: 172 * (0.7 + 0.3 * nK), fill: C.gold, stroke: C.ink, sw: 18 });
-        chip(ctx, "A GALLON, AFTER EXPENSES", 640, 1312, nK, { size: 30, ...CHIP.gold });
       }
     }
-    const srcA = win(t, T.crude, T.job, 0.3, 0.2);
-    text(ctx, "Sources: EIA (2025 average price), NACS (station costs)", 540, 1376, { font: "Inter", size: 26, fill: C.white, alpha: 0.55 * srcA });
   }
 
   function stageB(ctx, t, first) { // across the street
@@ -238,7 +228,6 @@ module.exports = ({ timing }) => {
     const named = t >= T.inside - 0.05;
     split(ctx, 1236, PROFIT_FUEL, `FUEL ${Math.round(PROFIT_FUEL * 100)}%`, named ? `INSIDE ${Math.round((1 - PROFIT_FUEL) * 100)}%` : "?", C.green, tw(t, T.n61, T.profit, out), clamp((t - T.n61 + 0.05) / 0.2));
     icon(ctx, "coffee", 640, 650, 1.15 * pop(t, T.coffee - 0.04, 0.26)); icon(ctx, "snacks", 780, 650, 1.15 * pop(t, T.snacks - 0.04, 0.26)); icon(ctx, "drinks", 920, 650, 1.15 * pop(t, T.drinks - 0.04, 0.26));
-    text(ctx, "Source: NACS, 2025 data. Profit means gross profit.", 540, 1376, { font: "Inter", size: 26, fill: C.white, alpha: 0.6 * clamp((t - T.n61) / 0.3) });
   }
 
   function draw(ctx, t) {
@@ -266,8 +255,6 @@ module.exports = ({ timing }) => {
       stageB(ctx, t, false); ctx.restore();
     }
     headline(ctx, "13¢ A GALLON", "IS ALL IT KEEPS", 1, { k2: 1 + 0.1 * bump(t, T.n13) });
-    const named = t >= T.inside - 0.05, qK = pop(t, T.share + 0.1, 0.3) * (1 + 0.12 * bump(t, T.diff, 0.5) + 0.2 * bump(t, T.inside - 0.05, 0.5));
-    chip(ctx, named ? "THE REAL PROFIT: INSIDE THE STORE" : "THE REAL PROFIT: ?", 540, 480, qK, { size: 36, ...(named ? CHIP.green : CHIP.gold) });
     buck(ctx, t);
     ctx.restore();
     vignette(ctx);

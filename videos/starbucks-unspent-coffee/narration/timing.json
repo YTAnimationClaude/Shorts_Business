@@ -1,0 +1,522 @@
+{
+ "duration": 32.575,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "KbqnfpNF123j7lHMl31C",
+ "tempo_factor": 1.044,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Right now, Starbucks customers have about $1.7 billion sitting on its app and gift cards.",
+   "start": 0.1,
+   "end": 6.309,
+   "words": [
+    {
+     "w": "Right",
+     "t": 0.1,
+     "end": 0.407
+    },
+    {
+     "w": "now,",
+     "t": 0.407,
+     "end": 1.02
+    },
+    {
+     "w": "Starbucks",
+     "t": 1.02,
+     "end": 1.557
+    },
+    {
+     "w": "customers",
+     "t": 1.557,
+     "end": 2.016
+    },
+    {
+     "w": "have",
+     "t": 2.016,
+     "end": 2.323
+    },
+    {
+     "w": "about",
+     "t": 2.323,
+     "end": 3.013
+    },
+    {
+     "w": "$1.7",
+     "t": 3.013,
+     "end": 3.703
+    },
+    {
+     "w": "billion",
+     "t": 3.703,
+     "end": 4.7
+    },
+    {
+     "w": "sitting",
+     "t": 4.7,
+     "end": 5.006
+    },
+    {
+     "w": "on",
+     "t": 5.006,
+     "end": 5.159
+    },
+    {
+     "w": "its",
+     "t": 5.159,
+     "end": 5.313
+    },
+    {
+     "w": "app",
+     "t": 5.313,
+     "end": 5.581
+    },
+    {
+     "w": "and",
+     "t": 5.581,
+     "end": 5.696
+    },
+    {
+     "w": "gift",
+     "t": 5.696,
+     "end": 5.926
+    },
+    {
+     "w": "cards.",
+     "t": 5.926,
+     "end": 6.309
+    }
+   ]
+  },
+  {
+   "id": "prepaid",
+   "text": "It is coffee they have paid for and not ordered yet.",
+   "start": 6.539,
+   "end": 9.328,
+   "words": [
+    {
+     "w": "It",
+     "t": 6.539,
+     "end": 6.693
+    },
+    {
+     "w": "is",
+     "t": 6.693,
+     "end": 6.999
+    },
+    {
+     "w": "coffee",
+     "t": 6.999,
+     "end": 7.229
+    },
+    {
+     "w": "they",
+     "t": 7.229,
+     "end": 7.383
+    },
+    {
+     "w": "have",
+     "t": 7.383,
+     "end": 7.651
+    },
+    {
+     "w": "paid",
+     "t": 7.651,
+     "end": 7.843
+    },
+    {
+     "w": "for",
+     "t": 7.843,
+     "end": 8.302
+    },
+    {
+     "w": "and",
+     "t": 8.302,
+     "end": 8.571
+    },
+    {
+     "w": "not",
+     "t": 8.571,
+     "end": 8.762
+    },
+    {
+     "w": "ordered",
+     "t": 8.762,
+     "end": 9.069
+    },
+    {
+     "w": "yet.",
+     "t": 9.069,
+     "end": 9.328
+    }
+   ]
+  },
+  {
+   "id": "load",
+   "text": "Load $25, buy a $6 latte, and $19 stays behind with Starbucks.",
+   "start": 9.443,
+   "end": 14.569,
+   "words": [
+    {
+     "w": "Load",
+     "t": 9.443,
+     "end": 10.118
+    },
+    {
+     "w": "$25,",
+     "t": 10.118,
+     "end": 10.794
+    },
+    {
+     "w": "buy",
+     "t": 10.794,
+     "end": 10.947
+    },
+    {
+     "w": "a",
+     "t": 10.947,
+     "end": 11.254
+    },
+    {
+     "w": "$6",
+     "t": 11.254,
+     "end": 11.56
+    },
+    {
+     "w": "latte,",
+     "t": 11.56,
+     "end": 12.202
+    },
+    {
+     "w": "and",
+     "t": 12.202,
+     "end": 12.72
+    },
+    {
+     "w": "$19",
+     "t": 12.72,
+     "end": 13.237
+    },
+    {
+     "w": "stays",
+     "t": 13.237,
+     "end": 13.544
+    },
+    {
+     "w": "behind",
+     "t": 13.544,
+     "end": 13.812
+    },
+    {
+     "w": "with",
+     "t": 13.812,
+     "end": 13.927
+    },
+    {
+     "w": "Starbucks.",
+     "t": 13.927,
+     "end": 14.569
+    }
+   ]
+  },
+  {
+   "id": "interest",
+   "text": "Starbucks pays no interest on it, and in the US the balance never expires.",
+   "start": 14.723,
+   "end": 19.131,
+   "words": [
+    {
+     "w": "Starbucks",
+     "t": 14.723,
+     "end": 15.221
+    },
+    {
+     "w": "pays",
+     "t": 15.221,
+     "end": 15.643
+    },
+    {
+     "w": "no",
+     "t": 15.643,
+     "end": 15.796
+    },
+    {
+     "w": "interest",
+     "t": 15.796,
+     "end": 16.179
+    },
+    {
+     "w": "on",
+     "t": 16.179,
+     "end": 16.332
+    },
+    {
+     "w": "it,",
+     "t": 16.332,
+     "end": 16.543
+    },
+    {
+     "w": "and",
+     "t": 16.543,
+     "end": 16.658
+    },
+    {
+     "w": "in",
+     "t": 16.658,
+     "end": 16.773
+    },
+    {
+     "w": "the",
+     "t": 16.773,
+     "end": 16.888
+    },
+    {
+     "w": "US",
+     "t": 16.888,
+     "end": 17.578
+    },
+    {
+     "w": "the",
+     "t": 17.578,
+     "end": 17.655
+    },
+    {
+     "w": "balance",
+     "t": 17.655,
+     "end": 18.191
+    },
+    {
+     "w": "never",
+     "t": 18.191,
+     "end": 18.421
+    },
+    {
+     "w": "expires.",
+     "t": 18.421,
+     "end": 19.131
+    }
+   ]
+  },
+  {
+   "id": "forgot",
+   "text": "But gift cards get lost in drawers, and small balances get forgotten.",
+   "start": 19.159,
+   "end": 22.801,
+   "words": [
+    {
+     "w": "But",
+     "t": 19.159,
+     "end": 19.389
+    },
+    {
+     "w": "gift",
+     "t": 19.389,
+     "end": 19.619
+    },
+    {
+     "w": "cards",
+     "t": 19.619,
+     "end": 19.926
+    },
+    {
+     "w": "get",
+     "t": 19.926,
+     "end": 20.079
+    },
+    {
+     "w": "lost",
+     "t": 20.079,
+     "end": 20.386
+    },
+    {
+     "w": "in",
+     "t": 20.386,
+     "end": 20.539
+    },
+    {
+     "w": "drawers,",
+     "t": 20.539,
+     "end": 21.191
+    },
+    {
+     "w": "and",
+     "t": 21.191,
+     "end": 21.344
+    },
+    {
+     "w": "small",
+     "t": 21.344,
+     "end": 21.651
+    },
+    {
+     "w": "balances",
+     "t": 21.651,
+     "end": 22.187
+    },
+    {
+     "w": "get",
+     "t": 22.187,
+     "end": 22.379
+    },
+    {
+     "w": "forgotten.",
+     "t": 22.379,
+     "end": 22.801
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "text": "Accountants have a word for money like that: breakage.",
+   "start": 22.954,
+   "end": 25.464,
+   "words": [
+    {
+     "w": "Accountants",
+     "t": 22.954,
+     "end": 23.567
+    },
+    {
+     "w": "have",
+     "t": 23.567,
+     "end": 23.682
+    },
+    {
+     "w": "a",
+     "t": 23.682,
+     "end": 23.797
+    },
+    {
+     "w": "word",
+     "t": 23.797,
+     "end": 24.027
+    },
+    {
+     "w": "for",
+     "t": 24.027,
+     "end": 24.18
+    },
+    {
+     "w": "money",
+     "t": 24.18,
+     "end": 24.41
+    },
+    {
+     "w": "like",
+     "t": 24.41,
+     "end": 24.564
+    },
+    {
+     "w": "that:",
+     "t": 24.564,
+     "end": 24.832
+    },
+    {
+     "w": "breakage.",
+     "t": 24.832,
+     "end": 25.464
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Last year Starbucks counted $222 million of it as revenue: coffee that was paid for and never poured.",
+   "start": 25.608,
+   "end": 32.709,
+   "words": [
+    {
+     "w": "Last",
+     "t": 25.608,
+     "end": 25.991
+    },
+    {
+     "w": "year",
+     "t": 25.991,
+     "end": 26.298
+    },
+    {
+     "w": "Starbucks",
+     "t": 26.298,
+     "end": 26.835
+    },
+    {
+     "w": "counted",
+     "t": 26.835,
+     "end": 27.64
+    },
+    {
+     "w": "$222",
+     "t": 27.64,
+     "end": 28.445
+    },
+    {
+     "w": "million",
+     "t": 28.445,
+     "end": 29.173
+    },
+    {
+     "w": "of",
+     "t": 29.173,
+     "end": 29.288
+    },
+    {
+     "w": "it",
+     "t": 29.288,
+     "end": 29.441
+    },
+    {
+     "w": "as",
+     "t": 29.441,
+     "end": 29.594
+    },
+    {
+     "w": "revenue:",
+     "t": 29.594,
+     "end": 30.102
+    },
+    {
+     "w": "coffee",
+     "t": 30.102,
+     "end": 30.486
+    },
+    {
+     "w": "that",
+     "t": 30.486,
+     "end": 30.639
+    },
+    {
+     "w": "was",
+     "t": 30.639,
+     "end": 30.792
+    },
+    {
+     "w": "paid",
+     "t": 30.792,
+     "end": 31.099
+    },
+    {
+     "w": "for",
+     "t": 31.099,
+     "end": 31.482
+    },
+    {
+     "w": "and",
+     "t": 31.482,
+     "end": 31.789
+    },
+    {
+     "w": "never",
+     "t": 31.789,
+     "end": 32.095
+    },
+    {
+     "w": "poured.",
+     "t": 32.095,
+     "end": 32.709
+    }
+   ]
+  }
+ ],
+ "tail_note": "trailing silence cut to 0.15 s after the last audible sound (32.42 s)"
+}

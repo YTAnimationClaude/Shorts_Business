@@ -8,11 +8,10 @@
     "HALF YOUR TICKET"
   ],
   "reveal": "Food and drink cost the theater about 18 cents per dollar sold: the business is the popcorn.",
-  "status": "Phase 1 draft built 2026-11-22 by session 1 with the free placeholder voice. Facts verified (see 'sources'); narration unchanged. Waiting for the owner's approval before the ElevenLabs voice.",
+  "status": "Phase 2: final version with the channel voice, built 2026-11-22 by session 1 after the owner's notes on the draft (no source lines or small print on screen, fewer labels). Not approved for publishing.",
   "publish_at_suggested": "2026-11-26 19:00",
-  "engine": "kokoro",
-  "voice": "am_michael",
-  "voice_note": "Free local draft voice. The channel voice is Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4); only the main session generates it, after the owner agrees to the credits. The scene re-times itself from timing.json.",
+  "engine": "elevenlabs",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-22 after the owner's yes in session 1 (268 credits). It is saved in narration/ and in the account history as p3v81AXLlXo6Dc0bq7jq: rebuild with `pipeline/build.sh videos/movie-theater-popcorn --no-tts`, or for free from the history with `HISTORY_ID=p3v81AXLlXo6Dc0bq7jq pipeline/build.sh videos/movie-theater-popcorn`. Do not generate it again.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.15,
@@ -80,5 +79,8 @@
     }
   ],
   "changes": [],
-  "notes": "The 82 cents is what is left of a food-and-drink dollar after the food itself, before wages, rent and other costs; the scene says so on screen. The 51 and 18 are AMC's U.S. theaters only. No '85%' and no 'studios take 90% on opening weekend'."
+  "notes": "The 82 cents is what is left of a food-and-drink dollar after the food itself, before wages, rent and other costs. The 51 and 18 are AMC's U.S. theaters only. No '85%' and no 'studios take 90% on opening weekend'. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the sources are listed here only.",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "history_id": "p3v81AXLlXo6Dc0bq7jq"
 }

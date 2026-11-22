@@ -8,11 +8,10 @@
     "IN UNSPENT COFFEE"
   ],
   "reveal": "Starbucks booked $222 million of never-spent balances as revenue in fiscal 2026 (breakage).",
-  "status": "Phase 1 draft built 2026-11-22 by session 1 with the free placeholder voice. Facts verified (see 'sources'); narration unchanged. Waiting for the owner's approval before the ElevenLabs voice.",
+  "status": "Phase 2: final version with the channel voice, built 2026-11-22 by session 1 after the owner's notes on the draft (no source lines or small print on screen, fewer labels). Not approved for publishing.",
   "publish_at_suggested": "2026-11-29 19:00",
-  "engine": "kokoro",
-  "voice": "am_michael",
-  "voice_note": "Free local draft voice. The channel voice is Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4); only the main session generates it, after the owner agrees to the credits. The scene re-times itself from timing.json.",
+  "engine": "elevenlabs",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-22 after the owner's yes in session 1 (259 credits). It is saved in narration/ and in the account history as KbqnfpNF123j7lHMl31C: rebuild with `pipeline/build.sh videos/starbucks-unspent-coffee --no-tts`, or for free from the history with `HISTORY_ID=KbqnfpNF123j7lHMl31C pipeline/build.sh videos/starbucks-unspent-coffee`. Do not generate it again.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.15,
@@ -20,8 +19,7 @@
     {
       "id": "hook",
       "text": "Right now, Starbucks customers have about $1.7 billion sitting on its app and gift cards.",
-      "say": "Right now, Starbucks customers have about one point seven BILLION dollars sitting on its app and gift cards.",
-      "speed": 1.07
+      "say": "Right now, Starbucks customers have about one point seven BILLION dollars sitting on its app and gift cards."
     },
     {
       "id": "prepaid",
@@ -70,5 +68,8 @@
     }
   ],
   "changes": [],
-  "notes": "The $1.7 billion is one combined figure in the filing: money loaded on cards and the app plus the value of unredeemed loyalty Stars. Starbucks does not publish the split, so how much is Stars could not be determined. Both parts are money customers have already paid for coffee they have not yet received, so the narration stands; if the owner prefers the stricter wording, the hook can say 'in prepaid balances and rewards' instead of 'sitting on its app and gift cards'. Breakage is an accounting estimate, and some unspent balances go to states under unclaimed-property laws; the video does not call Starbucks a bank. The gift-card balances shown in the drawer are labelled as examples. The hook beat has \"speed\": 1.07 for the free draft voice only, to keep the first beat under 6 seconds."
+  "notes": "The $1.7 billion is one combined figure in the filing: money loaded on cards and the app plus the value of unredeemed loyalty Stars. Starbucks does not publish the split, so how much is Stars could not be determined. Both parts are money customers have already paid for coffee they have not yet received, so the narration stands; if the owner prefers the stricter wording, the hook can say 'in prepaid balances and rewards' instead of 'sitting on its app and gift cards'. Breakage is an accounting estimate, and some unspent balances go to states under unclaimed-property laws; the video does not call Starbucks a bank. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the sources are listed here only.",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "history_id": "KbqnfpNF123j7lHMl31C"
 }

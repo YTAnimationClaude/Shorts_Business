@@ -145,9 +145,9 @@ module.exports = ({ timing }) => {
     // ===== the 100 restaurants (start and end) =====
     const a = zin(t), e = bye(t);
     if (a < 1) {
-      ctx.save(); ctx.translate(lerp(585, 500, a), lerp(858, 960, a)); ctx.scale(lerp(1, 7, a), lerp(1, 7, a)); ctx.translate(-585, -858);
+      ctx.save(); ctx.translate(lerp(585, 500, a), lerp(858, 960, a)); ctx.scale(lerp(1, 3.5, a), lerp(1, 3.5, a)); ctx.translate(-585, -858);
       const cA = win(t, T.n45 - 0.05, T.runs + 0.1, 0.12, 0.2);
-      grid(ctx, t, -0.5, (1 - clamp((a - 0.15) / 0.45)) * (1 - 0.45 * cA)); ctx.restore();
+      grid(ctx, t, -0.5, (1 - clamp(a / 0.4)) * (1 - 0.45 * cA)); ctx.restore();
       if (cA > 0) {
         const n = Math.round(45000 * tw(t, T.n45 - 0.05, T.n45 + 0.5, out) / 1000) * 1000;
         text(ctx, n.toLocaleString("en-US"), 540, 850, { font: FONT, size: 190 * (0.8 + 0.2 * pop(t, T.n45 - 0.05, 0.3)), fill: C.white, alpha: cA, stroke: C.ink, sw: 26 });
@@ -155,7 +155,6 @@ module.exports = ({ timing }) => {
       }
       const fr = t >= T.fr - 0.05;
       chip(ctx, fr ? `${100 - OWN}% RUN BY FRANCHISEES` : `${OWN}% RUN BY McDONALD'S`, 610, 1296, pop(t, T.n5 - 0.03, 0.28) * (1 + 0.15 * bump(t, T.fr - 0.05, 0.35)) * (1 - a), { size: 36, ...(fr ? CHIP.green : CHIP.gold) });
-      text(ctx, "1 building = 1% of McDonald's 45,356 restaurants", 610, 1378, { font: "Inter", size: 26, fill: C.white, alpha: 0.6 * clamp((t - T.rest) / 0.3) * (1 - a) });
     }
     if (e > 0) grid(ctx, t, T.burger - 0.25, clamp(e * 1.5));
 
@@ -165,7 +164,6 @@ module.exports = ({ timing }) => {
       const inA = clamp((a - 0.3) / 0.5);
       restaurant(ctx, lerp(490, 262, k), lerp(1070, 1300, k), lerp(1.25, 0.52, k) * (0.5 + 0.5 * a), inA * o);
       owner(ctx, lerp(868, 470, k), lerp(1070, 1300, k), lerp(1.15, 0.58, k), pop(t, T.local + 0.25, 0.3) > 0 ? clamp(inA * o) : 0);
-      chip(ctx, "THE LOCAL OWNER", 800, 824, pop(t, T.local + 0.3, 0.28) * (1 - k), { size: 32, ...CHIP.green });
       [["HIRES THE CREW", T.crew, 1156], ["BUYS THE FOOD", T.food, 1236], ["FLIPS THE BURGERS", T.burgers, 1316]].forEach(([str, t0, y]) => chip(ctx, str, 540, y, pop(t, t0 - 0.2, 0.26) * (1 - k), { size: 42, ...CHIP.paper }));
     }
 
@@ -194,9 +192,6 @@ module.exports = ({ timing }) => {
         [584, (y) => text(ctx, `${RATIO.toFixed(1)} TIMES BILL 1`, 0, y, { ...ink, size: 30, alpha: clamp((t - T.rent - 0.2) / 0.15) })],
       ], al);
       ctx.fillStyle = "rgba(244,238,220,.75)"; ctx.globalAlpha = al * (1 - s); ctx.fillRect(70, RAIL - 12 + up, 900, 12); ctx.globalAlpha = 1;
-      text(ctx, "Receipt lengths are to scale", 690, 1216, { font: "Inter", size: 26, fill: C.paper, alpha: 0.75 * clamp((t - T.bigger) / 0.3) * (1 - s) * al });
-      const srcA = clamp((t - T.n6) / 0.3) * (1 - s) * al;
-      text(ctx, "Source: McDonald's annual report, 2025", 540, 1378, { font: "Inter", size: 26, fill: C.white, alpha: 0.55 * srcA });
     }
 
     // ===== who owns the building and the land =====
@@ -222,14 +217,11 @@ module.exports = ({ timing }) => {
       text(ctx, "THE LAND UNDER IT", 80, 1150, { font: FONT, size: 54, align: "left", fill: C.white, stroke: C.ink, sw: 12, alpha: clamp((t - T.land + 0.1) / 0.15) });
       const kh = pop(t, T.half - 0.05, 0.3);
       if (kh > 0) text(ctx, `${Math.round(LAND * 100)}%`, 930, 1150, { font: FONT, size: 66 * (0.8 + 0.2 * kh), align: "right", fill: C.gold, stroke: C.ink, sw: 12 });
-      text(ctx, "In its consolidated markets. Source: McDonald's annual report, 2025", 540, 1226, { font: "Inter", size: 26, fill: C.white, alpha: 0.6 * clamp((t - T.owns - 0.3) / 0.3) });
       ctx.restore();
     }
 
     // ===== headline, the hidden slice, the last word =====
     headline(ctx, "McDONALD'S RUNS", "ONLY 5% OF THESE", 1, { k2: 1 + 0.1 * bump(t, T.n5) });
-    const named = t >= T.landlord - 0.05, qK = pop(t, T.local + 0.1, 0.3) * (1 + 0.12 * bump(t, T.sec, 0.5) + 0.2 * bump(t, T.landlord - 0.05, 0.5));
-    chip(ctx, named ? "WHAT IT REALLY IS: A LANDLORD" : "WHAT IT REALLY IS: ?", 540, 480, qK, { size: 36, ...(named ? CHIP.green : CHIP.gold) });
     burger(ctx, 540, 860, 2.6 * pop(t, T.burger - 0.05, 0.28) * (1 - tw(t, T.landlord - 0.12, T.landlord)));
     stamp(ctx, "LANDLORD", 540, 880, pop(t, T.landlord - 0.05, 0.3), -0.07, C.gold, 132);
 
