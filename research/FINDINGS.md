@@ -98,7 +98,7 @@ Sources for this section: [YouTube Shorts monetisation policies](https://support
 
 | Part | Seconds | What happens |
 |---|---|---|
-| Hook | 0-5 | Frame 0 shows the object, its price and a 3-5 word headline. The first line states the thing that does not add up: "Costco has lost money on this hot dog for forty years." |
+| Hook | 0-5 | Frame 0 shows the object, its price and a 3-5 word headline. The first line states the thing that does not add up: "This hot dog cost $1.50 in 1985. It costs $1.50 today." |
 | Follow | 5-30 | Four to six beats. The money moves on screen: a bill is cut to scale, coins stack, a receipt prints line by line. One new picture per beat, each on its key word. |
 | Reveal | last line | The slice that was hidden (a "?" on screen until now) is named. The video ends on that word and the line runs into the opening. |
 
@@ -109,7 +109,7 @@ Sources for this section: [YouTube Shorts monetisation policies](https://support
 | The real business | What does this company actually earn its money from? | Costco, movie theaters, airlines |
 | Where your money goes | Who gets each cent of this price? | A lottery jackpot, a gallon of gas, a pair of glasses |
 | The deal | One decision, one price: what did it turn into? | Blockbuster and Netflix, the $35 logo |
-| The scheme | A scam, loophole or blunder, and the exact amount | The Pepsi jet, the $900 million typo |
+| The scheme | A scam, loophole or blunder, and the exact amount | The Pepsi jet, the $340 million typo |
 | To scale | How big is this number really? | All the gold ever mined, the $100 bill |
 
 **Style rules**
@@ -120,8 +120,10 @@ Sources for this section: [YouTube Shorts monetisation policies](https://support
 - The narrator tells what happened and how the money moved. Never "you should", never a product, stock, coin or strategy recommendation, never a prediction.
 - Dry and exact. The number is the punchline; no outrage, no "they don't want you to know".
 - A small source line on screen for the key number; all sources in `script.json`.
-- Titles name the brand or person and the puzzle, never the answer: "Costco loses money on every hot dog", not "Costco makes its profit from memberships".
+- Titles name the brand or person and the puzzle, never the answer: "Costco's hot dog has cost $1.50 since 1985", not "Costco's real product is the membership card".
 - Synthesised sound effects only, no licensed music.
+
+The first 50 ideas in this format, each checked against a source, are in `research/IDEAS.md`.
 
 ## What to avoid
 

@@ -18,8 +18,8 @@ function frame(L) {
   const T = (s, x, y, o) => text(ctx, s, x, y, { font: L.font, ...(L.outline ? { stroke: L.outline, sw: 16 } : {}), ...o });
   const fit = (s, size, max = 980) => Math.min(size, size * max / measure(ctx, s, L.font, size));
   // headline
-  T("THIS HOT DOG", 540, 250, { size: fit("THIS HOT DOG", L.font === "Anton" ? 150 : 118), fill: L.head1 });
-  T("LOSES MONEY", 540, 250 + (L.font === "Anton" ? 152 : 128), { size: fit("LOSES MONEY", L.font === "Anton" ? 150 : 118), fill: L.head2 });
+  T("STILL $1.50", 540, 250, { size: fit("STILL $1.50", L.font === "Anton" ? 150 : 118), fill: L.head1 });
+  T("SINCE 1985", 540, 250 + (L.font === "Anton" ? 152 : 128), { size: fit("SINCE 1985", L.font === "Anton" ? 150 : 118), fill: L.head2 });
   // hot dog (flat shapes)
   ctx.save(); ctx.translate(540, 760); ctx.rotate(-0.10);
   ctx.shadowColor = "rgba(0,0,0,.28)"; ctx.shadowBlur = 40; ctx.shadowOffsetY = 26;
@@ -36,24 +36,22 @@ function frame(L) {
   rrect(ctx, -170, -92, 340, 184, 26); ctx.fillStyle = L.paper; ctx.fill(); ctx.shadowColor = "transparent";
   ctx.lineWidth = 6; ctx.strokeStyle = L.paperInk; ctx.stroke();
   text(ctx, "$1.50", 0, -14, { font: L.font, size: 104, fill: L.loss });
-  text(ctx, "SINCE 1985", 0, 58, { font: L.font, size: 38, fill: L.paperInk, ls: 2 });
+  text(ctx, "HOT DOG + SODA", 0, 58, { font: L.font, size: fit("HOT DOG + SODA", 34, 270), fill: L.paperInk });
   ctx.restore();
   // the dollar, cut to scale
   const x0 = 80, y0 = 1090, w = 920, h = 150;
-  T("WHERE COSTCO'S PROFIT COMES FROM", x0, y0 - 52, { size: fit("WHERE COSTCO'S PROFIT COMES FROM", 44, 900), fill: L.sub, align: "left", ...(L.outline ? { sw: 10 } : {}) });
+  T("COSTCO'S PROFIT: $9.2 BILLION", x0, y0 - 52, { size: fit("COSTCO'S PROFIT: $9.2 BILLION", 44, 900), fill: L.sub, align: "left", ...(L.outline ? { sw: 10 } : {}) });
   ctx.save(); ctx.shadowColor = "rgba(0,0,0,.3)"; ctx.shadowBlur = 26; ctx.shadowOffsetY = 12;
   rrect(ctx, x0, y0, w, h, 22); ctx.fillStyle = L.paper; ctx.fill(); ctx.restore();
   ctx.save(); rrect(ctx, x0, y0, w, h, 22); ctx.clip();
-  ctx.fillStyle = L.money; ctx.fillRect(x0, y0, w * 0.66, h);
-  ctx.fillStyle = "rgba(0,0,0,.14)"; ctx.fillRect(x0 + w * 0.66 - 5, y0, 10, h); ctx.restore();
-  text(ctx, "?", x0 + w * 0.33, y0 + h / 2 + 6, { font: L.font, size: 120, fill: "#FFFFFF" });
-  text(ctx, "EVERYTHING", x0 + w * 0.83, y0 + h / 2 - 22, { font: L.font, size: 36, fill: L.paperInk });
-  text(ctx, "IT SELLS", x0 + w * 0.83, y0 + h / 2 + 24, { font: L.font, size: 36, fill: L.paperInk });
+  ctx.fillStyle = L.money; ctx.fillRect(x0, y0, w * 0.64, h);
+  ctx.fillStyle = "rgba(0,0,0,.14)"; ctx.fillRect(x0 + w * 0.64 - 5, y0, 10, h); ctx.restore();
+  text(ctx, "?", x0 + w * 0.32, y0 + h / 2 + 6, { font: L.font, size: 120, fill: "#FFFFFF" });
   // caption chunk (active word highlighted)
   const cs = 104, wa = measure(ctx, "SO WHERE'S ", L.font, cs), wb = measure(ctx, "THE", L.font, cs), cx = 540 - (wa + wb) / 2;
   text(ctx, "SO WHERE'S ", cx, 1470, { font: L.font, size: cs, fill: L.capFill, stroke: L.capStroke, sw: 20, align: "left" });
   text(ctx, "THE", cx + wa, 1470, { font: L.font, size: cs, fill: L.capHi, stroke: L.capStroke, sw: 20, align: "left" });
-  text(ctx, "Source: Costco annual report (sample frame, illustrative split)", 540, 1330, { font: "Inter", size: 26, fill: L.sub, alpha: 0.6 });
+  text(ctx, "Source: Costco annual report, fiscal 2026 (sample frame)", 540, 1330, { font: "Inter", size: 26, fill: L.sub, alpha: 0.6 });
   return c;
 }
 const outDir = path.join(ROOT, "channels/style-options"); const sheet = createCanvas(3 * 540 + 4 * 30, 960 + 130), g = sheet.getContext("2d");
