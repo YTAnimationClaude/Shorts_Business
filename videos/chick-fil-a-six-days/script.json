@@ -8,19 +8,20 @@
     "PER RESTAURANT"
   ],
   "reveal": "It does it in six days a week: every Chick-fil-A is closed on Sunday.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft (free Kokoro voice) built by session 3 on 2026-11-22. Facts verified, see 'sources'. Waiting for the owner's approval before the ElevenLabs narration.",
   "publish_at_suggested": "2026-12-05 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
   "voice_note": "Free local draft voice. The channel voice is Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4); only the main session generates it, after the owner agrees to the credits. The scene re-times itself from timing.json.",
   "target_wpm": 184,
+  "speed": 1.16,
   "lead_in": 0.1,
   "tail": 0.15,
   "beats": [
     {
       "id": "hook",
-      "text": "The average McDonald's sells about $4 million a year. A stand-alone Chick-fil-A sells $9.2 million.",
-      "say": "The average McDonald's sells about four million dollars a year. A stand-alone Chick-fil-A sells nine point two MILLION."
+      "text": "The average McDonald's sells about $4 million a year. A stand-alone Chick-fil-A: $9.2 million.",
+      "say": "The average McDonald's sells about four million a year. A stand-alone Chick-fil-A: nine point two MILLION."
     },
     {
       "id": "double",
@@ -58,12 +59,43 @@
   "careful": "Compare like with like on screen: $9.2 million is stand-alone restaurants only. Do not use the '$10,000 franchise fee': true but misleading, since the operator does not own the restaurant.",
   "sources": [
     {
-      "url": "https://www.qsrmagazine.com/growth/finance/chick-fil-as-sales-surpassed-22-billion-in-2024/",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "claim": "Chick-fil-A, 2025: free-standing (stand-alone) restaurants averaged $9,161,239 in sales, down 1.7% on 2024; mall restaurants just under $4.6 million; all restaurants about $7.48 million; US system sales $23.9 billion ('nearly $24 billion'), up 5.2%. From Chick-fil-A's franchise disclosure document for 2025 sales.",
+      "url": "https://www.ajc.com/business/2026/04/chick-fil-a-grew-us-sales-to-nearly-24b-last-year",
+      "also": [
+        "https://www.restaurantbusinessonline.com/financing/chick-fil-unit-volumes-hit-ceiling",
+        "https://businessmodelanalyst.com/chick-fil-a-marketing-strategy/"
+      ],
+      "checked": "2026-11-22 by session 3 through web search. The disclosure document itself could not be opened from this environment; the figures agree in three independent reports of it (Atlanta Journal-Constitution, Restaurant Business, Business Model Analyst, which gives the exact $9,161,239)."
     },
     {
-      "url": "https://www.ajc.com/business/2026/04/chick-fil-a-grew-us-sales-to-nearly-24b-last-year",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "claim": "McDonald's US: franchised traditional restaurants open at least a year averaged about $4,057,000 in 2025 (2024: $3,966,000 franchised, $4,002,000 for all US restaurants). 9,161,239 / 4,057,000 = 2.26, 'more than double'.",
+      "url": "https://www.vettedbiz.com/resources/mcdonalds-franchise",
+      "also": [
+        "https://www.franchisechatter.com/2026/10/11/mcdonalds-franchise-review-2026-costs-fees-news-average-revenues-and-or-profits/",
+        "https://www.qsrmagazine.com/story/mcdonalds-made-a-big-growth-push-in-2024/"
+      ],
+      "checked": "2026-11-22 by session 3 through web search. The 2025 figure is from a secondary summary of McDonald's 2026 franchise disclosure document; the 2024 figures (QSR Magazine) confirm 'about $4 million'. The narration says 'about'."
+    },
+    {
+      "claim": "Drive-thru: team members take orders on tablets beside the cars ('Face-to-Face Ordering'); restaurants with two lanes.",
+      "url": "https://www.chick-fil-a.com/press-room/drive-thru-behind-the-scenes",
+      "also": [
+        "https://www.qsrmagazine.com/growth/consumer-trends/truth-about-chick-fil-drive-thru/"
+      ],
+      "checked": "2026-11-22 by session 3 through web search: tablets from Chick-fil-A's own press room; the two lanes from QSR Magazine's interview with the company. No source says every restaurant has two lanes, and the narration does not claim it."
+    },
+    {
+      "claim": "Every Chick-fil-A restaurant is closed on Sunday, a rule its founder set in 1946. 365 / 7 = 52 Sundays a year.",
+      "url": "https://www.chick-fil-a.com/stories/inside-chick-fil-a/why-is-chick-fil-a-closed-on-sunday",
+      "also": [
+        "https://fortune.com/2026/10/22/chick-fil-a-ceo-andrew-cathy-sunday-closures-lost-sales/"
+      ],
+      "checked": "2026-11-22 by session 3 through web search (the company's own page; Fortune, October 2026: the CEO says the rule stays)."
     }
-  ]
+  ],
+  "changes": [
+    "Hook trimmed so the first beat stays under 6 seconds (measured 5.93 s with the draft voice; it was 6.85 s): the second 'sells' became a colon in the caption text, and the voice says 'four million a year' instead of 'four million dollars a year'. No number changed.",
+    "Draft voice only: '\"speed\": 1.16' sets the free Kokoro voice to 185 words per minute (inside the 2% allowed around 184). It has no effect on the ElevenLabs narration."
+  ],
+  "notes": "On screen the comparison is labelled 'Average sales per restaurant in 2025. Chick-fil-A: stand-alone restaurants only.' The $10,000 franchise fee is not used. The little restaurants in the 'add it up' picture are not a count of the chain and no count is claimed."
 }
