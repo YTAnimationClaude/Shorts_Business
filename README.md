@@ -1,6 +1,6 @@
-# Shorts template
+# Follow That Dollar
 
-Starting point for a new animated Shorts channel: script -> voice -> code-rendered animation -> sound -> finished MP4 -> posted to YouTube, Instagram and TikTok. Everything here is the same for every Shorts channel; what makes a channel different (name, niche, look, voice, research) is filled in by the `new-channel` skill.
+Animated Shorts about business and money: one thing you already know, one number that does not add up, and where the money really goes. Channel bible: `channels/follow-that-dollar/BRAND.md`. This repository was made from the Shorts template: script -> voice -> code-rendered animation -> sound -> finished MP4 -> posted to YouTube, Instagram and TikTok.
 
 ## Start a new channel
 1. On GitHub: this repository -> **Use this template -> Create a new repository**, name it `Shorts_<Niche>`, **Private**.

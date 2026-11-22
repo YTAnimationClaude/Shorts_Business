@@ -1,0 +1,102 @@
+{
+  "title": "Printer ink costs more than champagne",
+  "series": "Where Your Money Goes",
+  "idea": 16,
+  "agent": "D",
+  "headline": [
+    "PRINTER INK COSTS",
+    "MORE THAN CHAMPAGNE"
+  ],
+  "reveal": "What the ink costs: $13 an ounce for the cheapest, more than twice fine champagne, and $95 for the most expensive (Consumer Reports).",
+  "status": "Phase 2: final voice (Brian, one take) generated 2026-11-22 after the owner's yes. Waiting for the owner's review of the final video; not approved for publishing.",
+  "publish_at_suggested": "2026-12-10 19:00",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice": "am_michael",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (see final_voice.history_id): rebuild from it for free instead of generating again.",
+  "target_wpm": 184,
+  "takes": 1,
+  "lead_in": 0.1,
+  "tail": 0.05,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Printer ink costs more than champagne."
+    },
+    {
+      "id": "cheap",
+      "text": "The printer itself was cheap. Suspiciously cheap."
+    },
+    {
+      "id": "plan",
+      "text": "That is not an accident. It is the business model."
+    },
+    {
+      "id": "page",
+      "text": "Every page you print is a small payment on a machine you thought you already owned."
+    },
+    {
+      "id": "chip",
+      "text": "Many cartridges carry a chip, so the printer can reject ink that is not the maker's own."
+    },
+    {
+      "id": "tv",
+      "text": "In 2024, the chief executive of HP explained it on television.",
+      "say": "In twenty twenty-four, the chief executive of H P explained it on television."
+    },
+    {
+      "id": "quote",
+      "text": "HP loses money on the printer, he said, and makes it back on the ink. A customer who buys someone else's ink is a bad investment.",
+      "say": "H P LOSES money on the printer, he said, and makes it back on the INK. A customer who buys someone else's ink is a bad investment."
+    },
+    {
+      "id": "reveal",
+      "text": "So what does the ink cost? Consumer Reports found the cheapest at more than twice the price of fine champagne: $13 an ounce. The most expensive: $95.",
+      "say": "So what does the ink cost? Consumer Reports found the cheapest at more than TWICE the price of fine champagne: thirteen dollars an ounce. The most expensive: NINETY-FIVE.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Consumer Reports: cartridge ink at about $13 to $95 an ounce, and its comparison with champagne (the page could not be opened in the first check: open it)",
+    "HP CEO Enrique Lores on CNBC, January 2024: HP loses money on the hardware; a customer who does not buy HP supplies is 'a bad investment'",
+    "Cartridge chips that block third-party ink (HP 'Dynamic Security')"
+  ],
+  "careful": "Cartridges only, not ink-tank printers. Lores spoke of many models, not every printer.",
+  "arithmetic": {
+    "ink": "$13 to $95 an ounce (Consumer Reports); its own example: 0.45 oz of black ink for $42 = $93 an ounce",
+    "champagne_on_screen": "Consumer Reports says $13 an ounce is more than twice a fine champagne, so champagne is under 13 / 2 = $6.50 an ounce. The screen says 'UNDER $6.50'; the narration gives no champagne price.",
+    "stacks": "one $1 bill per dollar: 6.5 bills against 13 and 95 bills, drawn to scale"
+  },
+  "owner_feedback": "2026-11-22, on draft 1: open with 'Printer ink costs more than champagne' (no 'ounce for ounce'); no Consumer Reports line on screen; do not give the ink's price early, reveal it at the end by showing the comparison with champagne again. Draft 2 does that: the price moved to the last beat and the video ends on the $95 stack. The spoken 'Consumer Reports found' was kept so the price has a named source; it can be cut if the owner meant the narration too.",
+  "changes": [
+    "Narration unchanged: every claim in it checked out.",
+    "On screen only the three words 'a bad investment' are in quotation marks; they are his. The rest of the last beat is shown as reported speech, because the CNBC interview itself could not be opened and outlets word it slightly differently.",
+    "He said it of a customer who 'doesn't print enough or doesn't use our supplies'; the narration's 'buys someone else's ink' is the second half of that."
+  ],
+  "sources": [
+    {
+      "claim": "Cartridge ink from about $13 an ounce (more than twice as much as a fine champagne, the report names Dom Perignon) to close to $95 an ounce; example: a 0.45 oz black cartridge at $42 is $93 an ounce",
+      "url": "https://www.consumerreports.org/printers/the-high-cost-of-wasted-printer-ink/",
+      "checked": "2026-11-22, the page's own text read through search results (the site is blocked for direct download). Consumer Reports' 2013 press release makes the same champagne comparison: https://www.consumerreports.org/media-room/press-releases/2013/06/consumer-reports-finds-100-plus-of-wasted-printer-ink-a-year-may-never-hit-the-page/"
+    },
+    {
+      "claim": "HP chief executive Enrique Lores on CNBC, January 18, 2024: 'We lose money on the hardware, we make money on supplies'; 'every time a customer buys a printer, it's an investment for us... if that customer doesn't print enough or doesn't use our supplies, it's a bad investment'",
+      "url": "https://www.theregister.com/2024/01/19/hps_ceo_spells_it_out/",
+      "checked": "2026-11-22 through search results; the same quotes in Ars Technica (republished by Yahoo), PetaPixel, HotHardware, TechSpot and TechFinitive. The CNBC video itself was not opened."
+    },
+    {
+      "claim": "Cartridge chips: HP printers with 'dynamic security' block cartridges using non-HP chips or modified or non-HP electronic circuitry",
+      "url": "https://www.hp.com/learn/ds",
+      "checked": "2026-11-22, HP's own page read through search results"
+    }
+  ],
+  "final_voice": {
+    "voice": "Brian (ElevenLabs)",
+    "takes": 1,
+    "history_id": "wu5vxi5hWmXShGoWCZ1i",
+    "credits": 304,
+    "generated": "2026-11-22, after the owner's yes in chat",
+    "rebuild_free": "HISTORY_ID=wu5vxi5hWmXShGoWCZ1i pipeline/build.sh videos/ink-vs-champagne"
+  }
+}

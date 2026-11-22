@@ -1,0 +1,121 @@
+{
+  "title": "Nobody has ever won a billion-dollar jackpot",
+  "series": "Where Your Money Goes",
+  "idea": 15,
+  "agent": "D",
+  "headline": [
+    "NOBODY HAS EVER WON",
+    "A BILLION-DOLLAR JACKPOT"
+  ],
+  "reveal": "After the cash option and federal tax the winner kept about $630 million: less than a third.",
+  "status": "Phase 2: final voice (Brian, one take) generated 2026-11-22 after the owner's yes. Waiting for the owner's review of the final video; not approved for publishing.",
+  "publish_at_suggested": "2026-12-09 19:00",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice": "am_michael",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (see final_voice.history_id): rebuild from it for free instead of generating again.",
+  "target_wpm": 184,
+  "takes": 1,
+  "lead_in": 0.1,
+  "tail": 0.05,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Nobody has ever won a billion-dollar jackpot.",
+      "say": "NOBODY has ever won a billion-dollar jackpot."
+    },
+    {
+      "id": "big",
+      "text": "The biggest in history was $2.04 billion.",
+      "say": "The biggest in history was two point oh four BILLION dollars."
+    },
+    {
+      "id": "notone",
+      "text": "The winner did not get $2 billion. He did not get one.",
+      "say": "The winner did not get two billion. He did not get ONE."
+    },
+    {
+      "id": "ticket",
+      "text": "It was November 2022: one Powerball ticket, sold in Altadena, California.",
+      "say": "It was November twenty twenty-two: one Powerball ticket, sold in Altadena, California."
+    },
+    {
+      "id": "annuity",
+      "text": "The number on the billboard is not a pile of cash. It is thirty payments spread over twenty-nine years."
+    },
+    {
+      "id": "cash",
+      "text": "Almost every winner takes the cash instead, and the cash was $997.6 million.",
+      "say": "Almost every winner takes the cash instead, and the cash was nine hundred ninety-seven point six million dollars."
+    },
+    {
+      "id": "irs",
+      "text": "Then comes federal income tax, at a top rate of 37%.",
+      "say": "Then comes federal income tax, at a top rate of thirty-seven percent."
+    },
+    {
+      "id": "ca",
+      "text": "California, at least, does not tax lottery prizes."
+    },
+    {
+      "id": "reveal",
+      "text": "By most estimates he kept about $630 million: less than a third of the number on the billboard.",
+      "say": "By most estimates he kept about six hundred thirty MILLION dollars: less than a THIRD of the number on the billboard.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Powerball drawing of November 7, 2022: $2.04 billion advertised, cash option $997,617,687; ticket sold in Altadena, California; winner named February 14, 2023",
+    "Powerball's annuity: 30 graduated payments over 29 years",
+    "Top federal income tax rate 37%; California does not tax lottery winnings",
+    "The after-tax figure is the press estimate (about $628 million)"
+  ],
+  "careful": "Keep 'by most estimates'. 630 / 2,040 = 30.9%, so 'less than a third' holds.",
+  "arithmetic": {
+    "cash_share_of_billboard": "997.6 / 2,040 = 48.9%",
+    "federal_tax_at_top_rate": "997.6 x 37% = 369.1",
+    "kept_estimate": "997.6 - 369.1 = 628.5 (said as 'about $630 million'); 628.5 / 2,040 = 30.8%, a third would be 680.0",
+    "annuity_layers": "30 payments, each 5% larger: first = 2,040 x 0.05 / (1.05^30 - 1) = 30.7, thirtieth = 126.4, sum 2,040"
+  },
+  "owner_feedback": "2026-11-22, on draft 1: the hook should be the title, 'Nobody has ever won a billion-dollar jackpot'. Draft 2 opens on that line; the headline says it too; no source line on screen.",
+  "changes": [
+    "Narration unchanged: every number in it checked out.",
+    "For the owner to decide: almost every report gives the winner's take as about $628.5 million (the cash less 37%). One later report differs: the Wall Street Journal (October 13, 2025) is quoted by other outlets as saying he 'walked away with $768 million', without showing how. The article itself could not be opened here. On that figure the take would be 37.6% of the billboard, so 'less than a third' would not hold. The script keeps 'by most estimates', which is true as written, and the screen shows the estimate's arithmetic."
+  ],
+  "sources": [
+    {
+      "claim": "Powerball drawing of November 7, 2022 (held the next morning after a delay): advertised jackpot $2.04 billion, cash option $997.6 million ($997,617,687), one winning ticket sold at Joe's Service Center in Altadena, California; winner named February 14, 2023. Numbers drawn: 10, 33, 41, 47, 56 and Powerball 10",
+      "url": "https://www.nbcnews.com/news/us-news/winner-record-2-billion-powerball-jackpot-identified-revealed-rcna56412",
+      "checked": "2026-11-22, read through search results and confirmed in CBS News (https://www.cbsnews.com/news/powerball-jackpot-winner-california-name-edwin-castro-2-billion) and PBS NewsHour (https://www.pbs.org/newshour/nation/numbers-drawn-tuesday-for-2-04-billion-powerball-jackpot). powerball.com and calottery.com are blocked from this environment."
+    },
+    {
+      "claim": "Still the largest lottery jackpot, and the largest cash value, on record",
+      "url": "https://en.wikipedia.org/wiki/Lottery_jackpot_records",
+      "checked": "2026-11-22, page read directly: next largest are $1.817 billion and $1.787 billion (Powerball, 2025)"
+    },
+    {
+      "claim": "The annuity is 30 payments over 29 years, each 5% larger than the one before; most winners take the cash",
+      "url": "https://fortune.com/2022/11/02/powerball-jackpot-winner-cash-vs-annual-payout/",
+      "checked": "2026-11-22, through search results; same terms in https://www.fool.com/retirement/2017/09/13/how-does-the-powerball-annuity-work.aspx and an NBC New York report"
+    },
+    {
+      "claim": "California does not tax California Lottery winnings; the top federal income tax rate is 37% (24% is withheld up front)",
+      "url": "https://www.ftb.ca.gov/file/personal/income-types/gambling.html",
+      "checked": "2026-11-22, California Franchise Tax Board page through search results; the 37% rate from tax and news reports (irs.gov is blocked here)"
+    },
+    {
+      "claim": "After federal tax the winner kept about $628.5 million: the press estimate at the top rate",
+      "url": "https://en.wikipedia.org/wiki/Edwin_Castro_(lottery_winner)",
+      "checked": "2026-11-22: USA Today, Entrepreneur, Fortune, Forbes (about $629 million) and the South China Morning Post give this figure. A Wall Street Journal report of October 13, 2025 (https://www.wsj.com/economy/housing/altadena-powerball-winner-los-angeles-fires-5acd346e) is quoted elsewhere as giving $768 million; not opened, see 'changes'."
+    }
+  ],
+  "final_voice": {
+    "voice": "Brian (ElevenLabs)",
+    "takes": 1,
+    "history_id": "m0hsKV1z1FEAr52weiAo",
+    "credits": 311,
+    "generated": "2026-11-22, after the owner's yes in chat",
+    "rebuild_free": "HISTORY_ID=m0hsKV1z1FEAr52weiAo pipeline/build.sh videos/two-billion-jackpot"
+  }
+}
