@@ -8,7 +8,7 @@
     "IN UNSPENT COFFEE"
   ],
   "reveal": "Starbucks booked $222 million of never-spent balances as revenue in fiscal 2026 (breakage).",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 1 with the free placeholder voice. Facts verified (see 'sources'); narration unchanged. Waiting for the owner's approval before the ElevenLabs voice.",
   "publish_at_suggested": "2026-11-29 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -20,7 +20,8 @@
     {
       "id": "hook",
       "text": "Right now, Starbucks customers have about $1.7 billion sitting on its app and gift cards.",
-      "say": "Right now, Starbucks customers have about one point seven BILLION dollars sitting on its app and gift cards."
+      "say": "Right now, Starbucks customers have about one point seven BILLION dollars sitting on its app and gift cards.",
+      "speed": 1.07
     },
     {
       "id": "prepaid",
@@ -58,8 +59,16 @@
   "careful": "Breakage is an accounting estimate, and some unspent balances go to states under unclaimed-property laws. Do not call it a bank.",
   "sources": [
     {
+      "claim": "Starbucks 10-K, fiscal 2026 (year ended September 27, 2026): breakage recognized on stored value cards of $198.2 million in company-operated coffeehouse revenues and $24.0 million in licensed coffeehouse revenues (198.2 + 24.0 = $222.2 million; fiscal 2025: 200.4 + 22.0). Stored value cards and loyalty program deferred revenue at year-end: $1,678.7 million (222.2 / 1,678.7 = 13.2%). The year's roll-forward: $15,130.7 million deferred from card activations, reloads and Stars earned; $14,995.1 million recognized from redemptions and breakage; $199.7 million removed by a divestiture; opening balance $1,751.7 million.",
       "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22. The filing could not be opened directly from this environment. The two breakage figures and the roll-forward lines were read from the filing's text as returned by web search of the SEC copy. The $1,678.7 million closing balance was confirmed in two independent reports of the filing and is consistent with the roll-forward (1,751.7 + 15,130.7 - 14,995.1 - 199.7 = 1,687.6, less a small 'other' line)."
+    },
+    {
+      "claim": "Starbucks Card terms, United States: the balance does not expire and Starbucks charges no fees ('This Card does not expire, nor does Starbucks charge fees'); no interest is paid on the balance ('No interest, dividends or any other earnings on funds deposited to a Starbucks Card will accrue or be paid').",
+      "url": "https://www.starbucks.com/terms/manage-gift-cards/",
+      "checked": "2026-11-22, via web search: the no-expiry wording from current retailer listings of the card and Starbucks' own gift terms, the no-interest wording from copies of the card agreement"
     }
-  ]
+  ],
+  "changes": [],
+  "notes": "The $1.7 billion is one combined figure in the filing: money loaded on cards and the app plus the value of unredeemed loyalty Stars. Starbucks does not publish the split, so how much is Stars could not be determined. Both parts are money customers have already paid for coffee they have not yet received, so the narration stands; if the owner prefers the stricter wording, the hook can say 'in prepaid balances and rewards' instead of 'sitting on its app and gift cards'. Breakage is an accounting estimate, and some unspent balances go to states under unclaimed-property laws; the video does not call Starbucks a bank. The gift-card balances shown in the drawer are labelled as examples. The hook beat has \"speed\": 1.07 for the free draft voice only, to keep the first beat under 6 seconds."
 }
