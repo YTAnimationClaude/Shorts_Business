@@ -14,6 +14,7 @@
   "voice": "am_michael",
   "voice_note": "Free local draft voice. The channel voice is Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4); only the main session generates it, after the owner agrees to the credits. The scene re-times itself from timing.json.",
   "target_wpm": 184,
+  "takes": 1,
   "lead_in": 0.1,
   "tail": 0.15,
   "beats": [
