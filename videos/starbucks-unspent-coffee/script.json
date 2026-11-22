@@ -1,0 +1,65 @@
+{
+  "title": "Starbucks is holding $1.7 billion of its customers' money",
+  "series": "The Real Business",
+  "idea": 5,
+  "agent": "A",
+  "headline": [
+    "$1.7 BILLION",
+    "IN UNSPENT COFFEE"
+  ],
+  "reveal": "Starbucks booked $222 million of never-spent balances as revenue in fiscal 2026 (breakage).",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-11-29 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Right now, Starbucks customers have about $1.7 billion sitting on its app and gift cards.",
+      "say": "Right now, Starbucks customers have about one point seven BILLION dollars sitting on its app and gift cards."
+    },
+    {
+      "id": "prepaid",
+      "text": "It is coffee they have paid for and not ordered yet."
+    },
+    {
+      "id": "load",
+      "text": "Load $25, buy a $6 latte, and $19 stays behind with Starbucks.",
+      "say": "Load twenty-five dollars, buy a six dollar latte, and nineteen dollars stays behind with Starbucks."
+    },
+    {
+      "id": "interest",
+      "text": "Starbucks pays no interest on it, and in the US the balance never expires."
+    },
+    {
+      "id": "forgot",
+      "text": "But gift cards get lost in drawers, and small balances get forgotten."
+    },
+    {
+      "id": "word",
+      "text": "Accountants have a word for money like that: breakage."
+    },
+    {
+      "id": "reveal",
+      "text": "Last year Starbucks counted $222 million of it as revenue: coffee that was paid for and never poured.",
+      "say": "Last year Starbucks counted two hundred twenty-two MILLION dollars of it as revenue: coffee that was paid for and NEVER poured.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Starbucks fiscal 2026 annual report (year ended September 27, 2026): stored value card and loyalty program deferred revenue $1,678.7 million; breakage $198.2 million (company-operated) + $24.0 million (licensed) = $222.2 million",
+    "How much of the $1.7 billion is loyalty Stars rather than cash loaded: if Stars are a large part, change 'sitting on its app and gift cards' to 'in prepaid balances and rewards'",
+    "That US Starbucks cards do not expire"
+  ],
+  "careful": "Breakage is an accounting estimate, and some unspent balances go to states under unclaimed-property laws. Do not call it a bank.",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

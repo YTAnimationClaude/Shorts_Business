@@ -1,0 +1,73 @@
+{
+  "title": "Printer ink costs more than champagne",
+  "series": "Where Your Money Goes",
+  "idea": 16,
+  "agent": "D",
+  "headline": [
+    "PRINTER INK COSTS",
+    "MORE THAN CHAMPAGNE"
+  ],
+  "reveal": "HP's chief executive: the printer is sold at a loss and the money is made on the ink.",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-12-10 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Ounce for ounce, the ink in your printer costs more than champagne."
+    },
+    {
+      "id": "cr",
+      "text": "Consumer Reports found cartridge ink selling for $13 to $95 an ounce.",
+      "say": "Consumer Reports found cartridge ink selling for thirteen to ninety-five dollars an ounce."
+    },
+    {
+      "id": "cheap",
+      "text": "The printer itself was cheap. Suspiciously cheap."
+    },
+    {
+      "id": "plan",
+      "text": "That is not an accident. It is the business model."
+    },
+    {
+      "id": "page",
+      "text": "Every page you print is a small payment on a machine you thought you already owned."
+    },
+    {
+      "id": "chip",
+      "text": "Many cartridges carry a chip, so the printer can reject ink that is not the maker's own."
+    },
+    {
+      "id": "tv",
+      "text": "In 2024, the chief executive of HP explained it on television.",
+      "say": "In twenty twenty-four, the chief executive of H P explained it on television."
+    },
+    {
+      "id": "reveal",
+      "text": "HP loses money on the printer, he said, and makes it back on the ink. A customer who buys someone else's ink is a bad investment.",
+      "say": "H P LOSES money on the printer, he said, and makes it back on the INK. A customer who buys someone else's ink is a bad investment.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Consumer Reports: cartridge ink at about $13 to $95 an ounce, and its comparison with champagne (the page could not be opened in the first check: open it)",
+    "HP CEO Enrique Lores on CNBC, January 2024: HP loses money on the hardware; a customer who does not buy HP supplies is 'a bad investment'",
+    "Cartridge chips that block third-party ink (HP 'Dynamic Security')"
+  ],
+  "careful": "Cartridges only, not ink-tank printers. Lores spoke of many models, not every printer.",
+  "sources": [
+    {
+      "url": "https://www.consumerreports.org/printers/the-high-cost-of-wasted-printer-ink/",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    },
+    {
+      "url": "https://www.theregister.com/2024/01/19/hps_ceo_spells_it_out/",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

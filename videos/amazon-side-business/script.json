@@ -1,0 +1,70 @@
+{
+  "title": "Amazon's store is not where Amazon makes its money",
+  "series": "The Real Business",
+  "idea": 8,
+  "agent": "B",
+  "headline": [
+    "$717 BILLION SOLD",
+    "THE PROFIT IS ELSEWHERE"
+  ],
+  "reveal": "Amazon Web Services: 18% of sales, 57% of operating profit (2025).",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-12-02 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Amazon sold $717 billion last year. Most of its profit came from something you have never bought.",
+      "say": "Amazon sold seven hundred seventeen BILLION dollars last year. Most of its profit came from something you have NEVER bought."
+    },
+    {
+      "id": "store",
+      "text": "The store you know runs on thin margins: warehouses, trucks, drivers and free returns."
+    },
+    {
+      "id": "built",
+      "text": "To run it, Amazon had to build enormous computer systems."
+    },
+    {
+      "id": "rent",
+      "text": "In 2006 it started renting those computers out to other companies.",
+      "say": "In two thousand six it started renting those computers out to other companies."
+    },
+    {
+      "id": "today",
+      "text": "Today, apps and websites you use every day run on Amazon's machines."
+    },
+    {
+      "id": "name",
+      "text": "It is called Amazon Web Services, and last year it brought in $129 billion.",
+      "say": "It is called Amazon Web Services, and last year it brought in one hundred twenty-nine billion dollars."
+    },
+    {
+      "id": "size",
+      "text": "That is 18% of Amazon's sales.",
+      "say": "That is eighteen percent of Amazon's sales."
+    },
+    {
+      "id": "reveal",
+      "text": "And 57% of its operating profit. The store is the side business.",
+      "say": "And FIFTY-SEVEN percent of its operating profit. The store is the SIDE business.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Amazon 2025 annual report: net sales $716.9 billion; AWS sales $128.7 billion (18.0%); operating income $80.0 billion, of which AWS $45.6 billion (57.0%)",
+    "AWS launched in 2006"
+  ],
+  "careful": "Operating income, not net income: the source line says so.",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

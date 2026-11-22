@@ -1,0 +1,71 @@
+{
+  "title": "A gas station keeps about 13 cents a gallon",
+  "series": "The Real Business",
+  "idea": 3,
+  "agent": "A",
+  "headline": [
+    "13¢ A GALLON",
+    "IS ALL IT KEEPS"
+  ],
+  "reveal": "61% of a gas station's gross profit is made inside the store.",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-11-27 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "A gas station sells mostly gas. And on every gallon, it keeps about 13 cents.",
+      "say": "A gas station sells mostly gas. And on every gallon, it keeps about THIRTEEN cents."
+    },
+    {
+      "id": "share",
+      "text": "Fuel is 65% of everything a station sells.",
+      "say": "Fuel is sixty-five percent of everything a station sells."
+    },
+    {
+      "id": "chain",
+      "text": "But most of what you pay at the pump goes to crude oil, refineries and taxes, long before it reaches the station."
+    },
+    {
+      "id": "fees",
+      "text": "From its small markup the station still pays rent, staff, and about 8 cents a gallon to the card companies.",
+      "say": "From its small markup the station still pays rent, staff, and about eight cents a gallon to the card companies."
+    },
+    {
+      "id": "left",
+      "text": "What is left after expenses is roughly 13 cents.",
+      "say": "What is left after expenses is roughly thirteen cents."
+    },
+    {
+      "id": "job",
+      "text": "So the pump has a different job. It gets you to stop the car."
+    },
+    {
+      "id": "reveal",
+      "text": "Because 61% of a gas station's profit is made inside, on coffee, snacks and drinks.",
+      "say": "Because SIXTY-ONE percent of a gas station's profit is made INSIDE, on coffee, snacks and drinks.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "NACS 2025 data: fuel 65.0% of sales dollars and 38.8% of gross profit dollars (so 61.2% inside)",
+    "NACS: a retailer keeps about a third of the fuel markup after expenses, roughly 13 cents a gallon before taxes; card fees 8.4 cents a gallon (2023)",
+    "EIA 'what we pay for in a gallon of gasoline' for the crude, refining and tax shares"
+  ],
+  "careful": "'Profit' here is gross profit: say so in the on-screen source line. Margins swing with wholesale prices; name the year.",
+  "sources": [
+    {
+      "url": "https://www.convenience.org/stay-current/conveniencecorner/who-makes-money-selling-gas",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    },
+    {
+      "url": "https://www.convenience.org/stay-current/press-releases/2026-press-releases/u-s-convenience-in-store-sales-top-%24340-billion",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

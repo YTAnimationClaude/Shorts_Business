@@ -1,0 +1,73 @@
+{
+  "title": "Delta's biggest customer has never bought a ticket",
+  "series": "The Real Business",
+  "idea": 6,
+  "agent": "A",
+  "headline": [
+    "DELTA'S BIGGEST",
+    "CUSTOMER NEVER FLIES"
+  ],
+  "reveal": "American Express paid Delta $8.2 billion in 2025 for miles.",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-11-30 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Delta's biggest customer has never bought a plane ticket."
+    },
+    {
+      "id": "paid",
+      "text": "Last year this one customer paid Delta $8.2 billion.",
+      "say": "Last year this one customer paid Delta eight point two BILLION dollars."
+    },
+    {
+      "id": "nofly",
+      "text": "It did not check a bag. It did not board a plane."
+    },
+    {
+      "id": "miles",
+      "text": "It was buying miles, by the billion."
+    },
+    {
+      "id": "swipe",
+      "text": "Then it handed those miles to people for buying groceries and gas with a credit card."
+    },
+    {
+      "id": "worth",
+      "text": "Miles are such good business that in 2020 United told lenders its program was worth $21.9 billion: about twice the value of the whole airline on the stock market.",
+      "say": "Miles are such good business that in twenty twenty United told lenders its program was worth twenty-one point nine billion dollars: about TWICE the value of the whole airline on the stock market."
+    },
+    {
+      "id": "target",
+      "text": "Delta expects its own deal to reach $10 billion a year.",
+      "say": "Delta expects its own deal to reach ten billion dollars a year."
+    },
+    {
+      "id": "reveal",
+      "text": "Its biggest customer is not a passenger. It is American Express.",
+      "say": "Its biggest customer is not a passenger. It is AMERICAN EXPRESS.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Delta 2025 annual report: remuneration from American Express $8.2 billion, and the $10 billion target",
+    "United's June 2020 investor materials: MileagePlus valued at about $21.9 billion; United's stock-market value at the time (about $10-11 billion; find a primary figure or soften to 'far more than')"
+  ],
+  "careful": "United's figure was its own valuation for lenders and ignores its debt. 'American Express' must not appear in the title, headline or description.",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000110465920073190/tm2022354d3_ex99-1.htm",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

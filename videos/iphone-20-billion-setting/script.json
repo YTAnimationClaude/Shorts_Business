@@ -1,0 +1,74 @@
+{
+  "title": "The iPhone setting worth $20 billion",
+  "series": "The Real Business",
+  "idea": 7,
+  "agent": "B",
+  "headline": [
+    "ONE SETTING",
+    "$20 BILLION"
+  ],
+  "reveal": "Google paid Apple $20 billion in 2022 to be Safari's default search engine.",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-12-01 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "One line in your iPhone's settings is worth $20 billion.",
+      "say": "One line in your iPhone's settings is worth twenty BILLION dollars."
+    },
+    {
+      "id": "never",
+      "text": "You have probably never changed it. That is exactly the point."
+    },
+    {
+      "id": "safari",
+      "text": "Open Safari, type a question, and the answer comes from a search engine you never chose."
+    },
+    {
+      "id": "picked",
+      "text": "Apple chose it for you. And Apple does not do that for free."
+    },
+    {
+      "id": "default",
+      "text": "It is the default, and most people never touch a default."
+    },
+    {
+      "id": "court",
+      "text": "In a courtroom in 2023, a witness revealed the terms: Apple gets 36% of the ad money from those searches.",
+      "say": "In a courtroom in twenty twenty-three, a witness revealed the terms: Apple gets THIRTY-SIX percent of the ad money from those searches."
+    },
+    {
+      "id": "sum",
+      "text": "For 2022 alone, that came to $20 billion.",
+      "say": "For twenty twenty-two alone, that came to twenty billion dollars."
+    },
+    {
+      "id": "reveal",
+      "text": "The line says Search Engine: Google. And Google pays to keep it there.",
+      "say": "The line says Search Engine: GOOGLE. And Google PAYS to keep it there.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "$20 billion paid in 2022: court documents unsealed in May 2024 in US v. Google (Bloomberg, May 1, 2024)",
+    "36% of Safari search ad revenue: said in open court on November 13, 2023 and confirmed by Sundar Pichai the next day",
+    "The deal's status today after the 2025 remedies ruling: if Google no longer pays for the default, change the last line to past tense"
+  ],
+  "careful": "The two figures were disclosed separately. 'Google' must not appear in the title, headline or description.",
+  "sources": [
+    {
+      "url": "https://www.bloomberg.com/news/articles/2024-05-01/google-s-payments-to-apple-reached-20-billion-in-2022-cue-says",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    },
+    {
+      "url": "https://www.nbcnews.com/tech/tech-news/alphabet-pays-apple-36-safari-search-revenue-sundar-pichai-confirms-rcna125191",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

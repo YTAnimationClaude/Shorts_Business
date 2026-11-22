@@ -1,0 +1,67 @@
+{
+  "title": "What Walmart keeps from your $100",
+  "series": "Where Your Money Goes",
+  "idea": 18,
+  "agent": "D",
+  "headline": [
+    "YOU SPEND $100",
+    "WALMART KEEPS ?"
+  ],
+  "reveal": "About $3 of every $100: $713 billion in sales, $22 billion in profit (fiscal 2026).",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-12-12 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Spend $100 at Walmart. Guess how much of it Walmart gets to keep.",
+      "say": "Spend a hundred dollars at Walmart. Guess how much of it Walmart gets to keep."
+    },
+    {
+      "id": "mean",
+      "text": "Not the price of what you bought. What is left for Walmart once everyone else is paid."
+    },
+    {
+      "id": "goods",
+      "text": "About $75 goes straight back out, to the companies that made what is in your cart.",
+      "say": "About seventy-five dollars goes straight back out, to the companies that made what is in your cart."
+    },
+    {
+      "id": "ops",
+      "text": "Around $21 pays to run the place: 2.1 million workers, the stores, the trucks, the lights.",
+      "say": "Around twenty-one dollars pays to run the place: two point one million workers, the stores, the trucks, the lights."
+    },
+    {
+      "id": "tax",
+      "text": "Then come interest and taxes."
+    },
+    {
+      "id": "left",
+      "text": "What is left of your hundred dollars is about three.",
+      "say": "What is left of your hundred dollars is about THREE."
+    },
+    {
+      "id": "reveal",
+      "text": "The trick is doing it seven billion times a year: $713 billion in sales, $22 billion in profit.",
+      "say": "The trick is doing it seven BILLION times a year: seven hundred thirteen billion dollars in sales, twenty-two billion in profit.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Walmart fiscal 2026 annual report (year ended January 31, 2026): total revenue $713,163 million, net income attributable to Walmart $21,893 million (3.07%)",
+    "From the same income statement: cost of sales and operating expenses as a share of revenue (the script says about $75 and about $21 per $100: correct them to the filing)",
+    "About 2.1 million employees"
+  ],
+  "careful": "'Seven billion times' is the revenue divided into $100 baskets: show it as arithmetic on screen. The slices of the $100 must be drawn to scale and add up to 100.",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "title": "In 1939 almost nobody got a diamond engagement ring",
+  "series": "The Real Business",
+  "idea": 13,
+  "agent": "C",
+  "headline": [
+    "1939: 1 IN 10",
+    "1990: 8 IN 10"
+  ],
+  "reveal": "The tradition was written by an ad agency: 'A Diamond Is Forever', 1947.",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-12-07 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "In 1939, one American bride in ten got a diamond engagement ring. By 1990 it was eight in ten.",
+      "say": "In nineteen thirty-nine, one American bride in TEN got a diamond engagement ring. By nineteen ninety it was EIGHT in ten."
+    },
+    {
+      "id": "same",
+      "text": "The diamonds had not changed. The story around them had."
+    },
+    {
+      "id": "debeers",
+      "text": "One company, De Beers, sold most of the world's diamonds, and Americans were not buying enough of them."
+    },
+    {
+      "id": "agency",
+      "text": "So in 1938 it hired an American advertising agency.",
+      "say": "So in nineteen thirty-eight it hired an American advertising agency."
+    },
+    {
+      "id": "movies",
+      "text": "The agency put diamonds on movie stars and wrote the rules of romance into magazine ads."
+    },
+    {
+      "id": "salary",
+      "text": "Later ads even told men what to spend: two months' salary."
+    },
+    {
+      "id": "reveal",
+      "text": "And in 1947, a copywriter named Frances Gerety wrote four words that turned a product into a tradition: A Diamond Is Forever.",
+      "say": "And in nineteen forty-seven, a copywriter named Frances Gerety wrote four words that turned a product into a TRADITION: A Diamond Is FOREVER.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Frances Gerety of N.W. Ayer wrote the line in 1947; De Beers hired Ayer in 1938",
+    "10% in 1939 and 80% in 1990: Bain & Company via Statista (attribute on screen)",
+    "Diamonds on film stars and the planted magazine stories: Edward Jay Epstein, 'Have You Ever Tried to Sell a Diamond?', The Atlantic, February 1982",
+    "The 'two months' salary' ads are from the 1980s"
+  ],
+  "careful": "Do not credit the slogan alone with the whole rise. N.W. Ayer was a Philadelphia agency, so say 'American', not 'New York'.",
+  "sources": [
+    {
+      "url": "https://statista.com/statistics/238115/share-of-brides-in-the-us-with-a-diamond-engagement-ring",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mary_Frances_Gerety",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

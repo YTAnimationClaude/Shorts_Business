@@ -1,0 +1,69 @@
+{
+  "title": "Chick-fil-A outsells McDonald's two to one",
+  "series": "The Real Business",
+  "idea": 11,
+  "agent": "C",
+  "headline": [
+    "$9.2 MILLION",
+    "PER RESTAURANT"
+  ],
+  "reveal": "It does it in six days a week: every Chick-fil-A is closed on Sunday.",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-12-05 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "The average McDonald's sells about $4 million of food a year. A stand-alone Chick-fil-A sells $9.2 million.",
+      "say": "The average McDonald's sells about four million dollars of food a year. A stand-alone Chick-fil-A sells nine point two MILLION."
+    },
+    {
+      "id": "double",
+      "text": "That is more than double, from a menu built around one thing: chicken."
+    },
+    {
+      "id": "lines",
+      "text": "Its drive-thru lines are famous: two lanes of cars, and staff walking between them with tablets."
+    },
+    {
+      "id": "total",
+      "text": "Add it up and Chick-fil-A sold nearly $24 billion in the US last year.",
+      "say": "Add it up and Chick-fil-A sold nearly twenty-four billion dollars in the U S last year."
+    },
+    {
+      "id": "open",
+      "text": "Fast food lives on being open: early mornings, late nights, holidays."
+    },
+    {
+      "id": "paper",
+      "text": "Which makes one detail look impossible."
+    },
+    {
+      "id": "reveal",
+      "text": "Chick-fil-A does all of it in six days a week. Every restaurant is closed on Sunday: 52 days a year with the lights off.",
+      "say": "Chick-fil-A does all of it in SIX days a week. Every restaurant is closed on SUNDAY: fifty-two days a year with the lights off.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Chick-fil-A's 2025 franchise disclosure document: free-standing restaurants averaged $9,161,239; US system sales (about $24 billion)",
+    "McDonald's US average sales per restaurant (about $4.0 million)",
+    "The two-lane drive-thru with staff taking orders on tablets"
+  ],
+  "careful": "Compare like with like on screen: $9.2 million is stand-alone restaurants only. Do not use the '$10,000 franchise fee': true but misleading, since the operator does not own the restaurant.",
+  "sources": [
+    {
+      "url": "https://www.qsrmagazine.com/growth/finance/chick-fil-as-sales-surpassed-22-billion-in-2024/",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    },
+    {
+      "url": "https://www.ajc.com/business/2026/04/chick-fil-a-grew-us-sales-to-nearly-24b-last-year",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

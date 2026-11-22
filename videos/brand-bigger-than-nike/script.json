@@ -1,0 +1,70 @@
+{
+  "title": "This brand outsells Nike and Coca-Cola",
+  "series": "The Real Business",
+  "idea": 14,
+  "agent": "C",
+  "headline": [
+    "BIGGER THAN NIKE",
+    "SOLD IN ONE STORE"
+  ],
+  "reveal": "Kirkland Signature, Costco's house brand: about $86 billion a year.",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-12-08 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "One brand sells more in a year than Nike. More than Coca-Cola. And you can only buy it in one store."
+    },
+    {
+      "id": "no",
+      "text": "It has no star athletes and no Super Bowl ads."
+    },
+    {
+      "id": "makes",
+      "text": "Its name is on batteries, olive oil, vodka, diapers, golf balls and toilet paper."
+    },
+    {
+      "id": "nike",
+      "text": "Nike took in $51 billion in its 2024 fiscal year. Coca-Cola took in $47 billion.",
+      "say": "Nike took in fifty-one billion dollars in its twenty twenty-four fiscal year. Coca-Cola took in forty-seven billion."
+    },
+    {
+      "id": "this",
+      "text": "Products with this label sold about $86 billion.",
+      "say": "Products with this label sold about EIGHTY-SIX billion dollars."
+    },
+    {
+      "id": "fair",
+      "text": "That compares what shoppers paid with what those companies took in, but the gap is still enormous."
+    },
+    {
+      "id": "town",
+      "text": "It is named after the town near Seattle where the company once had its headquarters."
+    },
+    {
+      "id": "reveal",
+      "text": "It is Kirkland Signature, the house brand on the shelves at Costco.",
+      "say": "It is KIRKLAND Signature, the house brand on the shelves at COSTCO.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Kirkland Signature sales about $86 billion in fiscal 2024 (Wall Street Journal; Costco says 'over $85 billion'); a newer figure if Costco has published one",
+    "Nike fiscal 2024 revenue $51.4 billion; Coca-Cola 2024 revenue $47.1 billion (from their annual reports)",
+    "Kirkland, Washington was Costco's headquarters from 1987 to 1996",
+    "That each product in the list is sold under the Kirkland Signature name"
+  ],
+  "careful": "'Kirkland' and 'Costco' must not appear in the title, headline or description. Draw the products as plain shapes with a blank label until the reveal.",
+  "sources": [
+    {
+      "url": "https://fortune.com/2024/06/04/costco-kirkland-store-brand-nike-coca-cola/",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}

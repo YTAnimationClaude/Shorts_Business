@@ -1,0 +1,64 @@
+{
+  "title": "Ray-Ban and Oakley are not competitors",
+  "series": "Where Your Money Goes",
+  "idea": 17,
+  "agent": "D",
+  "headline": [
+    "RAY-BAN vs OAKLEY",
+    "SAME OWNER"
+  ],
+  "reveal": "The same company also owns the vision insurer, EyeMed.",
+  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "publish_at_suggested": "2026-12-11 19:00",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Ray-Ban and Oakley look like rivals. They are owned by the same company."
+    },
+    {
+      "id": "name",
+      "text": "It is called EssilorLuxottica, and it does not stop at the frames.",
+      "say": "It is called Essilor Luxottica, and it does not stop at the frames."
+    },
+    {
+      "id": "stores",
+      "text": "It owns LensCrafters, Sunglass Hut and Pearle Vision, and it runs the optical shop inside Target."
+    },
+    {
+      "id": "designer",
+      "text": "Those designer frames on the wall, like Prada and Chanel? Made under license by the same company."
+    },
+    {
+      "id": "lens",
+      "text": "It makes the lenses that go in them too."
+    },
+    {
+      "id": "chain",
+      "text": "So it can make the frame, make the lens, and own the store that sells them to you."
+    },
+    {
+      "id": "reveal",
+      "text": "And when your vision insurance pays part of the bill, that may be the same company again. It owns the insurer too: EyeMed.",
+      "say": "And when your vision INSURANCE pays part of the bill, that may be the same company AGAIN. It owns the insurer too: EyeMed.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "EssilorLuxottica owns Ray-Ban, Oakley, LensCrafters, Sunglass Hut and Pearle Vision, operates Target Optical, and owns EyeMed",
+    "Current eyewear licences for Prada and Chanel",
+    "That it makes lenses (Essilor)"
+  ],
+  "careful": "It runs Target Optical but does not own Target. State no price mark-up without a source. Brand names as plain text only, no logos.",
+  "sources": [
+    {
+      "url": "https://www.essilorluxottica.com/en/brands/direct-to-consumer",
+      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+    }
+  ]
+}
