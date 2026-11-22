@@ -1,0 +1,71 @@
+{
+  "title": "Costco's hot dog has cost $1.50 since 1985",
+  "series": "The Real Business",
+  "idea": 1,
+  "headline": [
+    "STILL $1.50",
+    "SINCE 1985"
+  ],
+  "reveal": "Membership fees ($5.9 billion) equal 64% of Costco's net income ($9.2 billion): the real product is the membership card.",
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "voice_note": "Free local draft voice. The channel voice is not chosen yet; the final narration replaces this one and the scene re-times itself from timing.json.",
+  "target_wpm": 216,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "This hot dog and soda cost $1.50 in 1985. They cost $1.50 today.",
+      "say": "This hot dog and soda cost a dollar fifty in nineteen eighty-five. They cost a dollar FIFTY today."
+    },
+    {
+      "id": "quote",
+      "text": "When his successor wanted to raise the price, Costco's co-founder told him: raise the hot dog and I will kill you. Figure it out.",
+      "say": "When his successor wanted to raise the price, Costco's co-founder told him: raise the hot dog and I will KILL you. Figure it out."
+    },
+    {
+      "id": "ask",
+      "text": "So how does Costco make money?"
+    },
+    {
+      "id": "profit",
+      "text": "Last year it earned $9.2 billion.",
+      "say": "Last year it earned nine point two BILLION dollars."
+    },
+    {
+      "id": "members",
+      "text": "And 84 million members paid a yearly fee just to walk in the door. In America it starts at $65.",
+      "say": "And eighty-four MILLION members paid a yearly fee just to walk in the door. In America it starts at sixty-five dollars."
+    },
+    {
+      "id": "fees",
+      "text": "Those fees came to $5.9 billion.",
+      "say": "Those fees came to five point nine billion dollars."
+    },
+    {
+      "id": "ratio",
+      "text": "Side by side, the fees equal 64% of everything Costco earned.",
+      "say": "Side by side, the fees equal sixty-four PERCENT of everything Costco earned."
+    },
+    {
+      "id": "reveal",
+      "text": "Costco is not really selling you a hot dog. It is selling you the card you need to buy one.",
+      "say": "Costco is not really selling you a hot dog. It is selling you the CARD you need to buy one.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Membership fees $5,907 million; net income $9,226 million (5,907 / 9,226 = 64.0%); 84.1 million paid members; annual fee $65 in the US; fiscal year ended August 30, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+      "checked": "2026-11-22, figures read from the filing itself"
+    },
+    {
+      "claim": "The hot dog and soda combo has cost $1.50 since 1985; Jim Sinegal to Craig Jelinek, as Jelinek recalled in 2018: 'If you raise the effing hot dog, I will kill you. Figure it out.'",
+      "url": "https://www.npr.org/2024/06/03/nx-s1-4990206/costco-hot-dog-price",
+      "checked": "2026-11-22 by a research agent; the quote is Jelinek's recollection and is given here as reported speech without the expletive"
+    }
+  ],
+  "notes": "Fees are revenue, not profit, so the script says the fees 'equal 64% of' what Costco earned, never that most of its profit is fees. Costco does not publish what a hot dog costs it, so no loss per hot dog is claimed. 'Last year' is fiscal 2026 and the source line on screen says so."
+}
