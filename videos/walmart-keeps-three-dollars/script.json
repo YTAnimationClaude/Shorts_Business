@@ -8,7 +8,7 @@
     "WALMART KEEPS ?"
   ],
   "reveal": "About $3 of every $100: $713 billion in sales, $22 billion in profit (fiscal 2026).",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 4 with the free local voice. Facts checked (see 'sources' and 'changes'). Waiting for the owner's approval before the ElevenLabs voice.",
   "publish_at_suggested": "2026-12-12 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -58,10 +58,29 @@
     "About 2.1 million employees"
   ],
   "careful": "'Seven billion times' is the revenue divided into $100 baskets: show it as arithmetic on screen. The slices of the $100 must be drawn to scale and add up to 100.",
+  "shares_of_100": {
+    "basis": "Walmart consolidated statement of income, fiscal year ended January 31, 2026, $ millions; each line divided by total revenues of 713,163",
+    "cost_of_sales": "535,395 -> $75.07",
+    "operating_selling_general_administrative": "147,943 -> $20.74",
+    "interest_taxes_and_the_rest": "100 - 75.07 - 20.74 - 3.07 -> $1.12 (interest, net 2,431; income taxes 7,199; minority share 377; less other gains 2,075)",
+    "net_income_attributable_to_walmart": "21,893 -> $3.07",
+    "sum": "75.07 + 20.74 + 1.12 + 3.07 = 100.00",
+    "baskets": "713,163 million / $100 = 7.13 billion"
+  },
+  "changes": [
+    "Narration unchanged. The script's 'about $75' and 'around $21' match the filing ($75.07 and $20.74), so the spoken words stay and the screen shows the exact shares.",
+    "Open question for the owner: the last line says '$713 billion in sales'. $713.2 billion is Walmart's total revenue (net sales $706.4 billion plus $6.75 billion of membership and other income). The screen says 'REVENUE'. Suggested for phase 2: say 'in revenue'."
+  ],
   "sources": [
     {
+      "claim": "Fiscal year ended January 31, 2026: total revenues $713,163 million (net sales $706.41 billion, membership and other income $6.75 billion); cost of sales $535,395 million; operating, selling, general and administrative expenses $147,943 million; operating income $29,825 million; interest expense $2,799 million, interest income $368 million; provision for income taxes $7,199 million; consolidated net income $22,270 million; net income attributable to Walmart $21,893 million (3.07% of revenue)",
       "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22. The filing itself could not be opened from this environment (sec.gov and stock.walmart.com are blocked). Every line was read from the income statement table at https://stockanalysis.com/stocks/wmt/financials/ (search result), and revenue, net sales, operating income ($29.82 billion) and net income ($21.89 billion) were confirmed in two independent reports: https://finance.yahoo.com/news/walmart-fy26-revenue-4-7-094912089.html and https://www.retail-insight-network.com/news/walmart-fy26-revenue-rises-4-7/. Cost of sales and operating expenses are consistent with them: 713,163 - 535,395 - 147,943 = 29,825."
+    },
+    {
+      "claim": "Approximately 2.1 million associates worldwide (about 1.6 million in the US) at the end of fiscal 2026",
+      "url": "https://corporate.walmart.com/news/2026/04/23/walmart-releases-2026-annual-report-and-proxy-statement",
+      "checked": "2026-11-22, Walmart's own press release and its 'Our people' page, read through search results"
     }
   ]
 }
