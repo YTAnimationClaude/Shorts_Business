@@ -6,17 +6,18 @@ What the owner decided on 2026-11-22, and the brief for the agents that make the
 
 - **Channel:** Follow That Dollar, Vault look, with Buck (`channels/follow-that-dollar/BRAND.md`).
 - **Videos:** ideas 1 to 18 of `research/IDEAS.md`, in list order (the owner's choice).
-- **Pilot first:** idea 1 (`videos/costco-hot-dog/`) is made by the main session. The other 17 start only after the owner has approved the pilot.
-- **Four agents, one session:** the owner asked for four subagents working side by side. This replaces the "one video per session" rule for this batch only.
-- **Voice:** Brian (ElevenLabs), chosen by the owner on 2026-11-22, at 184 words per minute. Drafts still use the free local voice: only the main session generates the Brian narration, and only after the owner has agreed to the credits for it. Scenes re-time themselves from `timing.json`, so nothing is rebuilt by hand.
+- **Pilot:** idea 1 (`videos/costco-hot-dog/`) was made by the main session and approved by the owner on 2026-11-22. It is the quality reference.
+- **Four agents, one session:** the owner asked for four subagents working side by side, each on Fable 5.2 at high effort. For this batch that replaces the "one video per session" rule and the "subagents run on Opus" rule in `CLAUDE.md`.
+- **Two phases (owner's instruction):** phase 1 is a draft of every video with the free local voice (Kokoro). Only after the owner has approved all the drafts comes phase 2, the final versions with the channel voice on ElevenLabs. The agents do phase 2 too, but only when the main session tells them to, after the owner has agreed to the credits. Agent A also voices the pilot in phase 2.
+- **Voice:** Brian (ElevenLabs), chosen by the owner on 2026-11-22, at 184 words per minute.
 - **Narration:** the title, headline and narration of every video are already written in its `script.json`. They are what the owner was shown. The first beat stays under 6 seconds (18 spoken words at this pace).
 
 ## Who makes what
 
 | Agent | Videos | Folders |
 |---|---|---|
-| Main session | 1 (pilot) | `costco-hot-dog` |
-| A | 2, 3, 4, 5, 6 | `movie-theater-popcorn`, `gas-station-13-cents`, `mcdonalds-runs-5-percent`, `starbucks-unspent-coffee`, `delta-biggest-customer` |
+| Main session | 1 (pilot, done) | `costco-hot-dog` |
+| A ("session 1") | 2, 3, 4, 5, 6; in phase 2 also the pilot's narration | `movie-theater-popcorn`, `gas-station-13-cents`, `mcdonalds-runs-5-percent`, `starbucks-unspent-coffee`, `delta-biggest-customer` |
 | B | 7, 8, 9, 10 | `iphone-20-billion-setting`, `amazon-side-business`, `visa-lends-nothing`, `red-bull-doesnt-make-it` |
 | C | 11, 12, 13, 14 | `chick-fil-a-six-days`, `michelin-tire-stars`, `diamond-ring-1939`, `brand-bigger-than-nike` |
 | D | 15, 16, 17, 18 | `two-billion-jackpot`, `ink-vs-champagne`, `ray-ban-oakley-same-owner`, `walmart-keeps-three-dollars` |
@@ -30,12 +31,16 @@ The pilot shows the quality bar and how the engine is used. It is not a template
 ### Hard limits
 
 - Work only inside your own `videos/<slug>/` folders. Do not edit `engine/`, `pipeline/`, `publish/`, `channels/`, `research/`, `CLAUDE.md` or another agent's folder. If the engine needs a change, describe it in your report.
-- Never call ElevenLabs: do not run `pipeline/tts_eleven.py`, `pipeline/eleven.py` or `pipeline/voice_samples.py`, and do not set `"engine": "elevenlabs"`.
+- **Phase 1: no ElevenLabs.** Do not run `pipeline/tts_eleven.py`, `pipeline/eleven.py` or `pipeline/voice_samples.py`, and do not set `"engine": "elevenlabs"`. Every ElevenLabs call spends the owner's credits. Phase 2 starts only with a message from the main session that says the owner approved the drafts and agreed to the credits.
 - Do not commit, push or change git state. The main session commits.
 - Never set `"approved": true`.
 - Do not start subagents of your own.
 
-### For each video
+### Network
+
+This environment allows direct downloads from only a few websites. Web search works. Use the search and fetch tools to reach sources; if a primary source cannot be opened, confirm the figure in at least two independent reports and say so in your report.
+
+### For each video (phase 1)
 
 1. **Verify.** Open the primary source for every item under `"verify"` in `script.json` (annual report, court record, government page, the original press report) and recompute every percentage. Write what you found into `"sources"`: the URL, the exact figure, the date you read it.
    - A number differs: correct the number in `text` and `say`, keep the sentence, and list the change under `"changes"`.
