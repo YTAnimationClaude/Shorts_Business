@@ -2,7 +2,7 @@
 """Topic buckets for Shorts titles in research/data: share of titles, median of (views / own channel median),
 and share of each bucket's titles that beat 3x their channel's median (breakout rate)."""
 import csv, glob, os, re, statistics as st, collections
-SKIP = {"kurzgesagt", "ZackDFilms", "TheInfographicsShow", "CasualScholar", "Vox", "theschoolofhardknockz"}
+SKIP = {"kurzgesagt", "ZackDFilms", "TheInfographicsShow", "CasualScholar", "Vox", "Sambucha", "maxklymenko", "SmartNonsense", "johnnyharris", "Newsthink"}
 rows = []
 for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "data", "*.shorts.tsv"))):
     ch = os.path.basename(f).rsplit(".", 2)[0]
