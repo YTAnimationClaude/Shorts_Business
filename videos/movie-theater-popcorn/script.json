@@ -8,7 +8,7 @@
     "HALF YOUR TICKET"
   ],
   "reveal": "Food and drink cost the theater about 18 cents per dollar sold: the business is the popcorn.",
-  "status": "Draft narration by the main session, 2026-11-22. Facts had a first check only: verify every item under 'verify' against the primary source before building, and record what you found in 'sources'.",
+  "status": "Phase 1 draft built 2026-11-22 by session 1 with the free placeholder voice. Facts verified (see 'sources'); narration unchanged. Waiting for the owner's approval before the ElevenLabs voice.",
   "publish_at_suggested": "2026-11-26 19:00",
   "engine": "kokoro",
   "voice": "am_michael",
@@ -64,12 +64,21 @@
   "careful": "About 80%, not the 85% often quoted, and it is before staff wages. Do not use 'studios take 90% on opening weekend'.",
   "sources": [
     {
+      "claim": "AMC, fiscal 2025, U.S. markets: film exhibition costs $1,020.5 million on admissions revenue of $1,992.0 million (1,020.5 / 1,992.0 = 51.2%); food and beverage costs $241.2 million on food and beverage revenue of $1,335.5 million (241.2 / 1,335.5 = 18.1%, so 81.9% is left before wages and rent). 'Last year' is 2025.",
       "url": "https://www.sec.gov/Archives/edgar/data/1411579/000141157926000016/amc-20251231x10k.htm",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22. The filing could not be opened directly from this environment (downloads are blocked); the four dollar figures were read from the filing's U.S. markets table as returned by web search of the SEC and AMC investor-relations copies, and the percentages were recomputed here."
     },
     {
+      "claim": "AMC is the largest movie theater chain in the United States: AMC's fourth-quarter 2025 results release (February 2026) describes it as 'the largest movie exhibitor in the U.S.', about 860 theatres and 9,600 screens worldwide.",
+      "url": "https://investor.amctheatres.com/news-events/press-releases/detail/414/amc-entertainment-holdings-inc-reports-fourth-quarter-and-full-year-2025-results",
+      "checked": "2026-11-22, via web search"
+    },
+    {
+      "claim": "Cross-check, Cinemark fiscal 2025, U.S.: film rentals and advertising 58.0% of admissions revenue; concession supplies 18.9% of concession revenue. (The brief's first-check figures of 56.8% and 19.6% did not match the filing; neither is used in the video. The pattern is the same: more than half of the ticket goes to film costs, under a fifth of concession sales goes to supplies.)",
       "url": "https://www.sec.gov/Archives/edgar/data/1385280/000119312526056015/cnk-20251231.htm",
-      "checked": "first check 2026-11-22 by a research agent; primary-source check owed"
+      "checked": "2026-11-22, via web search of the filing text"
     }
-  ]
+  ],
+  "changes": [],
+  "notes": "The 82 cents is what is left of a food-and-drink dollar after the food itself, before wages, rent and other costs; the scene says so on screen. The 51 and 18 are AMC's U.S. theaters only. No '85%' and no 'studios take 90% on opening weekend'."
 }
