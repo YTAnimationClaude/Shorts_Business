@@ -11,6 +11,7 @@ One collection, `ideas`, one document per idea. The document id is the idea's **
 | Field | Who writes it | Meaning |
 |---|---|---|
 | `title` | Claude | Working title, as it could appear on YouTube |
+| `summary` | Claude | **Required.** 2-4 plain sentences that make the idea unambiguous on their own: who or what, where, when, what happens, and the key number. The owner decides from the card alone, so a title is never enough. |
 | `hook` | Claude | The first spoken line |
 | `reveal` | Claude | The fact held back for the last line (CLAUDE.md, "Retention") |
 | `why` | Claude | Why it can go viral: the proven pattern or comparable hit |
@@ -32,7 +33,7 @@ One collection, `ideas`, one document per idea. The document id is the idea's **
 
 ## Rules for every session
 - **Writes need the version.** Read an idea (`get`, `list` or `query`) and pass its `version` as `if_version` on every `update`. Creating a new idea needs none. Write up to 50 ideas per `batch`.
-- **No repeats.** Before adding ideas, read the whole board (`list`, paging with `query.cursor`) and `videos/CATALOG.md`; skip anything already there in any status, including dropped ideas.
+- **No repeats, and never anything already published.** Before adding ideas, read the whole board (`list`, paging with `query.cursor`), `videos/CATALOG.md`, and the channel's real YouTube upload list: `ideas/youtube_uploads.sh` prints every video on the channel (it runs the publishing workflow's read-only `uploads` mode; videos uploaded by hand are often missing from the catalog). Skip anything that covers the same story or fact, in any status, including dropped ideas, even if the title is different. Check the upload list again right before making a video.
 - **Ideas follow the channel's rules:** one surprising, checkable fact; a reveal that can be held for the end; US-first wording (CLAUDE.md). Each needs a real source.
 - **Claim before you make.** Set `in_production` with `claimed_by` before starting a video, so two sessions never make the same idea. Skip ideas another session claimed.
 - **Keep the board current.** Update the status the moment it changes, so the owner always sees where every idea is.
