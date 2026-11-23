@@ -79,3 +79,8 @@ The owner watched the first drafts of four videos (Walmart, jackpot, printer ink
 5. **Text is centred in its box.** Owner on the jackpot draft: "make sure all text is centered inside the square graph". Text inside a panel, chart or card is centred on it. If the character is in the way, move or shrink the character, not the text.
 6. **Posting times are the owner's call per video.** The owner gave times in chat ("the first video now, the 2nd at 3 in the morning, the others 8 hours apart"); those override the standard slots above. If a time falls outside the US slots, say so once and do it.
 - Before showing a first draft, check it against points 1 to 5 and say so in the draft message. All four first drafts of 2026-11-22 needed a second round for these reasons.
+
+## Idea Board (owner's standing instruction, 2026-11-23)
+- This channel's video ideas live on its Idea Board: [Idea Board Business](https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN). The owner keeps, stars or drops ideas there; sessions add ideas and make the kept ones.
+- For anything about ideas (adding or generating them, making the next videos, updating where an idea stands), use the `idea-board` skill and `ideas/IDEA_BOARD.md`. New videos come from kept ideas on the board, unless the owner asks for a specific topic.
+- Only the owner keeps, stars, drops or restores ideas. Sessions never delete ideas, and keep each idea's status current as they work.

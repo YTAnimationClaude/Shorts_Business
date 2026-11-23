@@ -1,0 +1,253 @@
+<title>Idea Board Business</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: a sticky header with the counts, then either a list of idea cards or one card at a time for fast review. */
+:root {
+  --bg: #f3f4f1; --surface: #ffffff; --ink: #17201c; --muted: #5d6963; --line: #dfe3de;
+  --accent: #1f6f5c; --accent-ink: #ffffff; --keep: #1f7a46; --drop: #b2412f; --star: #b7791f; --prod: #3b5bb5;
+  --chip: #e8ece7;
+  --f-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121614; --surface: #1b211e; --ink: #e9eee9; --muted: #9aa59f; --line: #2c3430;
+  --accent: #4fb89a; --accent-ink: #0c1411; --keep: #5cc489; --drop: #e07a66; --star: #e2b04f; --prod: #8aa4f0;
+  --chip: #252c28; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121614; --surface: #1b211e; --ink: #e9eee9; --muted: #9aa59f; --line: #2c3430;
+  --accent: #4fb89a; --accent-ink: #0c1411; --keep: #5cc489; --drop: #e07a66; --star: #e2b04f; --prod: #8aa4f0;
+  --chip: #252c28; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5 }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+.wrap { max-width: 880px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px }
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 16px 10px; border-bottom: 1px solid var(--line) }
+h1 { font-family: var(--f-display); font-size: 26px; margin: 0; letter-spacing: -0.01em; text-wrap: balance }
+.sub { color: var(--muted); font-size: 13px; margin: 2px 0 10px }
+.counts { display: flex; flex-wrap: wrap; gap: 6px }
+.count { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 4px 11px; font: 500 13px var(--f-body); cursor: pointer; font-variant-numeric: tabular-nums }
+.count b { font-weight: 600; margin-left: 4px }
+.count[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink) }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px }
+.tools input[type=search] { flex: 1 1 220px; min-width: 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: inherit }
+.btn { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; padding: 8px 14px; font: 600 14px var(--f-body); cursor: pointer; white-space: nowrap }
+.btn:hover { border-color: var(--muted) }
+.btn:focus-visible, .count:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent) }
+.btn.keep { color: var(--keep); border-color: color-mix(in srgb, var(--keep) 45%, var(--line)) }
+.btn.drop { color: var(--drop); border-color: color-mix(in srgb, var(--drop) 45%, var(--line)) }
+.btn.star { color: var(--star); border-color: color-mix(in srgb, var(--star) 45%, var(--line)) }
+.btn.big { padding: 14px 18px; font-size: 16px; flex: 1 1 0 }
+.btn[disabled] { opacity: .45; cursor: default }
+.notice { margin: 14px 0; padding: 12px 14px; border-radius: 10px; background: var(--chip); color: var(--ink) }
+.notice strong { display: block; margin-bottom: 2px }
+.list { display: grid; gap: 10px; margin-top: 14px }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 8px; min-width: 0 }
+.card.priority { border-left: 4px solid var(--star) }
+.card h2 { font-family: var(--f-display); font-size: 18px; margin: 0; line-height: 1.3; text-wrap: balance }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+.meta { color: var(--muted); font-size: 12.5px; display: flex; flex-wrap: wrap; gap: 4px 12px }
+.label { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+.field p { margin: 1px 0 0 }
+.reveal { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); border-radius: 8px; padding: 8px 10px }
+.status { font-size: 12px; font-weight: 600; border-radius: 999px; padding: 2px 9px; background: var(--chip) }
+.status.kept { color: var(--keep) } .status.dropped { color: var(--drop) } .status.in_production, .status.draft { color: var(--prod) } .status.published { color: var(--accent) }
+a { color: var(--accent) }
+.note { width: 100%; min-height: 38px; resize: vertical; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; font-size: 14px }
+.focus { margin-top: 16px; display: grid; gap: 12px }
+.focus .card { padding: 20px }
+.focus .card h2 { font-size: 22px }
+.keys { color: var(--muted); font-size: 12.5px; text-align: center }
+.start { margin-top: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 8px }
+.start pre { margin: 0; white-space: pre-wrap; word-break: break-word; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px; font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace }
+.start select { padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 999px; font-weight: 500; display: flex; gap: 12px; align-items: center; z-index: 20; max-width: calc(100% - 32px) }
+.toast button { background: none; border: 0; color: inherit; font: 600 14px var(--f-body); text-decoration: underline; cursor: pointer }
+.more { justify-self: center }
+@media (prefers-reduced-motion: no-preference) { .card { transition: border-color .15s } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Idea Board Business</h1>
+    <div class="sub" id="sub">YTAnimationClaude/Shorts_Business · tap Keep or Drop on each idea</div>
+    <div class="counts" id="counts" role="group" aria-label="Filter by status"></div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Search ideas" aria-label="Search ideas">
+      <button class="btn" id="modeBtn" type="button">Review one by one</button>
+    </div>
+  </header>
+  <div id="state" class="notice"><strong>Loading ideas…</strong>Connecting to the board's saved data.</div>
+  <div id="startPanel" class="start" hidden></div>
+  <div id="focus" class="focus" hidden></div>
+  <div id="list" class="list"></div>
+  <button class="btn more" id="moreBtn" type="button" hidden>Show more</button>
+</div>
+<div class="toast" id="toast" hidden><span id="toastText"></span><button type="button" id="toastUndo">Undo</button></div>
+
+<script>
+const BOARD = { channel: "Business", repo: "YTAnimationClaude/Shorts_Business", url: "https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN" };
+const STATUSES = [
+  ["new", "To review"], ["kept", "Kept"], ["in_production", "In production"],
+  ["draft", "Drafts"], ["published", "Published"], ["dropped", "Dropped"], ["all", "All"]
+];
+const LABEL = Object.fromEntries(STATUSES);
+let db = null, ideas = [], filter = "new", query = "", focusMode = false, shown = 60, undo = null, loaded = false;
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+function sortIdeas(list) {
+  const byRank = (a, b) => (a.rank ?? 9999) - (b.rank ?? 9999) || String(a.added || "").localeCompare(String(b.added || ""));
+  if (filter === "kept") return list.sort((a, b) => (b.priority === true) - (a.priority === true) || String(a.decided || "").localeCompare(String(b.decided || "")));
+  if (filter === "new" || filter === "all") return list.sort(byRank);
+  return list.sort((a, b) => String(b.updated || b.decided || "").localeCompare(String(a.updated || a.decided || "")));
+}
+function visible() {
+  const q = query.trim().toLowerCase();
+  const list = ideas.filter(i => (filter === "all" || i.status === filter) &&
+    (!q || [i.title, i.hook, i.reveal, i.why, i.id].join(" ").toLowerCase().includes(q)));
+  return sortIdeas(list);
+}
+
+function renderCounts() {
+  const c = $("counts"); c.textContent = "";
+  for (const [key, label] of STATUSES) {
+    const n = key === "all" ? ideas.length : ideas.filter(i => i.status === key).length;
+    const b = el("button", "count"); b.type = "button"; b.setAttribute("aria-pressed", String(filter === key));
+    b.append(label); const s = el("b", null, String(n)); b.append(s);
+    b.onclick = () => { filter = key; shown = 60; if (key !== "new") setFocus(false); render(); };
+    c.append(b);
+  }
+}
+
+async function setStatus(idea, patch, message) {
+  if (!db) return;
+  const before = { status: idea.status, priority: idea.priority === true, decided: idea.decided ?? null };
+  const now = new Date().toISOString();
+  try {
+    await db.doc("ideas/" + idea.id).update({ ...patch, decided: now, updated: now });
+    undo = { id: idea.id, before };
+    showToast(message);
+  } catch (e) {
+    showToast(e && e.code === "invalid_argument" ? "Only the board's owner can change ideas." : "Not saved. Check your connection and try again.", false);
+  }
+}
+async function undoLast() {
+  if (!undo || !db) return;
+  const u = undo; undo = null; $("toast").hidden = true;
+  try { await db.doc("ideas/" + u.id).update({ ...u.before, updated: new Date().toISOString() }); } catch (e) { showToast("Undo failed. Try again.", false); }
+}
+let toastTimer = null;
+function showToast(text, canUndo = true) {
+  $("toastText").textContent = text; $("toastUndo").hidden = !canUndo; $("toast").hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => { $("toast").hidden = true; }, 5000);
+}
+$("toastUndo").onclick = undoLast;
+
+const keep = (i) => setStatus(i, { status: "kept", priority: false }, "Kept");
+const star = (i) => setStatus(i, { status: "kept", priority: true }, "Kept as priority");
+const drop = (i) => setStatus(i, { status: "dropped", priority: false }, "Dropped");
+const reset = (i) => setStatus(i, { status: "new", priority: false }, "Back to review");
+
+function field(label, text, cls) {
+  if (!text) return null;
+  const f = el("div", "field" + (cls ? " " + cls : "")); f.append(el("div", "label", label), el("p", null, text)); return f;
+}
+function card(i, big) {
+  const c = el("article", "card" + (i.priority ? " priority" : ""));
+  const top = el("div", "row");
+  if (i.status !== "new") top.append(el("span", "status " + i.status, (i.priority && i.status === "kept" ? "★ " : "") + (LABEL[i.status] || i.status)));
+  c.append(top.childNodes.length ? top : "", el("h2", null, i.title || i.id));
+  for (const f of [field("Hook (first line)", i.hook), field("Reveal at the end", i.reveal, "reveal"), field("Why it can go viral", i.why)]) if (f) c.append(f);
+  const meta = el("div", "meta");
+  if (i.source_url) { const a = el("a", null, i.source || "Source"); a.href = i.source_url; a.target = "_blank"; a.rel = "noopener"; meta.append(a); }
+  else if (i.source) meta.append(el("span", null, i.source));
+  if (i.seconds) meta.append(el("span", null, "~" + i.seconds + " s"));
+  if (i.claimed_by) meta.append(el("span", null, "Session: " + i.claimed_by));
+  if (i.branch) meta.append(el("span", null, "Branch: " + i.branch));
+  for (const [k, label] of [["draft_url", "Draft"], ["video_url", "Watch"]]) if (i[k]) { const a = el("a", null, label); a.href = i[k]; a.target = "_blank"; a.rel = "noopener"; meta.append(a); }
+  meta.append(el("span", null, i.id));
+  c.append(meta);
+  if (i.status === "new" || i.status === "kept" || i.status === "dropped") {
+    const note = el("textarea", "note"); note.id = "note-" + i.id; note.placeholder = "Note for Claude (optional): angle, change, why you dropped it";
+    note.value = i.note || ""; note.setAttribute("aria-label", "Note for " + (i.title || i.id));
+    note.addEventListener("change", async () => { try { await db.doc("ideas/" + i.id).update({ note: note.value, updated: new Date().toISOString() }); showToast("Note saved", false); } catch (e) { showToast("Note not saved", false); } });
+    if (!big || i.note) c.append(note); else { const add = el("button", "btn", "Add a note"); add.type = "button"; add.onclick = () => { add.replaceWith(note); note.focus(); }; c.append(add); }
+  }
+  const acts = el("div", "row");
+  const B = (label, cls, fn) => { const b = el("button", "btn " + cls + (big ? " big" : ""), label); b.type = "button"; b.onclick = () => fn(i); acts.append(b); };
+  if (i.status === "new") { B("Keep", "keep", keep); B("★ Priority", "star", star); B("Drop", "drop", drop); }
+  else if (i.status === "kept") { B(i.priority ? "Remove ★" : "★ Priority", "star", i.priority ? keep : star); B("Drop", "drop", drop); B("Back to review", "", reset); }
+  else if (i.status === "dropped") { B("Restore", "", reset); }
+  if (acts.childNodes.length) c.append(acts);
+  return c;
+}
+
+function renderStart() {
+  const p = $("startPanel");
+  const kept = ideas.filter(i => i.status === "kept");
+  p.hidden = filter !== "kept" || !kept.length;
+  if (p.hidden) return;
+  p.textContent = "";
+  const sel = document.createElement("select"); sel.id = "batchSize"; sel.setAttribute("aria-label", "How many videos");
+  for (const n of [3, 5, 10]) { const o = el("option", null, String(n)); o.value = n; if (n === 5) o.selected = true; sel.append(o); }
+  const pre = el("pre");
+  const text = () => `Make the next ${sel.value} videos from the Idea Board ${BOARD.channel} (${BOARD.url}). Follow the idea-board skill and IDEA_BOARD.md in ${BOARD.repo}: claim the top kept ideas (priority first), make each one with the make-short skill, and stop at the draft for my review.`;
+  pre.textContent = text(); sel.onchange = () => { pre.textContent = text(); };
+  const copy = el("button", "btn primary", "Copy prompt"); copy.type = "button";
+  copy.onclick = () => { navigator.clipboard.writeText(pre.textContent).then(() => showToast("Prompt copied. Paste it in a new session on " + BOARD.repo, false), () => { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); showToast("Selected. Copy it with your keyboard or long-press.", false); }); };
+  const head = el("div", "row"); head.append(el("strong", null, "Start the next videos"), sel, copy);
+  p.append(head, el("div", "sub", `${kept.length} kept ideas waiting (${kept.filter(i => i.priority).length} priority). Open a new session on ${BOARD.repo} and paste this:`), pre);
+}
+
+function renderFocus() {
+  const f = $("focus"); f.textContent = "";
+  const queue = visible();
+  if (!queue.length) { f.append(el("div", "notice", "Nothing left to review. New ideas appear here as soon as Claude adds them.")); return; }
+  const i = queue[0];
+  f.append(el("div", "keys", `${queue.length} left to review · keys: K keep, P priority, D drop, U undo`), card(i, true));
+  f.dataset.current = i.id;
+}
+function setFocus(on) { focusMode = on; $("modeBtn").textContent = on ? "Show as list" : "Review one by one"; if (on) filter = "new"; }
+$("modeBtn").onclick = () => { setFocus(!focusMode); render(); };
+document.addEventListener("keydown", (e) => {
+  if (!focusMode || e.target.closest("input, textarea, select")) return;
+  const id = $("focus").dataset.current, i = ideas.find(x => x.id === id);
+  const k = e.key.toLowerCase();
+  if (k === "u") return undoLast();
+  if (!i) return;
+  if (k === "k") keep(i); else if (k === "p") star(i); else if (k === "d") drop(i);
+});
+$("q").addEventListener("input", (e) => { query = e.target.value; shown = 60; render(); });
+$("moreBtn").onclick = () => { shown += 60; render(); };
+
+function render() {
+  renderCounts(); renderStart();
+  $("focus").hidden = !focusMode; $("list").hidden = focusMode;
+  if (focusMode) { renderFocus(); $("moreBtn").hidden = true; return; }
+  const list = $("list"); list.textContent = "";
+  const v = visible();
+  if (loaded && !v.length) {
+    const msg = ideas.length ? "No ideas in this view." : `No ideas yet. Ask Claude in a session on ${BOARD.repo}: "Fill the Idea Board ${BOARD.channel} with 200 ideas."`;
+    list.append(el("div", "notice", msg));
+  }
+  for (const i of v.slice(0, shown)) list.append(card(i, false));
+  $("moreBtn").hidden = v.length <= shown;
+}
+
+function setState(title, text) { const s = $("state"); s.hidden = !title; s.textContent = ""; if (title) { s.append(el("strong", null, title), text); } }
+
+render();
+(async () => {
+  db = window.claude && window.claude.use ? await window.claude.use("db") : null;
+  if (!db) { setState("The board can't load its data here.", "Open it in Claude while signed in to the account that owns it."); return; }
+  const timer = setTimeout(() => setState("Still connecting…", "The saved ideas haven't arrived yet. They will show up here as soon as they do."), 10000);
+  db.collection("ideas").onSnapshot((snap) => {
+    ideas = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+    if (!snap.metadata.fromCache) { loaded = true; clearTimeout(timer); setState(null); }
+    render();
+  }, (e) => { clearTimeout(timer); setState("The board stopped updating.", "Reload the page to reconnect. (" + (e && e.code) + ")"); });
+})();
+</script>
