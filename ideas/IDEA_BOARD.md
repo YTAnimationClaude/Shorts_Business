@@ -12,7 +12,7 @@ One collection, `ideas`, one document per idea. The document id is the idea's **
 |---|---|---|
 | `title` | Claude | Working title, as it could appear on YouTube |
 | `summary` | Claude | **Required.** 2-4 plain sentences that make the idea unambiguous on their own: who or what, where, when, what happens, and the key number. The owner decides from the card alone, so a title is never enough. |
-| `hook` | Claude | The first spoken line |
+| `hook` | Claude | The first spoken line, written like a title (see "Hooks" below) |
 | `reveal` | Claude | The fact held back for the last line (CLAUDE.md, "Retention") |
 | `why` | Claude | Why it can go viral: the proven pattern or comparable hit |
 | `source`, `source_url` | Claude | Where the main fact can be checked |
@@ -30,6 +30,17 @@ One collection, `ideas`, one document per idea. The document id is the idea's **
 - Only the owner moves an idea out of `new`, and only the owner drops or restores ideas. Claude never keeps, stars or drops an idea itself.
 - Claude sets `new` (when adding) and `in_production`, `draft`, `published`. If the owner rejects a draft or the video cannot be made, write `note` and ask the owner; do not delete the idea.
 - Never delete documents: the board is the record of what was considered.
+
+## Hooks: write them like titles (owner's standing instruction, 2026-11-25)
+The owner found that the titles on the Idea Board work better as openings than the hooks did. Why: a good title states the whole promise of the video in one short, concrete, surprising claim ("The CIA turned a cat into a spy"), so the viewer knows at once what they will get and wants it. Many hooks were teasers that promise nothing ("Then this.", "Worse followed.", "He kept going."), or opened on a name nobody knows ("Betty Lou Oliver survived the plane..."). The owner's own fixes show the target: "he lost two fingers, then hung from a clock"; "the Civil War started and ended at his house"; "don't say his name, say this man". So the hook, the first spoken line, is written like a title:
+1. **State the promise as a claim.** The single most surprising thing the video is about, the thing the title promises, said as a plain statement of fact. A question only when the question itself is the surprise ("Why is Greenland covered in ice?").
+2. **Concrete and complete.** Who or what, plus the astonishing thing, with the number or detail that makes it land. No vague teasers ("then this", "it gets worse", "you won't believe what happened").
+3. **No unknown names.** "This man", "a 15-year-old", "a baker", "this town" until the name means something to the viewer. Famous names (Lincoln, Einstein, the CIA, Texas) stay: they are part of the surprise.
+4. **Short and sayable:** about 5 to 12 words, two or three seconds aloud, easy to say.
+5. **Often the title itself, said aloud, is the best hook**: then use it. When the title is a label or a question, turn it into the claim it promises. The hook may say more than the title, never less.
+6. **Never the reveal.** The answer stays for the last line (CLAUDE.md, Retention).
+
+The first spoken line of the video is the idea's hook, so this rule also applies when a session writes the script. When a hook was rewritten under this rule, the old one is kept in the field `hook_previous`.
 
 ## Rules for every session
 - **Writes need the version.** Read an idea (`get`, `list` or `query`) and pass its `version` as `if_version` on every `update`. Creating a new idea needs none. Write up to 50 ideas per `batch`.
