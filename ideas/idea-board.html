@@ -167,7 +167,9 @@ function showToast(text, canUndo = true) {
 }
 $("toastUndo").onclick = undoLast;
 
-const autoSoon = () => setTimeout(autoStart, 1200);
+// One auto-start at a time: taps in quick succession only push the next run back (debounce), and a call during a run schedules one more run after it.
+let autoTimer = null;
+const autoSoon = () => { clearTimeout(autoTimer); autoTimer = setTimeout(autoStart, 1500); };
 const keep = (i) => setStatus(i, { status: "kept", priority: false }, "Kept").then(autoSoon);
 const star = (i) => setStatus(i, { status: "kept", priority: true }, "Kept as priority").then(autoSoon);
 const drop = (i) => setStatus(i, { status: "dropped", priority: false }, "Dropped").then(autoSoon);
@@ -181,13 +183,20 @@ async function fireJob(i, job) {
     await launch(`${BOARD.channel} · ${job} ${i.id}`, `job=${job} slug=${i.id}`);
     showToast("Queued: Claude starts on " + (i.title || i.id) + " within 30 minutes (within an hour between 2:00 and 12:00)", false);
   } catch (e) {
-    showToast("Saved, but not queued. The 4-hourly check will start it, or tap Retry.", false);
+    // Mark it so the next auto-start (or the 4-hourly check) queues it again at once.
+    try { await db.doc("ideas/" + i.id).update({ queue_failed: nowIso() }); } catch (_) {}
+    showToast("Saved, but not queued yet. It is retried automatically, or tap Retry.", false);
   }
 }
 // Jobs go into the `jobs` queue (one document per idea and job, so a requeue never duplicates); the shared "Idea Board dispatcher" session checks it every 30 minutes (hourly 02:00-12:00 CET) and starts one Opus 5.5 high session per job (ideas/AUTOMATION.md).
 async function launch(title, jobLine) {
   const id = jobLine.replace(/[^A-Za-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "");
-  await db.doc("jobs/" + id).set({ title, line: jobLine, status: "queued", requested: nowIso() });
+  let err = null;
+  for (let a = 0; a < 3; a++) {
+    try { await db.doc("jobs/" + id).set({ title, line: jobLine, status: "queued", requested: nowIso() }); return; }
+    catch (e) { err = e; await new Promise(r => setTimeout(r, 800 * (a + 1))); }
+  }
+  throw err;
 }
 
 // Feedback learner: after 5 new feedback notes, or within a day of the first unprocessed one.
@@ -238,24 +247,39 @@ function renderLearn() {
 
 async function startJob(i, patch, job) {
   try {
-    const p = { ...patch, job, job_requested: nowIso(), updated: nowIso(), worker: { __delete__: true }, worker_started: { __delete__: true }, heartbeat: { __delete__: true }, progress: { __delete__: true }, error: { __delete__: true } };
+    const p = { ...patch, job, job_requested: nowIso(), updated: nowIso(), worker: { __delete__: true }, worker_started: { __delete__: true }, heartbeat: { __delete__: true }, progress: { __delete__: true }, error: { __delete__: true }, queue_failed: { __delete__: true } };
     for (const k of Object.keys(p)) if (p[k] && p[k].__delete__) p[k] = null;
     await db.doc("ideas/" + i.id).update(p);
   } catch (e) { showToast("Not saved. Check your connection and try again.", false); return false; }
   await fireJob(i, job);
   return true;
 }
+let autoRunning = false, autoAgain = false, startNowFlag = false;
 async function autoStart() {
   if (!BOARD.auto || !db) return;
+  if (autoRunning) { autoAgain = true; return; }
+  autoRunning = true;
+  try { await autoStartOnce(); }
+  catch (e) { /* a failed write is retried on the next run */ }
+  finally {
+    autoRunning = false;
+    if (autoAgain) { autoAgain = false; autoSoon(); }
+  }
+}
+async function autoStartOnce() {
   // Feedback learner and new ideas run whatever is kept.
   await maybeLearn();
   await maybeRefill();
   // Requeue jobs no worker picked up within 75 minutes (the dispatcher checks hourly at night).
-  for (const i of ideas.filter(i => i.job && !i.error && (i.restarts || 0) < 2 && PIPE.includes(i.status) && !i.worker_started && i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60000)) await startJob(i, { restarts: (i.restarts || 0) + 1 }, i.job);
+  // Queue again at once a job whose queue write failed (queue_failed).
+  for (const i of ideas.filter(i => i.job && !i.error && PIPE.includes(i.status) && !i.worker_started && i.queue_failed)) await startJob(i, {}, i.job);
+  for (const i of ideas.filter(i => i.job && !i.error && !i.queue_failed && (i.restarts || 0) < 2 && PIPE.includes(i.status) && !i.worker_started && i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60000)) await startJob(i, { restarts: (i.restarts || 0) + 1 }, i.job);
   const inPipe = ideas.filter(i => PIPE.includes(i.status) || i.status === "voice_review" || i.status === "final_review").length;
   const kept = ideas.filter(i => i.status === "kept" && !i.job && !i.error)
     .sort((a, b) => (b.priority === true) - (a.priority === true) || String(a.decided || "").localeCompare(String(b.decided || "")));
-  if (kept.length < BOARD.auto.threshold) return;
+  const threshold = startNowFlag ? 1 : BOARD.auto.threshold;
+  startNowFlag = false;
+  if (kept.length < threshold) return;
   // At most 18 in the pipeline (made or waiting for review, until published), at most 10 being worked on at once.
   const working = ideas.filter(i => PIPE.includes(i.status)).length;
   const free = Math.max(0, Math.min(BOARD.auto.cap - inPipe, BOARD.auto.working - working));
@@ -371,7 +395,7 @@ function renderStart() {
     const waiting = kept.filter(i => !i.job).length, need = Math.max(0, BOARD.auto.threshold - waiting);
     p.append(el("strong", null, "Automatic production is on"), el("div", "sub", need ? `${waiting} kept. Claude starts making videos when ${BOARD.auto.threshold} are kept (${need} more). Up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once. Drafts arrive in Approve voice.` : `${waiting} kept ideas are waiting for a free place (up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once).`));
     const go = el("button", "btn primary", "Start now"); go.type = "button"; go.disabled = !waiting;
-    go.onclick = async () => { const t = BOARD.auto.threshold; BOARD.auto.threshold = 1; await autoStart(); BOARD.auto.threshold = t; };
+    go.onclick = () => { startNowFlag = true; clearTimeout(autoTimer); autoStart(); };
     p.append(go);
     return;
   }
