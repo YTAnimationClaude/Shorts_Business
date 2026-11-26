@@ -1,0 +1,82 @@
+{
+  "title": "A Pepsi ad offered a fighter jet for 7 million points",
+  "series": "The Scheme",
+  "idea": "pepsi-points-fighter-jet",
+  "headline": ["PEPSI'S FIGHTER JET", "FOR 7 MILLION POINTS"],
+  "reveal": "By the time the judge ruled, Pepsi had changed the ad: the jet now cost 700 million Pepsi Points.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board, 2026-11-26.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "A Pepsi ad offered a fighter jet for 7 million Pepsi Points.",
+      "say": "A Pepsi ad offered a FIGHTER JET for seven million Pepsi Points."
+    },
+    {
+      "id": "joke",
+      "text": "Pepsi meant the jet as a joke."
+    },
+    {
+      "id": "catalog",
+      "text": "But its catalog also sold points at 10 cents each.",
+      "say": "But its catalog also sold points, at ten cents EACH."
+    },
+    {
+      "id": "math",
+      "text": "A student did the math: 7 million points came to about $700,000 for a jet worth tens of millions.",
+      "say": "A student did the math: seven million points came to about seven hundred THOUSAND dollars, for a jet worth TENS of millions."
+    },
+    {
+      "id": "check",
+      "text": "In 1996 he mailed Pepsi 15 real points and a check for $700,008.50.",
+      "say": "In nineteen ninety-six he mailed Pepsi fifteen real points, and a check for seven hundred thousand and eight dollars and fifty cents."
+    },
+    {
+      "id": "sued",
+      "text": "Pepsi sent the check back so he sued."
+      ,"say": "Pepsi sent the check BACK. So he sued."
+    },
+    {
+      "id": "judge",
+      "text": "In 1999 a federal judge ruled that no reasonable person could have taken the ad as a real offer.",
+      "say": "In nineteen ninety-nine, a federal judge ruled that no reasonable person could have taken the ad as a REAL offer."
+    },
+    {
+      "id": "reveal",
+      "text": "By then Pepsi had changed one number in the ad. The jet now cost 700 million Pepsi Points.",
+      "say": "By then, Pepsi had changed one number in the ad. The jet now cost seven HUNDRED million Pepsi Points.",
+      "gap": 0
+    }
+  ],
+  "careful": "Jet value differs by source ($23M-$37M): the script says only 'tens of millions'. Pepsi never cashed the check. Leonard's age differs by source (20 or 21): no age is given. '700 million' must not appear in the title, headline, description, thumbnail or anywhere on screen before the last beat.",
+  "sources": [
+    {
+      "claim": "The Pepsi Stuff TV commercial showed a Harrier jet for 7,000,000 Pepsi Points; the catalog let a shortfall of points be bought at 10 cents each, with at least 15 original Pepsi Points per order; on or about March 27, 1996 the plaintiff submitted an order form, 15 original Pepsi Points and a check for $700,008.50 (6,999,985 points x $0.10 = $699,998.50, plus $10 shipping and handling); Pepsi's fulfillment house rejected the order and returned the check, writing that the jet in the commercial was 'fanciful' and 'simply included to create a humorous and entertaining ad'. Judge Kimba Wood granted Pepsi summary judgment on August 5, 1999: 'no objective person could reasonably have concluded that the commercial actually offered consumers a Harrier Jet.'",
+      "url": "https://law.justia.com/cases/federal/district-courts/FSupp2/88/116/2579076/",
+      "checked": "2026-11-26. Leonard v. Pepsico, Inc., 88 F. Supp. 2d 116 (S.D.N.Y. 1999). The opinion's hosts (Justia, CourtListener, FindLaw, Casetext) could not be opened from this environment; the figures and quotes were read from the opinion's text as returned by web search (casebook excerpt, Scribd copy), the Second Circuit's summary of the holding on Justia, Wikipedia and CBS News."
+    },
+    {
+      "claim": "Affirmed 'for substantially the reasons stated in Judge Wood's opinion', Leonard v. Pepsico, Inc., 210 F.3d 88 (2d Cir. 2000) (per curiam).",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F3/210/88/483989/",
+      "checked": "2026-11-26 via web search and Wikipedia."
+    },
+    {
+      "claim": "Pepsi kept airing the commercial with the jet's price changed to 700,000,000 Pepsi Points (and a 'just kidding' line). The change came in 1996, so 'by then' (the 1999 ruling) holds.",
+      "url": "https://www.cbsnews.com/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet/",
+      "checked": "2026-11-26 via web search: CBS News (January 29, 2015), Wikipedia 'Leonard v. Pepsico, Inc.' (Aftermath), Snopes; the opinion itself also notes the re-shot commercial."
+    },
+    {
+      "claim": "A Harrier is worth tens of millions of dollars: estimates of $23 million (court-era figure), $33 million (The Hustle) and $37.4 million (Wikipedia) all qualify.",
+      "url": "https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc.",
+      "checked": "2026-11-26, Wikipedia read directly; The Hustle via web search."
+    },
+    {
+      "claim": "John Leonard was a student in Washington state (reported as a 20- or 21-year-old business student); he lined up investors for the money.",
+      "url": "https://www.spokesman.com/stories/1996/aug/07/man-sues-pepsi-for-refusing-him-jet-fighter-he/",
+      "checked": "2026-11-26 via web search (Spokesman-Review 1996, Snopes, The Hustle)."
+    }
+  ],
+  "notes": "Arithmetic: 7,000,000 points x $0.10 = $700,000 ('about $700,000'). The check: (7,000,000 - 15) x $0.10 = $699,998.50 + $10.00 shipping = $700,008.50. 700,000,000 / 7,000,000 = 100 times the first price. 'Pepsi' is plain text; the can and the jet are generic drawings (no logos, no trademarked characters). On screen: no source line, no small print; the 700 million appears only in the last beat."
+}
