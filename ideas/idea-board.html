@@ -253,7 +253,7 @@ async function autoStart() {
   // Requeue jobs no worker picked up within 75 minutes (the dispatcher checks hourly at night).
   for (const i of ideas.filter(i => i.job && !i.worker_started && i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60000)) await startJob(i, {}, i.job);
   const inPipe = ideas.filter(i => PIPE.includes(i.status) || i.status === "voice_review" || i.status === "final_review").length;
-  const kept = ideas.filter(i => i.status === "kept" && !i.job)
+  const kept = ideas.filter(i => i.status === "kept" && !i.job && !i.error)
     .sort((a, b) => (b.priority === true) - (a.priority === true) || String(a.decided || "").localeCompare(String(b.decided || "")));
   if (kept.length < BOARD.auto.threshold) return;
   // At most 18 in the pipeline (made or waiting for review, until published), at most 10 being worked on at once.
@@ -271,7 +271,7 @@ async function requestChanges(i, text) {
   autoSoon();
 }
 const JOB_FOR = { in_production: "build", voicing: "voice", revising: "revise", publishing: "publish" };
-const retry = (i) => startJob(i, { restarts: (i.restarts || 0) + 1 }, i.job || JOB_FOR[i.status] || "build");
+const retry = (i) => startJob(i, { restarts: 0 }, i.job || JOB_FOR[i.status] || "build");
 function ago(iso) { if (!iso) return ""; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? m + " min ago" : Math.round(m / 60) + " h ago"; }
 
 function field(label, text, cls) {
@@ -350,7 +350,8 @@ function card(i, big) {
     if (i.status === "voice_review") B("Approve voice", "keep", approveVoice); else B("Approve & publish", "keep", approvePublish);
     B("Request changes", "", () => requestChanges(i, ta.value));
   } else if (BOARD.auto && PIPE.includes(i.status)) {
-    const stuck = i.error || (i.worker_started ? Date.now() - Date.parse(i.worker_started) > 3 * 3600e3 : i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60e3);
+    const alive = i.heartbeat && Date.now() - Date.parse(i.heartbeat) < 90 * 60e3;
+    const stuck = i.error || (!alive && (i.worker_started ? Date.now() - Date.parse(i.worker_started) > 3 * 3600e3 : i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60e3));
     if (stuck) B("Retry", "", retry);
   }
   if (i.status === "new") { B("Keep", "keep", keep); B("★ Priority", "star", star); B("Drop", "drop", drop); }
