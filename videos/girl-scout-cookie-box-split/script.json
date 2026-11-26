@@ -1,6 +1,11 @@
 {
   "title": "Who gets the $6 you pay for Girl Scout cookies?",
   "series": "Where Your Money Goes",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "SBszo3Zhb7GM8gow1On4",
   "idea": "girl-scout-cookie-box-split (Idea Board)",
   "headline": [
     "WHO GETS THE $6",
@@ -10,7 +15,7 @@
   "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
