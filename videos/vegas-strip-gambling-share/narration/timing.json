@@ -1,0 +1,568 @@
+{
+ "duration": 31.796,
+ "wpm": 184,
+ "voice_speed": 0.979,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Most of the money on the Las Vegas Strip doesn't come from gambling.",
+   "start": 0.1,
+   "end": 3.985,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Most",
+     "t": 0.1,
+     "end": 0.32
+    },
+    {
+     "w": "of",
+     "t": 0.32,
+     "end": 0.5
+    },
+    {
+     "w": "the",
+     "t": 0.5,
+     "end": 0.6
+    },
+    {
+     "w": "money",
+     "t": 0.6,
+     "end": 0.92
+    },
+    {
+     "w": "on",
+     "t": 0.92,
+     "end": 1.28
+    },
+    {
+     "w": "the",
+     "t": 1.28,
+     "end": 1.4
+    },
+    {
+     "w": "Las",
+     "t": 1.4,
+     "end": 1.6
+    },
+    {
+     "w": "Vegas",
+     "t": 1.6,
+     "end": 1.9
+    },
+    {
+     "w": "Strip",
+     "t": 1.9,
+     "end": 2.38
+    },
+    {
+     "w": "doesn't",
+     "t": 2.38,
+     "end": 2.86
+    },
+    {
+     "w": "come",
+     "t": 2.86,
+     "end": 3.06
+    },
+    {
+     "w": "from",
+     "t": 3.06,
+     "end": 3.26
+    },
+    {
+     "w": "gambling.",
+     "t": 3.26,
+     "end": 3.985
+    }
+   ]
+  },
+  {
+   "id": "years",
+   "text": "It hasn't for 27 years in a row.",
+   "start": 4.145,
+   "end": 6.517,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "It",
+     "t": 4.145,
+     "end": 4.225
+    },
+    {
+     "w": "hasn't",
+     "t": 4.225,
+     "end": 4.565
+    },
+    {
+     "w": "for",
+     "t": 4.565,
+     "end": 4.705
+    },
+    {
+     "w": "27",
+     "t": 4.705,
+     "end": 5.065
+    },
+    {
+     "w": "years",
+     "t": 5.065,
+     "end": 5.725
+    },
+    {
+     "w": "in",
+     "t": 5.725,
+     "end": 5.965
+    },
+    {
+     "w": "a",
+     "t": 5.965,
+     "end": 6.045
+    },
+    {
+     "w": "row.",
+     "t": 6.045,
+     "end": 6.517
+    }
+   ]
+  },
+  {
+   "id": "total",
+   "text": "In one year, the Strip's big casinos took in $21 billion.",
+   "start": 6.677,
+   "end": 10.846,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "In",
+     "t": 6.677,
+     "end": 6.757
+    },
+    {
+     "w": "one",
+     "t": 6.757,
+     "end": 6.937
+    },
+    {
+     "w": "year,",
+     "t": 6.937,
+     "end": 7.337
+    },
+    {
+     "w": "the",
+     "t": 7.337,
+     "end": 7.377
+    },
+    {
+     "w": "Strip's",
+     "t": 7.377,
+     "end": 7.757
+    },
+    {
+     "w": "big",
+     "t": 7.757,
+     "end": 7.937
+    },
+    {
+     "w": "casinos",
+     "t": 7.937,
+     "end": 8.257
+    },
+    {
+     "w": "took",
+     "t": 8.257,
+     "end": 8.857
+    },
+    {
+     "w": "in",
+     "t": 8.857,
+     "end": 9.057
+    },
+    {
+     "w": "$21",
+     "t": 9.057,
+     "end": 9.617
+    },
+    {
+     "w": "billion.",
+     "t": 9.617,
+     "end": 10.846
+    }
+   ]
+  },
+  {
+   "id": "cut",
+   "text": "Take one of those dollars and cut it by where it came from.",
+   "start": 11.006,
+   "end": 14.138,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Take",
+     "t": 11.006,
+     "end": 11.166
+    },
+    {
+     "w": "one",
+     "t": 11.166,
+     "end": 11.366
+    },
+    {
+     "w": "of",
+     "t": 11.366,
+     "end": 11.446
+    },
+    {
+     "w": "those",
+     "t": 11.446,
+     "end": 11.626
+    },
+    {
+     "w": "dollars",
+     "t": 11.626,
+     "end": 12.166
+    },
+    {
+     "w": "and",
+     "t": 12.166,
+     "end": 12.546
+    },
+    {
+     "w": "cut",
+     "t": 12.546,
+     "end": 12.766
+    },
+    {
+     "w": "it",
+     "t": 12.766,
+     "end": 12.906
+    },
+    {
+     "w": "by",
+     "t": 12.906,
+     "end": 13.106
+    },
+    {
+     "w": "where",
+     "t": 13.106,
+     "end": 13.386
+    },
+    {
+     "w": "it",
+     "t": 13.386,
+     "end": 13.466
+    },
+    {
+     "w": "came",
+     "t": 13.466,
+     "end": 13.686
+    },
+    {
+     "w": "from.",
+     "t": 13.686,
+     "end": 14.138
+    }
+   ]
+  },
+  {
+   "id": "rooms",
+   "text": "The biggest piece comes from hotel rooms: about a third of every dollar.",
+   "start": 14.298,
+   "end": 18.28,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "The",
+     "t": 14.298,
+     "end": 14.378
+    },
+    {
+     "w": "biggest",
+     "t": 14.378,
+     "end": 14.658
+    },
+    {
+     "w": "piece",
+     "t": 14.658,
+     "end": 14.978
+    },
+    {
+     "w": "comes",
+     "t": 14.978,
+     "end": 15.338
+    },
+    {
+     "w": "from",
+     "t": 15.338,
+     "end": 15.558
+    },
+    {
+     "w": "hotel",
+     "t": 15.558,
+     "end": 15.778
+    },
+    {
+     "w": "rooms:",
+     "t": 15.778,
+     "end": 16.638
+    },
+    {
+     "w": "about",
+     "t": 16.638,
+     "end": 16.798
+    },
+    {
+     "w": "a",
+     "t": 16.798,
+     "end": 16.918
+    },
+    {
+     "w": "third",
+     "t": 16.918,
+     "end": 17.198
+    },
+    {
+     "w": "of",
+     "t": 17.198,
+     "end": 17.398
+    },
+    {
+     "w": "every",
+     "t": 17.398,
+     "end": 17.678
+    },
+    {
+     "w": "dollar.",
+     "t": 17.678,
+     "end": 18.28
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "text": "Restaurants and bars bring in about another quarter.",
+   "start": 18.44,
+   "end": 21.29,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Restaurants",
+     "t": 18.44,
+     "end": 18.98
+    },
+    {
+     "w": "and",
+     "t": 18.98,
+     "end": 19.06
+    },
+    {
+     "w": "bars",
+     "t": 19.06,
+     "end": 19.4
+    },
+    {
+     "w": "bring",
+     "t": 19.4,
+     "end": 19.86
+    },
+    {
+     "w": "in",
+     "t": 19.86,
+     "end": 20.08
+    },
+    {
+     "w": "about",
+     "t": 20.08,
+     "end": 20.32
+    },
+    {
+     "w": "another",
+     "t": 20.32,
+     "end": 20.66
+    },
+    {
+     "w": "quarter.",
+     "t": 20.66,
+     "end": 21.29
+    }
+   ]
+  },
+  {
+   "id": "rest",
+   "text": "Then come the shows, the shops and everything else.",
+   "start": 21.45,
+   "end": 24.238,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Then",
+     "t": 21.45,
+     "end": 21.63
+    },
+    {
+     "w": "come",
+     "t": 21.63,
+     "end": 21.83
+    },
+    {
+     "w": "the",
+     "t": 21.83,
+     "end": 22.01
+    },
+    {
+     "w": "shows,",
+     "t": 22.01,
+     "end": 22.59
+    },
+    {
+     "w": "the",
+     "t": 22.59,
+     "end": 22.63
+    },
+    {
+     "w": "shops",
+     "t": 22.63,
+     "end": 22.93
+    },
+    {
+     "w": "and",
+     "t": 22.93,
+     "end": 23.21
+    },
+    {
+     "w": "everything",
+     "t": 23.21,
+     "end": 23.59
+    },
+    {
+     "w": "else.",
+     "t": 23.59,
+     "end": 24.238
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "text": "The tables and slot machines Vegas is famous for get what's left.",
+   "start": 24.398,
+   "end": 28.118,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "The",
+     "t": 24.398,
+     "end": 24.458
+    },
+    {
+     "w": "tables",
+     "t": 24.458,
+     "end": 24.818
+    },
+    {
+     "w": "and",
+     "t": 24.818,
+     "end": 25.078
+    },
+    {
+     "w": "slot",
+     "t": 25.078,
+     "end": 25.338
+    },
+    {
+     "w": "machines",
+     "t": 25.338,
+     "end": 25.698
+    },
+    {
+     "w": "Vegas",
+     "t": 25.698,
+     "end": 26.118
+    },
+    {
+     "w": "is",
+     "t": 26.118,
+     "end": 26.518
+    },
+    {
+     "w": "famous",
+     "t": 26.518,
+     "end": 26.938
+    },
+    {
+     "w": "for",
+     "t": 26.938,
+     "end": 27.278
+    },
+    {
+     "w": "get",
+     "t": 27.278,
+     "end": 27.458
+    },
+    {
+     "w": "what's",
+     "t": 27.458,
+     "end": 27.758
+    },
+    {
+     "w": "left.",
+     "t": 27.758,
+     "end": 28.118
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Only 26 cents of every dollar came from gambling.",
+   "start": 28.278,
+   "end": 31.646,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Only",
+     "t": 28.278,
+     "end": 28.538
+    },
+    {
+     "w": "26",
+     "t": 28.538,
+     "end": 28.878
+    },
+    {
+     "w": "cents",
+     "t": 28.878,
+     "end": 29.438
+    },
+    {
+     "w": "of",
+     "t": 29.438,
+     "end": 29.698
+    },
+    {
+     "w": "every",
+     "t": 29.698,
+     "end": 29.958
+    },
+    {
+     "w": "dollar",
+     "t": 29.958,
+     "end": 30.398
+    },
+    {
+     "w": "came",
+     "t": 30.398,
+     "end": 30.678
+    },
+    {
+     "w": "from",
+     "t": 30.678,
+     "end": 30.938
+    },
+    {
+     "w": "gambling.",
+     "t": 30.938,
+     "end": 31.646
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Most of Las Vegas's money doesn't come from gambling",
+  "series": "The Real Business",
+  "idea": "vegas-strip-gambling-share",
+  "headline": ["MOST VEGAS MONEY", "ISN'T GAMBLING"],
+  "reveal": "Only 26 cents of every dollar the Strip's casinos took in came from gambling.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board, 2026-11-26.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Most of the money on the Las Vegas Strip doesn't come from gambling.",
+      "say": "Most of the money on the Las Vegas Strip DOESN'T come from gambling."
+    },
+    {
+      "id": "years",
+      "text": "It hasn't for 27 years in a row.",
+      "say": "It hasn't for twenty-seven YEARS in a row."
+    },
+    {
+      "id": "total",
+      "text": "In one year, the Strip's big casinos took in $21 billion.",
+      "say": "In one year, the Strip's big casinos took in twenty-one BILLION dollars."
+    },
+    {
+      "id": "cut",
+      "text": "Take one of those dollars and cut it by where it came from."
+    },
+    {
+      "id": "rooms",
+      "text": "The biggest piece comes from hotel rooms: about a third of every dollar.",
+      "say": "The biggest piece comes from hotel ROOMS: about a THIRD of every dollar."
+    },
+    {
+      "id": "food",
+      "text": "Restaurants and bars bring in about another quarter.",
+      "say": "Restaurants and bars bring in about another QUARTER."
+    },
+    {
+      "id": "rest",
+      "text": "Then come the shows, the shops and everything else."
+    },
+    {
+      "id": "setup",
+      "text": "The tables and slot machines Vegas is famous for get what's left.",
+      "say": "The tables and slot machines Vegas is FAMOUS for get what's left."
+    },
+    {
+      "id": "reveal",
+      "text": "Only 26 cents of every dollar came from gambling.",
+      "say": "Only TWENTY-SIX cents of every dollar came from gambling.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Nevada Gaming Control Board, Nevada Gaming Abstract 2025 (state fiscal year July 1, 2024 to June 30, 2025; casinos with gaming revenue of $1 million or more), Las Vegas Strip: total revenue $21,077,838,684 (down 3.7%), gaming revenue $5,509,848,670 (down 3.7%), net income $154,188,391 (down 81.2%). Recomputed here: 5,509,848,670 / 21,077,838,684 = 26.14%, so 26 cents of every dollar; non-gaming 21,077,838,684 - 5,509,848,670 = $15,567,990,014 = 73.86%.",
+      "url": "https://www.gaming.nv.gov/siteassets/content/about/abstract/nevada-gaming-abstract-2025-press-release.pdf",
+      "checked": "2026-11-26. The Control Board's site could not be opened from this environment (proxy 403); the table was read from the press release through web search, and the 26.1% share and $15.6 billion non-gaming total match three news reports of the Abstract (CDC Gaming Reports, Casino.org, Casinos.com)."
+    },
+    {
+      "claim": "Nevada Gaming Abstract 2025 press release: gaming was 26.1% of total Strip revenue, the same proportion as 2024, and it was the 27th consecutive year in which gaming revenue was less than half of total Strip revenue.",
+      "url": "https://www.gaming.nv.gov/siteassets/content/about/abstract/nevada-gaming-abstract-2025-press-release.pdf",
+      "checked": "2026-11-26, via web search of the release and Casinos.com's report of it (https://www.casinos.com/us/news/gambling-only-makes-up-26-1-of-vegas-strip-casino-revenue)."
+    },
+    {
+      "claim": "Strip revenue by department, FY2025 (Abstract, as reported): hotel rooms 33.5% of total revenue, the largest category (0.335 x $21.08 billion = $7.06 billion, 'about a third'); food $3.99 billion and beverage $1.58 billion, together $5.57 billion = 26.4% ('about another quarter'). Shows, retail and other: 100 - 26.1 - 33.5 - 26.4 = 14.0% (derived, not stated in the reports). The scene draws the dollar cut at 33.5 / 26.4 / 14.0 / 26.1.",
+      "url": "https://www.casino.org/vitalvegas/shocker-downtown-more-profitable-than-the-strip-strip-casino-profits-take-81-nose-dive-last-year/",
+      "checked": "2026-11-26, via web search (rooms 33.5% from Casino.org's Vital Vegas report of the Abstract; food and beverage totals from Casino.org's report of the same Abstract). The Abstract's department table itself could not be opened here; recheck before publishing if the PDF becomes reachable."
+    }
+  ],
+  "notes": "'In one year' is Nevada's fiscal year 2025 (July 2024 to June 2025), not the calendar year. Figures cover the Strip casinos with $1 million or more in gaming revenue, which the Abstract reports on ('big casinos'). Revenue here is the Abstract's revenue by department; comps (free rooms and meals given to gamblers) affect how revenue is booked between departments. Gambling is not called unprofitable anywhere. The food and drink slice (26.4%) and the gambling slice (26.1%) are almost the same width; both are drawn to scale. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the sources are listed here only. Owner's note on the idea (2026-11-26): 'Say in the hook, most las vegas money do not come from gambling' -> the hook and the title say it; the reveal is the exact share, 26 cents."
+}
