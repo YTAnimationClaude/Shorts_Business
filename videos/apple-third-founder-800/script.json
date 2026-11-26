@@ -1,0 +1,82 @@
+{
+  "title": "Apple's third founder sold his share for $800",
+  "series": "The Deal",
+  "idea": "apple-third-founder-800",
+  "headline": [
+    "APPLE'S THIRD FOUNDER",
+    "SOLD HIS SHARE FOR $800"
+  ],
+  "reveal": "Ten percent of Apple today is worth more than $500 billion.",
+  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board, 2026-11-26.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Apple's third founder sold his share for $800.",
+      "say": "Apple's THIRD founder sold his share for eight hundred dollars."
+    },
+    {
+      "id": "start",
+      "text": "On April 1, 1976, Steve Jobs and Steve Wozniak signed a partnership with a third man, Ronald Wayne.",
+      "say": "On April first, nineteen seventy-six, Steve Jobs and Steve Wozniak signed a partnership with a third man, Ronald WAYNE."
+    },
+    {
+      "id": "split",
+      "text": "Jobs got 45%. Wozniak got 45. Wayne got 10, and the deciding vote.",
+      "say": "Jobs got forty-five percent. Wozniak got forty-five. Wayne got TEN, and the deciding vote."
+    },
+    {
+      "id": "risk",
+      "text": "But in a partnership, every partner owes the debts, and Wayne said he was the only one with assets to lose.",
+      "say": "But in a partnership, EVERY partner owes the debts, and Wayne said he was the only one with assets to lose."
+    },
+    {
+      "id": "exit",
+      "text": "Twelve days later, he signed himself out for $800.",
+      "say": "TWELVE days later, he signed himself out for eight hundred dollars."
+    },
+    {
+      "id": "more",
+      "text": "Later he took $1,500 more to give up any claim.",
+      "say": "Later he took fifteen hundred dollars more to give up any claim."
+    },
+    {
+      "id": "auction",
+      "text": "In 2011, the papers he signed sold at auction for $1.6 million.",
+      "say": "In twenty eleven, the papers he signed sold at auction for one point six MILLION dollars."
+    },
+    {
+      "id": "reveal",
+      "text": "Ten percent of Apple today is worth more than $500 billion.",
+      "say": "Ten percent of Apple today is worth more than five hundred BILLION dollars.",
+      "gap": 0
+    }
+  ],
+  "careful": "It was a 10% partnership interest, not shares; dilution makes 'what he would have today' hypothetical, so the last line states only what 10% of Apple's market value is today, not what Wayne would own. Wayne says he has no regrets; he is never framed as a fool. The $500 billion figure must not appear in the title, headline, description, thumbnail or anywhere before the last beat; Apple's market value is never shown before it either (it would give the answer away).",
+  "sources": [
+    {
+      "claim": "Apple was founded as a partnership on April 1, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne; Jobs and Wozniak 45% each, Wayne 10%, partly to settle disputes between the two (the deciding vote). Twelve days later (amendment of April 12, 1976) Wayne withdrew: his obligations passed to Jobs and Wozniak and he was paid $800. He later received $1,500 more for giving up any further claim.",
+      "url": "https://www.snopes.com/fact-check/third-apple-cofounder/",
+      "checked": "2026-11-26 via web search: Snopes, Fortune (April 1, 2016; December 12, 2025), Time (2016), Wikipedia (Ronald Wayne). The $800 is written in the withdrawal agreement itself (Sotheby's lot below; ABC News, November 2011). The year of the $1,500 payment is not given consistently, so the script says only 'later'. Wozniak has said in one interview that Wayne left after a few months; the documents give April 12, 1976."
+    },
+    {
+      "claim": "Wayne's reason, in his own account: in a partnership every partner is personally liable for the debts of any partner (Jobs had borrowed $15,000 for the first order), and Wayne, unlike Jobs and Wozniak, had assets creditors could take. Told as his ('Wayne said').",
+      "url": "https://en.wikipedia.org/wiki/Ronald_Wayne",
+      "checked": "2026-11-26 via web search; the same account in Fortune (2016, 2025) and Time (2016)."
+    },
+    {
+      "claim": "Sotheby's New York, December 13, 2011, Fine Books and Manuscripts, lot 241: Apple's founding partnership contract of April 1, 1976 with Wayne's withdrawal agreement, signed by Jobs, Wozniak and Wayne; estimate $100,000-150,000; sold for $1,594,500 with buyer's premium (hammer price about $1.35 million), to Eduardo Cisneros. Said as '$1.6 million'.",
+      "url": "https://sothebys.com/en/auctions/ecatalogue/2011/fine-books-manuscripts-n08811/lot.241.html",
+      "checked": "2026-11-26 via web search: Computerworld and MacRumors (December 13, 2011), phys.org (AFP). Sotheby's later removed the price from the listing (MacRumors)."
+    },
+    {
+      "claim": "Apple's market value on November 25, 2026: closing price $355.58 x 14,532,182,000 shares outstanding (fiscal 2026 Form 10-K cover page, as of October 23, 2026) = $5.167 trillion; 10% = $516.7 billion, said as 'more than $500 billion'. CompaniesMarketCap gave the same $5.167 trillion for November 25, 2026.",
+      "url": "https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf",
+      "checked": "2026-11-26. Share count from the 10-K cover page, read through web search (the filing could not be opened directly from this environment); closing price from Motley Fool's quote of 4:00 PM ET, November 25, 2026, read through web search. Fortune put the same 10% at 'more than $400 billion' in December 2025 at a market value near $4 trillion. Refresh the market value if the video is rebuilt on a later day."
+    }
+  ],
+  "changes": [],
+  "notes": "Arithmetic: 355.58 x 14.532182 billion = 5,167.4 billion dollars; 10% = 516.7 billion, so 'more than $500 billion' stands with a margin of 3% (it holds while Apple is above about $344 a share). The pie is drawn to scale (45 / 45 / 10). The bills are to scale against each other ($800 = eight $100 bills, $1,500 = fifteen). The auction price and the reveal are not drawn as bills (far too many to show); they appear as a stamp and as the value inside the gold slice. 'Ronald Wayne' is told neutrally; he has said he has no regrets. On screen (owner, 2026-11-22): no source line, no small print, no '?' label under the headline; the '?' stands inside the gold slice where the answer appears. No Apple logo or product is drawn: the company is a plain pie."
+}
