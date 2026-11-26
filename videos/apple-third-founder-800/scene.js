@@ -331,14 +331,14 @@ module.exports = ({ timing }) => {
   }
 
   const sfx = [
-    { t: 0.02, type: "whoosh", dur: 0.7 }, { t: T.third - 0.04, type: "pop" }, { t: T.n800 - 0.05, type: "ding" },
+    { t: 0.02, type: "whoosh", dur: 0.7 }, { t: T.third - 0.04, type: "pop" },
     { t: T.start - 0.1, type: "whoosh", dur: 0.5 }, { t: T.april - 0.05, type: "pop" }, { t: T.jobs - 0.1, type: "swish" }, { t: T.woz - 0.1, type: "swish" }, { t: T.thirdman - 0.05, type: "pop" }, { t: T.wayne - 0.1, type: "swish" },
-    { t: T.split - 0.05, type: "whoosh", dur: 0.4 }, { t: T.j45, type: "pop" }, { t: T.w45, type: "pop" }, { t: T.n10, type: "ding" }, { t: T.deciding - 0.05, type: "beep" },
+    { t: T.split - 0.05, type: "whoosh", dur: 0.4 }, { t: T.j45, type: "pop" }, { t: T.w45, type: "pop" }, { t: T.deciding - 0.05, type: "beep" },
     { t: T.debts - 0.35, type: "whoosh", dur: 0.35 }, { t: T.debts, type: "thud" }, { t: T.assets - 0.1, type: "pop" },
-    { t: T.twelve - 0.1, type: "pop" }, { t: T.signedOut - 0.05, type: "swish" }, { t: T.e800 - 0.35, type: "rise", dur: 0.7 }, { t: T.e800 + 0.35, type: "ding" },
-    { t: T.n1500 - 0.45, type: "rise", dur: 0.9 }, { t: T.n1500 + 0.45, type: "ding" },
-    { t: T.auction - 0.05, type: "whoosh", dur: 0.45 }, { t: T.soldA - 0.05, type: "pop" }, { t: T.auctionW, type: "thud" }, { t: T.m16, type: "thud" }, { t: T.million, type: "ding" },
-    { t: T.reveal - 0.05, type: "whoosh", dur: 0.45 }, { t: T.n500 - 0.05, type: "rise", dur: Math.max(0.4, T.billion - T.n500 + 0.1) }, { t: T.billion, type: "ding" },
+    { t: T.twelve - 0.1, type: "pop" }, { t: T.signedOut - 0.05, type: "swish" }, { t: T.e800 - 0.35, type: "rise", dur: 0.7 },
+    { t: T.n1500 - 0.45, type: "rise", dur: 0.9 },
+    { t: T.auction - 0.05, type: "whoosh", dur: 0.45 }, { t: T.soldA - 0.05, type: "pop" }, { t: T.auctionW, type: "thud" }, { t: T.m16, type: "thud" },
+    { t: T.reveal - 0.05, type: "whoosh", dur: 0.45 }, { t: T.n500 - 0.05, type: "rise", dur: Math.max(0.4, T.billion - T.n500 + 0.1) },
   ];
   return { width: W, height: H, fps: 30, duration: D, draw, sfx };
 };

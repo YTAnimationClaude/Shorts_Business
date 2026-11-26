@@ -32,3 +32,5 @@ Apple's third founder sold his 10% for $800, twelve days after signing. #apple #
 - Wayne's reason (personal liability, his assets): his own account in Fortune and Time, via Wikipedia.
 - Sotheby's New York, December 13, 2011, lot 241: $1,594,500 with premium (Computerworld, MacRumors).
 - Apple market value: $355.58 close on November 25, 2026 x 14,532,182,000 shares (fiscal 2026 10-K cover) = $5.167 trillion; 10% = $516.7 billion.
+
+- Revision 2026-11-26 (owner: "Remove dings"): the six ding chimes were taken out of the sound design; nothing else changed.
