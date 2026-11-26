@@ -116,7 +116,12 @@ for k in range(1 if HISTORY else script.get("takes", 1)):
     times, match = align(flat, heard)
     audio, remap = tighten(audio, times, script.get("max_pause", 0.14), script.get("keep_pause", 0.08), script.get("keep_sentence_pause", 0.2))
     times = [(remap(s), remap(e)) for s, e in times]
-    lead = times[0][0]; audio = audio[int(max(0, lead - 0.03) * SR):int((times[-1][1] + 0.12) * SR)]
+    # end on the sound itself: the service's time for the last word can run 0.3 s or more past it (2026-11-26)
+    hop = int(0.01 * SR); r = np.array([np.sqrt(np.mean(audio[i:i + hop] ** 2)) for i in range(0, len(audio) - hop, hop)])
+    heard_end = (np.where(r > 0.003 * np.percentile(r, 95))[0][-1] + 1) * 0.01
+    cut = min(times[-1][1] + 0.12, heard_end + 0.06)
+    times[-1] = (times[-1][0], min(times[-1][1], heard_end))
+    lead = times[0][0]; audio = audio[int(max(0, lead - 0.03) * SR):int(cut * SR)]
     times = [(s - max(0, lead - 0.03), e - max(0, lead - 0.03)) for s, e in times]
     wpm = len(flat) / (times[-1][1] - times[0][0]) * 60
     factor = 1.0 if NO_STRETCH else (target / wpm if abs(wpm - target) / target > 0.02 else 1.0)
