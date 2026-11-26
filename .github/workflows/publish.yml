@@ -21,11 +21,11 @@ on:
 permissions:
   contents: write
 
+# Runs that post or touch keys (run, verify, refresh, the cron) share one queue, "publish", with refresh-tokens.yml.
+# Only the read-only "uploads" lookup (ideas/youtube_uploads.sh) gets a group of its own per run, so it never waits
+# behind a long post.json run and parallel lookups never cancel each other's pending run.
 concurrency:
-  # The read-only "uploads" listing (ideas/youtube_uploads.sh) has its own queue, so it never waits behind, or is
-  # cancelled by, a posting run. Every other mode stays in "publish", shared with refresh-tokens.yml: run, verify and
-  # refresh can rotate the TikTok token and must not overlap.
-  group: ${{ github.event.inputs.mode == 'uploads' && 'publish-uploads' || 'publish' }}
+  group: ${{ github.event.inputs.mode == 'uploads' && format('publish-uploads-{0}', github.run_id) || 'publish' }}
   cancel-in-progress: false
 
 jobs:

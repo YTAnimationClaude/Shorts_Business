@@ -11,6 +11,8 @@ script.json: {"voice": "am_michael", "target_wpm": 260, "gap": 0.07, "lead_in": 
 - Timing comes from the audio itself, so visuals are always cut to the voice, never the reverse.
 - Each beat is transcribed back; a low match score means the voice garbled it at this speed.
 """
+import os
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")  # before any huggingface/faster_whisper/kokoro import: cloud sessions reach huggingface.co only without the Xet download backend
 import json, os, re, sys, difflib
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
