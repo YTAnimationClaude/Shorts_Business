@@ -1,0 +1,41 @@
+// Thumbnail: a frame of this video's own scene before the reveal (the strip cut to scale, the receiver still a "?"),
+// under two lines of huge type on an ink band. It never names who gets the rest.
+// Run: node videos/girl-scout-cookie-box-split/thumbnail.js  ->  thumbnail.jpg (1080x1920)
+const path = require("path"), fs = require("fs");
+const L = path.resolve(__dirname, "../../engine/lib");
+const { createCanvas } = require(path.resolve(__dirname, "../../engine/node_modules/@napi-rs/canvas"));
+const { text, measure } = require(L + "/core");
+const { C, FONT, W, H, background } = require(L + "/style");
+
+const vdir = __dirname;
+const timingFile = fs.existsSync(path.join(vdir, "build/timing.json")) ? path.join(vdir, "build/timing.json") : path.join(vdir, "narration/timing.json");
+const timing = JSON.parse(fs.readFileSync(timingFile, "utf8"));
+const scene = require(path.join(vdir, "scene.js"))({ timing });
+const left = timing.beats.find((b) => b.id === "left"), w309 = left.words.find((w) => /\$3\.09/.test(w.w));
+const T = w309.t + 1.2; // the strip is cut, $3.09 is gold, the building still shows "?"
+
+const frame = createCanvas(W, H), f = frame.getContext("2d");
+scene.draw(f, T);
+
+const out = createCanvas(W, H), g = out.getContext("2d");
+background(g, 0);
+// the picture: stage and strip, enlarged
+const sx = 70, sy = 430, sw = 940, sh = 900, k = W / sw;
+g.drawImage(frame, sx, sy, sw, sh, 0, 600, W, sh * k);
+// ink band with two short lines
+g.fillStyle = C.ink; g.fillRect(0, 0, W, 600);
+g.fillStyle = C.gold; g.fillRect(0, 594, W, 10);
+const fit = (s, size, max = 980) => Math.min(size, size * max / measure(g, s, FONT, size));
+const l1 = "GIRL SCOUT COOKIES", s1 = fit(l1, 140);
+text(g, l1, 540, 215, { font: FONT, size: s1, fill: C.white });
+const a = "WHO GETS ", b = "THE $6?", s2 = fit(a + b, 150), wa = measure(g, a, FONT, s2), wb = measure(g, b, FONT, s2), x0 = 540 - (wa + wb) / 2;
+text(g, a, x0, 420, { font: FONT, size: s2, fill: C.white, align: "left" });
+text(g, b, x0 + wa, 420, { font: FONT, size: s2, fill: C.gold, align: "left" });
+// fade the bottom edge into the ground
+const gr = g.createLinearGradient(0, 1700, 0, 1920); gr.addColorStop(0, "rgba(3,11,8,0)"); gr.addColorStop(1, "rgba(3,11,8,1)");
+g.fillStyle = gr; g.fillRect(0, 1700, W, 220);
+
+let q = 90, buf;
+do { buf = out.toBuffer("image/jpeg", q); q -= 5; } while (buf.length > 1.9e6 && q > 50);
+fs.writeFileSync(path.join(vdir, "thumbnail.jpg"), buf);
+console.log("thumbnail.jpg", (buf.length / 1024).toFixed(0) + " KB, frame at " + T.toFixed(2) + "s");

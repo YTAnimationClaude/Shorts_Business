@@ -1,0 +1,87 @@
+{
+  "title": "Who gets the $6 you pay for Girl Scout cookies?",
+  "series": "Where Your Money Goes",
+  "idea": "girl-scout-cookie-box-split (Idea Board)",
+  "headline": [
+    "WHO GETS THE $6",
+    "FOR GIRL SCOUT COOKIES?"
+  ],
+  "reveal": "The biggest slice, $3.09 of the $6, goes to neither the girls nor the baker: it stays with the local Girl Scout council.",
+  "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Who gets the $6 you pay for Girl Scout cookies?",
+      "say": "Who gets the SIX dollars you pay for Girl Scout cookies?"
+    },
+    {
+      "id": "box",
+      "text": "Follow one box, sold around Phoenix in 2025.",
+      "say": "Follow ONE box, sold around Phoenix in twenty twenty-five."
+    },
+    {
+      "id": "girl",
+      "text": "First, the girl who sold it. She gets no cash at all.",
+      "say": "First, the girl who sold it. She gets NO cash at all."
+    },
+    {
+      "id": "troop",
+      "text": "Her troop and the prizes she earns share $1.47.",
+      "say": "Her troop, and the prizes she earns, share one dollar forty-seven."
+    },
+    {
+      "id": "choose",
+      "text": "The girls decide how the troop spends it, on trips and activities."
+    },
+    {
+      "id": "cookies",
+      "text": "Next, the cookies. Baking them and running the sale take $1.44.",
+      "say": "Next, the cookies. Baking them, and running the sale, take one dollar forty-four."
+    },
+    {
+      "id": "left",
+      "text": "That leaves $3.09, more than half the box.",
+      "say": "That leaves three dollars and nine cents. MORE than half the box."
+    },
+    {
+      "id": "reveal",
+      "text": "The biggest slice goes to neither the girls nor the baker. It stays with the local Girl Scout council.",
+      "say": "The BIGGEST slice goes to neither the girls, nor the baker. It stays with the local Girl Scout COUNCIL.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Girl Scouts–Arizona Cactus-Pine Council (central and northern Arizona, Phoenix), 2025 season, $6 package: Cookie Program Cost $1.44; Troop, Girl and Service Unit Proceeds and Rewards $1.47; Programs, Activities and Camp Properties $1.49",
+    "$6.00 - $1.44 - $1.47 = $3.09 not paid to the troop, the girls' rewards or the cookie program: it stays with the council (programs, activities and camp properties $1.49, the rest council services)",
+    "Individual girls receive no cash: proceeds go to the troop, not to individual girl members (Girl Scouts volunteer guidance)",
+    "Girls decide how the troop's share is spent (trips, activities, service)"
+  ],
+  "careful": "Each council sets its own split and price; every number here is the Arizona Cactus-Pine Council's, 2025 season, and the video says 'around Phoenix in 2025'. The council is a nonprofit that runs the program, camps and leader support; it is not framed as a villain. The $1.44 'Cookie Program Cost' covers the cookies from the baker plus materials and logistics, so it is spoken as 'baking them and running the sale', never as 'the baker gets $1.44'. The council's newer page gives a different split (Cookie Program Costs $1.55, High-Quality Programs & Properties $1.44, Girl & Volunteer Services $1.54); it is not mixed in.",
+  "sources": [
+    {
+      "claim": "Girl Scouts–Arizona Cactus-Pine Council, 2025 Girl Scout Cookie price change FAQs: how a $6 package supports local Girl Scouting: Cookie Program Cost - $1.44; Troop, Girl and Service Unit Proceeds and Rewards - $1.47; Programs, Activities and Camp Properties - $1.49. Arithmetic: 6.00 - 1.44 - 1.47 = 3.09, which is 51.5% of the box (3.09 / 6.00), so 'more than half'. The FAQ also says 100 percent of the revenue earned from cookie sales remains in the council, and that base troop proceeds rose from $.90 to $1.08 per package (the $1.47 also includes girl rewards and service unit proceeds).",
+      "url": "https://www.girlscoutsaz.org/content/dam/girlscoutsaz-redesign/documents/cookies/2025/GSACPC-2025-Girl-Scout-Cookie-Price-Change-FAQs.pdf",
+      "checked": "2026-11-26. The council's site could not be opened from this environment (host blocked); the three figures and their labels were read from the PDF's text as returned by two separate web searches, and the remainder was computed here."
+    },
+    {
+      "claim": "The council's current page 'Where cookie money goes' (a later season) gives Cookie Program Costs $1.55, High-Quality Programs & Properties $1.44, Girl & Volunteer Services $1.54 per $6 package (the remaining $1.47 to troops and girls): the same picture, with about $2.98 to the council's programs and services. Not used for the numbers in the video.",
+      "url": "https://www.girlscoutsaz.org/en/cookies/about-girl-scout-cookies/where-cookie-money-goes.html",
+      "checked": "2026-11-26, via web search excerpts"
+    },
+    {
+      "claim": "The council's 2021 cookie program press release: proceeds first cover the cost of running the Girl Scout Cookie Program, including the costs of cookies, materials, and logistics (why $1.44 is said as 'baking them and running the sale').",
+      "url": "https://www.girlscoutsaz.org/en/news/2021-gsacpc-cookie-program-press-release.html",
+      "checked": "2026-11-26, via web search excerpts"
+    },
+    {
+      "claim": "Individual girls get no cash: 'Troop members share in the proceeds from a successful product program; proceeds are not distributed to individual girl members.' Girls decide how to use the troop's share; troops use their proceeds for girl activities, community service projects and trips.",
+      "url": "https://www.sdgirlscouts.org/en/members/for-volunteers/volunteer-essentials/product-program.html",
+      "checked": "2026-11-26, via web search excerpts (Girl Scouts Volunteer Essentials, product program; the Arizona council's page says the same about troop proceeds)"
+    }
+  ],
+  "changes": [],
+  "notes": "All figures: Girl Scouts–Arizona Cactus-Pine Council (Phoenix, central and northern Arizona), 2025 season, $6 core package. Other councils split the box differently (Kentuckiana and San Diego publish their own). On screen (owner's instruction, 2026-11-22): no source line, no small print; the sources are listed here only. Generic cookie box and cookies, no Girl Scouts logo, no trefoil, no real box art."
+}
