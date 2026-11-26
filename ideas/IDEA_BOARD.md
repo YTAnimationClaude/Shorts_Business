@@ -4,7 +4,7 @@
 
 The Idea Board is a page where the owner reviews video ideas for this channel: one tap to **Keep**, **★ Priority** or **Drop**. Claude sessions fill it with ideas and produce the kept ones. The owner works on the page; sessions work on its database with the `ArtifactData` tool (load it with ToolSearch: `select:ArtifactData`). The `idea-board` skill (`.claude/skills/idea-board/`) walks through each job step by step.
 
-**Automatic production (2026-11-26):** kept ideas are made automatically (free-voice draft, **Approve voice**, one ElevenLabs take, **Final check**, **Approve & publish**), with the statuses and fields in `ideas/AUTOMATION.md`, the complete instruction for those sessions. The board's page source is `ideas/idea-board.html`.
+**Automatic production (2026-11-26):** kept ideas are made automatically (free-voice draft, **Approve voice**, one ElevenLabs take, **Final check**, **Approve & publish**), with the statuses and fields in `ideas/AUTOMATION.md`, the complete instruction for those sessions; the shared Idea Board dispatcher (`ideas/DISPATCHER.md`) starts one worker session per job. A chat request such as "make the next 5" also queues builds through the board (the `idea-board` skill, Job 2), never the old manual draft flow. The board's page source is `ideas/idea-board.html`.
 
 ## The data
 
@@ -21,16 +21,17 @@ One collection, `ideas`, one document per idea. The document id is the idea's **
 | `seconds` | Claude | Expected length |
 | `rank` | Claude | Optional: lower = more promising; the board shows ideas to review in this order |
 | `added`, `added_by` | Claude | ISO time; the session that added it |
-| `status` | see below | `new`, `kept`, `dropped`, `in_production`, `draft`, `published` |
+| `status` | see below | `new`, `kept`, `dropped`, then the pipeline statuses in `ideas/AUTOMATION.md` (`in_production`, `voice_review`, `voicing`, `final_review`, `revising`, `publishing`), `published`; `draft` is legacy |
 | `priority` | owner | `true` when starred |
-| `note` | owner | Free text for Claude: an angle, a change, why it was dropped. **Read it before making the video.** |
+| `note`, `note_at` | owner | Free text for Claude: an angle, a change, why it was dropped. **Read it before making the video.** The board records when it was saved in `note_at`; the feedback learner reads every note (`ideas/AUTOMATION.md`, job `learn`). Messages for the owner go in `error`, not here. |
 | `decided`, `updated` | page / Claude | ISO times |
-| `claimed_by`, `claimed_at`, `branch` | Claude | Which session is making it, since when, on which branch |
-| `draft_url`, `video_url` | Claude | Link to the draft for review; the published video |
+| `branch` | Claude | The video's branch (`short-<slug>`) |
+| `video_url` | Claude | The published video |
+| `claimed_by`, `claimed_at`, `draft_url` | legacy | The earlier manual flow; the pipeline uses `worker`, `worker_started` and `preview_url` (`ideas/AUTOMATION.md`) |
 
-**Status flow:** `new` → owner: `kept` or `dropped` → Claude: `in_production` → `draft` → `published`.
+**Status flow:** `new` → owner: `kept` or `dropped` → automatic: `in_production` → owner: Approve voice (`voice_review`) → `voicing` → owner: Approve & publish (`final_review`) → `publishing` → `published` (details: `ideas/AUTOMATION.md`).
 - Only the owner moves an idea out of `new`, and only the owner drops or restores ideas. Claude never keeps, stars or drops an idea itself.
-- Claude sets `new` (when adding) and `in_production`, `draft`, `published`. If the owner rejects a draft or the video cannot be made, write `note` and ask the owner; do not delete the idea.
+- Claude sets `new` (when adding); the pipeline statuses are set by the board and the worker sessions as `ideas/AUTOMATION.md` says. If a video cannot be made, write the reason in `error` (the owner sees it on the card); do not delete the idea.
 - Never delete documents: the board is the record of what was considered.
 
 ## Hooks: write them like titles (owner's standing instruction, 2026-11-25)
@@ -48,7 +49,7 @@ The first spoken line of the video is the idea's hook, so this rule also applies
 - **Writes need the version.** Read an idea (`get`, `list` or `query`) and pass its `version` as `if_version` on every `update`. Creating a new idea needs none. Write up to 50 ideas per `batch`.
 - **No repeats, and never anything already published.** Before adding ideas, read the whole board (`list`, paging with `query.cursor`), `videos/CATALOG.md`, and the channel's real YouTube upload list: `ideas/youtube_uploads.sh` prints every video on the channel (it runs the publishing workflow's read-only `uploads` mode; videos uploaded by hand are often missing from the catalog). Skip anything that covers the same story or fact, in any status, including dropped ideas, even if the title is different. Check the upload list again right before making a video.
 - **Ideas follow the channel's rules:** one surprising, checkable fact; a reveal that can be held for the end; US-first wording (CLAUDE.md). Each needs a real source.
-- **Claim before you make.** Set `in_production` with `claimed_by` before starting a video, so two sessions never make the same idea. Skip ideas another session claimed.
+- **One worker per job.** Videos are started through the board's job queue (`ideas/AUTOMATION.md`, "How a worker starts"): a worker marks the idea with `worker` and `worker_started` before it works, so two sessions never make the same idea.
 - **Keep the board current.** Update the status the moment it changes, so the owner always sees where every idea is.
 
 ## Making a new board (new channel)

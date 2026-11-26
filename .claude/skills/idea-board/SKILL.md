@@ -7,7 +7,7 @@ description: Work with this channel's Idea Board (the page where the owner keeps
 
 Read `ideas/IDEA_BOARD.md` first: it has this channel's board link, the fields and the status rules. Load the database tool with ToolSearch `select:ArtifactData`; every call takes the board's `url`.
 
-**Automatic production (2026-11-26):** on this channel kept ideas are made by the automatic pipeline: build, Approve voice, one ElevenLabs take, Final check, publish, plus the feedback learner and the refill of new ideas. A session started with a `job=` line follows `ideas/AUTOMATION.md`, not Job 2 below; Job 2 is for a session the owner asks directly in chat.
+**Automatic production (2026-11-26):** on this channel kept ideas are made by the automatic pipeline: build, Approve voice, one ElevenLabs take, Final check, publish, plus the feedback learner and the refill of new ideas, started by the shared Idea Board dispatcher (`ideas/DISPATCHER.md`). A session started with a `job=` line follows `ideas/AUTOMATION.md`. A chat request to make videos also goes through the board (Job 2).
 
 ## Job 1: add ideas ("fill the board with N ideas")
 1. Read everything already there: `ArtifactData list` on `ideas` with `query.limit: 1000`, paging with `query.cursor` until there is no `next_cursor`. Also read `videos/CATALOG.md`, and run `ideas/youtube_uploads.sh` for every video actually on the channel (videos uploaded by hand are often missing from the catalog). Note every slug and topic, whatever its status: nothing already published or already on the board may come back, even under a different title.
@@ -18,13 +18,13 @@ Read `ideas/IDEA_BOARD.md` first: it has this channel's board link, the fields a
 For large numbers (hundreds), work in rounds of about 50-100, so the owner can start reviewing early and the quality stays even.
 
 ## Job 2: make the next videos ("make the next 5")
-1. `ArtifactData query` on `ideas` with `where: [["status", "==", "kept"]]`. Take starred ones (`priority: true`) first, then the oldest `decided`. Skip anything with a `claimed_by`.
-2. Check it was not published in the meantime (`ideas/youtube_uploads.sh`); if it was, put that in `note` and tell the owner instead of making it. Claim each one before starting: `update` with `if_version`, `{status: "in_production", claimed_by: <this session's title>, claimed_at: <now>, branch: <branch>, updated: <now>}`. If the version check fails, re-read; if someone else claimed it, take the next idea.
-3. Read the owner's `note` on each idea and follow it.
-4. Make each video with the `make-short` skill and every CLAUDE.md rule, one branch per video, slug = the idea's id.
-5. When a draft is ready for review: `update` to `status: "draft"` with `draft_url` (where the owner can watch it) and `updated`. Stop and show the owner the drafts.
-6. After the owner approves and it is posted: `status: "published"`, `video_url`, and the catalog row (CLAUDE.md, "Video catalog").
-7. If an idea turns out wrong (the fact does not hold, no good source): put the reason in `note`, set it back to `kept` with `claimed_by` removed (`{"__delete__": true}`), and tell the owner. Never drop it yourself.
+On this channel videos are made by the automatic pipeline, also when the owner asks in chat: queue the builds on the board instead of making the drafts in the chat session.
+1. `ArtifactData list` the board. Take `kept` ideas without a `job`: starred ones (`priority: true`) first, then the oldest `decided`, as many as asked. The pipeline limits (`ideas/AUTOMATION.md`: at most 18 in the pipeline, at most 10 being worked on) hold back automatic builds; when the owner asks for specific videos in chat, queue them anyway and say how full the pipeline is.
+2. Check each was not published in the meantime (`ideas/youtube_uploads.sh`, `videos/CATALOG.md`); if it was, put that in `error` and tell the owner instead of queueing it.
+3. Queue each one: `update` (with `if_version`) `{status: "in_production", job: "build", job_requested: <now>, updated: <now>}` with `worker`, `worker_started`, `progress` and `error` removed (`{"__delete__": true}`), then `set` its document in collection `jobs` with the fixed id `job-build-slug-<slug>`: `{title: "Business · build <slug>", line: "job=build slug=<slug>", status: "queued", requested: <now>}` (the queue contract in `ideas/DISPATCHER.md`). The dispatcher starts one Opus 5.5 high worker per job within 30 minutes (an hour between 02:00 and 12:00 CET); the owner then reviews each draft on the board under **Approve voice**.
+4. Tell the owner which ideas were queued and give the board link.
+- Legacy: the statuses `draft` and the fields `claimed_by`, `claimed_at` and `draft_url` belong to the earlier manual flow (a chat session made the draft and set `draft`). Older ideas may still carry them; new work does not use them.
+- If an idea turns out wrong (the fact does not hold, no good source): put the reason in `error`, set it back to `kept` with `job` removed, and tell the owner. Never drop it yourself.
 
 ## Job 3: report
-`list` the board and count by status; say how many are waiting for review, kept, in production, drafts and published, and give the link.
+`list` the board and count by status; say how many are waiting for review, kept, in production, waiting for the owner (Approve voice, Final check), with an `error`, and published, and give the link.
