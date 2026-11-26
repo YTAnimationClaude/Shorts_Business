@@ -69,6 +69,7 @@ Follow That Dollar: business and money (set 2026-11-22; research in `research/FI
 ## Learned from the owner's feedback
 How videos are built, from the owner's feedback, one lesson per line, newest last (`CLAUDE.md`, "Owner feedback is always implemented"; the full record is `ideas/FEEDBACK_LOG.md`). The earlier build lessons are already in this skill: "Movement" (2026-11-17), the owner's points in "Rules that came from mistakes" and "Niche rules" (2026-11-22, marked "owner"). Sharpen those in place; add new ones here. Every build and revision reads this section first and checks the finished video against every line (`ideas/AUTOMATION.md`, build steps 2 and 4).
 - **Thumbnail (2026-11-26):** every video gets its own designed thumbnail from its own scene (two short lines of huge Archivo Black capitals on an ink band, gold for the number, at most about 6 words, no small print, never the hidden slice), checked at phone size (`ideas/AUTOMATION.md`, build step 3).
+- **No dings (2026-11-26, apple-third-founder-800: "Remove dings"):** no bell-like chime in the sound design. Never put a `"ding"` event in a scene's `sfx` list; mark a number or a reveal with `pop`, `thud` or `rise` (and the picture). `pipeline/sfx.py` drops any `ding` left in a scene and prints how many it dropped.
 
 ## Never
 - Copy another channel's script, characters, art, thumbnails or voice.
