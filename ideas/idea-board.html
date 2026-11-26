@@ -143,13 +143,31 @@ function renderCounts() {
   }
 }
 
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+// Errors a retry cannot fix (the write itself is refused); everything else (unavailable, unknown) is retried.
+const FINAL_CODES = ["invalid_argument", "quota_exceeded", "revoked", "not_granted", "capability_disabled", "capability_removed", "transform_error"];
+const retriable = (e) => !(e && FINAL_CODES.includes(e.code));
+// Read one idea straight from the store: the idea, null when it does not exist, undefined when the read failed.
+async function freshIdea(id) {
+  try { const s = await db.doc("ideas/" + id).get(); return s.exists ? { id, ...s.data() } : null; } catch (e) { return undefined; }
+}
+async function readDoc(p) {
+  try { const s = await db.doc(p).get(); return s.exists ? s.data() : {}; } catch (e) { return undefined; }
+}
+// Merge into a meta document without replacing what a worker wrote there; create it if it does not exist yet.
+async function patchMeta(p, patch) {
+  try { await db.doc(p).update(patch); }
+  catch (e) { if (e && e.code === "invalid_argument") await db.doc(p).set(patch); else throw e; }
+}
+
 async function setStatus(idea, patch, message) {
   if (!db) return;
   const before = { status: idea.status, priority: idea.priority === true, decided: idea.decided ?? null };
   const now = new Date().toISOString();
   try {
-    await db.doc("ideas/" + idea.id).update({ ...patch, decided: now, updated: now });
-    undo = { id: idea.id, before };
+    // An idea in To review, Kept or Dropped never carries a job (an Undo after an automatic start could leave one behind).
+    await db.doc("ideas/" + idea.id).update({ ...patch, job: null, job_requested: null, decided: now, updated: now });
+    undo = { id: idea.id, before, after: patch.status };
     showToast(message);
   } catch (e) {
     showToast(e && e.code === "invalid_argument" ? "Only the board's owner can change ideas." : "Not saved. Check your connection and try again.", false);
@@ -158,6 +176,10 @@ async function setStatus(idea, patch, message) {
 async function undoLast() {
   if (!undo || !db) return;
   const u = undo; undo = null; $("toast").hidden = true;
+  // Only undo while the idea is still where the tap put it: once Claude started it, the job must not be orphaned.
+  const cur = await freshIdea(u.id);
+  if (cur === undefined) { showToast("Undo failed. Try again.", false); undo = u; return; }
+  if (!cur || cur.status !== u.after || cur.job) { showToast("Too late to undo: Claude has already started it.", false); return; }
   try { await db.doc("ideas/" + u.id).update({ ...u.before, updated: new Date().toISOString() }); } catch (e) { showToast("Undo failed. Try again.", false); }
 }
 let toastTimer = null;
@@ -189,49 +211,72 @@ async function fireJob(i, job) {
   }
 }
 // Jobs go into the `jobs` queue (one document per idea and job, so a requeue never duplicates); the shared "Idea Board dispatcher" session checks it every 30 minutes (hourly 02:00-12:00 CET) and starts one Opus 5.5 high session per job (ideas/AUTOMATION.md).
+const jobDocId = (jobLine) => jobLine.replace(/[^A-Za-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "");
 async function launch(title, jobLine) {
-  const id = jobLine.replace(/[^A-Za-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "");
+  const id = jobDocId(jobLine);
   let err = null;
   for (let a = 0; a < 3; a++) {
     try { await db.doc("jobs/" + id).set({ title, line: jobLine, status: "queued", requested: nowIso() }); return; }
-    catch (e) { err = e; await new Promise(r => setTimeout(r, 800 * (a + 1))); }
+    catch (e) { err = e; if (!retriable(e)) break; await sleep(800 * (a + 1)); }
   }
   throw err;
 }
+// Before requeueing an idea's job: is it already with the dispatcher? true = queued, starting (under an hour) or started
+// for this request (under an hour, the worker is still booting); false = requeue it; null = could not read, try next time.
+async function jobTaken(i) {
+  const d = await readDoc("jobs/" + jobDocId(`job=${i.job} slug=${i.id}`));
+  if (d === undefined) return null;
+  const age = (t) => Date.now() - Date.parse(t || 0);
+  if (d.status === "queued") return true;
+  if (d.status === "starting" && age(d.starting_at) < 3600e3) return true;
+  if (d.status === "started" && Date.parse(d.started || 0) >= Date.parse(i.job_requested || 0) && age(d.started) < 3600e3) return true;
+  return false;
+}
 
 // Feedback learner: after 5 new feedback notes, or within a day of the first unprocessed one.
-let learn = null, learnBusy = false;
+let learn = null, learnBusy = false, learnFresh = false;
 const allFeedback = () => ideas.flatMap(i => (Array.isArray(i.feedback) ? i.feedback : []).map(f => ({ ...f, slug: i.id })));
-async function maybeLearn() {
-  if (!BOARD.auto || !db || !loaded || learn === null || learnBusy) return;
-  const fresh = allFeedback().concat(ideas.filter(i => i.note && i.note_at).map(i => ({ at: i.note_at, text: i.note, slug: i.id }))).filter(f => f.at && f.at > (learn.last_at || ""));
-  if (!fresh.length) return;
-  if (learn.running_since && Date.now() - Date.parse(learn.running_since) < 3 * 3600000) return;
+function learnDue(l) {
+  const fresh = allFeedback().concat(ideas.filter(i => i.note && i.note_at).map(i => ({ at: i.note_at, text: i.note, slug: i.id }))).filter(f => f.at && f.at > (l.last_at || ""));
+  if (!fresh.length) return 0;
+  if (l.running_since && Date.now() - Date.parse(l.running_since) < 3 * 3600000) return 0;
   const oldest = Math.min(...fresh.map(f => Date.parse(f.at)));
-  if (fresh.length < 5 && Date.now() - oldest < 20 * 3600000) return;
+  if (fresh.length < 5 && Date.now() - oldest < 20 * 3600000) return 0;
+  return fresh.length;
+}
+async function maybeLearn() {
+  if (!BOARD.auto || !db || !loaded || !learnFresh || learn === null || learnBusy || !learnDue(learn)) return;
   learnBusy = true;
   try {
-    await db.doc("meta/learn").set({ ...learn, running_since: nowIso(), requested_notes: fresh.length });
+    const cur = await readDoc("meta/learn"); // decide again on the stored state, not on the last snapshot
+    const n = cur === undefined ? 0 : learnDue(cur);
+    if (!n) return;
+    await patchMeta("meta/learn", { running_since: nowIso(), requested_notes: n });
     await launch(`${BOARD.channel} · learn from feedback`, "job=learn");
   } catch (e) {
-    try { await db.doc("meta/learn").set({ ...learn, running_since: null }); } catch (_) {}
+    try { await patchMeta("meta/learn", { running_since: null }); } catch (_) {}
   } finally { learnBusy = false; }
 }
 // New ideas: when 50 or fewer wait in To review, a research session adds 50 more (never repeating the board, dropped ideas or the channel).
-let refill = null, refillBusy = false;
+let refill = null, refillBusy = false, refillFresh = false;
+function refillDue(r) {
+  if (ideas.filter(i => i.status === "new").length > BOARD.auto.refillAt) return false;
+  if (r.running_since && Date.now() - Date.parse(r.running_since) < 6 * 3600000) return false;
+  if (r.last_run && Date.now() - Date.parse(r.last_run) < 6 * 3600000) return false;
+  return true;
+}
 async function maybeRefill() {
-  if (!BOARD.auto || !db || !loaded || refill === null || refillBusy) return;
-  const waiting = ideas.filter(i => i.status === "new").length;
-  if (waiting > BOARD.auto.refillAt) return;
-  if (refill.running_since && Date.now() - Date.parse(refill.running_since) < 6 * 3600000) return;
-  if (refill.last_run && Date.now() - Date.parse(refill.last_run) < 6 * 3600000) return;
+  if (!BOARD.auto || !db || !loaded || !refillFresh || refill === null || refillBusy || !refillDue(refill)) return;
   refillBusy = true;
   try {
-    await db.doc("meta/refill").set({ ...refill, running_since: nowIso(), waiting_when_started: waiting });
+    const cur = await readDoc("meta/refill");
+    if (cur === undefined || !refillDue(cur)) return;
+    const waiting = ideas.filter(i => i.status === "new").length;
+    await patchMeta("meta/refill", { running_since: nowIso(), waiting_when_started: waiting });
     await launch(`${BOARD.channel} · new ideas`, `job=refill count=${BOARD.auto.refillAdd}`);
     showToast("Claude is researching " + BOARD.auto.refillAdd + " new ideas", false);
   } catch (e) {
-    try { await db.doc("meta/refill").set({ ...refill, running_since: null }); } catch (_) {}
+    try { await patchMeta("meta/refill", { running_since: null }); } catch (_) {}
   } finally { refillBusy = false; }
 }
 function renderLearn() {
@@ -246,17 +291,52 @@ function renderLearn() {
 }
 
 async function startJob(i, patch, job) {
-  try {
-    const p = { ...patch, job, job_requested: nowIso(), updated: nowIso(), worker: { __delete__: true }, worker_started: { __delete__: true }, heartbeat: { __delete__: true }, progress: { __delete__: true }, error: { __delete__: true }, queue_failed: { __delete__: true } };
-    for (const k of Object.keys(p)) if (p[k] && p[k].__delete__) p[k] = null;
-    await db.doc("ideas/" + i.id).update(p);
-  } catch (e) { showToast("Not saved. Check your connection and try again.", false); return false; }
+  const p = { ...patch, job, job_requested: nowIso(), updated: nowIso(), worker: null, worker_started: null, heartbeat: null, progress: null, error: null, queue_failed: null };
+  let err = null;
+  for (let a = 0; a < 3; a++) {
+    try { await db.doc("ideas/" + i.id).update(p); err = null; break; }
+    catch (e) { err = e; if (!retriable(e)) break; await sleep(800 * (a + 1)); }
+  }
+  if (err) { showToast("Not saved. Check your connection and try again.", false); return false; }
   await fireJob(i, job);
   return true;
 }
-let autoRunning = false, autoAgain = false, startNowFlag = false;
+// A job the owner starts with a tap: re-read the idea first, so a second device or an old view never starts it twice
+// (a second Approve voice would renew voice_approved and pay for a second take).
+async function tapJob(i, statuses, patch, job) {
+  const cur = await freshIdea(i.id);
+  if (cur === undefined) { showToast("Not saved. Check your connection and try again.", false); return false; }
+  if (!cur || !statuses.includes(cur.status)) { showToast("Already changed, maybe on another device. The board now shows where it stands.", false); return false; }
+  return startJob(cur, typeof patch === "function" ? patch(cur) : patch, typeof job === "function" ? job(cur) : job);
+}
+
+// Automatic starts. Only on data the store has confirmed (never a copy saved on an earlier visit, never after the
+// listener died), only in one tab at a time (a short lease on meta/autostart), and every idea is read again just
+// before it is written, so a Drop, an Undo or another device in between is respected.
+const TAB_ID = "tab-" + Math.random().toString(36).slice(2, 10) + "-" + Date.now().toString(36);
+let ideasFresh = false, leaseOff = false, leaseFails = 0;
+async function lease() {
+  if (leaseOff) return true;
+  const ref = db.doc("meta/autostart");
+  if (typeof ref.acquire !== "function") { leaseOff = true; return true; }
+  try {
+    const r = await ref.acquire({ holder: TAB_ID, ttlMs: 60000 });
+    leaseFails = 0;
+    if (r && r.acquired) return true;
+    const wait = r && r.expiresAt ? Date.parse(r.expiresAt) - Date.now() + 1000 : 30000;
+    setTimeout(autoSoon, Math.min(70000, Math.max(2000, wait || 30000)));
+    return false;
+  } catch (e) {
+    // A runtime without leases: carry on, the per-idea re-reads still guard every write.
+    if (e && ["capability_removed", "capability_disabled", "transform_error", "invalid_argument"].includes(e.code)) { leaseOff = true; return true; }
+    // The store is unreachable: try again later, waiting longer each time (1, 2, 4 ... up to 10 minutes).
+    setTimeout(autoSoon, Math.min(600000, 60000 * 2 ** leaseFails++));
+    return false;
+  }
+}
+let autoRunning = false, autoAgain = false, startNowFlag = false, leftover = null, leftoverDue = false;
 async function autoStart() {
-  if (!BOARD.auto || !db) return;
+  if (!BOARD.auto || !db || !loaded || !ideasFresh) return;
   if (autoRunning) { autoAgain = true; return; }
   autoRunning = true;
   try { await autoStartOnce(); }
@@ -266,36 +346,82 @@ async function autoStart() {
     if (autoAgain) { autoAgain = false; autoSoon(); }
   }
 }
+const waitingJob = (i) => !!(i && i.job && !i.error && PIPE.includes(i.status) && !i.worker_started);
+const restartDue = (i) => waitingJob(i) && !i.queue_failed && (i.restarts || 0) < 2 && i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60000;
+const keptReady = (i) => !!(i && i.status === "kept" && !i.job && !i.error);
 async function autoStartOnce() {
+  if (!(await lease())) return;
   // Feedback learner and new ideas run whatever is kept.
   await maybeLearn();
   await maybeRefill();
-  // Requeue jobs no worker picked up within 75 minutes (the dispatcher checks hourly at night).
-  // Queue again at once a job whose queue write failed (queue_failed).
-  for (const i of ideas.filter(i => i.job && !i.error && PIPE.includes(i.status) && !i.worker_started && i.queue_failed)) await startJob(i, {}, i.job);
-  for (const i of ideas.filter(i => i.job && !i.error && !i.queue_failed && (i.restarts || 0) < 2 && PIPE.includes(i.status) && !i.worker_started && i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60000)) await startJob(i, { restarts: (i.restarts || 0) + 1 }, i.job);
-  const inPipe = ideas.filter(i => PIPE.includes(i.status) || i.status === "voice_review" || i.status === "final_review").length;
-  const kept = ideas.filter(i => i.status === "kept" && !i.job && !i.error)
+  // Queue again at once a job whose queue write failed (queue_failed), unless the dispatcher has it after all.
+  for (const s of ideas.filter(i => waitingJob(i) && i.queue_failed)) {
+    if (!(await lease())) return;
+    const i = await freshIdea(s.id);
+    if (!waitingJob(i) || !i.queue_failed) continue;
+    const taken = await jobTaken(i);
+    if (taken === null) continue;
+    if (taken) { try { await db.doc("ideas/" + i.id).update({ queue_failed: null }); } catch (_) {} continue; }
+    await startJob(i, {}, i.job);
+  }
+  // Requeue jobs no worker picked up within 75 minutes (the dispatcher checks hourly at night), at most twice.
+  for (const s of ideas.filter(restartDue)) {
+    if (!(await lease())) return;
+    const i = await freshIdea(s.id);
+    if (!restartDue(i) || (await jobTaken(i)) !== false) continue;
+    await startJob(i, { restarts: (i.restarts || 0) + 1 }, i.job);
+  }
+  // Count from the store itself, not from this tab's last snapshot: another device may have moved ideas since.
+  let all = ideas;
+  try { const q = await db.collection("ideas").get(); all = q.docs.map(d => ({ id: d.id, ...d.data() })); } catch (_) {}
+  const inPipe = all.filter(i => PIPE.includes(i.status) || i.status === "voice_review" || i.status === "final_review").length;
+  const kept = all.filter(keptReady)
     .sort((a, b) => (b.priority === true) - (a.priority === true) || String(a.decided || "").localeCompare(String(b.decided || "")));
-  const threshold = startNowFlag ? 1 : BOARD.auto.threshold;
+  const startNow = startNowFlag, retryLeft = leftoverDue ? leftover : null;
   startNowFlag = false;
-  if (kept.length < threshold) return;
+  if (leftoverDue) { leftoverDue = false; leftover = null; }
+  // 5 kept start a batch; Start now starts what waits; a failed write gets one rerun a minute later for those ideas only.
+  const cands = startNow || kept.length >= BOARD.auto.threshold ? kept : retryLeft ? kept.filter(i => retryLeft.has(i.id)) : [];
+  if (!cands.length) { if (startNow) showToast("Nothing to start: no kept idea is ready (ideas marked Needs attention wait for you).", false); return; }
   // At most 18 in the pipeline (made or waiting for review, until published), at most 10 being worked on at once.
-  const working = ideas.filter(i => PIPE.includes(i.status)).length;
+  const working = all.filter(i => PIPE.includes(i.status)).length;
   const free = Math.max(0, Math.min(BOARD.auto.cap - inPipe, BOARD.auto.working - working));
-  for (const i of kept.slice(0, free)) await startJob(i, { status: "in_production" }, "build");
+  if (!free) { if (startNow) showToast(`No free place: ${inPipe} of ${BOARD.auto.cap} in the pipeline, ${working} of ${BOARD.auto.working} being made. It starts when one is done.`, false); return; }
+  let started = 0; const failed = [];
+  for (const s of cands) {
+    if (started >= free) break;
+    if (!(await lease())) return;
+    const i = await freshIdea(s.id);
+    if (i === undefined) { failed.push(s.id); continue; }
+    if (!keptReady(i)) continue;
+    if (await startJob(i, { status: "in_production" }, "build")) started++; else failed.push(s.id);
+  }
+  if (failed.length && !retryLeft) {
+    leftover = new Set(failed);
+    setTimeout(() => { leftoverDue = true; autoSoon(); }, 60000);
+  }
 }
-const approveVoice = (i) => startJob(i, { status: "voicing", voice_approved: nowIso() }, "voice");
-const approvePublish = (i) => startJob(i, { status: "publishing", publish_approved: nowIso() }, "publish");
+const approveVoice = (i) => tapJob(i, ["voice_review"], () => ({ status: "voicing", voice_approved: nowIso() }), "voice");
+const approvePublish = (i) => tapJob(i, ["final_review"], () => ({ status: "publishing", publish_approved: nowIso() }), "publish");
 async function requestChanges(i, text) {
   if (!text.trim()) { showToast("Write what should change first.", false); return; }
-  const fb = Array.isArray(i.feedback) ? [...i.feedback] : [];
-  fb.push({ at: nowIso(), stage: i.status, text: text.trim() });
-  await startJob(i, { status: "revising", revise_from: i.status, feedback: fb }, "revise");
+  const ok = await tapJob(i, ["voice_review", "final_review"], (cur) => {
+    const fb = Array.isArray(cur.feedback) ? [...cur.feedback] : [];
+    fb.push({ at: nowIso(), stage: cur.status, text: text.trim() });
+    return { status: "revising", revise_from: cur.status, feedback: fb };
+  }, "revise");
+  if (ok) drafts.delete("fb-" + i.id);
   autoSoon();
 }
 const JOB_FOR = { in_production: "build", voicing: "voice", revising: "revise", publishing: "publish" };
-const retry = (i) => startJob(i, { restarts: 0 }, i.job || JOB_FOR[i.status] || "build");
+const retry = (i) => tapJob(i, PIPE.includes(i.status) ? [i.status] : [], { restarts: 0 }, (cur) => cur.job || JOB_FOR[cur.status] || "build");
+// Typed text survives re-renders (every snapshot rebuilds the cards), and one tap at a time per idea.
+const drafts = new Map(), inflight = new Set();
+async function act(i, fn) {
+  if (inflight.has(i.id)) return;
+  inflight.add(i.id);
+  try { await fn(i); } finally { inflight.delete(i.id); }
+}
 function ago(iso) { if (!iso) return ""; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? m + " min ago" : Math.round(m / 60) + " h ago"; }
 
 function field(label, text, cls) {
@@ -305,7 +431,7 @@ function field(label, text, cls) {
 function card(i, big) {
   const c = el("article", "card" + (i.priority ? " priority" : ""));
   const top = el("div", "row");
-  if (i.status !== "new") top.append(el("span", "status " + i.status, (i.priority && i.status === "kept" ? "★ " : "") + (BOARD.auto && PIPE.includes(i.status) && i.job && !i.worker_started ? "Queued" : (LABEL[i.status] || i.status))));
+  if (i.status !== "new") top.append(el("span", "status " + i.status, (i.priority && i.status === "kept" ? "★ " : "") + (BOARD.auto && PIPE.includes(i.status) && i.job && !i.worker_started ? (i.queue_failed ? "Not queued yet" : "Queued") : (LABEL[i.status] || i.status))));
   c.append(top.childNodes.length ? top : "", el("h2", null, i.title || i.id));
   const L = BOARD.labels;
   for (const f of [field(L.summary, i.summary, "summary"), field(L.hook, i.hook), field(L.reveal, i.reveal, "reveal"), field(L.why, i.why)]) if (f) c.append(f);
@@ -322,7 +448,7 @@ function card(i, big) {
   if (i.note && !(i.status === "new" || i.status === "kept" || i.status === "dropped")) c.append(field("Note", i.note));
   if (i.publish_at && (i.status === "publishing" || i.status === "published")) c.append(el("div", "meta", "Scheduled for " + i.publish_at + " (Central European time)"));
   if (BOARD.auto && PIPE.includes(i.status)) {
-    c.append(el("div", "meta", (STATUS_TEXT[i.status] || i.status) + (i.progress ? " · " + i.progress : "") + (i.worker_started ? " · Claude started " + ago(i.worker_started) : i.job_requested ? " · queued " + ago(i.job_requested) + ", Claude picks it up at the next check (every 30 min, hourly 2:00-12:00)" : "")));
+    c.append(el("div", "meta", (STATUS_TEXT[i.status] || i.status) + (i.progress ? " · " + i.progress : "") + (i.worker_started ? " · Claude started " + ago(i.worker_started) : i.queue_failed ? " · not queued yet: the board queues it again while it is open, or tap Retry" : i.job_requested ? " · queued " + ago(i.job_requested) + ", Claude picks it up at the next check (every 30 min, hourly 2:00-12:00)" : "")));
   }
   if (i.preview_url && (i.status === "voice_review" || i.status === "final_review" || i.status === "published")) {
     const v = document.createElement("video"); v.src = i.preview_url; v.controls = true; v.playsInline = true; v.preload = "metadata"; v.className = "player";
@@ -362,20 +488,23 @@ function card(i, big) {
   }
   if (i.status === "new" || i.status === "kept" || i.status === "dropped") {
     const note = el("textarea", "note"); note.id = "note-" + i.id; note.placeholder = "Note for Claude (optional): angle, change, why you dropped it";
-    note.value = i.note || ""; note.setAttribute("aria-label", "Note for " + (i.title || i.id));
-    note.addEventListener("change", async () => { try { await db.doc("ideas/" + i.id).update({ note: note.value, note_at: new Date().toISOString(), updated: new Date().toISOString() }); showToast("Note saved", false); } catch (e) { showToast("Note not saved", false); } });
-    if (!big || i.note) c.append(note); else { const add = el("button", "btn", "Add a note"); add.type = "button"; add.onclick = () => { add.replaceWith(note); note.focus(); }; c.append(add); }
+    note.value = drafts.has(note.id) ? drafts.get(note.id) : (i.note || ""); note.setAttribute("aria-label", "Note for " + (i.title || i.id));
+    note.addEventListener("input", () => drafts.set(note.id, note.value));
+    note.addEventListener("change", async () => { const v = note.value; try { await db.doc("ideas/" + i.id).update({ note: v, note_at: new Date().toISOString(), updated: new Date().toISOString() }); if (drafts.get(note.id) === v) drafts.delete(note.id); showToast("Note saved", false); } catch (e) { showToast("Note not saved", false); } });
+    if (!big || i.note || drafts.has(note.id)) c.append(note); else { const add = el("button", "btn", "Add a note"); add.type = "button"; add.onclick = () => { add.replaceWith(note); note.focus(); }; c.append(add); }
   }
   const acts = el("div", "row");
-  const B = (label, cls, fn) => { const b = el("button", "btn " + cls + (big ? " big" : ""), label); b.type = "button"; b.onclick = () => fn(i); acts.append(b); };
+  const B = (label, cls, fn) => { const b = el("button", "btn " + cls + (big ? " big" : ""), label); b.type = "button"; b.onclick = async () => { if (b.disabled) return; b.disabled = true; try { await act(i, fn); } finally { b.disabled = false; } }; acts.append(b); };
   if (BOARD.auto && (i.status === "voice_review" || i.status === "final_review")) {
     const ta = el("textarea", "note"); ta.id = "fb-" + i.id; ta.placeholder = "What should change? Video, graphics, voice, thumbnail, title, description or pinned comment. Timestamps help, e.g. 0:12 the map is too small";
+    ta.value = drafts.get(ta.id) || ""; ta.addEventListener("input", () => drafts.set(ta.id, ta.value));
     ta.setAttribute("aria-label", "Changes for " + (i.title || i.id)); c.append(ta);
     if (i.status === "voice_review") B("Approve voice", "keep", approveVoice); else B("Approve & publish", "keep", approvePublish);
     B("Request changes", "", () => requestChanges(i, ta.value));
   } else if (BOARD.auto && PIPE.includes(i.status)) {
-    const alive = i.heartbeat && Date.now() - Date.parse(i.heartbeat) < 90 * 60e3;
-    const stuck = i.error || (!alive && (i.worker_started ? Date.now() - Date.parse(i.worker_started) > 3 * 3600e3 : i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60e3));
+    // Same waits as the check job: a worker is dead when neither worker_started nor its latest heartbeat is newer than 4 hours.
+    const last = Math.max(Date.parse(i.worker_started || 0) || 0, Date.parse(i.heartbeat || 0) || 0);
+    const stuck = i.error || i.queue_failed || (i.worker_started ? Date.now() - last > 4 * 3600e3 : i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60e3);
     if (stuck) B("Retry", "", retry);
   }
   if (i.status === "new") { B("Keep", "keep", keep); B("★ Priority", "star", star); B("Drop", "drop", drop); }
@@ -392,10 +521,10 @@ function renderStart() {
   if (p.hidden) return;
   p.textContent = "";
   if (BOARD.auto) {
-    const waiting = kept.filter(i => !i.job).length, need = Math.max(0, BOARD.auto.threshold - waiting);
+    const waiting = kept.filter(i => !i.job && !i.error).length, need = Math.max(0, BOARD.auto.threshold - waiting);
     p.append(el("strong", null, "Automatic production is on"), el("div", "sub", need ? `${waiting} kept. Claude starts making videos when ${BOARD.auto.threshold} are kept (${need} more). Up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once. Drafts arrive in Approve voice.` : `${waiting} kept ideas are waiting for a free place (up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once).`));
     const go = el("button", "btn primary", "Start now"); go.type = "button"; go.disabled = !waiting;
-    go.onclick = () => { startNowFlag = true; clearTimeout(autoTimer); autoStart(); };
+    go.onclick = () => { startNowFlag = true; clearTimeout(autoTimer); if (!loaded || !ideasFresh) showToast("Still connecting: it starts as soon as the board is up to date.", false); autoStart(); };
     p.append(go);
     return;
   }
@@ -426,12 +555,18 @@ document.addEventListener("keydown", (e) => {
   const k = e.key.toLowerCase();
   if (k === "u") return undoLast();
   if (!i) return;
-  if (k === "k") keep(i); else if (k === "p") star(i); else if (k === "d") drop(i);
+  if (k === "k") act(i, keep); else if (k === "p") act(i, star); else if (k === "d") act(i, drop);
 });
 $("q").addEventListener("input", (e) => { query = e.target.value; shown = 60; render(); });
 $("moreBtn").onclick = () => { shown += 60; render(); };
 
 function render() {
+  const a = document.activeElement, fid = a && a.id && a.tagName === "TEXTAREA" ? a.id : null;
+  const sel = fid ? [a.selectionStart, a.selectionEnd] : null;
+  renderBody();
+  if (fid) { const n = document.getElementById(fid); if (n && n !== a) { n.focus(); try { n.setSelectionRange(sel[0], sel[1]); } catch (_) {} } }
+}
+function renderBody() {
   renderCounts(); renderStart(); if (BOARD.auto) renderLearn();
   $("focus").hidden = !focusMode; $("list").hidden = focusMode;
   if (focusMode) { renderFocus(); $("moreBtn").hidden = true; return; }
@@ -452,12 +587,20 @@ render();
   db = window.claude && window.claude.use ? await window.claude.use("db") : null;
   if (!db) { setState("The board can't load its data here.", "Open it in Claude while signed in to the account that owns it."); return; }
   const timer = setTimeout(() => setState("Still connecting…", "The saved ideas haven't arrived yet. They will show up here as soon as they do."), 10000);
+  let keptN = -1;
   db.collection("ideas").onSnapshot((snap) => {
     ideas = snap.docs.map(d => ({ id: d.id, ...d.data() }));
-    if (!snap.metadata.fromCache) { const first = !loaded; loaded = true; clearTimeout(timer); setState(null); if (first) autoSoon(); }
+    const wasFresh = ideasFresh;
+    ideasFresh = !snap.metadata.fromCache; // automatic starts run only on data the store confirmed, never on a saved copy
+    if (ideasFresh) {
+      const first = !loaded; loaded = true; clearTimeout(timer); setState(null);
+      const n = ideas.filter(keptReady).length;
+      if (first || !wasFresh || n !== keptN) autoSoon();
+      keptN = n;
+    }
     render();
-  }, (e) => { clearTimeout(timer); setState("The board stopped updating.", "Reload the page to reconnect. (" + (e && e.code) + ")"); });
-  if (BOARD.auto) db.doc("meta/refill").onSnapshot((s) => { const first = refill === null; refill = s.exists ? s.data() : {}; render(); if (first) autoSoon(); }, () => {});
-  if (BOARD.auto) db.doc("meta/learn").onSnapshot((s) => { const first = learn === null; learn = s.exists ? s.data() : {}; render(); if (first) autoSoon(); }, () => {});
+  }, (e) => { ideasFresh = false; clearTimeout(timer); setState("The board stopped updating.", "Reload the page to reconnect. (" + (e && e.code) + ")"); });
+  if (BOARD.auto) db.doc("meta/refill").onSnapshot((s) => { const was = refillFresh; refill = s.exists ? s.data() : {}; refillFresh = !s.metadata.fromCache; render(); if (refillFresh && !was) autoSoon(); }, () => { refillFresh = false; });
+  if (BOARD.auto) db.doc("meta/learn").onSnapshot((s) => { const was = learnFresh; learn = s.exists ? s.data() : {}; learnFresh = !s.metadata.fromCache; render(); if (learnFresh && !was) autoSoon(); }, () => { learnFresh = false; });
 })();
 </script>
