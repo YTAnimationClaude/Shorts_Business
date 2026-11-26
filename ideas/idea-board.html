@@ -251,7 +251,7 @@ async function autoStart() {
   await maybeLearn();
   await maybeRefill();
   // Requeue jobs no worker picked up within 75 minutes (the dispatcher checks hourly at night).
-  for (const i of ideas.filter(i => i.job && !i.worker_started && i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60000)) await startJob(i, {}, i.job);
+  for (const i of ideas.filter(i => i.job && !i.error && (i.restarts || 0) < 2 && PIPE.includes(i.status) && !i.worker_started && i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60000)) await startJob(i, { restarts: (i.restarts || 0) + 1 }, i.job);
   const inPipe = ideas.filter(i => PIPE.includes(i.status) || i.status === "voice_review" || i.status === "final_review").length;
   const kept = ideas.filter(i => i.status === "kept" && !i.job && !i.error)
     .sort((a, b) => (b.priority === true) - (a.priority === true) || String(a.decided || "").localeCompare(String(b.decided || "")));
