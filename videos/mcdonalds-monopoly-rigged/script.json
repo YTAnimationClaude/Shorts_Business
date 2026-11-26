@@ -1,0 +1,74 @@
+{
+  "title": "The million-dollar McDonald's Monopoly winners were fake",
+  "series": "The Scheme",
+  "idea": "mcdonalds-monopoly-rigged (Idea Board)",
+  "headline": [
+    "McDONALD'S MONOPOLY",
+    "WINNERS WERE FAKE"
+  ],
+  "reveal": "The pieces came from the man paid to protect the game: its own head of security.",
+  "status": "Free-voice draft for the owner's Approve voice on the Idea Board (2026-11-26).",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "The million-dollar McDonald's Monopoly winners were fake.",
+      "say": "The million-dollar McDonald's Monopoly winners were FAKE."
+    },
+    {
+      "id": "cup",
+      "text": "They did not find their pieces in a cup. Someone handed them over."
+    },
+    {
+      "id": "claim",
+      "text": "Each winner claimed the prize as if it was luck, and McDonald's paid.",
+      "say": "Each winner claimed the prize as if it was LUCK, and McDonald's paid."
+    },
+    {
+      "id": "cut",
+      "text": "Then the money ran back up the line: a cut to the recruiter who found them, a cut to the man who supplied the piece.",
+      "say": "Then the money ran back UP the line: a cut to the recruiter who found them, a cut to the man who SUPPLIED the piece."
+    },
+    {
+      "id": "fbi",
+      "text": "In 2001 the FBI arrested eight people.",
+      "say": "In twenty oh one the F B I arrested eight people."
+    },
+    {
+      "id": "total",
+      "text": "The grand prizes won this way came to more than $13 million.",
+      "say": "The grand prizes won this way came to more than thirteen MILLION dollars."
+    },
+    {
+      "id": "reveal",
+      "text": "The pieces came from the man paid to protect the game: its own head of security.",
+      "say": "The pieces came from the man paid to PROTECT the game: its own head of SECURITY.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "DOJ press release 422, August 21, 2001: eight arrested; more than $13 million in grand prizes corruptly 'won'; recruiters; winners shared proceeds with recruiters, who passed a portion to Jacobson",
+    "U.S. v. Chandler (11th Cir. 2004): Jerome Jacobson was the director of security at Simon Marketing"
+  ],
+  "careful": "McDonald's was the victim and cooperated with the FBI; never suggest it was in on it. Do not say 'nobody won' (millions won food prizes; no source says every top prize was stolen). Do not name Jacobson on screen or in the hook (a name the viewer does not know). The $24 million total, the 1989 start year, '50+ convicted', the $50,000 cash up front and the 20-year annuity are press-only: not used. 'Security' must not appear in the title, headline, description, thumbnail or anywhere before the last word.",
+  "sources": [
+    {
+      "claim": "U.S. Department of Justice, press release 422 of August 21, 2001 ('Operation Final Answer'): eight people arrested; 'More than $13 million worth of grand prizes have been corruptly \"won\"'; Jerome Jacobson, 'an employee in the security department' of Simon Marketing's Lawrenceville, Georgia office, and others outside Simon 'were the ultimate distributors of the prize pieces'; the ring controlled 'the distribution of the high value prize pieces, such as $1 million grand prizes'; pieces went to 'recruiters' who found people who 'falsely and fraudulently represented that they were the legitimate winners'; after the prize checks came, 'the \"winners\" shared a portion of the proceeds with their recruiters, who in turn, provided a portion of the proceeds to Jacobson'. McDonald's 'provided essential assistance' and cooperated fully. Games: Monopoly, Who Wants to Be a Millionaire and other promotional games.",
+      "url": "https://www.justice.gov/archive/opa/pr/2001/August/422ag.htm",
+      "checked": "2026-11-26, through web-search extracts of the release, the Attorney General's remarks (https://www.justice.gov/archive/ag/speeches/2001/0821operationfinal.htm) and the FBI release (https://archives.fbi.gov/archives/news/pressrel/press-releases/eight-arrested-for-defrauding-mcdonalds-corp.-and-its-customers-in); justice.gov and fbi.gov could not be opened directly from this environment."
+    },
+    {
+      "claim": "United States v. Chandler, 388 F.3d 796 (11th Cir. 2004): 'Jerome Jacobson was the director of security at Simon Marketing', the company that ran McDonald's promotional games; he testified that he had ten different recruiters. This is the basis for 'its own head of security'.",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F3/376/1303/597587/",
+      "checked": "2026-11-26, through web-search extracts of the opinion (the court-opinion sites could not be opened directly)."
+    },
+    {
+      "claim": "Background, not used on screen: McDonald's chief executive Jack Greenberg's statement of August 21, 2001 ended the relationship with Simon Marketing and announced a $10 million giveaway; press accounts (The Daily Beast, 2018; CNBC, 2020) put the total stolen at about $24 million over about 12 years and the sentence at 37 months.",
+      "url": "https://edition.cnn.com/2001/LAW/08/21/mcdonalds.statement/index.html",
+      "checked": "2026-11-26, through web search."
+    }
+  ],
+  "notes": "Arithmetic on screen: 13 cash bundles, 1 bundle = $1 million, for 'more than $13 million' (DOJ, 2001); a small '+' shows 'more than'. The million-dollar piece and check are the $1 million grand prize named by the DOJ. Every figure was read through web search because justice.gov, fbi.gov and the court-opinion sites are blocked here. On screen (owner's instruction, 2026-11-22): no source line or small print; the sources are listed here only. 'Security' appears only in the last line and on the badge at the last word."
+}
