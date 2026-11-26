@@ -11,7 +11,7 @@ The whole script is read in one pass so the delivery flows between sentences. On
 measured (pace, and how much the CAPITAL words actually stand out) and the best is kept. All takes stay in build/.
 Word times come from the service itself, so captions follow the voice exactly.
 """
-import json, os, re, subprocess, sys, difflib
+import json, os, re, subprocess, sys, difflib, time
 import numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import eleven
@@ -90,6 +90,10 @@ def prominence(x, times):
         res.append((flat[i], db[i] - np.median(db[nb]), per[i] / np.median(per[nb])))
     return res
 
+if os.environ.get("LOOKUP") == "1":    # free: find takes of exactly this text and voice already in the account history
+    for it in eleven.find_history(text, script.get("voice_id")):
+        print(f"{it.get('history_item_id')}  {it.get('date_unix')}  {it.get('model_id')}  {len(it.get('text') or '')} characters")
+    print("(newest first; rebuild from one for free with HISTORY_ID=<id>)"); sys.exit(0)
 if os.environ.get("DRY_RUN") == "1":   # cost estimate for the consent question: nothing is generated
     n = script.get("takes", 1)
     print(f"DRY RUN: {len(text)} characters per take x {n} takes = about {len(text) * n} credits; {len(flat)} spoken words; stressed: {' '.join(flat[i] for i in stressed)}")
@@ -99,8 +103,15 @@ HISTORY = os.environ.get("HISTORY_ID")       # reuse a take already in the accou
 NO_STRETCH = os.environ.get("NO_STRETCH") == "1"   # pauses are trimmed but the voice itself is left completely untouched
 print(f"{len(text)} characters per take, {len(flat)} spoken words, stressed: {' '.join(flat[i] for i in stressed)}")
 for k in range(1 if HISTORY else script.get("takes", 1)):
-    if HISTORY: audio, heard, _ = eleven.from_history(HISTORY, SR)
-    else: audio, heard, _ = eleven.speak(text, script["voice_id"], script.get("model", "eleven_v4"), script.get("voice_settings"), SR)
+    if HISTORY: audio, heard, info = eleven.from_history(HISTORY, SR); hid = HISTORY
+    else:
+        asked = time.time()
+        audio, heard, info = eleven.speak(text, script["voice_id"], script.get("model", "eleven_v4"), script.get("voice_settings"), SR)
+        hid = info.get("history_item_id")
+        if not hid:   # header missing: find this take by its exact text and voice (free), never by "newest item"
+            try: hid = next((it.get("history_item_id") for it in eleven.find_history(text, script["voice_id"], asked - 120)), None)
+            except Exception as e: print("history lookup failed:", e)
+        print(f"take {k + 1} history id: {hid or 'unknown (find it with LOOKUP=1)'}")
     raw_wpm = len(heard) / (heard[-1][2] - heard[0][1]) * 60
     times, match = align(flat, heard)
     audio, remap = tighten(audio, times, script.get("max_pause", 0.14), script.get("keep_pause", 0.08), script.get("keep_sentence_pause", 0.2))
@@ -114,7 +125,7 @@ for k in range(1 if HISTORY else script.get("takes", 1)):
     prom = prominence(audio, times)
     score = float(np.mean([d / 3 + np.log2(r) for _, d, r in prom])) if prom else 0.0
     sf.write(os.path.join(out, f"take_{k + 1}.wav"), audio, SR)
-    takes.append(dict(k=k + 1, audio=audio, times=times, wpm=wpm, raw=raw_wpm, factor=factor, match=match, prom=prom, score=score))
+    takes.append(dict(k=k + 1, hid=hid, audio=audio, times=times, wpm=wpm, raw=raw_wpm, factor=factor, match=match, prom=prom, score=score))
     print(f"take {k + 1}: natural pace {raw_wpm:.0f} wpm, after trimming pauses and x{factor:.2f} tempo {wpm:.0f} wpm, text match {match:.2f}, emphasis score {score:+.2f}")
     print("   " + "  ".join(f"{w} {d:+.1f}dB x{r:.2f}" for w, d, r in prom))
 
@@ -131,7 +142,7 @@ for b, ws in zip(beats, said):
     words = [{"w": w, "t": round(s, 3)} for w, (s, _) in zip(shown, st)]
     for j, w in enumerate(words): w["end"] = round(words[j + 1]["t"] if j + 1 < len(words) else tt[-1][1], 3)
     res.append({"id": b["id"], "text": b["text"], "start": round(tt[0][0], 3), "end": round(tt[-1][1], 3), "words": words})
-json.dump({"duration": round(len(full) / SR, 3), "wpm": round(best["wpm"]), "engine": "elevenlabs", "take": pick, "history_id": HISTORY, "tempo_factor": round(best["factor"], 3), "beats": res}, open(os.path.join(out, "timing.json"), "w"), indent=1)
-print(f"using take {pick}: narration {len(full) / SR:.2f}s at {best['wpm']:.0f} words per minute")
+json.dump({"duration": round(len(full) / SR, 3), "wpm": round(best["wpm"]), "engine": "elevenlabs", "take": pick, "history_id": best["hid"], "tempo_factor": round(best["factor"], 3), "beats": res}, open(os.path.join(out, "timing.json"), "w"), indent=1)
+print(f"using take {pick}: narration {len(full) / SR:.2f}s at {best['wpm']:.0f} words per minute, history id {best['hid']}")
 for b in res: print(f"  {b['start']:6.2f}-{b['end']:6.2f}  {b['id']:9} {b['text'][:64]}")
 print("credits used this month:", eleven.get("/v1/user/subscription").get("character_count"), "(history reuse is free)" if HISTORY else "")

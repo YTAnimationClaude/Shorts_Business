@@ -47,7 +47,7 @@ Things it cannot do: pin a comment (do it in YouTube Studio) or write the TikTok
 
 - `publish_at` is Central European time (`timezone` in `config.json`; summer time is handled).
 - Leave a platform out (or set it to `null`) to skip it for that video.
-- `thumbnail` (optional) is an image next to `post.json` (.jpg or .png, under 2 MB), as in the geography hub. Once YouTube has finished processing the upload, a later run sets it as the custom thumbnail, Shorts included. YouTube only accepts custom thumbnails from channels allowed to use them; if it refuses, the video is still posted, `published.json` records the reason under `youtube.thumbnail`, and the thumbnail can be set by hand in YouTube Studio. Only the file named here is uploaded (no fallback by file name: the `thumbnail.jpg` files of the videos posted on 2026-11-22 are cover-frame picks and stay unused). Commit it to `main` together with `post.json`, or the check fails and the video is skipped.
+- `thumbnail` (optional) is an image next to `post.json` (.jpg or .png, under 2 MB), as in the geography hub. The upload run waits until YouTube has finished processing the video (up to 15 minutes) and then sets it as the custom thumbnail, Shorts included, so the video never goes out with YouTube's own frame; if processing takes longer, a later run sets it. YouTube only accepts custom thumbnails from channels allowed to use them; if it refuses, the video is still posted, `published.json` records the reason under `youtube.thumbnail`, and the thumbnail can be set by hand in YouTube Studio. Only the file named here is uploaded (no fallback by file name: the `thumbnail.jpg` files of the videos posted on 2026-11-22 are cover-frame picks and stay unused). Commit it to `main` together with `post.json`, or the check fails and the video is skipped.
 - `synthetic_media` is YouTube's "altered or synthetic content" disclosure. It is meant for realistic content that could be mistaken for real footage; an animated map with a narrator voice normally does not need it.
 - Check a file without posting anything: `python3 publish/publish.py check`.
 
@@ -114,7 +114,7 @@ Repository → **Actions → Publish videos → Run workflow → mode: verify**.
 
 - `publish/publish.py` — the script (Python standard library only); `publish/test_publish.py` — offline tests: `python3 -m unittest publish/test_publish.py`
 - `publish/config.json` — this channel's account ids, time zone, YouTube category
-- `publish/stage_media.sh` — puts a finished video on `media/<slug>`
-- `.github/workflows/publish.yml` — runs on approval, around the posting times, or by hand (`run`, `verify`, `refresh`)
+- `publish/stage_media.sh` — puts a finished video on `media/<slug>` (a plain push when the branch is new; it force-replaces only a video staged earlier for the same slug)
+- `.github/workflows/publish.yml` — runs on approval, around the posting times, or by hand (`run`, `verify`, `refresh`, `uploads`; the read-only `uploads` listing has its own queue and never waits behind a posting run)
 - `.github/workflows/refresh-tokens.yml` — weekly key renewal
 - `.github/workflows/tiktok-connect.yml` — one-time TikTok sign-in

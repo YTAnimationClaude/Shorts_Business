@@ -261,5 +261,63 @@ class FlowTests(Base):
         self.assertTrue(ranges[-1].endswith(f"-{70 * 1024 * 1024 + 4}/{70 * 1024 * 1024 + 5}"))
 
 
+THUMB_SET = ("POST", "upload/youtube/v3/thumbnails/set", 200, {}, {})
+PROCESSED = ("GET", "part=processingDetails", 200, {}, {"items": [{"processingDetails": {"processingStatus": "succeeded"}}]})
+PROCESSING = ("GET", "part=processingDetails", 200, {}, {"items": [{"processingDetails": {"processingStatus": "processing"}}]})
+
+
+class ThumbnailTests(Base):
+    def add_thumb_post(self, named=True):
+        d = self.add_post(instagram=None, tiktok=None)
+        (d / "thumbnail.jpg").write_bytes(b"\xff\xd8jpeg")
+        if named:
+            post = json.loads((d / "post.json").read_text())
+            post["youtube"]["thumbnail"] = "thumbnail.jpg"
+            (d / "post.json").write_text(json.dumps(post))
+        return d
+
+    def test_named_thumbnail_is_set_in_the_upload_run_once_processed(self):
+        self.add_thumb_post()
+        http, fails = self.run_at(BEFORE, YT_ROUTES + [PROCESSED, THUMB_SET])
+        self.assertEqual(fails, 0)
+        self.assertEqual(self.state()["youtube"]["thumbnail"], "set")
+        sets = [c for c in http.calls if "thumbnails/set" in c[1]]
+        self.assertEqual(len(sets), 1, "thumbnail sent more than once")
+        self.assertIn("videoId=VID123", sets[0][1])
+        self.assertEqual(sets[0][3], b"\xff\xd8jpeg")
+
+    def test_unnamed_thumbnail_file_is_never_uploaded(self):
+        self.add_thumb_post(named=False)
+        http, fails = self.run_at(BEFORE, YT_ROUTES)
+        self.assertEqual(fails, 0)
+        self.assertFalse(any("thumbnails/set" in c[1] or "processingDetails" in c[1] for c in http.calls))
+        self.assertNotIn("thumbnail", self.state()["youtube"])
+
+    def test_slow_processing_leaves_the_thumbnail_to_a_later_run(self):
+        self.add_thumb_post()
+        http, fails = self.run_at(BEFORE, YT_ROUTES + [PROCESSING])
+        self.assertEqual(fails, 0)
+        self.assertNotIn("thumbnail", self.state()["youtube"])
+        self.assertFalse(any("thumbnails/set" in c[1] for c in http.calls))
+        polls = [c for c in http.calls if "processingDetails" in c[1]]
+        # the upload run polls for THUMB_WAIT, then the follow-up pass of the same run checks once more
+        self.assertEqual(len(polls), P.YouTube.THUMB_WAIT // P.YouTube.THUMB_POLL + 2)
+        http2, fails2 = self.run_at(AFTER, [YT_ROUTES[0], PROCESSED, THUMB_SET])
+        self.assertEqual(fails2, 0)
+        self.assertEqual(self.state()["youtube"]["thumbnail"], "set")
+        self.assertFalse(any("upload/youtube/v3/videos" in c[1] for c in http2.calls), "YouTube uploaded twice")
+
+    def test_refused_thumbnail_is_recorded_not_failed_and_not_retried(self):
+        self.add_thumb_post()
+        refused = ("POST", "upload/youtube/v3/thumbnails/set", 403, {}, {"error": "forbidden"})
+        http, fails = self.run_at(BEFORE, YT_ROUTES + [PROCESSED, refused])
+        self.assertEqual(fails, 0)
+        s = self.state()["youtube"]
+        self.assertTrue(s["done"])
+        self.assertTrue(s["thumbnail"].startswith("refused:"))
+        http2, _ = self.run_at(AFTER, [])
+        self.assertEqual(http2.calls, [])
+
+
 if __name__ == "__main__":
     unittest.main()

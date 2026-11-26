@@ -187,8 +187,14 @@ class YouTube:
         _, _, r = self.http.request("PUT", h["location"], data=video.read_bytes(),
                                     headers={**self.auth, "Content-Type": "video/mp4"}, retries=1)
         vid = r["id"]
-        return {"id": vid, "url": f"https://youtube.com/shorts/{vid}",
-                "scheduled_for": status.get("publishAt", "now")}
+        result = {"id": vid, "url": f"https://youtube.com/shorts/{vid}",
+                  "scheduled_for": status.get("publishAt", "now")}
+        thumb = named_thumbnail(post)
+        if thumb:   # set in this run, so the video never goes out with YouTube's own frame (as in the geography hub)
+            done = self.thumbnail_when_processed(vid, thumb)
+            if done:
+                result["thumbnail"] = done
+        return result
 
     def go_public(self, vid, y):
         """Release a scheduled video now (the owner moved publish_at earlier)."""
@@ -210,6 +216,27 @@ class YouTube:
         self.http.request("POST", "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
                           f"?videoId={vid}&uploadType=media", data=image.read_bytes(),
                           headers={**self.auth, "Content-Type": kind}, retries=2)
+
+    THUMB_WAIT, THUMB_POLL = 900, 15   # seconds: how long the upload run waits for YouTube to finish processing
+
+    def thumbnail_when_processed(self, vid, image):
+        """Right after the upload: wait until YouTube has processed the video (up to THUMB_WAIT), then set the
+        thumbnail. Returns "set" or "refused: ..." (recorded in published.json, never a failure), or None when
+        processing takes longer: youtube_followups then sets it on a later run, as before."""
+        try:
+            waited = 0
+            while not self.processed(vid):
+                if waited >= self.THUMB_WAIT:
+                    print("  YouTube is still processing; the thumbnail is set on a later run")
+                    return None
+                time.sleep(self.THUMB_POLL)
+                waited += self.THUMB_POLL
+            self.set_thumbnail(vid, image)
+            print(f"  thumbnail set from {image.name}")
+            return "set"
+        except Exception as e:
+            print(f"  thumbnail not set: {e}")
+            return f"refused: {str(e)[:300]}"
 
 
 # --------------------------------------------------------------------------- Instagram
@@ -445,7 +472,9 @@ def load_posts():
         slug = f.parent.name
         state_file = f.parent / "published.json"
         state = json.loads(state_file.read_text()) if state_file.exists() else {}
-        yield slug, json.loads(f.read_text()), state, state_file
+        post = json.loads(f.read_text())
+        post["_dir"] = str(f.parent)   # lets a platform find files next to post.json (the thumbnail); never written back
+        yield slug, post, state, state_file
 
 
 def validate(slug, post):
@@ -490,6 +519,15 @@ def due(post, state, platform, now):
     if platform == "youtube":
         return True  # uploaded at once; YouTube itself releases it at publish_at
     return now >= parse_when(post["publish_at"])
+
+
+def named_thumbnail(post):
+    """The image named in post.json ("youtube": {"thumbnail": "thumbnail.jpg"}) next to it, or None.
+    Only a named file is used: the videos posted on 2026-11-22 keep cover-frame picks called thumbnail.jpg
+    that were never meant to be uploaded, so there is no fallback by file name."""
+    named = ((post.get("youtube") or {}).get("thumbnail") or "").strip()
+    img = Path(post["_dir"]) / named if named and post.get("_dir") else None
+    return img if img and img.is_file() else None
 
 
 def fetch_video(slug, post):
@@ -579,17 +617,16 @@ def run(http=None, now=None, fetch=fetch_video):
 
 def youtube_followups(http, now, clients):
     """After upload: release early if publish_at was moved before the scheduled time, and try the
-    custom thumbnail named in post.json ("thumbnail": "thumbnail.jpg") once. YouTube may refuse custom
-    thumbnails for Shorts or for unverified channels; that is recorded, not counted as a failure.
-    Only a thumbnail named in post.json is used: the videos posted on 2026-11-22 keep cover-frame
-    picks called thumbnail.jpg that were never meant to be uploaded, so there is no fallback by file name."""
+    custom thumbnail named in post.json ("thumbnail": "thumbnail.jpg") once, if the upload run could not
+    set it (YouTube was still processing after THUMB_WAIT). YouTube may refuse custom thumbnails for Shorts
+    or for unverified channels; that is recorded, not counted as a failure. Only a thumbnail named in
+    post.json is used (named_thumbnail)."""
     failures = 0
     for slug, post, state, state_file in load_posts():
         y = state.get("youtube") or {}
         if not (post.get("approved") and post.get("youtube") and y.get("done") and y.get("id")):
             continue
-        named = (post["youtube"].get("thumbnail") or "").strip()   # "thumbnail": "thumbnail.jpg" in post.json, as in the geography hub
-        thumb = state_file.parent / named if named and (state_file.parent / named).is_file() else None
+        thumb = named_thumbnail(post)
         sched = y.get("scheduled_for")
         early = bool(sched and sched != "now" and "release_error" not in y
                      and parse_when(post["publish_at"]) <= now < parse_when(sched))   # tried once; a refusal needs a person
