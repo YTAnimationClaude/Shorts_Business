@@ -184,10 +184,9 @@ async function fireJob(i, job) {
     showToast("Saved, but not queued. The 4-hourly check will start it, or tap Retry.", false);
   }
 }
-// The "Idea Board worker" task starts a fresh Opus 5.5 session per job; it does the video work through an Opus 5.5 high subagent (owner's standing instruction, 2026-11-25).
-// Jobs go into the `jobs` queue; the "Idea Board dispatcher" session checks it every 30 minutes (hourly 02:00-12:00 CET) and starts one Opus 5.5 high session per job (ideas/AUTOMATION.md).
+// Jobs go into the `jobs` queue (one document per idea and job, so a requeue never duplicates); the shared "Idea Board dispatcher" session checks it every 30 minutes (hourly 02:00-12:00 CET) and starts one Opus 5.5 high session per job (ideas/AUTOMATION.md).
 async function launch(title, jobLine) {
-  const id = jobLine.replace(/[^A-Za-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "") + "-" + Date.now();
+  const id = jobLine.replace(/[^A-Za-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "");
   await db.doc("jobs/" + id).set({ title, line: jobLine, status: "queued", requested: nowIso() });
 }
 
@@ -196,7 +195,7 @@ let learn = null, learnBusy = false;
 const allFeedback = () => ideas.flatMap(i => (Array.isArray(i.feedback) ? i.feedback : []).map(f => ({ ...f, slug: i.id })));
 async function maybeLearn() {
   if (!BOARD.auto || !db || !loaded || learn === null || learnBusy) return;
-  const fresh = allFeedback().filter(f => f.at && f.at > (learn.last_at || ""));
+  const fresh = allFeedback().concat(ideas.filter(i => i.note && i.note_at).map(i => ({ at: i.note_at, text: i.note, slug: i.id }))).filter(f => f.at && f.at > (learn.last_at || ""));
   if (!fresh.length) return;
   if (learn.running_since && Date.now() - Date.parse(learn.running_since) < 3 * 3600000) return;
   const oldest = Math.min(...fresh.map(f => Date.parse(f.at)));
@@ -239,7 +238,7 @@ function renderLearn() {
 
 async function startJob(i, patch, job) {
   try {
-    const p = { ...patch, job, job_requested: nowIso(), updated: nowIso(), worker: { __delete__: true }, error: { __delete__: true } };
+    const p = { ...patch, job, job_requested: nowIso(), updated: nowIso(), worker: { __delete__: true }, worker_started: { __delete__: true }, heartbeat: { __delete__: true }, progress: { __delete__: true }, error: { __delete__: true } };
     for (const k of Object.keys(p)) if (p[k] && p[k].__delete__) p[k] = null;
     await db.doc("ideas/" + i.id).update(p);
   } catch (e) { showToast("Not saved. Check your connection and try again.", false); return false; }
@@ -248,8 +247,11 @@ async function startJob(i, patch, job) {
 }
 async function autoStart() {
   if (!BOARD.auto || !db) return;
-  // Restart jobs no worker picked up within 30 minutes (e.g. the board was closed before it could start one).
-  for (const i of ideas.filter(i => i.job && !i.worker_started && i.job_requested && Date.now() - Date.parse(i.job_requested) > 30 * 60000)) await startJob(i, {}, i.job);
+  // Feedback learner and new ideas run whatever is kept.
+  await maybeLearn();
+  await maybeRefill();
+  // Requeue jobs no worker picked up within 75 minutes (the dispatcher checks hourly at night).
+  for (const i of ideas.filter(i => i.job && !i.worker_started && i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60000)) await startJob(i, {}, i.job);
   const inPipe = ideas.filter(i => PIPE.includes(i.status) || i.status === "voice_review" || i.status === "final_review").length;
   const kept = ideas.filter(i => i.status === "kept" && !i.job)
     .sort((a, b) => (b.priority === true) - (a.priority === true) || String(a.decided || "").localeCompare(String(b.decided || "")));
@@ -258,8 +260,6 @@ async function autoStart() {
   const working = ideas.filter(i => PIPE.includes(i.status)).length;
   const free = Math.max(0, Math.min(BOARD.auto.cap - inPipe, BOARD.auto.working - working));
   for (const i of kept.slice(0, free)) await startJob(i, { status: "in_production" }, "build");
-  await maybeLearn();
-  await maybeRefill();
 }
 const approveVoice = (i) => startJob(i, { status: "voicing", voice_approved: nowIso() }, "voice");
 const approvePublish = (i) => startJob(i, { status: "publishing", publish_approved: nowIso() }, "publish");
@@ -270,7 +270,8 @@ async function requestChanges(i, text) {
   await startJob(i, { status: "revising", revise_from: i.status, feedback: fb }, "revise");
   autoSoon();
 }
-const retry = (i) => startJob(i, {}, i.job || "build");
+const JOB_FOR = { in_production: "build", voicing: "voice", revising: "revise", publishing: "publish" };
+const retry = (i) => startJob(i, { restarts: (i.restarts || 0) + 1 }, i.job || JOB_FOR[i.status] || "build");
 function ago(iso) { if (!iso) return ""; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? m + " min ago" : Math.round(m / 60) + " h ago"; }
 
 function field(label, text, cls) {
@@ -294,8 +295,10 @@ function card(i, big) {
   meta.append(el("span", null, i.id));
   c.append(meta);
   if (i.error) c.append(el("div", "notice", "Needs attention: " + i.error));
+  if (i.note && !(i.status === "new" || i.status === "kept" || i.status === "dropped")) c.append(field("Note", i.note));
+  if (i.publish_at && (i.status === "publishing" || i.status === "published")) c.append(el("div", "meta", "Scheduled for " + i.publish_at + " (Central European time)"));
   if (BOARD.auto && PIPE.includes(i.status)) {
-    c.append(el("div", "meta", (STATUS_TEXT[i.status] || i.status) + (i.worker_started ? " · Claude started " + ago(i.worker_started) : i.job_requested ? " · queued " + ago(i.job_requested) + ", Claude picks it up at the next check (every 30 min, hourly 2:00-12:00)" : "")));
+    c.append(el("div", "meta", (STATUS_TEXT[i.status] || i.status) + (i.progress ? " · " + i.progress : "") + (i.worker_started ? " · Claude started " + ago(i.worker_started) : i.job_requested ? " · queued " + ago(i.job_requested) + ", Claude picks it up at the next check (every 30 min, hourly 2:00-12:00)" : "")));
   }
   if (i.preview_url && (i.status === "voice_review" || i.status === "final_review" || i.status === "published")) {
     const v = document.createElement("video"); v.src = i.preview_url; v.controls = true; v.playsInline = true; v.preload = "metadata"; v.className = "player";
@@ -336,7 +339,7 @@ function card(i, big) {
   if (i.status === "new" || i.status === "kept" || i.status === "dropped") {
     const note = el("textarea", "note"); note.id = "note-" + i.id; note.placeholder = "Note for Claude (optional): angle, change, why you dropped it";
     note.value = i.note || ""; note.setAttribute("aria-label", "Note for " + (i.title || i.id));
-    note.addEventListener("change", async () => { try { await db.doc("ideas/" + i.id).update({ note: note.value, updated: new Date().toISOString() }); showToast("Note saved", false); } catch (e) { showToast("Note not saved", false); } });
+    note.addEventListener("change", async () => { try { await db.doc("ideas/" + i.id).update({ note: note.value, note_at: new Date().toISOString(), updated: new Date().toISOString() }); showToast("Note saved", false); } catch (e) { showToast("Note not saved", false); } });
     if (!big || i.note) c.append(note); else { const add = el("button", "btn", "Add a note"); add.type = "button"; add.onclick = () => { add.replaceWith(note); note.focus(); }; c.append(add); }
   }
   const acts = el("div", "row");
@@ -347,7 +350,7 @@ function card(i, big) {
     if (i.status === "voice_review") B("Approve voice", "keep", approveVoice); else B("Approve & publish", "keep", approvePublish);
     B("Request changes", "", () => requestChanges(i, ta.value));
   } else if (BOARD.auto && PIPE.includes(i.status)) {
-    const stuck = i.error || (i.worker_started ? Date.now() - Date.parse(i.worker_started) > 3 * 3600e3 : i.job_requested && Date.now() - Date.parse(i.job_requested) > 30 * 60e3);
+    const stuck = i.error || (i.worker_started ? Date.now() - Date.parse(i.worker_started) > 3 * 3600e3 : i.job_requested && Date.now() - Date.parse(i.job_requested) > 75 * 60e3);
     if (stuck) B("Retry", "", retry);
   }
   if (i.status === "new") { B("Keep", "keep", keep); B("★ Priority", "star", star); B("Drop", "drop", drop); }
