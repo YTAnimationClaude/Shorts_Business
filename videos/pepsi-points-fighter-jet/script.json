@@ -14,7 +14,7 @@
   "status": "Owner tapped Approve voice on the Idea Board, 2026-11-26: one ElevenLabs take (Brian, eleven_v4).",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.1,
+  "tail": 0.0,
   "beats": [
     {
       "id": "hook",

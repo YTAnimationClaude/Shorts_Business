@@ -1,6 +1,6 @@
 # A Pepsi ad offered a fighter jet for 7 million points
 
-Series: The Scheme. Free-voice draft (Kokoro) built 2026-11-26 by the automatic pipeline; waiting for the owner's Approve voice.
+Series: The Scheme. Free-voice draft (Kokoro) built 2026-11-26; the owner tapped Approve voice the same day, and the final video has the channel voice (Brian, ElevenLabs, one take, history id XysfewfLkAGNsvqFiwsP). Waiting for the owner's Approve & publish.
 
 ## Title
 - **A Pepsi ad offered a fighter jet for 7 million points** (52 characters; the first spoken line)
@@ -23,7 +23,8 @@ If YouTube refuses the custom thumbnail: the frame at 1.5 s (the TV ad with the 
 - The reveal is the last line: by the 1999 ruling Pepsi had already changed the ad, and the jet cost 700 million points. "700 million" is not in the title, headline, description, thumbnail or on screen before the last line.
 - The jet's value is given only as "tens of millions" (sources say $23 million to $37.4 million). The student's age is left out (sources say 20 or 21).
 - The opinion's own pages (Justia, CourtListener, FindLaw) could not be opened from the build environment; the figures and the judge's words were checked through web search of the opinion text, the Second Circuit's summary, Wikipedia and CBS News (`script.json`, "sources").
-- Credits: none used (free local voice). One ElevenLabs take of this script is 655 characters ("say" lines), so about 295 credits at the measured 0.45 credits per character.
+- Credits: one ElevenLabs take, 662 characters, estimated about 298 credits at 0.45 per character; the account's count went from 57,088 to 57,379 for this take: **291 credits** (2026-11-26).
+- Final voice: 183 words per minute after trimming pauses, no tempo change; 39.4 s; the video ends 0.19 s after the last sound (`"tail": 0.0`, because the service's last word time ran 0.27 s past the sound).
 
 ## Sources (summary)
 Leonard v. Pepsico, Inc., 88 F. Supp. 2d 116 (S.D.N.Y. Aug. 5, 1999), aff'd 210 F.3d 88 (2d Cir. 2000); CBS News (2015) and Wikipedia on the re-shot ad at 700,000,000 points. Full list in `script.json`.
