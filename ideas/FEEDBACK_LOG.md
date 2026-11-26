@@ -1,0 +1,25 @@
+# Feedback log (Business)
+
+Every lesson taken from the owner's feedback (Idea Board, idea notes, chat), so it is implemented in all future jobs (CLAUDE.md, "Owner feedback is always implemented"). Written by the session that received the feedback and checked by the feedback learner (`ideas/AUTOMATION.md`, job `learn`). One entry per run, newest last. Each rule names where it was written and the notes (with slugs) it came from; notes about a single video are listed as specific.
+
+The entries for 2026-11-17 to 2026-11-25 were seeded on 2026-11-26 from the rules already in this repository, so nothing learned before the log existed is lost. The full text of the 2026-11-22 lessons stays in `CLAUDE.md`, "What the owner asked for on the first videos" (points 1 to 5); they are the first lessons of this channel and are sharpened there, not copied.
+
+## 2026-11-17 (inherited from the first channel's template)
+- Chat, all channels: "more movement". Lesson: the frame is never still; a camera move on every beat, go to each subject as it is named, punch in on the key number. Written in the `make-short` skill, "Movement".
+
+## 2026-11-22 (first four drafts: walmart-keeps-three-dollars, two-billion-jackpot, ink-vs-champagne, ray-ban-oakley-same-owner; chat)
+- Chat: the owner chose the pace, 15% slower than 216. Lesson: 184 words per minute on this channel. Written in `CLAUDE.md`, "Narration", the `make-short` skill step 3 and `BRAND.md`.
+- First drafts: "you do good titles which would actually be the hook very often"; ink-vs-champagne: "just say printer ink" (against "Ounce for ounce, the ink in your printer costs more than champagne"). Lesson: the title is the hook; the first spoken line is the title or the question it asks, and the headline on screen says the same. Written in `CLAUDE.md`, "What the owner asked for on the first videos", point 1.
+- walmart-keeps-three-dollars: "you should reveal that is only 3 dollars at the last moment, and end the video after that"; ink-vs-champagne: the price held back and shown at the end "by showing again the comparison with the champagne". Lesson: the answer comes at the last moment and the video ends there; nothing follows the reveal, and no figure lets the viewer work it out early. Written in `CLAUDE.md`, point 2, and "Retention".
+- Drafts with source lines: "remove source ..., useless text"; "remove the consumer report text". Lesson: no small print on screen (no source line, no "to scale" note, no attribution); sources stay in `script.json`. Written in `CLAUDE.md`, point 3 and "On-screen text", and the `make-short` skill, "Niche rules" (On screen, True scale).
+- ray-ban-oakley-same-owner: "there are too many overlapping text appearing on the video, making it hard to follow". Lesson: one thing on screen at a time; no lists or tables of text, no label that repeats the caption or headline, never the same name written several times. Written in `CLAUDE.md`, point 4, and the `make-short` skill, "Rules that came from mistakes".
+- two-billion-jackpot: "make sure all text is centered inside the square graph". Lesson: text inside a panel, chart or card is centred on it; move or shrink Buck, not the text; Buck keeps a lane clear of labels. Written in `CLAUDE.md`, point 5, and the `make-short` skill, "Rules that came from mistakes".
+- Owner's instruction (2026-11-22): no separate "?" label under the headline. Lesson: a "?" may stand inside the picture where the answer will appear, never as its own label. Written in the `make-short` skill, "Niche rules" (The hidden slice).
+- Chat: "the first video now, the 2nd at 3 in the morning, the others 8 hours apart". Lesson then: posting times are the owner's call per video (`CLAUDE.md`, point 6). Replaced on 2026-11-26 by the posting slots (below).
+
+## 2026-11-25
+- Owner's standing instruction for all channels, from notes on the History and Geography boards ("Terrible hook, very often the hook should be the title"; "Dont say his name, say this man in the hook"). Lesson: hooks are written like titles: one short, concrete claim, no teasers, no names the viewer does not know, never the reveal. Written in `ideas/IDEA_BOARD.md` "Hooks", `CLAUDE.md` (Idea Board; Learned from the owner's feedback). It agrees with this channel's own point 1 of 2026-11-22.
+
+## 2026-11-26
+- Owner's decision for all channels (as on History, where the words were "Thumbnail is essential."): thumbnails are essential. Lesson: every video gets its own designed thumbnail, shown on the card for review like the video and uploaded by the hub. Written in `ideas/AUTOMATION.md` (build step 3), `CLAUDE.md` (Publishing, "Covers"; Learned from the owner's feedback) and `publish/` (custom thumbnail upload ported from the History hub).
+- Owner's decision: posting at the next free slot among 03:00, 11:00 and 19:00 Central European time. Lesson: replaces the 19:00 / 18:00 + 01:00 slots and point 6 of 2026-11-22; a time the owner names in chat for one video still wins. Written in `CLAUDE.md`, "Audience: US first" and point 6, and `ideas/AUTOMATION.md` (publish step 1).

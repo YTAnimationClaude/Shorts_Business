@@ -4,6 +4,8 @@
 
 The Idea Board is a page where the owner reviews video ideas for this channel: one tap to **Keep**, **★ Priority** or **Drop**. Claude sessions fill it with ideas and produce the kept ones. The owner works on the page; sessions work on its database with the `ArtifactData` tool (load it with ToolSearch: `select:ArtifactData`). The `idea-board` skill (`.claude/skills/idea-board/`) walks through each job step by step.
 
+**Automatic production (2026-11-26):** kept ideas are made automatically (free-voice draft, **Approve voice**, one ElevenLabs take, **Final check**, **Approve & publish**), with the statuses and fields in `ideas/AUTOMATION.md`, the complete instruction for those sessions. The board's page source is `ideas/idea-board.html`.
+
 ## The data
 
 One collection, `ideas`, one document per idea. The document id is the idea's **slug** (lowercase letters, digits and dashes, e.g. `einstein-brain`), and it is the same slug as the video's folder `videos/<slug>/` and branch once it is made.

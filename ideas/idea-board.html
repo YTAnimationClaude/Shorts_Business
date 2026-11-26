@@ -67,6 +67,16 @@ a { color: var(--accent) }
 .toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 999px; font-weight: 500; display: flex; gap: 12px; align-items: center; z-index: 20; max-width: calc(100% - 32px) }
 .toast button { background: none; border: 0; color: inherit; font: 600 14px var(--f-body); text-decoration: underline; cursor: pointer }
 .more { justify-self: center }
+.post { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px }
+.post p { white-space: pre-wrap; word-break: break-word }
+.changes { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 4px }
+.changes li { display: grid; grid-template-columns: 1.4em 1fr; gap: 4px }
+.thumb { width: 100%; max-width: 220px; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); justify-self: center }
+.thumbwrap { display: grid; gap: 4px; justify-items: center }
+.compare { width: 100%; border-radius: 8px; border: 1px solid var(--line) }
+.player { width: 100%; max-width: 360px; aspect-ratio: 9 / 16; background: #000; border-radius: 10px; justify-self: center }
+.fb summary { cursor: pointer; color: var(--muted); font-size: 13px }
+.fb p { margin: 4px 0; font-size: 14px }
 @media (prefers-reduced-motion: no-preference) { .card { transition: border-color .15s } }
 </style>
 
@@ -81,6 +91,7 @@ a { color: var(--accent) }
     </div>
   </header>
   <div id="state" class="notice"><strong>Loading ideas…</strong>Connecting to the board's saved data.</div>
+  <div id="learnNote" class="start" hidden></div>
   <div id="startPanel" class="start" hidden></div>
   <div id="focus" class="focus" hidden></div>
   <div id="list" class="list"></div>
@@ -90,12 +101,20 @@ a { color: var(--accent) }
 
 <script>
 const BOARD = { channel: "Business", repo: "YTAnimationClaude/Shorts_Business", url: "https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN",
-  labels: { summary: "What it's about", hook: "Hook (first line)", reveal: "Reveal at the end", why: "Why it can go viral" } /*LABELS*/ };
-const STATUSES = [
+  labels: { summary: "What it's about", hook: "Hook (first line)", reveal: "Reveal at the end", why: "Why it can go viral" } /*LABELS*/,
+  auto: { threshold: 5, cap: 18, working: 10, refillAt: 50, refillAdd: 50 } /*AUTO*/ };
+const PIPE = ["in_production", "voicing", "revising", "publishing"];
+const STATUSES = BOARD.auto ? [
+  ["new", "To review"], ["kept", "Kept"], ["pipeline", "In production"], ["voice_review", "Approve voice"],
+  ["final_review", "Final check"], ["published", "Published"], ["dropped", "Dropped"], ["all", "All"]
+] : [
   ["new", "To review"], ["kept", "Kept"], ["in_production", "In production"],
   ["draft", "Drafts"], ["published", "Published"], ["dropped", "Dropped"], ["all", "All"]
 ];
-const LABEL = Object.fromEntries(STATUSES);
+const STATUS_TEXT = { in_production: "Being made", voicing: "Recording the voice", revising: "Applying your changes", publishing: "Publishing",
+  voice_review: "Approve voice", final_review: "Final check", kept: "Kept", dropped: "Dropped", published: "Published", draft: "Draft", new: "To review" };
+const inFilter = (i) => filter === "all" || i.status === filter || (filter === "pipeline" && PIPE.includes(i.status));
+const LABEL = { ...Object.fromEntries(STATUSES), ...STATUS_TEXT };
 let db = null, ideas = [], filter = "new", query = "", focusMode = false, shown = 60, undo = null, loaded = false;
 const $ = (id) => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -108,7 +127,7 @@ function sortIdeas(list) {
 }
 function visible() {
   const q = query.trim().toLowerCase();
-  const list = ideas.filter(i => (filter === "all" || i.status === filter) &&
+  const list = ideas.filter(i => inFilter(i) &&
     (!q || [i.title, i.summary, i.hook, i.reveal, i.why, i.id].join(" ").toLowerCase().includes(q)));
   return sortIdeas(list);
 }
@@ -116,7 +135,7 @@ function visible() {
 function renderCounts() {
   const c = $("counts"); c.textContent = "";
   for (const [key, label] of STATUSES) {
-    const n = key === "all" ? ideas.length : ideas.filter(i => i.status === key).length;
+    const n = key === "all" ? ideas.length : key === "pipeline" ? ideas.filter(i => PIPE.includes(i.status)).length : ideas.filter(i => i.status === key).length;
     const b = el("button", "count"); b.type = "button"; b.setAttribute("aria-pressed", String(filter === key));
     b.append(label); const s = el("b", null, String(n)); b.append(s);
     b.onclick = () => { filter = key; shown = 60; if (key !== "new") setFocus(false); render(); };
@@ -148,10 +167,111 @@ function showToast(text, canUndo = true) {
 }
 $("toastUndo").onclick = undoLast;
 
-const keep = (i) => setStatus(i, { status: "kept", priority: false }, "Kept");
-const star = (i) => setStatus(i, { status: "kept", priority: true }, "Kept as priority");
-const drop = (i) => setStatus(i, { status: "dropped", priority: false }, "Dropped");
+const autoSoon = () => setTimeout(autoStart, 1200);
+const keep = (i) => setStatus(i, { status: "kept", priority: false }, "Kept").then(autoSoon);
+const star = (i) => setStatus(i, { status: "kept", priority: true }, "Kept as priority").then(autoSoon);
+const drop = (i) => setStatus(i, { status: "dropped", priority: false }, "Dropped").then(autoSoon);
 const reset = (i) => setStatus(i, { status: "new", priority: false }, "Back to review");
+
+const nowIso = () => new Date().toISOString();
+let mcpNs;
+async function fireJob(i, job) {
+  if (!BOARD.auto) return;
+  try {
+    await launch(`${BOARD.channel} · ${job} ${i.id}`, `job=${job} slug=${i.id}`);
+    showToast("Queued: Claude starts on " + (i.title || i.id) + " within 30 minutes (within an hour between 2:00 and 12:00)", false);
+  } catch (e) {
+    showToast("Saved, but not queued. The 4-hourly check will start it, or tap Retry.", false);
+  }
+}
+// The "Idea Board worker" task starts a fresh Opus 5.5 session per job; it does the video work through an Opus 5.5 high subagent (owner's standing instruction, 2026-11-25).
+// Jobs go into the `jobs` queue; the "Idea Board dispatcher" session checks it every 30 minutes (hourly 02:00-12:00 CET) and starts one Opus 5.5 high session per job (ideas/AUTOMATION.md).
+async function launch(title, jobLine) {
+  const id = jobLine.replace(/[^A-Za-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "") + "-" + Date.now();
+  await db.doc("jobs/" + id).set({ title, line: jobLine, status: "queued", requested: nowIso() });
+}
+
+// Feedback learner: after 5 new feedback notes, or within a day of the first unprocessed one.
+let learn = null, learnBusy = false;
+const allFeedback = () => ideas.flatMap(i => (Array.isArray(i.feedback) ? i.feedback : []).map(f => ({ ...f, slug: i.id })));
+async function maybeLearn() {
+  if (!BOARD.auto || !db || !loaded || learn === null || learnBusy) return;
+  const fresh = allFeedback().filter(f => f.at && f.at > (learn.last_at || ""));
+  if (!fresh.length) return;
+  if (learn.running_since && Date.now() - Date.parse(learn.running_since) < 3 * 3600000) return;
+  const oldest = Math.min(...fresh.map(f => Date.parse(f.at)));
+  if (fresh.length < 5 && Date.now() - oldest < 20 * 3600000) return;
+  learnBusy = true;
+  try {
+    await db.doc("meta/learn").set({ ...learn, running_since: nowIso(), requested_notes: fresh.length });
+    await launch(`${BOARD.channel} · learn from feedback`, "job=learn");
+  } catch (e) {
+    try { await db.doc("meta/learn").set({ ...learn, running_since: null }); } catch (_) {}
+  } finally { learnBusy = false; }
+}
+// New ideas: when 50 or fewer wait in To review, a research session adds 50 more (never repeating the board, dropped ideas or the channel).
+let refill = null, refillBusy = false;
+async function maybeRefill() {
+  if (!BOARD.auto || !db || !loaded || refill === null || refillBusy) return;
+  const waiting = ideas.filter(i => i.status === "new").length;
+  if (waiting > BOARD.auto.refillAt) return;
+  if (refill.running_since && Date.now() - Date.parse(refill.running_since) < 6 * 3600000) return;
+  if (refill.last_run && Date.now() - Date.parse(refill.last_run) < 6 * 3600000) return;
+  refillBusy = true;
+  try {
+    await db.doc("meta/refill").set({ ...refill, running_since: nowIso(), waiting_when_started: waiting });
+    await launch(`${BOARD.channel} · new ideas`, `job=refill count=${BOARD.auto.refillAdd}`);
+    showToast("Claude is researching " + BOARD.auto.refillAdd + " new ideas", false);
+  } catch (e) {
+    try { await db.doc("meta/refill").set({ ...refill, running_since: null }); } catch (_) {}
+  } finally { refillBusy = false; }
+}
+function renderLearn() {
+  const p = $("learnNote");
+  const notes = [];
+  if (learn && learn.last_summary && learn.last_run && Date.now() - Date.parse(learn.last_run) < 7 * 86400000) notes.push(["Learned from your feedback (" + ago(learn.last_run) + ")", learn.last_summary]);
+  if (refill && refill.running_since) notes.push(["Researching new ideas", "Started " + ago(refill.running_since) + ". They arrive in To review."]);
+  else if (refill && refill.last_summary && refill.last_run && Date.now() - Date.parse(refill.last_run) < 3 * 86400000) notes.push(["New ideas added (" + ago(refill.last_run) + ")", refill.last_summary]);
+  p.hidden = !notes.length; if (!notes.length) return;
+  p.textContent = "";
+  for (const [t, d] of notes) p.append(el("strong", null, t), el("div", "sub", String(d)));
+}
+
+async function startJob(i, patch, job) {
+  try {
+    const p = { ...patch, job, job_requested: nowIso(), updated: nowIso(), worker: { __delete__: true }, error: { __delete__: true } };
+    for (const k of Object.keys(p)) if (p[k] && p[k].__delete__) p[k] = null;
+    await db.doc("ideas/" + i.id).update(p);
+  } catch (e) { showToast("Not saved. Check your connection and try again.", false); return false; }
+  await fireJob(i, job);
+  return true;
+}
+async function autoStart() {
+  if (!BOARD.auto || !db) return;
+  // Restart jobs no worker picked up within 30 minutes (e.g. the board was closed before it could start one).
+  for (const i of ideas.filter(i => i.job && !i.worker_started && i.job_requested && Date.now() - Date.parse(i.job_requested) > 30 * 60000)) await startJob(i, {}, i.job);
+  const inPipe = ideas.filter(i => PIPE.includes(i.status) || i.status === "voice_review" || i.status === "final_review").length;
+  const kept = ideas.filter(i => i.status === "kept" && !i.job)
+    .sort((a, b) => (b.priority === true) - (a.priority === true) || String(a.decided || "").localeCompare(String(b.decided || "")));
+  if (kept.length < BOARD.auto.threshold) return;
+  // At most 18 in the pipeline (made or waiting for review, until published), at most 10 being worked on at once.
+  const working = ideas.filter(i => PIPE.includes(i.status)).length;
+  const free = Math.max(0, Math.min(BOARD.auto.cap - inPipe, BOARD.auto.working - working));
+  for (const i of kept.slice(0, free)) await startJob(i, { status: "in_production" }, "build");
+  await maybeLearn();
+  await maybeRefill();
+}
+const approveVoice = (i) => startJob(i, { status: "voicing", voice_approved: nowIso() }, "voice");
+const approvePublish = (i) => startJob(i, { status: "publishing", publish_approved: nowIso() }, "publish");
+async function requestChanges(i, text) {
+  if (!text.trim()) { showToast("Write what should change first.", false); return; }
+  const fb = Array.isArray(i.feedback) ? [...i.feedback] : [];
+  fb.push({ at: nowIso(), stage: i.status, text: text.trim() });
+  await startJob(i, { status: "revising", revise_from: i.status, feedback: fb }, "revise");
+  autoSoon();
+}
+const retry = (i) => startJob(i, {}, i.job || "build");
+function ago(iso) { if (!iso) return ""; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? m + " min ago" : Math.round(m / 60) + " h ago"; }
 
 function field(label, text, cls) {
   if (!text) return null;
@@ -160,7 +280,7 @@ function field(label, text, cls) {
 function card(i, big) {
   const c = el("article", "card" + (i.priority ? " priority" : ""));
   const top = el("div", "row");
-  if (i.status !== "new") top.append(el("span", "status " + i.status, (i.priority && i.status === "kept" ? "★ " : "") + (LABEL[i.status] || i.status)));
+  if (i.status !== "new") top.append(el("span", "status " + i.status, (i.priority && i.status === "kept" ? "★ " : "") + (BOARD.auto && PIPE.includes(i.status) && i.job && !i.worker_started ? "Queued" : (LABEL[i.status] || i.status))));
   c.append(top.childNodes.length ? top : "", el("h2", null, i.title || i.id));
   const L = BOARD.labels;
   for (const f of [field(L.summary, i.summary, "summary"), field(L.hook, i.hook), field(L.reveal, i.reveal, "reveal"), field(L.why, i.why)]) if (f) c.append(f);
@@ -173,6 +293,46 @@ function card(i, big) {
   for (const [k, label] of [["draft_url", "Draft"], ["video_url", "Watch"]]) if (i[k]) { const a = el("a", null, label); a.href = i[k]; a.target = "_blank"; a.rel = "noopener"; meta.append(a); }
   meta.append(el("span", null, i.id));
   c.append(meta);
+  if (i.error) c.append(el("div", "notice", "Needs attention: " + i.error));
+  if (BOARD.auto && PIPE.includes(i.status)) {
+    c.append(el("div", "meta", (STATUS_TEXT[i.status] || i.status) + (i.worker_started ? " · Claude started " + ago(i.worker_started) : i.job_requested ? " · queued " + ago(i.job_requested) + ", Claude picks it up at the next check (every 30 min, hourly 2:00-12:00)" : "")));
+  }
+  if (i.preview_url && (i.status === "voice_review" || i.status === "final_review" || i.status === "published")) {
+    const v = document.createElement("video"); v.src = i.preview_url; v.controls = true; v.playsInline = true; v.preload = "metadata"; v.className = "player";
+    c.append(v);
+  }
+  const okUrl = (u) => typeof u === "string" && (u.startsWith("https://") || u.startsWith("/_blob/"));
+  if (Array.isArray(i.stills_urls) && i.stills_urls.some(okUrl) && i.status === "voice_review") {
+    const w = el("div", "post"); w.append(el("div", "label", "Still frames"));
+    for (const u of i.stills_urls.filter(okUrl)) { const im = document.createElement("img"); im.src = u; im.alt = "Still frames"; im.className = "compare"; im.loading = "lazy"; w.append(im); }
+    c.append(w);
+  }
+  if (i.script_text && (i.status === "voice_review" || i.status === "final_review")) {
+    const d = el("details", "fb"); d.open = i.status === "voice_review" && !i.preview_url; d.append(el("summary", null, "Script")); d.append(el("p", null, String(i.script_text))); c.append(d);
+  }
+  if (typeof i.thumbnail_url === "string" && (i.thumbnail_url.startsWith("https://") || i.thumbnail_url.startsWith("/_blob/")) && (i.status === "voice_review" || i.status === "final_review" || i.status === "published")) {
+    const w = el("div", "thumbwrap"); const im = document.createElement("img"); im.src = i.thumbnail_url; im.alt = "Thumbnail for " + (i.title || i.id); im.className = "thumb"; im.loading = "lazy";
+    w.append(el("div", "label", "Thumbnail"), im); c.append(w);
+  }
+  if (Array.isArray(i.changes) && i.changes.length && (i.status === "voice_review" || i.status === "final_review")) {
+    const box = el("div", "post"); box.append(el("div", "label", "What changed in this version"));
+    const ul = el("ul", "changes");
+    for (const ch of i.changes) { const li = el("li"); li.append(el("span", null, ch.done ? "✓" : "✗"), el("span", null, String(ch.point || "") + (ch.how ? " → " + ch.how : "") + (ch.verified === false ? " (not checkable from stills)" : ""))); ul.append(li); }
+    box.append(ul);
+    if (typeof i.compare_url === "string" && (i.compare_url.startsWith("https://") || i.compare_url.startsWith("/_blob/"))) { const im = document.createElement("img"); im.src = i.compare_url; im.alt = "Before and after frames"; im.className = "compare"; im.loading = "lazy"; box.append(el("div", "label", "Before / after"), im); }
+    c.append(box);
+  }
+  if (i.yt_title || i.yt_description || i.pinned_comment) {
+    const box = el("div", "post");
+    for (const f of [field("YouTube title", i.yt_title), field("Other titles", Array.isArray(i.title_options) ? i.title_options.join(" · ") : i.title_options), field("Description", i.yt_description), field("Pinned comment (paste it in YouTube Studio)", i.pinned_comment)]) if (f) box.append(f);
+    if (i.pinned_comment) { const cp = el("button", "btn", "Copy pinned comment"); cp.type = "button"; cp.onclick = async () => { try { await navigator.clipboard.writeText(String(i.pinned_comment)); showToast("Copied", false); } catch (e) { showToast("Couldn't copy here: select the text and copy it.", false); } }; box.append(cp); }
+    c.append(box);
+  }
+  if (Array.isArray(i.feedback) && i.feedback.length) {
+    const fb = el("details", "fb"); fb.append(el("summary", null, "Your feedback (" + i.feedback.length + ")"));
+    for (const f of i.feedback) fb.append(el("p", null, (f.stage === "final_review" ? "Final check" : (BOARD.labels.stage1 || "Voice draft")) + ", " + new Date(f.at).toLocaleString() + ": " + f.text));
+    c.append(fb);
+  }
   if (i.status === "new" || i.status === "kept" || i.status === "dropped") {
     const note = el("textarea", "note"); note.id = "note-" + i.id; note.placeholder = "Note for Claude (optional): angle, change, why you dropped it";
     note.value = i.note || ""; note.setAttribute("aria-label", "Note for " + (i.title || i.id));
@@ -181,6 +341,15 @@ function card(i, big) {
   }
   const acts = el("div", "row");
   const B = (label, cls, fn) => { const b = el("button", "btn " + cls + (big ? " big" : ""), label); b.type = "button"; b.onclick = () => fn(i); acts.append(b); };
+  if (BOARD.auto && (i.status === "voice_review" || i.status === "final_review")) {
+    const ta = el("textarea", "note"); ta.id = "fb-" + i.id; ta.placeholder = "What should change? Video, graphics, voice, thumbnail, title, description or pinned comment. Timestamps help, e.g. 0:12 the map is too small";
+    ta.setAttribute("aria-label", "Changes for " + (i.title || i.id)); c.append(ta);
+    if (i.status === "voice_review") B("Approve voice", "keep", approveVoice); else B("Approve & publish", "keep", approvePublish);
+    B("Request changes", "", () => requestChanges(i, ta.value));
+  } else if (BOARD.auto && PIPE.includes(i.status)) {
+    const stuck = i.error || (i.worker_started ? Date.now() - Date.parse(i.worker_started) > 3 * 3600e3 : i.job_requested && Date.now() - Date.parse(i.job_requested) > 30 * 60e3);
+    if (stuck) B("Retry", "", retry);
+  }
   if (i.status === "new") { B("Keep", "keep", keep); B("★ Priority", "star", star); B("Drop", "drop", drop); }
   else if (i.status === "kept") { B(i.priority ? "Remove ★" : "★ Priority", "star", i.priority ? keep : star); B("Drop", "drop", drop); B("Back to review", "", reset); }
   else if (i.status === "dropped") { B("Restore", "", reset); }
@@ -194,6 +363,14 @@ function renderStart() {
   p.hidden = filter !== "kept" || !kept.length;
   if (p.hidden) return;
   p.textContent = "";
+  if (BOARD.auto) {
+    const waiting = kept.filter(i => !i.job).length, need = Math.max(0, BOARD.auto.threshold - waiting);
+    p.append(el("strong", null, "Automatic production is on"), el("div", "sub", need ? `${waiting} kept. Claude starts making videos when ${BOARD.auto.threshold} are kept (${need} more). Up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once. Drafts arrive in Approve voice.` : `${waiting} kept ideas are waiting for a free place (up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once).`));
+    const go = el("button", "btn primary", "Start now"); go.type = "button"; go.disabled = !waiting;
+    go.onclick = async () => { const t = BOARD.auto.threshold; BOARD.auto.threshold = 1; await autoStart(); BOARD.auto.threshold = t; };
+    p.append(go);
+    return;
+  }
   const sel = document.createElement("select"); sel.id = "batchSize"; sel.setAttribute("aria-label", "How many videos");
   for (const n of [3, 5, 10]) { const o = el("option", null, String(n)); o.value = n; if (n === 5) o.selected = true; sel.append(o); }
   const pre = el("pre");
@@ -227,7 +404,7 @@ $("q").addEventListener("input", (e) => { query = e.target.value; shown = 60; re
 $("moreBtn").onclick = () => { shown += 60; render(); };
 
 function render() {
-  renderCounts(); renderStart();
+  renderCounts(); renderStart(); if (BOARD.auto) renderLearn();
   $("focus").hidden = !focusMode; $("list").hidden = focusMode;
   if (focusMode) { renderFocus(); $("moreBtn").hidden = true; return; }
   const list = $("list"); list.textContent = "";
@@ -249,8 +426,10 @@ render();
   const timer = setTimeout(() => setState("Still connecting…", "The saved ideas haven't arrived yet. They will show up here as soon as they do."), 10000);
   db.collection("ideas").onSnapshot((snap) => {
     ideas = snap.docs.map(d => ({ id: d.id, ...d.data() }));
-    if (!snap.metadata.fromCache) { loaded = true; clearTimeout(timer); setState(null); }
+    if (!snap.metadata.fromCache) { const first = !loaded; loaded = true; clearTimeout(timer); setState(null); if (first) autoSoon(); }
     render();
   }, (e) => { clearTimeout(timer); setState("The board stopped updating.", "Reload the page to reconnect. (" + (e && e.code) + ")"); });
+  if (BOARD.auto) db.doc("meta/refill").onSnapshot((s) => { const first = refill === null; refill = s.exists ? s.data() : {}; render(); if (first) autoSoon(); }, () => {});
+  if (BOARD.auto) db.doc("meta/learn").onSnapshot((s) => { const first = learn === null; learn = s.exists ? s.data() : {}; render(); if (first) autoSoon(); }, () => {});
 })();
 </script>

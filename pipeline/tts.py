@@ -53,10 +53,15 @@ def tighten(x, max_pause, keep, thresh=0.006):
         parts.append(seg); i = j
     return np.concatenate(parts) if parts else x
 
+def plain(s):
+    """An ElevenLabs "say" line read by Kokoro: [tags] dropped, stressed CAPITALS back to lower case (Kokoro spells them out)."""
+    s = re.sub(r"\[[^\]]*\]", " ", s)
+    return re.sub(r"\b[A-Z][A-Z']+\b", lambda m: m.group(0).lower(), s).strip()
+
 def synth(speed):
     clips = []
     for b in script["beats"]:
-        audio, sr = kokoro.create(b.get("say", b["text"]), voice=resolve_voice(b.get("voice", voice)), speed=min(2.0, speed * b.get("speed", 1.0)), lang="en-us")
+        audio, sr = kokoro.create(plain(b.get("say", b["text"])), voice=resolve_voice(b.get("voice", voice)), speed=min(2.0, speed * b.get("speed", 1.0)), lang="en-us")
         assert sr == SR
         clips.append(tighten(trim(audio.astype(np.float32)), script.get("max_pause", 0.12), script.get("keep_pause", 0.07)))
     total = sum(len(c) / SR + b.get("gap", gap) for c, b in zip(clips, script["beats"])) - script["beats"][-1].get("gap", gap)
@@ -80,7 +85,7 @@ for b, audio in zip(script["beats"], clips):
     heard = [w for s in segs for w in s.words if norm(w.word)]
     shown = b["text"].split()
     # intelligibility: does the transcript match what was meant to be said?
-    said = [norm(w) for w in b.get("say", b["text"]).split() if norm(w)]
+    said = [norm(w) for w in plain(b.get("say", b["text"])).split() if norm(w)]
     score = max(difflib.SequenceMatcher(None, said, [norm(w.word) for w in heard]).ratio(),
                 difflib.SequenceMatcher(None, [norm(w) for w in shown], [norm(w.word) for w in heard]).ratio())
     scores.append(score)

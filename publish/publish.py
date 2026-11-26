@@ -190,6 +190,27 @@ class YouTube:
         return {"id": vid, "url": f"https://youtube.com/shorts/{vid}",
                 "scheduled_for": status.get("publishAt", "now")}
 
+    def go_public(self, vid, y):
+        """Release a scheduled video now (the owner moved publish_at earlier)."""
+        self.http.request("PUT", "https://www.googleapis.com/youtube/v3/videos?part=status", headers=self.auth,
+                          json_body={"id": vid, "status": {"privacyStatus": "public",
+                                     "selfDeclaredMadeForKids": bool(y.get("made_for_kids", False)),
+                                     "containsSyntheticMedia": bool(y.get("synthetic_media", False))}})
+
+    def processed(self, vid):
+        """True once YouTube has finished processing the upload (a thumbnail sent earlier may not be applied)."""
+        _, _, r = self.http.request("GET", "https://www.googleapis.com/youtube/v3/videos"
+                                    f"?part=processingDetails&id={vid}", headers=self.auth)
+        st = ((r.get("items") or [{}])[0].get("processingDetails") or {}).get("processingStatus")
+        return st in ("succeeded", "failed", "terminated")
+
+    def set_thumbnail(self, vid, image):
+        """Custom thumbnail (YouTube accepts them on Shorts for eligible channels), as in the geography hub."""
+        kind = mimetypes.guess_type(image.name)[0] or "image/jpeg"
+        self.http.request("POST", "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+                          f"?videoId={vid}&uploadType=media", data=image.read_bytes(),
+                          headers={**self.auth, "Content-Type": kind}, retries=2)
+
 
 # --------------------------------------------------------------------------- Instagram
 
@@ -447,6 +468,12 @@ def validate(slug, post):
         tags = y.get("tags", [])
         if sum(len(t) + (2 if " " in t else 0) for t in tags) + max(len(tags) - 1, 0) > 500:
             errs.append("youtube.tags are over YouTube's 500-character total")
+        if y.get("thumbnail"):
+            img = ROOT / "videos" / slug / y["thumbnail"]
+            if not img.is_file():
+                errs.append(f"youtube.thumbnail {y['thumbnail']!r} not found next to post.json")
+            elif img.suffix.lower() not in (".jpg", ".jpeg", ".png") or img.stat().st_size > 2_000_000:
+                errs.append("youtube.thumbnail must be a .jpg or .png under 2 MB")
     ig = post.get("instagram")
     if ig and (not ig.get("caption") or len(ig["caption"]) > 2200):
         errs.append("instagram.caption must be 1-2200 characters")
@@ -484,14 +511,20 @@ def save_state(state_file, state, slug, platform):
     git("add", rel)
     git("-c", "user.name=publish-bot", "-c", "user.email=publish-bot@users.noreply.github.com",
         "commit", "-m", f"Record {platform} publishing of {slug} [skip ci]")
+    err = ""
     for attempt in range(5):  # someone may have pushed meanwhile
         try:
-            git("pull", "--rebase", "--depth", "1", "origin", "main")
+            # deep enough to find the common ancestor: the checkout is shallow, and a push to main during the run
+            # left `pull --rebase --depth 1` with no shared history to rebase onto (seen in the geography hub)
+            git("fetch", "--depth", "200", "origin", "main")
+            git("rebase", "FETCH_HEAD")
             git("push", "origin", "HEAD:main")
             return
-        except subprocess.CalledProcessError:
+        except subprocess.CalledProcessError as e:
+            err = (e.stderr or b"").decode(errors="replace").strip()[-300:]
+            subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, capture_output=True)
             time.sleep(3 * (attempt + 1))
-    raise PublishError("could not push published.json; check the repository")
+    raise PublishError(f"could not push published.json: {err}")
 
 
 CLIENTS = {"youtube": YouTube, "instagram": Instagram, "tiktok": TikTok}
@@ -540,6 +573,55 @@ def run(http=None, now=None, fetch=fetch_video):
             state[platform] = {"done": True, "at": iso_utc(now), **result}
             print(f"  done: {result}")
             save_state(state_file, state, slug, platform)
+    failures += youtube_followups(http, now, clients)
+    return failures
+
+
+def youtube_followups(http, now, clients):
+    """After upload: release early if publish_at was moved before the scheduled time, and try the
+    custom thumbnail named in post.json ("thumbnail": "thumbnail.jpg") once. YouTube may refuse custom
+    thumbnails for Shorts or for unverified channels; that is recorded, not counted as a failure.
+    Only a thumbnail named in post.json is used: the videos posted on 2026-11-22 keep cover-frame
+    picks called thumbnail.jpg that were never meant to be uploaded, so there is no fallback by file name."""
+    failures = 0
+    for slug, post, state, state_file in load_posts():
+        y = state.get("youtube") or {}
+        if not (post.get("approved") and post.get("youtube") and y.get("done") and y.get("id")):
+            continue
+        named = (post["youtube"].get("thumbnail") or "").strip()   # "thumbnail": "thumbnail.jpg" in post.json, as in the geography hub
+        thumb = state_file.parent / named if named and (state_file.parent / named).is_file() else None
+        sched = y.get("scheduled_for")
+        early = bool(sched and sched != "now" and "release_error" not in y
+                     and parse_when(post["publish_at"]) <= now < parse_when(sched))   # tried once; a refusal needs a person
+        if not early and not (thumb and "thumbnail" not in y):
+            continue
+        try:
+            if "youtube" not in clients:
+                clients["youtube"] = YouTube(http)
+            yt = clients["youtube"]
+        except SetupMissing:
+            continue
+        if early:
+            try:
+                yt.go_public(y["id"], post["youtube"])
+                y.update(scheduled_for="now", released_early=iso_utc(now))
+                print(f"{slug}: YouTube released now (publish_at moved earlier)")
+            except Exception as e:
+                failures += 1
+                y["release_error"] = str(e)[:500]
+                print(f"{slug}: could not release on YouTube: {e}")
+        if thumb and "thumbnail" not in y:
+            try:
+                if not yt.processed(y["id"]):
+                    print(f"{slug}: YouTube is still processing; the thumbnail is set on the next run")
+                    continue
+                yt.set_thumbnail(y["id"], thumb)
+                y["thumbnail"] = "set"
+                print(f"{slug}: thumbnail set")
+            except Exception as e:
+                y["thumbnail"] = f"refused: {str(e)[:300]}"
+                print(f"{slug}: thumbnail not set: {e}")
+        save_state(state_file, state, slug, "youtube")
     return failures
 
 

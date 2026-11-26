@@ -18,7 +18,7 @@ It runs on GitHub Actions (free for private repositories: 2,000 minutes a month 
 4. YouTube is scheduled within a minute. At the posting time Instagram goes out and the TikTok draft arrives in your TikTok app (notification). Open it, paste the caption from `post.json` (`tiktok.caption`), switch on **AI-generated content** in the post settings if you want the label, and tap Post.
 5. Results are written to `videos/<slug>/published.json`. If something fails, the run shows a red cross under the repository's **Actions** tab and GitHub emails you; it retries up to 3 times, then waits for a person.
 
-Things it cannot do: pin a comment (do it in YouTube Studio), set a custom Shorts thumbnail (YouTube does not allow it through the API; Instagram uses the frame at `thumb_offset_ms`), or write the TikTok caption (TikTok drafts arrive without one).
+Things it cannot do: pin a comment (do it in YouTube Studio) or write the TikTok caption (TikTok drafts arrive without one). Instagram uses the frame at `thumb_offset_ms` as its cover. The YouTube thumbnail is set from `youtube.thumbnail` (below); if YouTube refuses it, pick a cover frame in the YouTube app.
 
 ## `post.json`
 
@@ -32,7 +32,8 @@ Things it cannot do: pin a comment (do it in YouTube Studio), set a custom Short
     "tags": ["point nemo", "geography facts"],
     "category_id": "27",
     "made_for_kids": false,
-    "synthetic_media": false
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
   },
   "instagram": {
     "caption": "… #geography #maps",
@@ -46,6 +47,7 @@ Things it cannot do: pin a comment (do it in YouTube Studio), set a custom Short
 
 - `publish_at` is Central European time (`timezone` in `config.json`; summer time is handled).
 - Leave a platform out (or set it to `null`) to skip it for that video.
+- `thumbnail` (optional) is an image next to `post.json` (.jpg or .png, under 2 MB), as in the geography hub. Once YouTube has finished processing the upload, a later run sets it as the custom thumbnail, Shorts included. YouTube only accepts custom thumbnails from channels allowed to use them; if it refuses, the video is still posted, `published.json` records the reason under `youtube.thumbnail`, and the thumbnail can be set by hand in YouTube Studio. Only the file named here is uploaded (no fallback by file name: the `thumbnail.jpg` files of the videos posted on 2026-11-22 are cover-frame picks and stay unused). Commit it to `main` together with `post.json`, or the check fails and the video is skipped.
 - `synthetic_media` is YouTube's "altered or synthetic content" disclosure. It is meant for realistic content that could be mistaken for real footage; an animated map with a narrator voice normally does not need it.
 - Check a file without posting anything: `python3 publish/publish.py check`.
 
