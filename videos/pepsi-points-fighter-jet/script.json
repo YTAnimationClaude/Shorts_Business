@@ -1,13 +1,20 @@
 {
   "title": "A Pepsi ad offered a fighter jet for 7 million points",
   "series": "The Scheme",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
   "idea": "pepsi-points-fighter-jet",
-  "headline": ["PEPSI'S FIGHTER JET", "FOR 7 MILLION POINTS"],
+  "headline": [
+    "PEPSI'S FIGHTER JET",
+    "FOR 7 MILLION POINTS"
+  ],
   "reveal": "By the time the judge ruled, Pepsi had changed the ad: the jet now cost 700 million Pepsi Points.",
-  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board, 2026-11-26.",
+  "status": "Owner tapped Approve voice on the Idea Board, 2026-11-26: one ElevenLabs take (Brian, eleven_v4).",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.1,
   "beats": [
     {
       "id": "hook",
@@ -35,8 +42,8 @@
     },
     {
       "id": "sued",
-      "text": "Pepsi sent the check back so he sued."
-      ,"say": "Pepsi sent the check BACK. So he sued."
+      "text": "Pepsi sent the check back so he sued.",
+      "say": "Pepsi sent the check BACK. So he sued."
     },
     {
       "id": "judge",
@@ -78,5 +85,7 @@
       "checked": "2026-11-26 via web search (Spokesman-Review 1996, Snopes, The Hustle)."
     }
   ],
-  "notes": "Arithmetic: 7,000,000 points x $0.10 = $700,000 ('about $700,000'). The check: (7,000,000 - 15) x $0.10 = $699,998.50 + $10.00 shipping = $700,008.50. 700,000,000 / 7,000,000 = 100 times the first price. 'Pepsi' is plain text; the can and the jet are generic drawings (no logos, no trademarked characters). On screen: no source line, no small print; the 700 million appears only in the last beat."
+  "notes": "Arithmetic: 7,000,000 points x $0.10 = $700,000 ('about $700,000'). The check: (7,000,000 - 15) x $0.10 = $699,998.50 + $10.00 shipping = $700,008.50. 700,000,000 / 7,000,000 = 100 times the first price. 'Pepsi' is plain text; the can and the jet are generic drawings (no logos, no trademarked characters). On screen: no source line, no small print; the 700 million appears only in the last beat.",
+  "history_id": "XysfewfLkAGNsvqFiwsP",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-26 after the owner's Approve voice tap on the Idea Board. Saved in narration/ and in the account history as XysfewfLkAGNsvqFiwsP: rebuild with `pipeline/build.sh videos/pepsi-points-fighter-jet --no-tts`, or for free from the history with `HISTORY_ID=XysfewfLkAGNsvqFiwsP .venv/bin/python pipeline/tts_eleven.py videos/pepsi-points-fighter-jet` then `--no-tts`. Do not generate it again."
 }
