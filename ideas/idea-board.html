@@ -107,7 +107,7 @@ const PIPE = ["in_production", "voicing", "revising", "publishing"];
 const STATUSES = BOARD.auto ? [
   ["new", "To review"], ["kept", "Kept"], ["pipeline", "In production"], ["voice_review", "Approve voice"],
   ["final_review", "Final check"], ["published", "Published"], ["dropped", "Dropped"], ["all", "All"]
-] : [
+].filter(([k]) => !(BOARD.auto.skipVoice && k === "voice_review")) : [
   ["new", "To review"], ["kept", "Kept"], ["in_production", "In production"],
   ["draft", "Drafts"], ["published", "Published"], ["dropped", "Dropped"], ["all", "All"]
 ];
