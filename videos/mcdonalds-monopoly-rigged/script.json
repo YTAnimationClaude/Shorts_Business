@@ -7,7 +7,7 @@
     "WINNERS WERE FAKE"
   ],
   "reveal": "The pieces came from the man paid to protect the game: its own head of security.",
-  "status": "Free-voice draft for the owner's Approve voice on the Idea Board (2026-11-26).",
+  "status": "Free-voice draft, revised for the owner's feedback of 2026-11-26 ('Briefly say how the prize worked at the beginning'): a 'game' beat after the hook.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.15,
@@ -16,6 +16,11 @@
       "id": "hook",
       "text": "The million-dollar McDonald's Monopoly winners were fake.",
       "say": "The million-dollar McDonald's Monopoly winners were FAKE."
+    },
+    {
+      "id": "game",
+      "text": "Here's how the game worked: peel pieces off cups and fries, collect Park Place and Boardwalk, and win $1 million.",
+      "say": "Here's how the game worked: peel pieces off cups and fries, collect PARK PLACE and BOARDWALK, and win a MILLION dollars."
     },
     {
       "id": "cup",
@@ -65,10 +70,15 @@
       "checked": "2026-11-26, through web-search extracts of the opinion (the court-opinion sites could not be opened directly)."
     },
     {
+      "claim": "How the game worked (beat 'game'): customers peeled game pieces printed on the packaging of menu items (such as drink cups and large fries); each piece is a property on the Monopoly board; collecting a color group wins a prize, and the top prize has historically been the two dark-blue properties, Park Place and Boardwalk, for $1,000,000. The DOJ release of 2001 names '$1 million grand prizes' among the high-value pieces the ring controlled.",
+      "url": "https://en.wikipedia.org/wiki/McDonald%27s_Monopoly",
+      "checked": "2026-11-26: Wikipedia article read directly (it cites McDonald's official rules); the $1 million grand prize also in DOJ release 422 (2001). The court opinion and McDonald's rule pages could not be opened from this environment."
+    },
+    {
       "claim": "Background, not used on screen: McDonald's chief executive Jack Greenberg's statement of August 21, 2001 ended the relationship with Simon Marketing and announced a $10 million giveaway; press accounts (The Daily Beast, 2018; CNBC, 2020) put the total stolen at about $24 million over about 12 years and the sentence at 37 months.",
       "url": "https://edition.cnn.com/2001/LAW/08/21/mcdonalds.statement/index.html",
       "checked": "2026-11-26, through web search."
     }
   ],
-  "notes": "Arithmetic on screen: 13 cash bundles, 1 bundle = $1 million, for 'more than $13 million' (DOJ, 2001); a small '+' shows 'more than'. The million-dollar piece and check are the $1 million grand prize named by the DOJ. Every figure was read through web search because justice.gov, fbi.gov and the court-opinion sites are blocked here. On screen (owner's instruction, 2026-11-22): no source line or small print; the sources are listed here only. 'Security' appears only in the last line and on the badge at the last word."
+  "notes": "Arithmetic on screen: 13 cash bundles, 1 bundle = $1 million, for 'more than $13 million' (DOJ, 2001); a small '+' shows 'more than'. The million-dollar piece and check are the $1 million grand prize named by the DOJ. Every figure was read through web search because justice.gov, fbi.gov and the court-opinion sites are blocked here. On screen (owner's instruction, 2026-11-22): no source line or small print; the sources are listed here only. 'Security' appears only in the last line and on the badge at the last word. Beat 'game' (owner's feedback 2026-11-26): how the prize worked, said once and briefly: peel pieces, collect Park Place and Boardwalk, win $1 million; on screen only the two pieces and the $1,000,000 check."
 }

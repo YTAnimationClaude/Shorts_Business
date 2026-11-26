@@ -1,5 +1,7 @@
 // The million-dollar McDonald's Monopoly winners were fake (The Scheme).
 // Every time comes from timing.json; nothing is hard-coded in seconds.
+// How the game worked (beat 'game', owner's feedback 2026-11-26): pieces peeled off food packaging, the two dark-blue properties
+// Park Place and Boardwalk together win the $1,000,000 grand prize (McDonald's rules via Wikipedia; '$1 million grand prizes', DOJ 2001).
 // Story (DOJ release 422, August 21, 2001; U.S. v. Chandler, 11th Cir. 2004): the high-value pieces went from an insider
 // to recruiters, from recruiters to people who claimed them as winners; each winner passed a share of the prize back to the
 // recruiter, who passed a share on to the insider. The insider was the director of security at Simon Marketing, which ran the game.
@@ -22,6 +24,7 @@ module.exports = ({ timing }) => {
   const chunks = chunkWords(timing), D = timing.duration;
   const T = {
     million: wt("hook", /million/), monopoly: wt("hook", /Monopoly/), winners: wt("hook", /winners/), fake: wt("hook", /fake/),
+    game0: B.game.start, how: wt("game", /how/), peel: wt("game", /peel/), cups: wt("game", /cups/), fries: wt("game", /fries/), collect: wt("game", /collect/), park: wt("game", /Park/), board: wt("game", /Boardwalk/), gwin: wt("game", /^win/), gmillion: wt("game", /million/), g1: wt("game", /\$1/),
     cup0: B.cup.start, not: wt("cup", /^not/), pieces: wt("cup", /pieces/), cupw: wt("cup", /cup/), someone: wt("cup", /Someone/), handed: wt("cup", /handed/), over: wt("cup", /over/),
     claim: B.claim.start, claimed: wt("claim", /claimed/), prize: wt("claim", /prize/), luck: wt("claim", /luck/), mcd: wt("claim", /McDonald/), paid: wt("claim", /paid/),
     cut0: B.cut.start, money: wt("cut", /money/), up: wt("cut", /^up/), line: wt("cut", /line/), cut1: wt("cut", /cut/, 0), recruiter: wt("cut", /recruiter/), cut2: wt("cut", /cut/, 1), man: wt("cut", /^man/), supplied: wt("cut", /supplied/), piece: wt("cut", /piece/),
@@ -37,7 +40,7 @@ module.exports = ({ timing }) => {
 
   // ---------- where each figure stands ----------
   function winnerPos(t) { // centre stage in the hook, then the right end of the chain
-    const k = tw(t, T.cup0 - 0.1, T.cup0 + 0.5);
+    const k = tw(t, T.game0, T.game0 + 0.5);
     return { x: lerp(540, WX, k), y: lerp(1170, FY, k), s: lerp(2.2, 1.55, k) };
   }
   const chainA = (t) => win(t, T.cut0 - 0.1, T.fbi0 + 0.1, 0.35, 0.35); // the three-person chain
@@ -69,8 +72,14 @@ module.exports = ({ timing }) => {
   function buck(ctx, t) {
     let x, y, s = 0.27, run = false, look = [0.5, -0.6], flip = false;
     const lane = 1330;
-    if (t < T.cup0) { x = lerp(-120, 200, tw(t, 0, 1.4, out)); y = lane - 50 * bump(t, T.fake, 0.4); run = t < 1.4; look = [0.8, -0.8]; }
-    else if (t < T.mcd) { const k = tw(t, T.cup0, T.cup0 + 0.6); x = lerp(200, 540, k); y = lane - 60 * Math.sin(Math.PI * k) - 30 * bump(t, T.cupw, 0.3) - 30 * bump(t, T.handed, 0.3); run = k > 0.02 && k < 0.98; look = [0.9, -0.2]; }
+    if (t < T.game0) { x = lerp(-120, 200, tw(t, 0, 1.4, out)); y = lane - 50 * bump(t, T.fake, 0.4); run = t < 1.4; look = [0.8, -0.8]; }
+    else if (t < T.cup0) { // the game: to Park Place, to Boardwalk, then a jump under the million-dollar check
+      const k1 = tw(t, T.collect, T.park), k2 = tw(t, T.park + 0.2, T.board), k3 = tw(t, T.board + 0.2, T.gmillion);
+      x = k3 > 0 ? lerp(780, 540, k3) : k2 > 0 ? lerp(300, 780, k2) : lerp(200, 300, k1);
+      y = lane - 40 * bump(t, T.park, 0.35) - 40 * bump(t, T.board, 0.35) - 70 * bump(t, T.gmillion, 0.45);
+      run = (k1 > 0.02 && k1 < 0.98) || (k2 > 0.02 && k2 < 0.98) || (k3 > 0.02 && k3 < 0.98); flip = k3 > 0.02 && k3 < 0.98; look = [0.3, -0.9];
+    }
+    else if (t < T.mcd) { const k = tw(t, T.cup0, T.cup0 + 0.6); x = 540; y = lane - 60 * Math.sin(Math.PI * k) - 30 * bump(t, T.cupw, 0.3) - 30 * bump(t, T.handed, 0.3); run = k > 0.02 && k < 0.98; look = [0.9, -0.2]; }
     else if (t < T.cut0) { // rides the money from McDonald's to the winner
       const k = tw(t, T.mcd, T.paid + 0.5);
       if (t > T.paid - 0.25) { const p = fly(t, T.paid - 0.25, 0.75, [300, 960], [WX - 220, lane], 160); x = p[0]; y = p[1]; }
@@ -86,26 +95,26 @@ module.exports = ({ timing }) => {
   }
 
   function draw(ctx, t) {
-    const shake = bump(t, T.fake, 0.4) + 0.6 * bump(t, T.n13 + 0.3, 0.35) + bump(t, T.security, 0.45);
+    const shake = bump(t, T.fake, 0.4) + 0.5 * bump(t, T.gmillion, 0.35) + 0.6 * bump(t, T.n13 + 0.3, 0.35) + bump(t, T.security, 0.45);
     const sx = Math.sin(t * 90) * 13 * shake, sy = Math.cos(t * 70) * 10 * shake;
-    const z = 1 + 0.018 * Math.sin(t * 0.7) + 0.05 * (bump(t, T.fake, 0.5) + bump(t, T.cupw, 0.35) + bump(t, T.paid, 0.4) + bump(t, T.cut1, 0.35) + bump(t, T.cut2, 0.35) + bump(t, T.eight, 0.4) + bump(t, T.n13, 0.5) + bump(t, T.security, 0.6));
+    const z = 1 + 0.018 * Math.sin(t * 0.7) + 0.05 * (bump(t, T.fake, 0.5) + bump(t, T.park, 0.35) + bump(t, T.board, 0.35) + bump(t, T.gmillion, 0.5) + bump(t, T.cupw, 0.35) + bump(t, T.paid, 0.4) + bump(t, T.cut1, 0.35) + bump(t, T.cut2, 0.35) + bump(t, T.eight, 0.4) + bump(t, T.n13, 0.5) + bump(t, T.security, 0.6));
     background(ctx, t);
     ctx.save(); ctx.translate(540 + sx, 960 + sy); ctx.scale(z, z); ctx.translate(-540, -960);
 
     headline(ctx, "McDONALD'S MONOPOLY", "WINNERS WERE FAKE", 1, { k2: 1 + 0.1 * bump(t, T.fake) });
 
     // ===== the winner (hook to the chain) =====
-    const wA = 1 - tw(t, T.fbi0 - 0.05, T.fbi0 + 0.35);
+    const wA = (1 - tw(t, T.fbi0 - 0.05, T.fbi0 + 0.35)) * (1 - win(t, T.game0 - 0.05, T.cup0 + 0.05, 0.3, 0.3));
     const wp = winnerPos(t);
     if (wA > 0) {
       ctx.save(); ctx.globalAlpha = wA;
       // the giant check: in the hook, and again when the prize is claimed
-      const ck = Math.max(1 - tw(t, T.cup0 - 0.1, T.cup0 + 0.3), pop(t, T.prize - 0.05, 0.3) * (1 - tw(t, T.cut0 - 0.1, T.cut0 + 0.3)));
+      const ck = Math.max(1 - tw(t, T.game0 - 0.1, T.game0 + 0.3), pop(t, T.prize - 0.05, 0.3) * (1 - tw(t, T.cut0 - 0.1, T.cut0 + 0.3)));
       const cx = t < T.claim ? 540 : WX - 70, cy = t < T.claim ? 700 : 830, cs = t < T.claim ? 1.9 : 1.0;
       A.person(ctx, wp.x, wp.y + Math.sin(t * 2) * 4, wp.s);
       if (ck > 0) {
         A.bigCheck(ctx, cx, cy + Math.sin(t * 1.5) * 5, cs * (0.6 + 0.4 * ck), { a: ck });
-        if (t < T.claim) stamp(ctx, "FAKE", cx + 190, cy + 135, pop(t, T.fake - 0.05, 0.3) * (1 - tw(t, T.cup0 - 0.1, T.cup0 + 0.3)), -0.16);
+        if (t < T.claim) stamp(ctx, "FAKE", cx + 190, cy + 135, pop(t, T.fake - 0.05, 0.3) * (1 - tw(t, T.game0 - 0.1, T.game0 + 0.3)), -0.16);
       }
       // the piece he holds up (claim)
       const hk = pop(t, T.claimed - 0.05, 0.3) * (1 - tw(t, T.prize - 0.1, T.prize + 0.2));
@@ -113,10 +122,35 @@ module.exports = ({ timing }) => {
       ctx.restore();
     }
 
+    // ===== how the game worked: peel, collect Park Place and Boardwalk, win $1 million =====
+    const gA = win(t, T.game0, T.cup0 + 0.1, 0.25, 0.3);
+    if (gA > 0) {
+      ctx.save(); ctx.globalAlpha = gA;
+      const packA = 1 - tw(t, T.collect - 0.05, T.collect + 0.35);
+      const packs = [[330, 960, T.cups], [750, 960, T.fries]];
+      if (packA > 0) {
+        const s0 = pop(t, T.game0 + 0.02, 0.3), s1 = pop(t, T.game0 + 0.14, 0.3);
+        A.cup(ctx, packs[0][0], packs[0][1] + Math.sin(t * 1.8) * 5, 0.85 * s0 * (1 + 0.1 * bump(t, T.cups, 0.35)), { a: packA });
+        A.fries(ctx, packs[1][0], packs[1][1] + Math.sin(t * 1.8 + 1) * 5, 0.85 * s1 * (1 + 0.1 * bump(t, T.fries, 0.35)), { a: packA });
+      }
+      const pk = (t0) => (t < t0 - 0.05 ? 0.001 + 0.07 * tw(t, T.peel - 0.05, T.peel + 0.35) : Math.max(0.3, tw(t, t0 - 0.05, t0 + 0.3)));
+      const labels = ["PARK PLACE", "BOARDWALK"], at = [T.park, T.board], row = [300, 780];
+      for (let i = 0; i < 2; i++) {
+        const k = tw(t, T.collect - 0.05 + i * 0.08, T.collect + 0.45 + i * 0.08);
+        const x = lerp(packs[i][0], row[i], k), y = lerp(packs[i][1] + 10, 740, k) - Math.sin(Math.PI * k) * 120;
+        const sc = lerp(0.5, 1.1, k) * pop(t, T.game0 + 0.1 + i * 0.12, 0.3);
+        const p = pk(at[i]);
+        A.piece(ctx, x, y + Math.sin(t * 2 + i) * 4 * k, sc * (1 + 0.1 * bump(t, at[i], 0.35)), { label: labels[i], rot: (i ? 0.05 : -0.05) * k, peel: p >= 0.999 ? 0 : p, glow: 0.8 * bump(t, at[i], 0.6) + 0.6 * bump(t, T.gmillion, 0.6) });
+      }
+      const mk = pop(t, T.g1 - 0.05, 0.32);
+      if (mk > 0) A.bigCheck(ctx, 540, 1060 + Math.sin(t * 1.5) * 5, 1.3 * mk * (1 + 0.08 * bump(t, T.gmillion + 0.3, 0.4)));
+      ctx.restore();
+    }
+
     // ===== "They did not find their pieces in a cup" =====
     const cA = win(t, T.cup0 + 0.1, T.someone + 0.15, 0.25, 0.25);
     if (cA > 0) {
-      const ck = pop(t, T.pieces - 0.1, 0.32);
+      const ck = pop(t, T.cup0 + 0.05, 0.32);
       A.cup(ctx, 300, 880 + Math.sin(t * 1.8) * 6, 1.1 * ck, { a: cA });
       A.piece(ctx, 300, 905, 0.55 * pop(t, T.pieces - 0.05, 0.3), { a: cA, label: "$1,000,000", rot: -0.06 });
       ctx.save(); ctx.globalAlpha = cA; cross(ctx, 300, 880, 190, pop(t, T.cupw + 0.05, 0.25)); ctx.restore();
@@ -215,6 +249,7 @@ module.exports = ({ timing }) => {
 
   const sfx = [
     { t: 0.02, type: "whoosh", dur: 0.8 }, { t: T.million - 0.05, type: "pop" }, { t: T.fake - 0.05, type: "thud" },
+    { t: T.game0 - 0.05, type: "swish" }, { t: T.peel, type: "swish" }, { t: T.collect - 0.05, type: "whoosh", dur: 0.5 }, { t: T.park - 0.05, type: "pop" }, { t: T.board - 0.05, type: "pop" }, { t: T.g1 - 0.05, type: "ding" },
     { t: T.cup0 - 0.1, type: "whoosh", dur: 0.45 }, { t: T.pieces - 0.1, type: "pop" }, { t: T.cupw + 0.05, type: "thud" }, { t: T.someone - 0.08, type: "swish" }, { t: T.handed - 0.05, type: "whoosh", dur: 0.5 },
     { t: T.claimed - 0.05, type: "pop" }, { t: T.luck, type: "ding" }, { t: T.mcd - 0.08, type: "pop" }, { t: T.paid - 0.25, type: "rise", dur: 0.7 },
     { t: T.cut0, type: "swish" }, { t: T.cut1 - 0.05, type: "whoosh", dur: 0.5 }, { t: T.recruiter - 0.1, type: "pop" }, { t: T.cut2 - 0.05, type: "whoosh", dur: 0.5 }, { t: T.supplied - 0.05, type: "ding" },

@@ -48,6 +48,19 @@ function cup(ctx, x, y, s, { a = 1, t = 0 } = {}) {
   ctx.restore();
 }
 
+/** A generic fries carton (no logo); (x, y) is the carton's centre. */
+function fries(ctx, x, y, s, { a = 1 } = {}) {
+  if (a <= 0 || s <= 0) return;
+  ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.scale(s, s);
+  const sticks = [[-95, -250, -0.12], [-60, -290, -0.06], [-25, -270, -0.02], [10, -300, 0.03], [45, -265, 0.07], [80, -285, 0.12], [-40, -230, 0.1], [30, -240, -0.08]];
+  ctx.lineWidth = 6; ctx.strokeStyle = C.ink;
+  for (const [sx, sy, r] of sticks) { ctx.save(); ctx.translate(sx, sy); ctx.rotate(r); rrect(ctx, -16, 0, 32, 200, 6); ctx.fillStyle = "#F2C14E"; ctx.fill(); ctx.stroke(); ctx.restore(); }
+  ctx.save(); ctx.shadowColor = "rgba(0,0,0,.5)"; ctx.shadowBlur = 30; ctx.shadowOffsetY = 14;
+  ctx.beginPath(); ctx.moveTo(-150, -150); ctx.quadraticCurveTo(0, -90, 150, -150); ctx.lineTo(115, 200); ctx.lineTo(-115, 200); ctx.closePath(); ctx.fillStyle = C.red; ctx.fill(); ctx.restore();
+  ctx.lineWidth = 8; ctx.stroke();
+  ctx.restore();
+}
+
 /** A check, 300 x 120 at s = 1. */
 function check(ctx, x, y, s, { a = 1, amount = "$50,000", rot = 0 } = {}) {
   if (a <= 0 || s <= 0) return;
@@ -120,4 +133,4 @@ function lock(ctx, x, y, s, { a = 1, open = 0 } = {}) {
   ctx.restore();
 }
 
-module.exports = { RED, NAVY, piece, coveredPiece, cup, check, bundle, person, bigCheck, badge, lock };
+module.exports = { RED, NAVY, piece, coveredPiece, cup, fries, check, bundle, person, bigCheck, badge, lock };

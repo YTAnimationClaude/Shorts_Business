@@ -1,6 +1,6 @@
 # The million-dollar McDonald's Monopoly winners were fake
 
-**Series:** The Scheme · **Length:** 31.7 s · **Voice:** free local draft (Kokoro); the channel voice (Brian) follows after Approve voice.
+**Series:** The Scheme · **Length:** 39.0 s · **Voice:** free local draft (Kokoro); the channel voice (Brian) follows after Approve voice.
 
 ## Title
 - **Chosen:** The million-dollar McDonald's Monopoly winners were fake (56 characters; the first spoken line)
@@ -18,6 +18,7 @@ McDonald's was the victim, not the culprit: the Justice Department said on Augus
 If YouTube refuses the thumbnail: the frame at **1.5 s** (the $1,000,000 check, the winner and Buck; the reveal is not shown). Instagram `thumb_offset_ms`: 1500.
 
 ## Notes for the owner
+- Revised 2026-11-26 for your note "Briefly say how the prize worked at the beginning": right after the hook, one line says how the game worked (peel pieces off cups and fries, collect Park Place and Boardwalk, win $1 million), shown as the cup and fries, the two pieces and the $1,000,000 check. Source: McDonald's rules as summarised by Wikipedia, and the DOJ's "$1 million grand prizes" (2001).
 - The reveal ("its own head of security") is the last line; the badge appears on the last word. "Security" is nowhere in the title, headline, description, tags or thumbnail.
 - Figures are the official ones: more than $13 million in grand prizes and eight arrests, from the Justice Department's release of August 21, 2001. Press accounts give a larger total (about $24 million over about 12 years), more than 50 convictions and the $50,000 cash paid up front; those are press-only and were left out. The card's hook ("almost nobody really won") was changed: millions of customers won food prizes, and no source says every top prize was stolen. The title now says the million-dollar winners were fake, which the DOJ release supports (the ring controlled the high-value pieces, "such as $1 million grand prizes").
 - The insider is not named (a name the viewer would not know); "head of security" rests on the 11th Circuit's ruling in U.S. v. Chandler (2004): "director of security at Simon Marketing".
