@@ -15,7 +15,7 @@
   "status": "Voice approved by the owner on the Idea Board (Approve voice, 2026-11-27); final voice: one ElevenLabs take (Brian).",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.08,
+  "tail": 0.02,
   "beats": [
     {
       "id": "hook",
