@@ -1,0 +1,91 @@
+{
+  "title": "This coin costs more to make than a $100 bill",
+  "series": "To Scale",
+  "idea": "nickel-costs-more-than-100",
+  "headline": ["THIS COIN COSTS MORE", "TO MAKE THAN A $100 BILL"],
+  "reveal": "The coin is the nickel: about 13 cents to make and ship (13.31 cents, U.S. Mint, fiscal 2025), for a coin worth five.",
+  "target_wpm": 184,
+  "takes": 1,
+  "lead_in": 0.1,
+  "tail": 0.05,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "This coin costs more to make than a $100 bill.",
+      "say": "This coin costs MORE to make than a hundred-dollar bill."
+    },
+    {
+      "id": "rule",
+      "text": "Making money usually pays. A $1 bill costs the government about four cents to print.",
+      "say": "Making money usually PAYS. A one-dollar bill costs the government about FOUR cents to print."
+    },
+    {
+      "id": "hundred",
+      "text": "Even the $100 bill, with its 3D ribbon and color-shifting ink, costs just 11 cents.",
+      "say": "Even the hundred-dollar bill, with its three-D ribbon and color-shifting ink, costs just ELEVEN cents."
+    },
+    {
+      "id": "coins",
+      "text": "Coins cost more. The Mint pays for the metal, the striking and the shipping.",
+      "say": "Coins cost MORE. The Mint pays for the metal, the striking and the shipping."
+    },
+    {
+      "id": "quarter",
+      "text": "A quarter costs almost 15 cents, but it's worth 25, so it still pays.",
+      "say": "A quarter costs almost FIFTEEN cents, but it's worth twenty-five, so it still pays."
+    },
+    {
+      "id": "loss",
+      "text": "One coin doesn't. In 2025 it cost more than it's worth for the 20th year in a row, and lost the Mint $51 million.",
+      "say": "One coin DOESN'T. In twenty twenty-five it cost more than it's worth for the twentieth year in a row, and lost the Mint fifty-one MILLION dollars."
+    },
+    {
+      "id": "reveal",
+      "text": "The nickel: 13 cents to make and ship a coin worth five.",
+      "say": "The NICKEL: THIRTEEN cents to make and ship a coin worth FIVE.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "bills": "Federal Reserve 2025 currency budget, variable printing cost per note: $1 4.1 cents, $100 11.3 cents. Said 'about four cents' and 'just 11 cents'; drawn at 4.1 and 11.3.",
+    "coins": "U.S. Mint 2025 Annual Report, unit cost (production, administration and distribution) per coin, fiscal 2025: quarter 14.53 cents (said 'almost 15', shown 14.5), nickel 13.31 cents (said and shown 13), dime 6.77, penny 3.02 (neither is mentioned).",
+    "only_one": "Coins that cost more than the $100 bill's 11.3 cents: the quarter (14.53) and the nickel (13.31). Of those, only the nickel costs more than its face value (13.31 > 5; 14.53 < 25). So the hook 'this coin' is the nickel, and the quarter is named honestly as the other one that costs more but still pays.",
+    "ratio": "13.31 / 11.3 = 1.18: the nickel costs 18% more than the $100 bill's printing cost. 13.31 / 5 = 2.66: 2.7 times its face value.",
+    "loss": "Negative seigniorage on the nickel, fiscal 2025: $50.9 million (said 'fifty-one million'). Check: about 600 million nickels shipped in FY2025 (Treasury FY2027 CJ) x (13.31 - 5) cents = $49.9 million, the same order.",
+    "streak": "Fiscal 2025 is the 20th consecutive fiscal year the nickel's unit cost was above face value (FY2024 was the 19th, per the Treasury FY2026 CJ).",
+    "scale": "Columns drawn at 42 px per cent: $1 bill 4.1 -> 172 px, $100 bill 11.3 -> 475 px, quarter 14.53 -> 610 px, nickel 13.31 -> 559 px, face value 5 -> 210 px."
+  },
+  "notes": [
+    "The two sides are not counted the same way, and the video says so in its words: the bill figure is the Fed's printing cost per note (variable cost: paper, ink, labor, direct overhead); the coin figure is the Mint's full unit cost to make and ship (production, administration, distribution). Spoken: 'to print' for the bills, 'to make and ship' for the nickel. The Fed's fixed costs ($688.6 million in 2025) are not spread over the notes in its per-note table.",
+    "The penny (3.02 cents in fiscal 2025, production ended November 2025) is left out on purpose: it is another idea on the board and it costs less than the $100 bill.",
+    "Same year on both sides: 2025 (the Fed's 2025 budget, the Mint's fiscal 2025).",
+    "All figures were read through web search results (federalreserve.gov, usmint.gov and home.treasury.gov cannot be downloaded from the cloud session); the Mint's table values ($0.0302, $0.1331, $0.0677, $0.1453) were quoted in those results from the 2025 Annual Report and match CoinNews's FY2022-2025 table."
+  ],
+  "sources": [
+    {
+      "claim": "2025 variable printing cost per note: $1 and $2 4.1 cents, $20 7.3 cents, $100 11.3 cents; 2025 currency budget $1,040.0 million ($283.4 million variable, $688.6 million fixed)",
+      "url": "https://www.federalreserve.gov/faqs/currency_12771.htm",
+      "checked": "2026-11-27 through search results; the same figures in Numismatic News, 'Paper Money Market: Federal Reserve Board Releases 2025 Figures' (https://www.numismaticnews.net/paper-money-market-federal-reserve-board-releases-2025-figures) and the ANA's 'Cents on the Dollar' (https://readingroom.money.org/cents-on-the-dollar/)"
+    },
+    {
+      "claim": "Fiscal 2025 unit cost per coin (to produce and distribute): cent $0.0302, nickel $0.1331, dime $0.0677, quarter $0.1453; nickel and cent above face value for the 20th consecutive fiscal year; dime and quarter below face value",
+      "url": "https://www.usmint.gov/content/dam/usmint/reports/2025-annual-report.pdf",
+      "checked": "2026-11-27 through search results; the FY2022-2025 table reproduced by CoinNews, 'New Law Allows Cheaper U.S. Nickel Composition' (https://www.coinnews.net/2026/11/23/law-allows-cheaper-us-nickel-composition/)"
+    },
+    {
+      "claim": "Nickel negative seigniorage $50.9 million in fiscal 2025 (up from $17.7 million in fiscal 2024)",
+      "url": "https://www.coinnews.net/2026/11/23/law-allows-cheaper-us-nickel-composition/",
+      "checked": "2026-11-27 through search results, from the Mint's 2025 Annual Report; the same figure in Coinpaper (https://coinpaper.com/35536/a-5-cent-nickel-now-contains-over-7-cents-of-metal-but-you-cant-melt-it)"
+    },
+    {
+      "claim": "FY2024 nickel unit cost 13.78 cents, 19th consecutive fiscal year above face value; about 600 million 5-cent coins shipped in FY2025",
+      "url": "https://home.treasury.gov/system/files/266/19.-USMINT-FY-2026-CJ.pdf",
+      "checked": "2026-11-27 through search results (FY2027 CJ for the FY2025 shipments: https://home.treasury.gov/system/files/266/19.-Mint-FY-2027-CJ.pdf)"
+    },
+    {
+      "claim": "Security features of the $100 note: the blue 3-D Security Ribbon and the color-shifting Bell in the Inkwell and numeral 100",
+      "url": "https://www.uscurrency.gov/denominations/100",
+      "checked": "2026-11-27, common knowledge of the 2013 design, U.S. Currency Education Program"
+    }
+  ]
+}
