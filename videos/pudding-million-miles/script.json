@@ -1,0 +1,81 @@
+{
+  "title": "An engineer bought over 12,000 cups of pudding on purpose",
+  "series": "The Scheme",
+  "idea": "pudding-million-miles",
+  "headline": [
+    "OVER 12,000 CUPS",
+    "OF PUDDING"
+  ],
+  "reveal": "Healthy Choice paid up: 1,253,000 airline miles for about $3,140 of pudding (and the pudding went to the Salvation Army volunteers who peeled the barcodes).",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "An engineer bought over 12,000 cups of pudding on purpose.",
+      "say": "An engineer bought over twelve THOUSAND cups of pudding, on PURPOSE."
+    },
+    {
+      "id": "rules",
+      "text": "In 1999 Healthy Choice gave 500 airline miles for every 10 barcodes mailed in.",
+      "say": "In nineteen ninety-nine, Healthy Choice gave five hundred airline miles for every TEN barcodes mailed in."
+    },
+    {
+      "id": "bonus",
+      "text": "Mail them in May and the miles doubled.",
+      "say": "Mail them in MAY, and the miles DOUBLED."
+    },
+    {
+      "id": "cheap",
+      "text": "Its frozen dinners cost about $2. But at a discount grocery its pudding was 25 cents a cup.",
+      "say": "Its frozen dinners cost about two dollars. But at a discount grocery, its pudding was twenty-five CENTS a cup."
+    },
+    {
+      "id": "shelves",
+      "text": "He cleared the pudding off store after store and had a manager order more.",
+      "say": "He cleared the pudding off store after store, and had a manager order MORE."
+    },
+    {
+      "id": "peel",
+      "text": "Too many barcodes to peel by the deadline, so Salvation Army volunteers peeled them in exchange for the pudding.",
+      "say": "Too many barcodes to peel by the deadline, so Salvation Army volunteers peeled them, in exchange for the PUDDING."
+    },
+    {
+      "id": "bill",
+      "text": "His bill came to about $3,140.",
+      "say": "His bill came to about three thousand, one hundred forty dollars."
+    },
+    {
+      "id": "reveal",
+      "text": "Healthy Choice paid up: 1,253,000 airline miles.",
+      "say": "Healthy Choice paid UP: one MILLION, two hundred fifty-three thousand airline miles.",
+      "gap": 0
+    }
+  ],
+  "careful": "Cup counts differ by source: 12,150 (Snopes, Wikipedia) and 12,560 (UC Davis, 2011); $3,140 at 25 cents is 12,560 cups, and the UC Davis headline says the $3,140 bought 'pudding and other products'. So the video says 'over 12,000 cups' and 'about $3,140'. The $815 tax write-off rests on secondary accounts and is left out. '1,253,000' must not appear in the title, headline, description, thumbnail or anywhere on screen before the last beat.",
+  "sources": [
+    {
+      "claim": "David Phillips, a UC Davis civil engineer, turned about $3,140 of Healthy Choice pudding and other products into 1.25 million frequent-flier miles; the promotion gave 500 miles for every 10 bar-code labels sent in by a deadline; he found Healthy Choice chocolate pudding cups for 25 cents each at a discount grocery store (Grocery Outlet) and bought them at Grocery Outlet stores across the region.",
+      "url": "https://www.ucdavis.edu/news/engineer-finds-sweet-travel-deal-cups-pudding",
+      "checked": "2026-11-27. Kathleen Holder, Dateline UC Davis, February 4, 2000. The page (and its web.archive.org copy) could not be opened from this environment; its headline and figures were read through web search of the page and its citation in Wikipedia."
+    },
+    {
+      "claim": "Promotion terms: 500 miles for each 10 Healthy Choice UPCs mailed in as proof of purchase, doubled to 1,000 miles per 10 UPCs for packages mailed during May 1999 (the early-bird bonus); frozen meals sold for about $2, individual pudding cups were 25 cents at Grocery Outlet; he bought the pudding from Grocery Outlet stores and had the manager order more cases; Salvation Army volunteers removed the UPCs and received the pudding in exchange; Healthy Choice Foods awarded him 1,253,000 frequent-flyer miles (most to American Airlines AAdvantage, the rest to United, Delta and Northwest).",
+      "url": "https://en.wikipedia.org/wiki/David_Phillips_(entrepreneur)",
+      "checked": "2026-11-27, read directly (citing Snopes 'Pudding on the Ritz', Phillips's own FlyerTalk account and Martin Sloane's column)."
+    },
+    {
+      "claim": "The award was 2,506 mileage certificates of 500 miles each: 2,506 x 500 = 1,253,000 miles.",
+      "url": "https://www.sfgate.com/travel/article/Proof-of-the-pudding-is-in-the-miles-3076049.php",
+      "checked": "2026-11-27 via web search (SFGate); the page could not be opened directly."
+    },
+    {
+      "claim": "Snopes rates the story true: about $3,150 of Healthy Choice pudding (12,150 cups), about 1.25 million miles, the barcodes removed by Salvation Army volunteers who received the pudding.",
+      "url": "https://www.snopes.com/fact-check/pudding-on-the-ritz/",
+      "checked": "2026-11-27 via web search; the page could not be opened directly."
+    }
+  ],
+  "notes": "Arithmetic: at the May rate, 10 barcodes = 1,000 miles, so 1,253,000 miles = 12,530 barcodes (2,506 certificates x 500 miles, SFGate). $3,140 / $0.25 = 12,560 cups; 12,150 cups x $0.25 = $3,037.50, so some of the $3,140 went on other Healthy Choice products: hence 'over 12,000 cups' and 'about $3,140'. 1,253,000 / 3,140 = about 399 miles per dollar. Price bars: $2 against $0.25 is 8 to 1, drawn to scale. Healthy Choice is plain text; the cups, dinners and barcodes are generic drawings (no logos); the Salvation Army is named only in the narration (no shield or logo drawn). On screen: no source line, no small print; 1,253,000 appears only in the last beat."
+}
