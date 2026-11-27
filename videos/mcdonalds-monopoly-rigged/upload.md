@@ -1,6 +1,6 @@
 # The million-dollar McDonald's Monopoly winners were fake
 
-**Series:** The Scheme · **Length:** 39.0 s · **Voice:** free local draft (Kokoro); the channel voice (Brian) follows after Approve voice.
+**Series:** The Scheme · **Length:** 39.1 s · **Voice:** ElevenLabs Brian (`eleven_v4`), one take after the owner's Approve voice (2026-11-27), history id `KYAydlDqLhrR74VRNkC9`.
 
 ## Title
 - **Chosen:** The million-dollar McDonald's Monopoly winners were fake (56 characters; the first spoken line)
@@ -28,3 +28,6 @@ If YouTube refuses the thumbnail: the frame at **1.5 s** (the $1,000,000 check, 
 - U.S. Department of Justice, press release 422, August 21, 2001 ("Operation Final Answer"): https://www.justice.gov/archive/opa/pr/2001/August/422ag.htm
 - United States v. Chandler, 388 F.3d 796 (11th Cir. 2004): https://law.justia.com/cases/federal/appellate-courts/F3/376/1303/597587/
 - McDonald's statement, August 21, 2001: https://edition.cnn.com/2001/LAW/08/21/mcdonalds.statement/index.html
+
+## ElevenLabs credits
+- 2026-11-27, voice job: one take, 637 characters; estimate about 287 credits (0.45 per character); real cost 280 credits (account count 70,983 -> 71,263, from the take's history item).
