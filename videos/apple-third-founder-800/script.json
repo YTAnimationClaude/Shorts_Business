@@ -2,15 +2,20 @@
   "title": "Apple's third founder sold his share for $800",
   "series": "The Deal",
   "idea": "apple-third-founder-800",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "buk17G9rBZmAwmHzFV7C",
   "headline": [
     "APPLE'S THIRD FOUNDER",
     "SOLD HIS SHARE FOR $800"
   ],
   "reveal": "Ten percent of Apple today is worth more than $500 billion.",
-  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board, 2026-11-26.",
+  "status": "ElevenLabs voice (Brian, eleven_v4), one take after the owner's Approve voice on the Idea Board, 2026-11-27.",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
