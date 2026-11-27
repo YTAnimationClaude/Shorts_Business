@@ -307,13 +307,13 @@ module.exports = ({ timing }) => {
 
   const sfx = [
     { t: 0.02, type: "whoosh", dur: 0.7 }, { t: T.money - 0.05, type: "pop" }, { t: T.gambling - 0.05, type: "thud" }, { t: T.gambling + 0.2, type: "swish" },
-    { t: T.n27 - 0.15, type: "rise", dur: Math.max(0.4, T.row - T.n27) }, { t: T.row - 0.05, type: "ding" },
-    { t: T.casinos - 0.05, type: "pop" }, { t: T.n21 - 0.05, type: "ding" }, { t: T.n21, type: "rise", dur: 0.8 },
+    { t: T.n27 - 0.15, type: "rise", dur: Math.max(0.4, T.row - T.n27) }, { t: T.row - 0.05, type: "pop" },
+    { t: T.casinos - 0.05, type: "pop" }, { t: T.n21 - 0.05, type: "thud" }, { t: T.n21, type: "rise", dur: 0.8 },
     { t: T.cut - 0.1, type: "whoosh", dur: 0.6 }, { t: T.cutw - 0.03, type: "swish" }, { t: T.rooms - 0.1, type: "whoosh", dur: 0.4 },
     { t: T.roomsW - 0.05, type: "pop" }, { t: T.third - 0.05, type: "thud" }, { t: T.food - 0.05, type: "pop" }, { t: T.quarter - 0.05, type: "thud" },
     { t: T.shows - 0.05, type: "pop" }, { t: T.shops - 0.05, type: "pop" }, { t: T.every - 0.05, type: "swish" },
     { t: T.tables - 0.05, type: "pop" }, { t: T.slot - 0.03, type: "beep" }, { t: T.left - 0.1, type: "rise", dur: Math.max(0.4, T.n26 - T.left) },
-    { t: T.n26 - 0.05, type: "ding" }, { t: T.gamb2 - 0.05, type: "pop" },
+    { t: T.n26 - 0.05, type: "thud" }, { t: T.gamb2 - 0.05, type: "pop" },
   ];
   return { width: W, height: H, fps: 30, duration: D, draw, sfx, T };
 };
