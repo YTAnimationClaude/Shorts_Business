@@ -41,7 +41,7 @@ The owner found that the titles on the Idea Board work better as openings than t
 3. **No unknown names.** "This man", "a 15-year-old", "a baker", "this town" until the name means something to the viewer. Famous names (Lincoln, Einstein, the CIA, Texas) stay: they are part of the surprise.
 4. **Short and sayable:** about 5 to 12 words, two or three seconds aloud, easy to say.
 5. **Often the title itself, said aloud, is the best hook**: then use it. When the title is a label or a question, turn it into the claim it promises. The hook may say more than the title, never less.
-6. **Never the reveal.** The answer stays for the last line (CLAUDE.md, Retention).
+6. **Never the reveal.** The answer stays for the last line (CLAUDE.md, Retention). When the answer goes against what viewers assume, the hook says that surprise outright as a claim, and only the exact figure is held back: "Most of the money on the Las Vegas Strip doesn't come from gambling", not "How much of Las Vegas's money comes from gambling?"; the last line then gives the number ("Only 26 cents of every dollar came from gambling"). Owner's note on vegas-strip-gambling-share (2026-11-26): "Say in the hook, most las vegas money do not come from gambling". When a session rewrites the hook in the script, it also writes the new hook into the idea's `hook` field (old one in `hook_previous`), so the card shows what is spoken.
 
 The first spoken line of the video is the idea's hook, so this rule also applies when a session writes the script. When a hook was rewritten under this rule, the old one is kept in the field `hook_previous`.
 
