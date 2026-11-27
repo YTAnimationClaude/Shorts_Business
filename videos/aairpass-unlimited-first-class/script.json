@@ -1,0 +1,91 @@
+{
+  "title": "American Airlines sold unlimited first class for life",
+  "series": "The Scheme",
+  "idea": "aairpass-unlimited-first-class",
+  "headline": [
+    "AMERICAN AIRLINES SOLD",
+    "FIRST CLASS FOR LIFE"
+  ],
+  "reveal": "By American's own count, his pass was costing the airline more than a million dollars a year.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.09,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "American Airlines once sold unlimited first class for life.",
+      "say": "American Airlines once sold UNLIMITED first class, for LIFE."
+    },
+    {
+      "id": "deal",
+      "text": "In 1981 the price was $250,000 once. Then any flight in first class as often as you like.",
+      "say": "In nineteen eighty-one, the price was two hundred fifty thousand dollars, ONCE. Then any flight, in first class, as often as you like."
+    },
+    {
+      "id": "buyer",
+      "text": "One buyer paid about $234,000.",
+      "say": "One buyer paid about two hundred thirty-four thousand dollars."
+    },
+    {
+      "id": "companion",
+      "text": "Then $150,000 more for a second seat for anyone.",
+      "say": "Then a hundred fifty thousand more, for a SECOND seat, for anyone."
+    },
+    {
+      "id": "strangers",
+      "text": "American says he offered that seat to strangers at the gate.",
+      "say": "American says he offered that seat to STRANGERS at the gate."
+    },
+    {
+      "id": "promise",
+      "text": "In 1998 American's boss wrote that it would honor the deal far into the future.",
+      "say": "In nineteen ninety-eight, American's boss wrote that it would HONOR the deal, far into the future."
+    },
+    {
+      "id": "cancel",
+      "text": "In 2008 at O'Hare he was handed another letter. Pass cancelled for fraud. He denied it and sued.",
+      "say": "In two thousand eight, at O'Hare, he was handed another letter. Pass CANCELLED, for fraud. He denied it, and sued."
+    },
+    {
+      "id": "reveal",
+      "text": "By American's own count his pass was costing the airline more than $1 million a year.",
+      "say": "By American's own count, his pass was costing the airline more than a MILLION dollars a year.",
+      "gap": 0
+    }
+  ],
+  "careful": "The idea card's '$21 million' and '10,000+ flights' could not be traced to a primary source (only to later viral retellings), so neither is used. The reveal is the LA Times (2012) report of American's own analysis: the pass was costing the airline more than $1 million a year (taxes, fees, miles earned and lost ticket sales, by American's count), said as American's figure. American alleged fraud; he denied it and sued; the case appears to have been settled by the end of 2012 (appeal dismissed, counterclaims dismissed with prejudice). The buyer is not named. The letter was handed to him at check-in at O'Hare, not 'mid-flight'. The $1 million must not appear in the title, headline, description, thumbnail or anywhere on screen before the last beat.",
+  "sources": [
+    {
+      "claim": "AAirpass launched by American Airlines in 1981: unlimited first-class travel on any of the airline's flights; the lifetime pass cost $250,000, a companion pass $150,000 more.",
+      "url": "https://en.wikipedia.org/wiki/AAirpass",
+      "checked": "2026-11-27, Wikipedia read directly; it cites the Los Angeles Times (Ken Bensinger, 'The frequent fliers who flew too much', May 5, 2012) and Time (Brad Tuttle, May 8, 2012). The LA Times and Time pages could not be opened from this environment."
+    },
+    {
+      "claim": "The buyer upgraded to a lifetime AAirpass for $233,509.93 on October 1, 1987 (after a $16,490.07 credit for an earlier pass) and added a $150,000 companion pass two years later.",
+      "url": "https://www.documentcloud.org/documents/353984-rothstein-first-complaint.html",
+      "checked": "2026-11-27 via Wikipedia, which cites the contract filed with the complaint (Rothstein v. American Airlines, N.D. Ill., No. 1:09-cv-02770), published by the LA Times on DocumentCloud."
+    },
+    {
+      "claim": "The termination letter cited his history of approaching passengers at the gate and offering them travel on his companion seat, and companion bookings under made-up names; the pass was cancelled for 'fraudulent behavior'.",
+      "url": "https://www.documentcloud.org/documents/353158-rothstein-termination-letter.html",
+      "checked": "2026-11-27 via Wikipedia (citing the letter) and web search (ABC News, May 2012). Said in the script as American's claim ('American says')."
+    },
+    {
+      "claim": "American's chief executive Robert Crandall wrote to him on January 13, 1998: 'you can count on us to keep the Company solid, and to honor the deal, far into the future.'",
+      "url": "https://www.theguardian.com/lifeandstyle/2019/sep/19/american-airlines-aairpass-golden-ticket",
+      "checked": "2026-11-27 via Wikipedia, which quotes the letter from The Guardian (September 20, 2019). The Guardian page could not be opened from this environment."
+    },
+    {
+      "claim": "On December 13, 2008 he checked in at Chicago O'Hare with a friend for a flight to Bosnia, and a letter hand-delivered at the airport told him the pass was terminated for fraudulent behavior. He sued American in the Northern District of Illinois; the case appears to have settled by the end of 2012.",
+      "url": "https://www.plainsite.org/dockets/md3nidq5/illinois-northern-district-court/rothstein-v-american-airlines-inc/",
+      "checked": "2026-11-27 via Wikipedia (citing the termination letter, ABC News and the PlainSite docket)."
+    },
+    {
+      "claim": "In 2007 American's 'revenue integrity' unit investigated AAirpass holders; an analyst pulled years of flight records and calculated that he (and a second pass holder) was each costing American more than $1 million a year.",
+      "url": "https://www.latimes.com/travel/la-xpm-2012-may-05-la-fi-0506-golden-ticket-20120506-story.html",
+      "checked": "2026-11-27: Wikipedia ('costing the airline more than $1 million annually', citing the LA Times) and web search summaries of the LA Times story ('each was costing American more than $1 million a year'). The LA Times page could not be opened from this environment."
+    }
+  ],
+  "notes": "Arithmetic: $250,000 - $16,490.07 credit = $233,509.93, said and shown as 'about $234,000'. Paid in all: $233,509.93 + $150,000 = $383,509.93, shown as '$384,000' on the reveal scale. $1,000,000 / $383,509.93 = 2.61: on the reveal scale the 'a year' bar is drawn 2.61 times the height of the 'paid' bar (true scale; 'more than' means the real bar would be at least that tall). No flight count is said or drawn (the '10,000 flights' figure is not traceable to a primary source). American Airlines is named as plain text; the plane, the pass card and the seats are generic drawings (no logos, no livery). On screen: no source line, no small print; the $1 million appears only in the last beat."
+}
