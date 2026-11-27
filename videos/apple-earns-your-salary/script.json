@@ -1,0 +1,86 @@
+{
+  "title": "How long does it take Apple to earn your salary?",
+  "series": "To Scale",
+  "idea": "apple-earns-your-salary (Idea Board)",
+  "headline": [
+    "HOW LONG FOR APPLE",
+    "TO EARN YOUR SALARY?"
+  ],
+  "reveal": "A typical American's full year of pay: Apple's net profit covers it in 15 seconds (fiscal 2026 average).",
+  "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "How long does it take Apple to earn your salary?",
+      "say": "How long does it take APPLE to earn YOUR salary?"
+    },
+    {
+      "id": "salary",
+      "text": "Take a typical full-time worker in America. A year of pay comes to about $64,000, before tax.",
+      "say": "Take a TYPICAL full-time worker in America. A year of pay comes to about sixty-four thousand dollars, before tax."
+    },
+    {
+      "id": "profit",
+      "text": "Now Apple. Not its sales. Its net profit, what is left after it pays for everything.",
+      "say": "Now Apple. NOT its sales. Its net PROFIT, what is left after it pays for everything."
+    },
+    {
+      "id": "year",
+      "text": "In its last fiscal year, that came to $132 billion.",
+      "say": "In its last fiscal year, that came to one hundred thirty-two BILLION dollars."
+    },
+    {
+      "id": "clock",
+      "text": "Start the clock.",
+      "say": "Start the CLOCK."
+    },
+    {
+      "id": "day",
+      "text": "That profit comes to $363 million every day.",
+      "say": "That profit comes to three hundred sixty-three MILLION dollars every day."
+    },
+    {
+      "id": "hour",
+      "text": "Then $15 million every hour.",
+      "say": "Then fifteen million, every HOUR."
+    },
+    {
+      "id": "minute",
+      "text": "So your year of work does not take Apple an hour. Not even a minute.",
+      "say": "So your year of work does not take Apple an hour. Not even a MINUTE."
+    },
+    {
+      "id": "reveal",
+      "text": "A typical American's whole year of pay, Apple's profit covers it in 15 seconds.",
+      "say": "A typical American's WHOLE year of pay, Apple's profit covers it in FIFTEEN seconds.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Apple fiscal 2026 = the 52 weeks ended September 26, 2026 (fiscal 2025 ended September 27, 2025): 364 days = 31,449,600 seconds",
+    "Net income fiscal 2026: $132,175 million (net sales $478,834 million); fiscal 2025: $112,010 million and $416,161 million",
+    "Per day: 132,175,000,000 / 364 = $363.1 million; per hour: / 24 = $15.13 million; per second: / 31,449,600 = $4,202.76",
+    "BLS: median usual weekly earnings of full-time wage and salary workers, Q3 2026, not seasonally adjusted: $1,232; x 52 = $64,064 a year, before tax ('about $64,000')",
+    "$64,064 / $4,202.76 per second = 15.24 seconds ('15 seconds'); under an hour and under a minute, as said",
+    "The stopwatch on screen runs in real time and the jar fills at the true rate ($4,202.76 a second): it starts 15.24 s before the word 'seconds' and is full on it",
+    "Sales bar to profit bar to scale: 132.175 / 478.834 = 27.6%"
+  ],
+  "careful": "It is net profit (net income), said as 'net profit' once and 'profit' after, never 'sales' or 'revenue'. 'A typical full-time worker' = the BLS median of full-time wage and salary workers, before tax, weekly figure x 52. The per-day, per-hour and per-second figures are fiscal 2026 averages ('in its last fiscal year'); Apple does not earn evenly through the year. No stock price, no investment talk, no advice. Apple's name in plain text; generic phone and building shapes, no Apple logo and no bitten-apple shape.",
+  "sources": [
+    {
+      "claim": "Apple fiscal 2026 (year ended September 26, 2026): net sales $478.834 billion, net income $132.175 billion; fiscal 2025: $416.161 billion and $112.010 billion. Q4 FY2026 (quarter ended September 26, 2026): revenue $114.5 billion, net income $30.711 billion. Arithmetic in 'verify'.",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+      "checked": "2026-11-27. Read through web search excerpts of Apple's results release (November 2, 2026) and its condensed statements of operations as reproduced in press coverage (the table row 'Net income | $30,711 | $27,466 | $132,175 | $112,010'); apple.com and sec.gov cannot be opened from this environment. The fiscal 2026 10-K (SEC EDGAR, CIK 320193) should carry the same net income; worth a glance before publishing."
+    },
+    {
+      "claim": "BLS, Usual Weekly Earnings of Wage and Salary Workers, Third Quarter 2026 (released October 21, 2026): median weekly earnings of the nation's full-time wage and salary workers $1,232, not seasonally adjusted (seasonally adjusted $1,239). $1,232 x 52 = $64,064.",
+      "url": "https://www.bls.gov/news.release/archives/wkyeng_10212026.htm",
+      "checked": "2026-11-27, via web search excerpts of the BLS release and press coverage of it"
+    }
+  ],
+  "changes": [],
+  "notes": "Series: To Scale. The clock and the jar run in real time: from 'Start the clock' the stopwatch counts true seconds and the jar fills at Apple's average profit per second, so the viewer watches the 15 seconds happen and the jar is full on the last word. On screen (owner's instruction, 2026-11-22): no source line, no small print; sources only here. Generic phone shapes and a plain building with APPLE in plain text, no logo."
+}
