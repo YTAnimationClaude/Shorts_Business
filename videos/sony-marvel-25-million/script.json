@@ -1,0 +1,75 @@
+{
+  "title": "Sony was offered almost every Marvel hero for $25 million",
+  "series": "The Deal",
+  "idea": "sony-marvel-25-million",
+  "headline": [
+    "ALMOST EVERY MARVEL HERO",
+    "FOR $25 MILLION"
+  ],
+  "reveal": "Sony's bosses, as the executive remembers it: nobody cared about the other Marvel characters; go back and get only Spider-Man.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Sony was offered almost every Marvel hero for $25 million.",
+      "say": "Sony was offered almost EVERY Marvel hero, for twenty-five million dollars."
+    },
+    {
+      "id": "rights",
+      "text": "In 1998 Marvel didn't make movies. It sold studios the right to make them.",
+      "say": "In nineteen ninety-eight, Marvel didn't MAKE movies. It sold studios the RIGHT to make them."
+    },
+    {
+      "id": "broke",
+      "text": "It had just come out of bankruptcy and needed cash.",
+      "say": "It had just come out of BANKRUPTCY, and needed cash."
+    },
+    {
+      "id": "roster",
+      "text": "So it offered Sony Iron Man, Thor, Black Panther, Ant-Man and more, all for one price.",
+      "say": "So it offered Sony Iron Man, Thor, Black Panther, Ant-Man and more, all for ONE price."
+    },
+    {
+      "id": "disney",
+      "text": "11 years later Disney paid $4 billion for Marvel: 160 times that price.",
+      "say": "Eleven years later, Disney paid four BILLION dollars for Marvel. A hundred and sixty times that price."
+    },
+    {
+      "id": "bosses",
+      "text": "But back in 1998 a Sony executive took the offer to his bosses.",
+      "say": "But back in nineteen ninety-eight, a Sony executive took the offer to his BOSSES."
+    },
+    {
+      "id": "reveal",
+      "text": "As he remembers it they said nobody cared about the other Marvel characters. Go back and get only Spider-Man.",
+      "say": "As he remembers it, they said NOBODY cared about the other Marvel characters. Go back, and get ONLY Spider-Man.",
+      "gap": 0
+    }
+  ],
+  "careful": "The quote is the memory of Sony executive Yair Landau, reporting his superiors' words, as told to Ben Fritz; it is told as his ('as he remembers it') and said clean (the original: 'Nobody gives a s--- about any of the other Marvel characters. Go back and do a deal for only Spider-Man.'). The often-quoted $7 million for Spider-Man is not used; the Spider-Man deal is not priced on screen. Characters are generic figures (no trademarked costumes, logos or likenesses); names are only spoken and in the captions. 'Spider-Man' and the bosses' verdict appear nowhere before the last beat (title, headline, description, thumbnail, on screen). Disney's $4 billion bought the whole company (more than 5,000 characters, comics, toys), not only film rights: the script says 'paid $4 billion for Marvel', which is exactly that.",
+  "sources": [
+    {
+      "claim": "In 1998, as Sony sought the Spider-Man film rights, Marvel's new chief Ike Perlmutter offered Sony the film rights to nearly all Marvel characters, including Iron Man, Thor, Ant-Man and Black Panther, for $25 million. Sony executive Yair Landau took it to his bosses, who answered (as Landau recalls): 'Nobody gives a s--- about any of the other Marvel characters. Go back and do a deal for only Spider-Man.' Sony then bought Spider-Man alone for $10 million plus 5% of the films' gross and half of consumer-products revenue.",
+      "url": "https://qz.com/1209392/sony-turned-down-the-rights-to-black-panther-and-the-avengers-in-1998",
+      "checked": "2026-11-27 via web search: Quartz (February 2018) and other reports of the Wall Street Journal excerpt of Ben Fritz, 'The Big Picture: The Fight for the Future of Movies' (2018) (Slashfilm, Gizmodo, ComicBook.com, Bleeding Cool). The WSJ excerpt and the book were not opened directly."
+    },
+    {
+      "claim": "Marvel came out of bankruptcy through its merger with Toy Biz, completed on October 1, 1998 (Toy Biz renamed Marvel Enterprises; plan confirmed by the U.S. District Court for the District of Delaware; Perlmutter's company among the new investors).",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000933730/000094018099000352/0000940180-99-000352.txt",
+      "checked": "2026-11-27 via web search of Marvel Enterprises' Form 10-K for 1998 (SEC EDGAR) and Toy Biz 8-K filings of 1998."
+    },
+    {
+      "claim": "Marvel did not produce or finance its own films in 1998; it licensed film rights to studios (X-Men to Fox, Spider-Man to Sony). Marvel Studios began self-financing films with the 2005 Merrill Lynch facility; Iron Man (2008) was its first.",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Studios",
+      "checked": "2026-11-27, general history of Marvel's licensing model (Wikipedia, Marvel Studios), consistent with the Fritz excerpt."
+    },
+    {
+      "claim": "The Walt Disney Company agreed on August 31, 2009 to acquire Marvel Entertainment for about $4 billion in cash and stock ($50 per Marvel share), with more than 5,000 Marvel characters.",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-marvel-entertainment/",
+      "checked": "2026-11-27 via web search of Disney's press release (ABC News, NPR and Publishers Weekly agree)."
+    }
+  ],
+  "notes": "Arithmetic: $4,000,000,000 / $25,000,000 = 160 ('160 times that price'). 1998 to 2009 = 11 years. On screen: the two amounts are drawn to true scale (the $4 billion column is 160 times as tall as the $25 million sliver). No source line or small print; generic hero figures only.",
+  "tail": 0.12
+}
