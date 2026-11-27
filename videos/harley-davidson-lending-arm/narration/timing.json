@@ -1,0 +1,534 @@
+{
+ "duration": 33.217,
+ "wpm": 183,
+ "voice_speed": 1.203,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Harley-Davidson lost money selling motorcycles in 2025.",
+   "start": 0.1,
+   "end": 3.696,
+   "match": 0.8,
+   "words": [
+    {
+     "w": "Harley-Davidson",
+     "t": 0.5,
+     "end": 0.9
+    },
+    {
+     "w": "lost",
+     "t": 0.9,
+     "end": 1.12
+    },
+    {
+     "w": "money",
+     "t": 1.12,
+     "end": 1.46
+    },
+    {
+     "w": "selling",
+     "t": 1.46,
+     "end": 1.78
+    },
+    {
+     "w": "motorcycles",
+     "t": 1.78,
+     "end": 2.14
+    },
+    {
+     "w": "in",
+     "t": 2.14,
+     "end": 2.76
+    },
+    {
+     "w": "2025.",
+     "t": 2.76,
+     "end": 3.696
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "Harley has three businesses, and its profit is what all three add up to.",
+   "start": 3.856,
+   "end": 7.472,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Harley",
+     "t": 3.856,
+     "end": 4.056
+    },
+    {
+     "w": "has",
+     "t": 4.056,
+     "end": 4.316
+    },
+    {
+     "w": "three",
+     "t": 4.316,
+     "end": 4.556
+    },
+    {
+     "w": "businesses,",
+     "t": 4.556,
+     "end": 4.976
+    },
+    {
+     "w": "and",
+     "t": 4.976,
+     "end": 5.416
+    },
+    {
+     "w": "its",
+     "t": 5.416,
+     "end": 5.516
+    },
+    {
+     "w": "profit",
+     "t": 5.516,
+     "end": 5.816
+    },
+    {
+     "w": "is",
+     "t": 5.816,
+     "end": 6.096
+    },
+    {
+     "w": "what",
+     "t": 6.096,
+     "end": 6.256
+    },
+    {
+     "w": "all",
+     "t": 6.256,
+     "end": 6.436
+    },
+    {
+     "w": "three",
+     "t": 6.436,
+     "end": 6.716
+    },
+    {
+     "w": "add",
+     "t": 6.716,
+     "end": 6.996
+    },
+    {
+     "w": "up",
+     "t": 6.996,
+     "end": 7.156
+    },
+    {
+     "w": "to.",
+     "t": 7.156,
+     "end": 7.472
+    }
+   ]
+  },
+  {
+   "id": "bikes",
+   "text": "First, the motorcycles. It shipped 16% fewer, and that business lost $29 million.",
+   "start": 7.632,
+   "end": 13.089,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "First,",
+     "t": 7.632,
+     "end": 8.012
+    },
+    {
+     "w": "the",
+     "t": 8.012,
+     "end": 8.052
+    },
+    {
+     "w": "motorcycles.",
+     "t": 8.052,
+     "end": 8.912
+    },
+    {
+     "w": "It",
+     "t": 8.912,
+     "end": 8.972
+    },
+    {
+     "w": "shipped",
+     "t": 8.972,
+     "end": 9.152
+    },
+    {
+     "w": "16%",
+     "t": 9.152,
+     "end": 9.932
+    },
+    {
+     "w": "fewer,",
+     "t": 9.932,
+     "end": 10.332
+    },
+    {
+     "w": "and",
+     "t": 10.332,
+     "end": 10.692
+    },
+    {
+     "w": "that",
+     "t": 10.692,
+     "end": 10.812
+    },
+    {
+     "w": "business",
+     "t": 10.812,
+     "end": 11.092
+    },
+    {
+     "w": "lost",
+     "t": 11.092,
+     "end": 11.412
+    },
+    {
+     "w": "$29",
+     "t": 11.412,
+     "end": 12.052
+    },
+    {
+     "w": "million.",
+     "t": 12.052,
+     "end": 13.089
+    }
+   ]
+  },
+  {
+   "id": "electric",
+   "text": "Then its electric bike brand, LiveWire. Another $75 million lost.",
+   "start": 13.249,
+   "end": 17.717,
+   "match": 0.76,
+   "words": [
+    {
+     "w": "Then",
+     "t": 13.299,
+     "end": 13.349
+    },
+    {
+     "w": "its",
+     "t": 13.349,
+     "end": 13.449
+    },
+    {
+     "w": "electric",
+     "t": 13.449,
+     "end": 13.729
+    },
+    {
+     "w": "bike",
+     "t": 13.729,
+     "end": 14.149
+    },
+    {
+     "w": "brand,",
+     "t": 14.149,
+     "end": 14.799
+    },
+    {
+     "w": "LiveWire.",
+     "t": 14.799,
+     "end": 15.449
+    },
+    {
+     "w": "Another",
+     "t": 15.449,
+     "end": 15.629
+    },
+    {
+     "w": "$75",
+     "t": 15.629,
+     "end": 16.369
+    },
+    {
+     "w": "million",
+     "t": 16.369,
+     "end": 16.629
+    },
+    {
+     "w": "lost.",
+     "t": 16.629,
+     "end": 17.717
+    }
+   ]
+  },
+  {
+   "id": "total",
+   "text": "Two losses. Yet Harley made $387 million in operating profit.",
+   "start": 17.877,
+   "end": 22.684,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Two",
+     "t": 17.877,
+     "end": 17.997
+    },
+    {
+     "w": "losses.",
+     "t": 17.997,
+     "end": 18.637
+    },
+    {
+     "w": "Yet",
+     "t": 18.637,
+     "end": 18.737
+    },
+    {
+     "w": "Harley",
+     "t": 18.737,
+     "end": 18.937
+    },
+    {
+     "w": "made",
+     "t": 18.937,
+     "end": 19.277
+    },
+    {
+     "w": "$387",
+     "t": 19.277,
+     "end": 20.257
+    },
+    {
+     "w": "million",
+     "t": 20.257,
+     "end": 20.917
+    },
+    {
+     "w": "in",
+     "t": 20.917,
+     "end": 21.577
+    },
+    {
+     "w": "operating",
+     "t": 21.577,
+     "end": 22.037
+    },
+    {
+     "w": "profit.",
+     "t": 22.037,
+     "end": 22.684
+    }
+   ]
+  },
+  {
+   "id": "third",
+   "text": "So the third business earned a record $490 million, more than the whole company made.",
+   "start": 22.844,
+   "end": 27.884,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "So",
+     "t": 22.844,
+     "end": 22.944
+    },
+    {
+     "w": "the",
+     "t": 22.944,
+     "end": 23.044
+    },
+    {
+     "w": "third",
+     "t": 23.044,
+     "end": 23.324
+    },
+    {
+     "w": "business",
+     "t": 23.324,
+     "end": 23.704
+    },
+    {
+     "w": "earned",
+     "t": 23.704,
+     "end": 24.004
+    },
+    {
+     "w": "a",
+     "t": 24.004,
+     "end": 24.144
+    },
+    {
+     "w": "record",
+     "t": 24.144,
+     "end": 24.444
+    },
+    {
+     "w": "$490",
+     "t": 24.444,
+     "end": 25.424
+    },
+    {
+     "w": "million,",
+     "t": 25.424,
+     "end": 26.484
+    },
+    {
+     "w": "more",
+     "t": 26.484,
+     "end": 26.664
+    },
+    {
+     "w": "than",
+     "t": 26.664,
+     "end": 26.824
+    },
+    {
+     "w": "the",
+     "t": 26.824,
+     "end": 26.904
+    },
+    {
+     "w": "whole",
+     "t": 26.904,
+     "end": 27.064
+    },
+    {
+     "w": "company",
+     "t": 27.064,
+     "end": 27.464
+    },
+    {
+     "w": "made.",
+     "t": 27.464,
+     "end": 27.884
+    }
+   ]
+  },
+  {
+   "id": "never",
+   "text": "It never builds a single bike, and it never sells one.",
+   "start": 28.044,
+   "end": 30.604,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "It",
+     "t": 28.044,
+     "end": 28.104
+    },
+    {
+     "w": "never",
+     "t": 28.104,
+     "end": 28.244
+    },
+    {
+     "w": "builds",
+     "t": 28.244,
+     "end": 28.604
+    },
+    {
+     "w": "a",
+     "t": 28.604,
+     "end": 28.764
+    },
+    {
+     "w": "single",
+     "t": 28.764,
+     "end": 28.984
+    },
+    {
+     "w": "bike,",
+     "t": 28.984,
+     "end": 29.304
+    },
+    {
+     "w": "and",
+     "t": 29.304,
+     "end": 29.544
+    },
+    {
+     "w": "it",
+     "t": 29.544,
+     "end": 29.624
+    },
+    {
+     "w": "never",
+     "t": 29.624,
+     "end": 29.824
+    },
+    {
+     "w": "sells",
+     "t": 29.824,
+     "end": 30.124
+    },
+    {
+     "w": "one.",
+     "t": 30.124,
+     "end": 30.604
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "It is the loan you take out to buy the Harley.",
+   "start": 30.764,
+   "end": 33.137,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "It",
+     "t": 30.764,
+     "end": 30.844
+    },
+    {
+     "w": "is",
+     "t": 30.844,
+     "end": 30.984
+    },
+    {
+     "w": "the",
+     "t": 30.984,
+     "end": 31.124
+    },
+    {
+     "w": "loan",
+     "t": 31.124,
+     "end": 31.384
+    },
+    {
+     "w": "you",
+     "t": 31.384,
+     "end": 31.644
+    },
+    {
+     "w": "take",
+     "t": 31.644,
+     "end": 31.844
+    },
+    {
+     "w": "out",
+     "t": 31.844,
+     "end": 32.064
+    },
+    {
+     "w": "to",
+     "t": 32.064,
+     "end": 32.244
+    },
+    {
+     "w": "buy",
+     "t": 32.244,
+     "end": 32.424
+    },
+    {
+     "w": "the",
+     "t": 32.424,
+     "end": 32.604
+    },
+    {
+     "w": "Harley.",
+     "t": 32.604,
+     "end": 33.137
+    }
+   ]
+  }
+ ]
+}

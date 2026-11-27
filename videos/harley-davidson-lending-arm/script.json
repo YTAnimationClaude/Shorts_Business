@@ -1,0 +1,78 @@
+{
+  "title": "Harley-Davidson lost money selling motorcycles in 2025",
+  "series": "The Real Business",
+  "idea": "harley-davidson-lending-arm (Idea Board)",
+  "headline": [
+    "HARLEY-DAVIDSON LOST MONEY",
+    "SELLING MOTORCYCLES"
+  ],
+  "reveal": "Harley's best-earning business in 2025 was Harley-Davidson Financial Services: the loan you take out to buy the bike ($490 million operating income, more than the whole company's $387 million).",
+  "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Harley-Davidson lost money selling motorcycles in 2025.",
+      "say": "Harley-Davidson LOST money selling motorcycles in twenty twenty-five."
+    },
+    {
+      "id": "how",
+      "text": "Harley has three businesses, and its profit is what all three add up to.",
+      "say": "Harley has THREE businesses, and its profit is what all three add up to."
+    },
+    {
+      "id": "bikes",
+      "text": "First, the motorcycles. It shipped 16% fewer, and that business lost $29 million.",
+      "say": "First, the motorcycles. It shipped sixteen percent fewer, and that business LOST twenty-nine million dollars."
+    },
+    {
+      "id": "electric",
+      "text": "Then its electric bike brand, LiveWire. Another $75 million lost.",
+      "say": "Then its electric bike brand, LiveWire. ANOTHER seventy-five million dollars lost."
+    },
+    {
+      "id": "total",
+      "text": "Two losses. Yet Harley made $387 million in operating profit.",
+      "say": "Two losses. Yet Harley MADE three hundred eighty-seven million dollars in operating profit."
+    },
+    {
+      "id": "third",
+      "text": "So the third business earned a record $490 million, more than the whole company made.",
+      "say": "So the third business earned a RECORD four hundred ninety million dollars. More than the WHOLE company made."
+    },
+    {
+      "id": "never",
+      "text": "It never builds a single bike, and it never sells one.",
+      "say": "It never BUILDS a single bike, and it never SELLS one."
+    },
+    {
+      "id": "reveal",
+      "text": "It is the loan you take out to buy the Harley.",
+      "say": "It is the LOAN you take out to buy the Harley.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "HDMC (motorcycles and related products) full-year 2025 operating loss $29 million (2024: operating income $278 million); global HDMC shipments 124,477, down 16%",
+    "LiveWire full-year 2025 operating loss $75 million",
+    "Consolidated operating income full-year 2025 $387 million (2024: $417 million, down 7%)",
+    "HDFS (Harley-Davidson Financial Services) full-year 2025 operating income $490 million, a record (2024: $248 million)",
+    "Arithmetic: -29 - 75 + 490 = 386, the reported $387 million within rounding of the segment figures; 490 > 387, so HDFS earned more than the whole company"
+  ],
+  "careful": "HDFS's 2025 record was lifted by one-offs of the HDFS transaction (about $6 billion of its retail loans sold to KKR and PIMCO in the fourth quarter): a favorable provision for credit losses and higher other income. The video says 'a record' and keeps every claim to 2025; it never says the lender is always the bigger earner (2024: motorcycles $278 million, HDFS $248 million, nearly equal; 2026 outlook for HDFS only $45-60 million after the sale). The pinned comment and the notes say this. 'Operating profit' in the narration is the release's 'operating income'. HDFS also lends to dealers and offers insurance and a card; its main business is retail loans for the bikes, which is what the last line names. No logos: the motorcycles are generic shapes.",
+  "sources": [
+    {
+      "claim": "Harley-Davidson, Inc., Q4 and full-year 2025 results (February 10, 2026): HDMC full-year operating loss $29 million vs operating income $278 million in 2024; HDMC shipments down 16% (124,477); LiveWire full-year operating loss $75 million; HDFS operating income $490 million, a record, up from $248 million, on a favorable provision for credit loss expense due to the HDFS transaction impacts and higher other income; consolidated operating income $387 million, down 7% from $417 million; 2026 outlook HDFS operating income $45-60 million, HDMC a $40 million loss to $10 million income.",
+      "url": "https://www.sec.gov/Archives/edgar/data/793952/000079395226000004/a8kq42025exhibit991.htm",
+      "checked": "2026-11-27. sec.gov and the press-release mirrors (barchart, finviz) could not be opened from this environment (hosts blocked); every figure was read from web-search extracts of this release and its copies (Seeking Alpha, investingnews.com, motorcycle.com 'Five takeaways'), two separate searches agreeing on $29M, $490M, $248M, $278M, $387M and $417M. The sum and the comparison were computed here."
+    },
+    {
+      "claim": "The HDFS transaction with KKR and PIMCO: sale of about $6 billion of existing HDFS retail loan receivables, a forward-flow agreement for future loans, and a 9.8% equity stake in HDFS; closed in the fourth quarter of 2025.",
+      "url": "https://investor.harley-davidson.com/news/news-details/2025/Harley-Davidson-Delivers-Second-Quarter-Financial-Results-and-Announces-HDFS-Transaction-with-KKR-and-PIMCO/default.aspx",
+      "checked": "2026-11-27, via web search excerpts"
+    }
+  ],
+  "notes": "All figures are Harley-Davidson's own segment results for full-year 2025 (operating income, not net income). On screen (owner's instruction, 2026-11-22): no source line, no small print; the sources are listed here only. Generic motorcycles and a generic loan paper, no Harley-Davidson logo or bar-and-shield."
+}
