@@ -28,6 +28,12 @@ def place(sig, t, gain, pan=0.0):
     if n <= 0: return
     out[i:i + n, 0] += sig[:n] * gain * (1 - max(0, pan)); out[i:i + n, 1] += sig[:n] * gain * (1 + min(0, pan))
 
+# No dings (owner, 2026-11-26, apple-third-founder-800: "Remove dings"): a scene's "ding" events are dropped here,
+# so no video gets the bell-like chime. Mark a number with a pop, thud or rise instead.
+dropped = [e for e in spec["events"] if e["type"] == "ding"]
+if dropped: print(f"sfx: {len(dropped)} 'ding' event(s) dropped (owner: no dings); use pop, thud or rise")
+spec["events"] = [e for e in spec["events"] if e["type"] != "ding"]
+
 for k, e in enumerate(spec["events"]):
     t, typ, dur = e["t"], e["type"], e.get("dur", 0.5); pan = 0.25 * (-1) ** k
     if typ == "whoosh":
@@ -44,8 +50,6 @@ for k, e in enumerate(spec["events"]):
         n = int(0.07 * SR); s = tone(0.07, 1760, 1760, 0) * env(n, 200, 600); place(s, t, 0.09, pan); place(s, t + 0.11, 0.09, pan)
     elif typ == "burn":
         s = sweep_noise(dur, 3000, 300, q=1.2) * env(int(dur * SR), int(0.1 * SR), int(0.5 * dur * SR)); place(s, t, 0.16, pan)
-    elif typ == "ding":
-        n = int(1.2 * SR); d = np.exp(-np.linspace(0, 6, n)); s = (tone(1.2, 1318.5, 1318.5, 0) + 0.5 * tone(1.2, 1975.5, 1975.5, 0) + 0.25 * tone(1.2, 2637, 2637, 0)) * d; place(s, t, 0.16)
 
 # ambient bed: slow evolving low chord + soft pulse. Reads as atmosphere, not as a song.
 tt = np.arange(N) / SR; bed = np.zeros(N)
