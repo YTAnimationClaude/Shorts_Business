@@ -1,0 +1,83 @@
+{
+  "title": "Who really pays for your credit card rewards?",
+  "series": "Where Your Money Goes",
+  "idea": "credit-card-rewards-paid-by-cash (Idea Board)",
+  "headline": [
+    "WHO REALLY PAYS FOR",
+    "YOUR CREDIT CARD REWARDS?"
+  ],
+  "reveal": "The rewards are paid by the shoppers who pay with cash or debit: in the Boston Fed's 2010 calibration, each credit card household collected $1,133 a year from them.",
+  "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Who really pays for your credit card rewards?",
+      "say": "Who REALLY pays for your credit card rewards?"
+    },
+    {
+      "id": "swipe",
+      "text": "Every swipe costs the store a fee, about 2%, and the bank hands part of it back to you as rewards.",
+      "say": "Every swipe costs the store a FEE, about two percent, and the bank hands part of it back to you as rewards."
+    },
+    {
+      "id": "store",
+      "text": "So the store pays? Not quite. It builds the fee into its prices.",
+      "say": "So the store pays? Not quite. It builds the fee into its PRICES."
+    },
+    {
+      "id": "shelf",
+      "text": "So every price on the shelf, from milk to gas, carries a little of that fee.",
+      "say": "So EVERY price on the shelf, from milk to gas, carries a little of that fee."
+    },
+    {
+      "id": "study",
+      "text": "A 2010 Federal Reserve study added it up.",
+      "say": "A twenty ten Federal Reserve study added it up."
+    },
+    {
+      "id": "gain",
+      "text": "The average household paying by credit card collected $1,133 a year.",
+      "say": "The average household paying by credit card collected eleven hundred thirty-three dollars a year."
+    },
+    {
+      "id": "not",
+      "text": "Not from the bank. And not from the store.",
+      "say": "NOT from the bank. And NOT from the store."
+    },
+    {
+      "id": "reveal",
+      "text": "It came from the shoppers who pay with cash or debit.",
+      "say": "It came from the shoppers who pay with CASH, or DEBIT.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Schuh, Shy and Stavins (Boston Fed Public Policy Discussion Paper 10-3, 2010), final version: each cash-using household pays $149 a year to card-using households, and each card-using household receives $1,133 a year from cash users; lowest income (under $20,000) pays $21, highest ($150,000+) receives $750 after rewards",
+    "The paper's 'cash' means every payment instrument other than credit cards (cash, checks, debit cards), so the video says 'cash or debit'",
+    "Calibration: average merchant fee about 2%, average reward about 1% (the 'about 2%' in the swipe beat)",
+    "Merchants generally do not charge card users more, so the fee is built into prices paid by everyone"
+  ],
+  "careful": "A model calibration on 2008-era survey data, not a measurement; the narration names it as a 2010 Federal Reserve study and says 'the average household'. Earlier drafts of the paper gave other figures ($151 / $1,482; $23 / $756): only the final version's $1,133 is used. A 2013 industry-funded reexamination (PERC) argues the transfer is overstated; noted in upload.md. Never advice: no 'pay with cash' or 'get a rewards card'. No card network or bank is named or shown as the receiver; the bank is a plain building. The $1,133 is what each card household receives from cash users in the paper's words; the narration does not say it is net of the household's own higher prices.",
+  "sources": [
+    {
+      "claim": "Final abstract (Boston Fed Public Policy Discussion Paper 10-3, Scott Schuh, Oz Shy and Joanna Stavins, 2010): merchant fees and reward programs generate an implicit monetary transfer to credit card users from non-card (or 'cash') users because merchants generally do not set differential prices for card users to recoup the costs of fees and rewards. On average, each cash-using household pays $149 to card-using households and each card-using household receives $1,133 from cash users every year; the payment-instrument transfer also induces a regressive transfer: the lowest-income household ($20,000 or less a year) pays $21 and the highest-income household ($150,000 or more) receives $750 every year. Total transfer from the average cash payer to the average card payer: $149 + $1,133 = $1,282.",
+      "url": "https://www.bostonfed.org/publications/public-policy-discussion-paper/2010/who-gains-and-who-loses-from-credit-card-payments-theory-and-calibrations.aspx",
+      "checked": "2026-11-27. The Boston Fed site, the paper PDF (bostonfed.org ppdp1003.pdf, gwern.net copy) and press pages could not be opened from this environment (hosts blocked); the figures were read from the SSRN and Boston Fed abstracts as returned by four separate web searches, which agree on $149, $1,133, $21 and $750 for the final version and on $1,282 as the total. RePEc's listing still shows an earlier draft's $151 / $1,482 and $23 / $756; not used."
+    },
+    {
+      "claim": "In the paper, 'cash' stands for every payment instrument other than credit cards (cash, checks, debit cards and the like). The calibration uses an average merchant fee of 2 percent and an average reward rate of 1 percent.",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/conference/2010/econ/reward28.pdf",
+      "checked": "2026-11-27, via web search excerpts of the paper (the New York Fed conference copy and the Boston Fed PDF)"
+    },
+    {
+      "claim": "Federal Reserve Board, FEDS 2023-007, Agarwal, Presbitero, Silva and Wix, 'Who Pays For Your Rewards? Redistribution in the Credit Card Market': cites Schuh, Shy and Stavins (2010) and notes that credit card rewards might to some extent be funded by cash and debit card users who pay higher prices.",
+      "url": "https://www.federalreserve.gov/econres/feds/files/2023007pap.pdf",
+      "checked": "2026-11-27, via web search excerpts"
+    }
+  ],
+  "changes": [],
+  "notes": "On screen (owner's instruction, 2026-11-22): no source line, no small print; sources listed here only. The $100 price strip is drawn to true scale with the 2% fee as its last $2 (900 px for $100, 9 px per dollar, so the $2 fee is 18 px). Generic card, terminal, store, bank and houses: no card network, bank or store brand. The payer stays a dark house with a '?' until the last line; 'CASH OR DEBIT' appears on it only on the last words."
+}
