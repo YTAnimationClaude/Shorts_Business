@@ -545,10 +545,12 @@ def save_state(state_file, state, slug, platform):
     if os.environ.get("GITHUB_ACTIONS") != "true":
         return
     rel = str(state_file.relative_to(ROOT))
-    git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, check=True, capture_output=True)
+    # The bot's name goes on every git call, not only on the commit: the rebase below also writes commits, and
+    # the runner has no identity of its own ("empty ident name", 2026-11-26, when main moved during a run).
+    who = ["-c", "user.name=publish-bot", "-c", "user.email=publish-bot@users.noreply.github.com"]
+    git = lambda *a: subprocess.run(["git", *who, *a], cwd=ROOT, check=True, capture_output=True)
     git("add", rel)
-    git("-c", "user.name=publish-bot", "-c", "user.email=publish-bot@users.noreply.github.com",
-        "commit", "-m", f"Record {platform} publishing of {slug} [skip ci]")
+    git("commit", "-m", f"Record {platform} publishing of {slug} [skip ci]")
     err = ""
     for attempt in range(5):  # someone may have pushed meanwhile
         try:
