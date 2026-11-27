@@ -1,0 +1,71 @@
+{
+  "title": "Car dealers make surprisingly little selling new cars",
+  "series": "The Real Business",
+  "idea": "autonation-new-car-profit (Idea Board)",
+  "headline": [
+    "CAR DEALERS MAKE LITTLE",
+    "SELLING NEW CARS"
+  ],
+  "reveal": "The fourth counter is the little office where you sign the loan and the extended warranty: 5% of AutoNation's sales, 30% of its gross profit.",
+  "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Car dealers make surprisingly little selling new cars.",
+      "say": "Car dealers make SURPRISINGLY little selling NEW cars."
+    },
+    {
+      "id": "counters",
+      "text": "A dealer makes money at four counters: new cars, used cars, repairs, and one more.",
+      "say": "A dealer makes money at FOUR counters. New cars, used cars, repairs, and one more."
+    },
+    {
+      "id": "half",
+      "text": "At AutoNation, one of America's biggest dealers, new cars were half of all sales in 2025.",
+      "say": "At AutoNation, one of America's biggest dealers, new cars were HALF of all sales in twenty twenty-five."
+    },
+    {
+      "id": "newgp",
+      "text": "But they brought in only 13% of the gross profit.",
+      "say": "But they brought in only THIRTEEN percent of the gross profit."
+    },
+    {
+      "id": "used",
+      "text": "Used cars: 28% of sales, 9% of the profit.",
+      "say": "Used cars: twenty-eight percent of sales. NINE percent of the profit."
+    },
+    {
+      "id": "repairs",
+      "text": "Repairs and parts did better: 17% of sales, 48% of the profit.",
+      "say": "Repairs and parts did better. Seventeen percent of sales, FORTY-EIGHT percent of the profit."
+    },
+    {
+      "id": "reveal",
+      "text": "The fourth counter is the little office where you sign the loan and the extended warranty: just 5% of sales, but 30% of the profit.",
+      "say": "The fourth counter is the little OFFICE where you sign the loan and the extended warranty. Just FIVE percent of sales, but THIRTY percent of the profit.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "AutoNation 2025 Form 10-K, Item 7: new vehicle sales 49% of total revenue and 13% of total gross profit; used vehicle 28% and 9%; parts and service 17% and 48%; finance and insurance 5% and 30% (13 + 9 + 48 + 30 = 100; 49 + 28 + 17 + 5 = 99, the last 1% is other revenue)",
+    "Cross-check from the dollar figures: finance and insurance gross profit $1,464.4 million / total gross profit $4,948.5 million = 29.6% (30%); / total revenue $27,631.4 million = 5.3% (5%); parts and service gross profit $2,355.1 million / $4,948.5 million = 47.6% (48%)",
+    "Finance and insurance revenue is reported net, so its revenue and gross profit are the same $1,464.4 million: the office keeps what it brings in after the lenders and insurers are paid"
+  ],
+  "careful": "Gross profit, not net profit: spoken once as 'gross profit' (beat newgp), then 'the profit' for short. The video never says dealers lose money on new cars. Parts and service is the largest share of gross profit (48%) and is said so; the reveal is the finance office's size against its share (5% of sales, 30% of profit), not that it is the largest. AutoNation's own lender (AutoNation Finance) is a separate segment and is not part of the finance-and-insurance line here. AutoNation is not the largest US dealer group by revenue (Lithia and Penske are larger), so it is called 'one of America's biggest dealers'. All figures are AutoNation's, for calendar 2025; the title speaks of car dealers in general because AutoNation is the example.",
+  "sources": [
+    {
+      "claim": "AutoNation, Inc., Form 10-K for the year ended December 31, 2025 (filed February 12, 2026), Item 7, Management's Discussion and Analysis: 'For the year ended December 31, 2025, new vehicle sales accounted for 49% of our total revenue and 13% of our total gross profit. Used vehicle sales accounted for 28% of our total revenue and 9% of our total gross profit. Our parts and service operations, while comprising 17% of our total revenue, contributed 48% of our total gross profit. Our finance and insurance sales, while comprising 5% of our total revenue, contributed 30% of our total gross profit.'",
+      "url": "https://www.sec.gov/Archives/edgar/data/350698/000162828026007800/an-20251231.htm",
+      "checked": "2026-11-27. sec.gov cannot be opened from this environment (host blocked); the sentence was read verbatim from the filing through web search, and the percentages were cross-checked against the dollar figures below."
+    },
+    {
+      "claim": "AutoNation 2025 full-year results and 2025 annual report: total revenue $27,631.4 million and total gross profit $4,948.5 million for the twelve months ended December 31, 2025; finance and insurance revenue and gross profit $1,464.4 million (2024: $1,360.1 million); parts and service gross profit $2,355.1 million (2024: $2,209.0 million). Arithmetic: 1,464.4 / 4,948.5 = 29.6%; 1,464.4 / 27,631.4 = 5.3%; 2,355.1 / 4,948.5 = 47.6%.",
+      "url": "https://www.sec.gov/Archives/edgar/data/350698/000162828026018709/a2025ars.pdf",
+      "checked": "2026-11-27, via web search excerpts of the annual report and the fourth-quarter release (https://www.businesswire.com/news/home/20260205773353/en/AutoNation-Reports-Fourth-Quarter-and-Full-Year-Results); the ratios were computed here."
+    }
+  ],
+  "notes": "'Profit' is gross profit throughout (the 10-K's own measure). The 49% is spoken as 'half' and shown as 49% in the bar. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the hidden counter waits as a '?' inside the picture. Brands are plain text; cars, the shop and the office are generic drawings."
+}
