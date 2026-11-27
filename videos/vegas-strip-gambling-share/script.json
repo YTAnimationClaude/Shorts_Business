@@ -2,12 +2,19 @@
   "title": "Most of Las Vegas's money doesn't come from gambling",
   "series": "The Real Business",
   "idea": "vegas-strip-gambling-share",
-  "headline": ["MOST VEGAS MONEY", "ISN'T GAMBLING"],
+  "headline": [
+    "MOST VEGAS MONEY",
+    "ISN'T GAMBLING"
+  ],
   "reveal": "Only 26 cents of every dollar the Strip's casinos took in came from gambling.",
-  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board, 2026-11-26.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "status": "Voice approved by the owner on the Idea Board (Approve voice, 2026-11-27); final voice: one ElevenLabs take (Brian).",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
