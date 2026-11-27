@@ -1,0 +1,91 @@
+{
+  "title": "Blockbuster could have bought Netflix for $50 million",
+  "series": "The Deal",
+  "idea": "blockbuster-netflix-50-million",
+  "headline": [
+    "BLOCKBUSTER COULD BUY",
+    "NETFLIX FOR $50 MILLION"
+  ],
+  "reveal": "Today, of all those stores, exactly one Blockbuster is still open: in Bend, Oregon.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.05,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Blockbuster could have bought Netflix for $50 million.",
+      "say": "Blockbuster could have bought Netflix for FIFTY million dollars."
+    },
+    {
+      "id": "mail",
+      "text": "In 2000 Netflix rented DVDs by mail with no late fees and lost $57 million that year.",
+      "say": "In two thousand, Netflix rented DVDs by mail, with no late fees. And it LOST fifty-seven million dollars that year."
+    },
+    {
+      "id": "offer",
+      "text": "Its founders flew to Dallas and offered the whole company to Blockbuster for $50 million.",
+      "say": "Its founders flew to Dallas, and offered the WHOLE company to Blockbuster, for fifty million dollars."
+    },
+    {
+      "id": "no",
+      "text": "Blockbuster said no. One founder says its boss was trying not to laugh.",
+      "say": "Blockbuster said NO. One founder says its boss was trying not to LAUGH."
+    },
+    {
+      "id": "grew",
+      "text": "Blockbuster kept growing to 9,094 stores in 2004.",
+      "say": "Blockbuster kept growing, to nine thousand and ninety-four stores in two thousand four."
+    },
+    {
+      "id": "bankrupt",
+      "text": "Ten years after the offer it filed for bankruptcy.",
+      "say": "Ten years after the offer, it filed for BANKRUPTCY."
+    },
+    {
+      "id": "netflix",
+      "text": "In 2025 Netflix took in $45 billion.",
+      "say": "In twenty twenty-five, Netflix took in forty-five BILLION dollars."
+    },
+    {
+      "id": "reveal",
+      "text": "Today of all those stores exactly one Blockbuster is still open in Bend Oregon.",
+      "say": "Today, of all those stores, exactly ONE Blockbuster is still open: in Bend, Oregon.",
+      "gap": 0
+    }
+  ],
+  "careful": "Netflix made the offer (not Blockbuster). The laugh is Marc Randolph's account only, told as his ('one founder says'); John Antioco has disputed it. The Bend store is an independently owned franchise (Pacific Video since 1992, a Blockbuster franchise since 2000), the last Blockbuster in the US since 2018 and in the world since the Perth, Australia store closed in March 2019. 'Bend', 'one store' and any picture of a single lit store must not appear before the last beat, nor in the title, headline, description or thumbnail.",
+  "sources": [
+    {
+      "claim": "In 2000 Reed Hastings and Marc Randolph flew to Dallas and offered to sell Netflix to Blockbuster for $50 million; Blockbuster's CEO John Antioco declined. Randolph: 'John Antioco was struggling not to laugh' (his book That Will Never Work, 2019) and Blockbuster 'laughed us out of the room' (2023).",
+      "url": "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+      "checked": "2026-11-27 via web search: Fortune (April 14, 2023), Newsweek fact check (rated the $50 million offer true, the laugh as Randolph's recollection), Variety 2013 (a former Blockbuster executive: 'We had the option to buy Netflix for $50 million and we didn't do it'), Wikipedia 'Blockbuster (retailer)'."
+    },
+    {
+      "claim": "Netflix's 2000 results: subscription revenue $35,894 thousand, net loss $57,363 thousand (about $57 million). Netflix's subscription had no due dates and no late fees.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000101287002001044/ds1.txt",
+      "checked": "2026-11-27 via web search excerpt of Netflix's Form S-1 (March 6, 2002), statements of operations; sec.gov cannot be opened from this environment."
+    },
+    {
+      "claim": "Blockbuster peaked in 2004 with 9,094 stores and 84,300 employees.",
+      "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+      "checked": "2026-11-27, Wikipedia read directly; it cites The New York Times (Stephanie Clifford, April 8, 2011)."
+    },
+    {
+      "claim": "Blockbuster filed for Chapter 11 bankruptcy protection on September 23, 2010 (ten years after the 2000 offer).",
+      "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+      "checked": "2026-11-27, Wikipedia read directly; it cites Blockbuster's press release of September 23, 2010."
+    },
+    {
+      "claim": "Netflix full-year 2025 revenue $45.2 billion (up 16%); net income $11.0 billion.",
+      "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+      "checked": "2026-11-27 via web search excerpts of Netflix's Q4 2025 shareholder letter (January 2026) and press coverage; the 10-K for fiscal 2025 was filed January 23, 2026."
+    },
+    {
+      "claim": "The Blockbuster in Bend, Oregon (211 NE Revere Avenue) is the last Blockbuster store in the world: the last in the US since 2018, the last anywhere since the Perth, Australia store closed in March 2019. Opened 1992 as Pacific Video, a Blockbuster franchise since 2000. Still open in late 2026 (AOL/Moneywise, October 2026: 'Blockbuster opened 41 years ago today, but only one store remains'; no closure reported).",
+      "url": "https://www.oregonencyclopedia.org/articles/last-blockbuster-video-store-in-the-us/",
+      "checked": "2026-11-27: Wikipedia 'Last Blockbuster' read directly (cites The Oregonian/AP, March 18, 2019, and Today, March 7, 2019); current status via web search (AOL, October 2026; 2026 guides; the store's own pages). No closure notice found."
+    }
+  ],
+  "notes": "Arithmetic: 2010 - 2000 = 10 years ('ten years after the offer'). $45.2 billion / $50 million = 904: the scene draws 904 squares of $50 million each for Netflix's 2025 revenue, one of them gold for the price Blockbuster turned down. 9,094 stores are drawn as 9,094 dots (true count). The video says '$45 billion' (rounded down from $45.2 billion). 'Blockbuster' and 'Netflix' are plain text in the channel type; the store, the mailer and the DVD are generic drawings (no logos, no brand colors). On screen: no source line, no small print; 'Bend, Oregon' and the single lit store appear only in the last beat."
+}
