@@ -1,0 +1,91 @@
+{
+  "title": "What does Spotify pay for one play of a song?",
+  "series": "Where Your Money Goes",
+  "idea": "spotify-pay-per-play (Idea Board)",
+  "headline": [
+    "WHAT DOES SPOTIFY PAY",
+    "FOR ONE PLAY?"
+  ],
+  "reveal": "Nothing fixed: Spotify has no per-play rate at all. It splits the pot by each song's share of all the plays, so one play has no set price.",
+  "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "speed": 1.065,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "What does Spotify pay for one play of a song?",
+      "say": "What does Spotify PAY for ONE play of a song?"
+    },
+    {
+      "id": "bill",
+      "text": "Start with your bill, $12.99 a month. It goes into one pot with everyone else's.",
+      "say": "Start with your bill, twelve ninety-nine a month. It goes into ONE pot, with everyone else's."
+    },
+    {
+      "id": "share",
+      "text": "About two-thirds of Spotify's music money goes to whoever owns the songs. On your bill, about $8.66.",
+      "say": "About TWO-THIRDS of Spotify's music money goes to whoever OWNS the songs. On your bill, about eight sixty-six."
+    },
+    {
+      "id": "split",
+      "text": "Four-fifths for the recording, one-fifth for the songwriting.",
+      "say": "FOUR-fifths for the recording. ONE-fifth for the songwriting."
+    },
+    {
+      "id": "total",
+      "text": "In 2025, that added up to more than $11 billion.",
+      "say": "In twenty twenty-five, that added up to more than ELEVEN billion dollars."
+    },
+    {
+      "id": "label",
+      "text": "It goes to labels and publishers, and they pay artists under their own contracts.",
+      "say": "It goes to labels and publishers, and THEY pay artists, under their own contracts."
+    },
+    {
+      "id": "reveal",
+      "text": "Spotify splits the pot by each song's share of all the plays. So one play has no set price at all.",
+      "say": "Spotify splits the pot by each song's SHARE of all the plays. So one play has NO set price at all.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "US Spotify Premium Individual: $12.99 a month since the February 2026 billing date (announced January 15, 2026; was $11.99)",
+    "About two-thirds of Spotify's music revenue (Premium fees and ads) goes to recording and publishing rights holders; of that, about four-fifths recording, one-fifth publishing (Spotify for Artists royalties guide)",
+    "$12.99 x 2/3 = $8.66 (8.66); recording 8.66 x 4/5 = 6.93, publishing 8.66 x 1/5 = 1.73 (drawn to scale, amounts not shown)",
+    "Spotify paid the music industry more than $11 billion in 2025 (Loud & Clear 2026, March 11, 2026)",
+    "Rights holders (labels, distributors, publishers) pay artists and songwriters under their own agreements; Spotify does not know those agreements",
+    "Spotify does not pay royalties according to a per-play or per-stream rate; rights holders are paid by streamshare: their share of all streams in a market in a month"
+  ],
+  "careful": "The $8.66 is an illustration: Spotify's two-thirds applies to its net music revenue (after taxes and payment fees it does not keep), not to each person's bill, so it is spoken as 'about' and 'on your bill'. Spotify's wording varies between 'two-thirds' and 'nearly 70%'; the video uses two-thirds (the royalties guide). No per-stream dollar figure is stated: any such number is an average computed by outsiders. 'Each song's share of all the plays' simplifies streamshare, which is counted per market (country) and month, and since April 2024 only tracks with at least 1,000 streams in the past 12 months take part. The $11 billion is worldwide; the $12.99 is the US price. Never advice; no Spotify logo, generic phone and play button.",
+  "sources": [
+    {
+      "claim": "Spotify Loud & Clear 2026: Spotify paid the music industry more than $11 billion in 2025 (all-time total nearly $70 billion); 'two-thirds of all music revenue' / 'almost 70% of what we take in' goes back to the industry.",
+      "url": "https://newsroom.spotify.com/2026-03-11/loud-and-clear-music-economics-highlights/",
+      "checked": "2026-11-27, via web search excerpts of the page and press coverage (Hollywood Reporter, Music Week); the page itself was not opened from this environment"
+    },
+    {
+      "claim": "Spotify for Artists royalties guide: roughly two-thirds of Spotify's music revenue (Premium subscription fees and advertising) is allocated to recording and publishing royalties, around four-fifths to recording and one-fifth to publishing. Arithmetic: 12.99 x 2/3 = 8.66; 8.66 x 0.8 = 6.93; 8.66 x 0.2 = 1.73.",
+      "url": "https://artists.spotify.com/royalties-guide",
+      "checked": "2026-11-27, via web search excerpts"
+    },
+    {
+      "claim": "Spotify support, Understanding Spotify royalties: Spotify does not pay artist royalties according to a per-play or per-stream rate; it tallies all streams in a month and pays each rights holder its streamshare (an artist with 1% of streams in a country: 1% of the recording royalties paid there); rights holders then pay artists and songwriters under their own agreements, which Spotify does not know. Royalties come from net revenue (after taxes and processing fees).",
+      "url": "https://support.spotify.com/us/artists/article/royalties/",
+      "checked": "2026-11-27, via web search excerpts"
+    },
+    {
+      "claim": "US price: Spotify announced on January 15, 2026 that Premium Individual rises from $11.99 to $12.99 a month from the February billing date (new customers at once).",
+      "url": "https://www.macrumors.com/2026/01/15/spotify-increasing-subscription-prices/",
+      "checked": "2026-11-27, via web search excerpts (also 9to5Google, SoundGuys, Billboard)"
+    },
+    {
+      "claim": "Since April 2024 a track must reach at least 1,000 streams in the previous 12 months to be included in the recorded-music royalty calculation (pinned comment, not in the video).",
+      "url": "https://support.spotify.com/us/artists/article/track-monetization-eligibility/",
+      "checked": "2026-11-27, via web search excerpts; also Spotify for Artists blog 'Modernizing Our Royalty System' (live April 1, 2024)"
+    }
+  ],
+  "changes": [],
+  "notes": "On screen (owner's instruction, 2026-11-22): no source line, no small print; sources listed here only. Generic phone, play button, record and pen; no Spotify logo or green circle mark."
+}
