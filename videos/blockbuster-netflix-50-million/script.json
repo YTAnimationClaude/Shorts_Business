@@ -7,10 +7,10 @@
     "NETFLIX FOR $50 MILLION"
   ],
   "reveal": "Today, of all those stores, exactly one Blockbuster is still open: in Bend, Oregon.",
-  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "status": "Final voice: one ElevenLabs take (Brian, eleven_v4) after the owner's Approve voice on the Idea Board (2026-11-28).",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.05,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
@@ -87,5 +87,9 @@
       "checked": "2026-11-27: Wikipedia 'Last Blockbuster' read directly (cites The Oregonian/AP, March 18, 2019, and Today, March 7, 2019); current status via web search (AOL, October 2026; 2026 guides; the store's own pages). No closure notice found."
     }
   ],
-  "notes": "Arithmetic: 2010 - 2000 = 10 years ('ten years after the offer'). $45.2 billion / $50 million = 904: the scene draws 904 squares of $50 million each for Netflix's 2025 revenue, one of them gold for the price Blockbuster turned down. 9,094 stores are drawn as 9,094 dots (true count). The video says '$45 billion' (rounded down from $45.2 billion). 'Blockbuster' and 'Netflix' are plain text in the channel type; the store, the mailer and the DVD are generic drawings (no logos, no brand colors). On screen: no source line, no small print; 'Bend, Oregon' and the single lit store appear only in the last beat."
+  "notes": "Arithmetic: 2010 - 2000 = 10 years ('ten years after the offer'). $45.2 billion / $50 million = 904: the scene draws 904 squares of $50 million each for Netflix's 2025 revenue, one of them gold for the price Blockbuster turned down. 9,094 stores are drawn as 9,094 dots (true count). The video says '$45 billion' (rounded down from $45.2 billion). 'Blockbuster' and 'Netflix' are plain text in the channel type; the store, the mailer and the DVD are generic drawings (no logos, no brand colors). On screen: no source line, no small print; 'Bend, Oregon' and the single lit store appear only in the last beat.",
+  "engine": "elevenlabs",
+  "takes": 1,
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4"
 }
