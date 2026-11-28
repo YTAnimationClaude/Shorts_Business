@@ -1,0 +1,89 @@
+{
+  "title": "Nike paid a student $35 for the most famous logo in sports",
+  "series": "The Deal",
+  "idea": "nike-swoosh-35-dollars",
+  "headline": ["NIKE PAID A STUDENT", "$35 FOR ITS LOGO"],
+  "reveal": "Three years later, Knight gave her a gold swoosh ring with a diamond, and 500 shares of Nike stock.",
+  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board, 2026-11-28.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.12,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Nike paid a student $35 for the most famous logo in sports.",
+      "say": "Nike paid a student THIRTY-FIVE dollars for the most famous logo in sports."
+    },
+    {
+      "id": "start",
+      "text": "In 1971, Phil Knight's shoe company needed a logo for its new shoes.",
+      "say": "In nineteen seventy-one, Phil Knight's shoe company needed a logo for its new shoes."
+    },
+    {
+      "id": "student",
+      "text": "He asked Carolyn Davidson, a design student he had met while teaching accounting at Portland State.",
+      "say": "He asked Carolyn Davidson, a DESIGN student he had met while teaching accounting at Portland State."
+    },
+    {
+      "id": "pick",
+      "text": "She drew several marks. He picked a swoosh and said, I don't love it, but it will grow on me.",
+      "say": "She drew several marks. He picked a SWOOSH, and said: I don't love it, but it will grow on me."
+    },
+    {
+      "id": "bill",
+      "text": "She billed him $35.",
+      "say": "She billed him thirty-five dollars."
+    },
+    {
+      "id": "growth",
+      "text": "Last year, the company behind that swoosh took in $46 billion.",
+      "say": "Last year, the company behind that swoosh took in forty-six BILLION dollars."
+    },
+    {
+      "id": "ipo",
+      "text": "Nike went public in 1980.",
+      "say": "Nike went public in nineteen eighty."
+    },
+    {
+      "id": "reveal",
+      "text": "Three years later, Knight gave her a gold swoosh ring with a diamond, and 500 shares of Nike stock.",
+      "say": "Three years later, Knight gave her a GOLD swoosh ring with a DIAMOND, and five hundred shares of Nike stock.",
+      "gap": 0
+    }
+  ],
+  "careful": "Do not put a dollar value on the shares: estimates run from $643,000 to $4 million and nobody knows whether she kept them; the video names only the gift (ring, diamond, 500 shares). The hours (17.5) and the rate ($2 an hour) are left out: Davidson has said she does not know how long she worked on it. The ring and the shares must not appear in the title, headline, description, thumbnail or anywhere on screen before the last beat; a gift box with a '?' stands where they appear. The swoosh itself (Nike's trademark) is never drawn: a loose pencil tick on a sketch pad stands for her sketch; no Nike logo, wordmark or product is drawn, the shoe is a generic sneaker.",
+  "sources": [
+    {
+      "claim": "In 1971 Phil Knight, whose company (Blue Ribbon Sports) was launching its own Nike shoes, asked Carolyn Davidson, a graphic design student he had met while teaching accounting at Portland State University, for a logo. She sent an invoice for $35. The swoosh was first used commercially on June 18, 1971; the trademark was filed in January 1972.",
+      "url": "https://about.nike.com/en/stories/nike-swoosh-logo-history",
+      "checked": "2026-11-28 via web search: Nike's own story 'Nike Swoosh logo history' (design student he'd met while teaching accounting at Portland State; her $35 invoice, French edition), ESPN (2016, 'How college student Carolyn Davidson created the Nike swoosh'; first use June 18, 1971), CNBC (September 5, 2018), Portland State alumni page 'Legendary by Design'. The Nike pages could not be opened directly from this environment."
+    },
+    {
+      "claim": "Knight chose the swoosh from several of her designs (Wikipedia: after rejecting four others) and said, 'I don't love it, but it will grow on me.' Davidson's own account to ABC News: he said they had picked the swoosh, that he didn't love it, but maybe it would grow on him. Told as his words.",
+      "url": "https://en.wikipedia.org/wiki/Swoosh",
+      "checked": "2026-11-28 via web search: Wikipedia (Swoosh; Carolyn Davidson (graphic designer)), ABC News quote via Creative Market. Spoken as 'several marks'."
+    },
+    {
+      "claim": "Nike's revenue in fiscal 2026 (the year ended May 31, 2026): $46.4 billion (fiscal 2025: $46.3 billion). Said as '$46 billion', 'last year'.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000088/nke-20260531.htm",
+      "checked": "2026-11-28 via web search: Nike fiscal 2026 Form 10-K and the June 30, 2026 results release (about.nike.com, Business Wire). sec.gov cannot be opened directly from this environment."
+    },
+    {
+      "claim": "Nike went public in December 1980 (first trading December 2, 1980).",
+      "url": "https://www.fool.com/investing/2024/10/13/if-you-bought-1-share-of-nike-at-its-ipo",
+      "checked": "2026-11-28 via web search (Motley Fool; Nike's 10-K history)."
+    },
+    {
+      "claim": "In September 1983 Knight gave Davidson a gold swoosh ring with an embedded diamond and 500 shares of Nike stock (an envelope of shares, in her account), at a party in her honor. Britannica: Knight eventually gave her 500 shares of stock in 1983.",
+      "url": "https://en.wikipedia.org/wiki/Carolyn_Davidson_(graphic_designer)",
+      "checked": "2026-11-28 via web search: Wikipedia (Swoosh; Carolyn Davidson), Britannica (Nike Inc), CNBC (2018), Complex. 1980 to 1983 = 'three years later'."
+    },
+    {
+      "claim": "Nike's 2-for-1 stock splits after September 1983: October 1990, October 1995, October 1996, April 2007, December 2012, December 2015 (six splits; an earlier one in January 1983 came before the gift). 500 x 2^6 = 32,000 shares. Used in the pinned comment only, not in the video, and not valued.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000320187/000032018707000022/exhibit991.txt",
+      "checked": "2026-11-28 via web search: Nike's February 2007 8-K exhibit (the 2007 split), Trendlyne and Macrotrends split tables, Motley Fool (December 23, 2015: the seventh 2-for-1 split in Nike's history). Wikipedia (Swoosh) also says the 500 shares have since split into 32,000."
+    }
+  ],
+  "changes": [],
+  "notes": "Arithmetic: 1971 to 1983 = 12 years; IPO December 1980 to September 1983 = about three years ('three years later'). $46.4 billion / $35 = about 1.3 billion times the fee, so the two amounts cannot be drawn to scale against each other: the $35 is a bill on her invoice and the $46 billion is a counter, not a stack. No quantity is drawn for the shares (no value is known); '500 SHARES' is written on the certificate. The year shown with the $46 billion is 'A YEAR' (fiscal 2026), not a calendar date. On screen (owner, 2026-11-22): no source line, no small print, no '?' label under the headline; the '?' stands on the gift box where the ring and shares appear. The swoosh, Nike's trademark, is never drawn: her sketch is a loose pencil tick on a sketch pad (a generic check mark), the shoe a generic sneaker, NIKE only as plain text in the channel type."
+}
