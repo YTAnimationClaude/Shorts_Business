@@ -1,6 +1,6 @@
 # How long does it take Apple to earn your salary?
 
-Free-voice draft (Kokoro, no credits) for the owner's **Approve voice** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later). `publish_at` in `post.json` is a placeholder; the publish job sets the real slot.
+Final version with the channel voice (ElevenLabs Brian, `eleven_v4`, one take after the owner's **Approve voice**, 2026-11-28), for the owner's **Final check** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later). `publish_at` in `post.json` is a placeholder; the publish job sets the real slot.
 
 ## Title
 - **How long does it take Apple to earn your salary?** (the first spoken line; the headline says "How long for Apple to earn your salary?")
@@ -28,6 +28,7 @@ How long does it take Apple to earn your salary? #apple #salary #money
 - Reveal: the last line, "Apple's profit covers it in 15 seconds"; the clock turns gold at 0:15 and the jar is full on "seconds". Gap from the end of the last word to the end of the video: 0.10 s (measured on the sound). No closing question.
 - Free voice: 35.3 s, 181 words per minute (1.6% under 184), -14.2 LUFS.
 - Voice estimate for the ElevenLabs take: about 600 characters, roughly 270 credits at 0.45 per character.
+- ElevenLabs take (2026-11-28): history id `IwAie7HgPRMW1k5H8oSy`, 604 characters, **266 credits** (account counter 77,783 to 78,049 on that item). Final: 34.8 s, 184 words per minute (natural 156, pauses trimmed, one x1.05 tempo step), -14.2 LUFS, last word ends 0.14 s before the end.
 
 ## Sources
 See `script.json` ("sources"): Apple's fiscal 2026 fourth-quarter results release (November 2, 2026) and the BLS Usual Weekly Earnings release for the third quarter of 2026 (October 21, 2026).
