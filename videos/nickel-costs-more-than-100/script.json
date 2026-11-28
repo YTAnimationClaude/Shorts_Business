@@ -2,12 +2,19 @@
   "title": "This coin costs more to make than a $100 bill",
   "series": "To Scale",
   "idea": "nickel-costs-more-than-100",
-  "headline": ["THIS COIN COSTS MORE", "TO MAKE THAN A $100 BILL"],
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "history_id": "AL0KOxqx5fh696JbM6t8",
+  "headline": [
+    "THIS COIN COSTS MORE",
+    "TO MAKE THAN A $100 BILL"
+  ],
   "reveal": "The coin is the nickel: about 13 cents to make and ship (13.31 cents, U.S. Mint, fiscal 2025), for a coin worth five.",
   "target_wpm": 184,
   "takes": 1,
   "lead_in": 0.1,
-  "tail": 0.05,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
