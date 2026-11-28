@@ -7,7 +7,12 @@
     "FIRST CLASS FOR LIFE"
   ],
   "reveal": "By American's own count, his pass was costing the airline more than a million dollars a year.",
-  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "Bkq5t4IpDSkZDy0XwSfG",
+  "status": "Voice approved by the owner on the Idea Board (Approve voice, 2026-11-28); final voice: one ElevenLabs take (Brian).",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.09,
