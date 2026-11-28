@@ -1,6 +1,6 @@
 # This coin costs more to make than a $100 bill
 
-Free-voice draft (Kokoro, no ElevenLabs credits) for the owner's **Approve voice** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later).
+Final video with the channel voice (ElevenLabs Brian, `eleven_v4`, one take, history id `AL0KOxqx5fh696JbM6t8`), made after the owner's **Approve voice** tap on 2026-11-28, for the owner's **Approve & publish**. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later).
 
 ## Title
 - **This coin costs more to make than a $100 bill** (the first spoken line, and the headline on screen)
@@ -26,8 +26,9 @@ This coin costs more to make than a $100 bill #money #coins #economics
 - The penny is left out on purpose (another idea on the board; it costs 3.02 cents, less than the bill).
 - federalreserve.gov, usmint.gov and home.treasury.gov could not be opened from the build session (host blocked). Every figure was read through web search excerpts quoting those pages and matches CoinNews's copy of the Mint's FY2022-2025 table. Worth a glance at the Mint's 2025 Annual Report before publishing.
 - "$51 million" is the Mint's fiscal 2025 loss on the nickel ($50.9 million negative seigniorage).
-- Reveal: the last line, "The nickel: 13 cents to make and ship a coin worth five." The "?" coin flips to 5¢ on "nickel", its column rises past the $100 line to 13¢ on "13", and on "five" the part above its face value turns red. Nothing before it names the nickel (title, headline, description, thumbnail, on-screen text). Gap from the end of the last word to the end of the video: 0.16 s (free voice, measured on the sound).
-- Free voice: 106 spoken words, 181 words per minute (target 184, within 2%), 35.3 s, -14.0 LUFS.
+- Reveal: the last line, "The nickel: 13 cents to make and ship a coin worth five." The "?" coin flips to 5¢ on "nickel", its column rises past the $100 line to 13¢ on "13", and on "five" the part above its face value turns red. Nothing before it names the nickel (title, headline, description, thumbnail, on-screen text). Gap from the end of the last word to the end of the video: 0.14 s (final voice; last word ends 34.66 s, video 34.80 s).
+- Final voice: 106 spoken words, 184 words per minute (natural 153 after pause trim, one tempo step x1.045), 34.8 s, -14.0 LUFS. (Free-voice draft: 181 wpm, 35.3 s.)
+- ElevenLabs credits: estimate 623 characters, about 280 credits at 0.45 per character; real cost 274 credits (account history item 77,509 -> 77,783), 2026-11-28.
 
 ## Sources
 See `script.json` ("sources", "arithmetic", "notes"): Federal Reserve FAQ "How much does it cost to produce currency and coin?" (2025 budget); U.S. Mint 2025 Annual Report (unit costs, nickel loss); Treasury's FY2026 and FY2027 budget justifications for the Mint; uscurrency.gov on the $100 note's security features.
