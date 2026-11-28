@@ -1,0 +1,83 @@
+{
+  "title": "Subway's footlong was sometimes only 11 inches long",
+  "series": "The Scheme",
+  "idea": "subway-footlong-11-inches (Idea Board)",
+  "headline": [
+    "SUBWAY'S FOOTLONG",
+    "WAS 11 INCHES"
+  ],
+  "reveal": "Nearly all the deal's cash was for the lawyers: $520,000.",
+  "status": "Free-voice draft for the owner's Approve voice on the Idea Board (2026-11-28).",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Subway's footlong was sometimes only 11 inches long.",
+      "say": "Subway's footlong was sometimes only ELEVEN inches long."
+    },
+    {
+      "id": "how",
+      "text": "Shortchanged customers can sue together in a class action, and any money won is split among them.",
+      "say": "Shortchanged customers can sue TOGETHER in a class action, and any money won is SPLIT among them."
+    },
+    {
+      "id": "photo",
+      "text": "In 2013 one customer posted a photo of a footlong next to a tape measure, and it went viral.",
+      "say": "In twenty thirteen one customer posted a photo of a footlong next to a TAPE MEASURE, and it went viral."
+    },
+    {
+      "id": "suits",
+      "text": "Within days, lawyers sued Subway over the missing inch.",
+      "say": "Within DAYS, lawyers sued Subway over the missing INCH."
+    },
+    {
+      "id": "dough",
+      "text": "But Subway showed the raw dough always weighed the same, and so did the meat and cheese.",
+      "say": "But Subway showed the raw dough always weighed the SAME, and so did the meat and cheese."
+    },
+    {
+      "id": "settle",
+      "text": "So they settled: Subway would measure its bread, and customers got no money.",
+      "say": "So they settled: Subway would MEASURE its bread, and customers got NO money."
+    },
+    {
+      "id": "court",
+      "text": "In 2017 a federal appeals court threw the deal out, calling it no better than a racket.",
+      "say": "In twenty seventeen a federal appeals court threw the deal OUT, calling it no better than a RACKET."
+    },
+    {
+      "id": "reveal",
+      "text": "Nearly all the deal's cash was for the lawyers: $520,000.",
+      "say": "Nearly all the deal's cash was for the LAWYERS: five hundred twenty THOUSAND dollars.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Photo: January 2013, Matt Corby (Australia) posted on Subway's Facebook page a footlong next to a tape measure showing about 11 inches (ABC News, January 2013; Business Insider)",
+    "Lawsuits within days: 'Subway Footlongs are only 11 inches, lawsuits claim' (Law.com Inside Counsel, January 25, 2013); consolidated in federal court in Milwaukee, June 2013",
+    "Discovery: raw dough sticks weigh the same; meat and cheese standardized (7th Cir. 2017, as summarized)",
+    "Settlement: Subway to adopt bread-length measures; no money for class members; the district court approved $520,000 in fees (cap $525,000) and $500 for each of ten named plaintiffs",
+    "7th Cir., August 25, 2017 (Judge Sykes): reversed; a settlement that yields fees for class counsel and nothing for the class is 'no better than a racket'"
+  ],
+  "careful": "Do not say the lawyers were paid: the approval was reversed, so the $520,000 was what the deal set aside ('was for'). 'Nearly all', not 'all': the ten named plaintiffs were to get $500 each ($5,000). Customers 'got no money' = the class members. The shortfall did not mean less food (dough, meat and cheese standardized) — say only what Subway showed. The first photo was posted by an Australian; do not call him American. Subway is the defendant that settled, not accused of a scheme by the court; the court's 'racket' is about the settlement. 'Lawyers' and '$520,000' must not appear in the title, headline, description or thumbnail, or on screen before the last line.",
+  "sources": [
+    {
+      "claim": "Seventh Circuit, In re Subway Footlong Sandwich Marketing and Sales Practices Litigation, No. 16-1652, 869 F.3d 551 (August 25, 2017), opinion by Judge Diane Sykes: the settlement gave the class only injunctive relief (bread-measurement practices), which the court called 'utterly worthless'; 'A class settlement that results in fees for class counsel but yields no meaningful relief for the class is no better than a racket' (quoting In re Walgreen Co. Stockholder Litigation, 7th Cir. 2016); discovery showed Subway's raw dough sticks weigh the same and the meat and cheese are standardized; reversed, with instructions to dismiss.",
+      "url": "https://www.wied.uscourts.gov/sites/wied/files/Subway%20MDL%20Mandate.pdf",
+      "checked": "2026-11-28, through web-search extracts of the opinion (FindLaw, Justia, the court's own PDF) and reports (ABA Journal, Law.com National Law Journal, Washington Times, Volokh Conspiracy, Baker McKenzie). The court sites could not be opened directly from this environment."
+    },
+    {
+      "claim": "District court (E.D. Wis., Judge Lynn Adelman), final approval of February 25, 2016: class counsel asked for and got $520,000 in attorney's fees, and a $500 incentive award for each of the ten named plaintiffs ($5,000); the settlement had capped fees at $525,000; class members got no money. $520,000 / ($520,000 + $5,000) = 99.0% of the deal's cash: 'nearly all'.",
+      "url": "https://www.wied.uscourts.gov/sites/wied/files/documents/Subway%20MDL%20Final%20Settlement%20Approval%20Order.pdf",
+      "checked": "2026-11-28, through web-search extracts (the order, Fortune March 1, 2016, Law & Crime, settlementinsight.com); the court site could not be opened directly."
+    },
+    {
+      "claim": "The photo: in January 2013 an Australian customer, Matt Corby, posted a photo on Subway's Facebook page of a footlong next to a tape measure reading about 11 inches ('subway pls respond'); it drew more than 100,000 likes. Lawsuits followed within days (Law.com Inside Counsel, January 25, 2013: 'Subway Footlongs are only 11 inches, lawsuits claim'); nine suits were consolidated in federal court in Milwaukee in June 2013.",
+      "url": "https://abcnews.go.com/blogs/business/2013/01/subway-foot-longs-coming-up-short",
+      "checked": "2026-11-28, through web search (ABC News, Business Insider, Law.com, ABA Journal)."
+    }
+  ],
+  "notes": "On screen (owner's instruction, 2026-11-22): no source line or small print; the sources are listed here only. Beat 'how' (owner's lesson 2026-11-26, 'Say how it works, early and briefly'): how a class action normally pays out, in one sentence right after the hook, before the twist. The ruler is drawn to scale: 12 inches across, the loaf ending at 11. The reveal ('lawyers', '$520,000') appears only in the last line. The deal's cash on screen: one briefcase for the lawyers at $520,000, the customers' empty tray at $0; the $5,000 for the ten named plaintiffs is too small to draw at this scale (under 1%) and is covered by 'nearly all'."
+}
