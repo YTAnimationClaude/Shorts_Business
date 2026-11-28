@@ -7,7 +7,7 @@
     "TO EARN YOUR SALARY?"
   ],
   "reveal": "A typical American's full year of pay: Apple's net profit covers it in 15 seconds (fiscal 2026 average).",
-  "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
+  "status": "Final voice: one ElevenLabs take (Brian, eleven_v4), approved via Approve voice on the Idea Board.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
@@ -82,5 +82,11 @@
     }
   ],
   "changes": [],
-  "notes": "Series: To Scale. The clock and the jar run in real time: from 'Start the clock' the stopwatch counts true seconds and the jar fills at Apple's average profit per second, so the viewer watches the 15 seconds happen and the jar is full on the last word. On screen (owner's instruction, 2026-11-22): no source line, no small print; sources only here. Generic phone shapes and a plain building with APPLE in plain text, no logo."
+  "notes": "Series: To Scale. The clock and the jar run in real time: from 'Start the clock' the stopwatch counts true seconds and the jar fills at Apple's average profit per second, so the viewer watches the 15 seconds happen and the jar is full on the last word. On screen (owner's instruction, 2026-11-22): no source line, no small print; sources only here. Generic phone shapes and a plain building with APPLE in plain text, no logo.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice": "Brian",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "IwAie7HgPRMW1k5H8oSy"
 }
