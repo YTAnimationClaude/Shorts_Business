@@ -1,0 +1,78 @@
+{
+  "title": "One man got Google and Facebook to wire him $100 million",
+  "series": "The Scheme",
+  "idea": "fake-invoices-google-facebook (Idea Board)",
+  "headline": ["GOOGLE AND FACEBOOK", "WIRED ONE MAN $100M"],
+  "reveal": "He had registered a company in Latvia with the exact same name as their real supplier.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board, 2026-11-28.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "One man got Google and Facebook to wire him over $100 million.",
+      "say": "One man got Google and Facebook to wire him over a HUNDRED million dollars."
+    },
+    {
+      "id": "how",
+      "text": "Here's how big companies pay for hardware: the supplier emails a bill, and the company wires the money.",
+      "say": "Here's how big companies pay for hardware: the supplier emails a BILL, and the company WIRES the money."
+    },
+    {
+      "id": "not",
+      "text": "He wasn't their supplier. He was a man in Lithuania.",
+      "say": "He WASN'T their supplier. He was a man in LITHUANIA."
+    },
+    {
+      "id": "bills",
+      "text": "From 2013 to 2015 he emailed them bills, with contracts and letters signed and stamped to look real.",
+      "say": "From twenty thirteen to twenty fifteen he emailed them bills, with contracts and letters, signed and STAMPED to look real."
+    },
+    {
+      "id": "paid",
+      "text": "Google and Facebook paid, into bank accounts in Latvia and Cyprus.",
+      "say": "Google and Facebook PAID, into bank accounts in Latvia and Cyprus."
+    },
+    {
+      "id": "total",
+      "text": "In all, more than $120 million.",
+      "say": "In all, more than a hundred and TWENTY million dollars."
+    },
+    {
+      "id": "prison",
+      "text": "In 2019 he got five years in prison.",
+      "say": "In twenty nineteen he got FIVE years in prison."
+    },
+    {
+      "id": "reveal",
+      "text": "He had registered a company in Latvia with the exact same name as their real supplier.",
+      "say": "He had registered a company in Latvia with the EXACT same name as their REAL supplier.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "DOJ SDNY, December 20, 2019: Evaldas Rimasauskas sentenced to 60 months; scheme to steal more than $120 million from two U.S.-based internet companies; forfeiture of about $49.7 million, restitution of about $26.5 million",
+    "DOJ SDNY, March 20, 2019 (plea) and March 21, 2017 (arrest): from 2013 through 2015 he registered and incorporated a company in Latvia with the same name as an Asian-based computer hardware manufacturer that the victims regularly did multimillion-dollar business with; sent fake invoices, contracts and letters by email from accounts made to look like the manufacturer's; forged documents with fake corporate stamps; the victims wired over $100 million into accounts in Latvia and Cyprus",
+    "The victims were Google and Facebook (both companies confirmed it to Fortune, March 2017); the manufacturer was Quanta Computer of Taiwan (Quanta told Fortune its name had been used; Reuters: the accounts carried the name Quanta)"
+  ],
+  "careful": "The DOJ releases do not name Google, Facebook or Quanta: Google and Facebook confirmed it themselves (Fortune, 2017) and Quanta confirmed its name was used; say only what those say. Use 'more than $120 million' (DOJ, 2019), never '$122 million' (press). The hook's 'over $100 million' is the DOJ's 2017/2019 wording and is true. Do not name the man on screen or in the voice (a name the viewer does not know). He pleaded guilty to one count of wire fraud; sentenced December 2019 to five years. Never say the companies lost all of it (both said they recovered most or much of it; not used). 'Same name' must not appear in the title, headline, description, thumbnail or anywhere before the last line; the invoice's FROM field shows '?' until then.",
+  "sources": [
+    {
+      "claim": "U.S. Attorney's Office, Southern District of New York, 'Lithuanian Man Sentenced To 5 Years In Prison For Theft Of Over $120 Million In Fraudulent Business Email Compromise Scheme' (December 20, 2019): 60 months in prison, two years of supervised release, forfeiture of about $49.7 million and restitution of about $26.5 million; the scheme 'to steal more than $120 million from U.S. companies'; he 'registered and incorporated a company in Latvia with the same name as an Asian-based computer hardware manufacturer'; fraudulent emails 'from email accounts that were designed to create the false appearance that they were sent by employees and agents' of that company; forged invoices, contracts and letters with false corporate stamps embossed with the victim companies' names; he pleaded guilty to one count of wire fraud (March 20, 2019).",
+      "url": "https://www.justice.gov/usao-sdny/pr/lithuanian-man-sentenced-5-years-prison-theft-over-120-million-fraudulent-business",
+      "checked": "2026-11-28, through web-search extracts of this release and of the plea release (https://www.justice.gov/usao-sdny/pr/lithuanian-man-pleads-guilty-wire-fraud-theft-over-100-million-fraudulent-business); justice.gov cannot be opened directly from this environment."
+    },
+    {
+      "claim": "U.S. Attorney's Office, SDNY, arrest release (March 21, 2017): from 2013 through 2015 the scheme induced two U.S.-based internet companies, a multinational technology company specializing in internet-related services and products and a multinational online social media company, to wire over $100 million to bank accounts controlled by Rimasauskas in Latvia and Cyprus; the Asian-based manufacturer was one with whom the victims regularly conducted multimillion-dollar transactions (the basis for 'their real supplier').",
+      "url": "https://www.justice.gov/usao-sdny/pr/lithuanian-man-arrested-theft-over-100-million-fraudulent-email-compromise-scheme",
+      "checked": "2026-11-28, through web-search extracts."
+    },
+    {
+      "claim": "Fortune, 'This Company Says It Was Impersonated in a $100 Million Fraud Scheme' (March 27, 2017) and 'Exclusive: Google and Facebook Duped in Huge Scam' (April 27, 2017): Google and Facebook confirmed they were the two victims; Quanta Computer of Taiwan said its name had been used. Reuters (2019): the accounts in Latvia and Cyprus carried the name Quanta. Press (Cyberscoop, 2019): about $99 million from Facebook and $23 million from Google (press only: not used on screen).",
+      "url": "https://fortune.com/2017/03/27/taiwan-quanta-fraud-impersonation/",
+      "checked": "2026-11-28, through web search."
+    }
+  ],
+  "notes": "Arithmetic on screen: 12 cash bundles at $10 million each = $120 million, with '+' for 'more than' (DOJ, 2019). The hook's stream is not a quantity (no count drawn). The supplier's name on the two signs at the last line is Quanta Computer (Fortune, 2017; Reuters, 2019): the picture of 'the exact same name'. Beat 'how' (owner's lesson 2026-11-26, 'say how it works, early and briefly'): how a big company pays a supplier, one picture per step: hardware, the emailed bill, the wire. On screen (owner's instruction, 2026-11-22): no source line or small print; the sources are listed here only."
+}
