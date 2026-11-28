@@ -1,0 +1,82 @@
+{
+  "title": "Someone tried to sell Coca-Cola's secrets to Pepsi",
+  "series": "The Scheme",
+  "idea": "coca-cola-secret-for-sale (Idea Board)",
+  "headline": [
+    "COCA-COLA'S SECRETS",
+    "FOR SALE TO PEPSI"
+  ],
+  "reveal": "The buyer was an FBI agent. Pepsi had handed the letter straight to Coca-Cola.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.12,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Someone tried to sell Coca-Cola's secrets to Pepsi.",
+      "say": "Someone tried to sell Coca-Cola's SECRETS to PEPSI."
+    },
+    {
+      "id": "letter",
+      "text": "In May 2006, Pepsi got a letter, mailed in a Coca-Cola envelope, offering secret Coke documents.",
+      "say": "In May twenty oh six, Pepsi got a LETTER, mailed in a Coca-Cola ENVELOPE, offering secret Coke documents."
+    },
+    {
+      "id": "insider",
+      "text": "The source was an assistant to a top Coca-Cola executive. A camera filmed her stuffing files into bags.",
+      "say": "The source was an ASSISTANT to a top Coca-Cola executive. A camera filmed her STUFFING files into bags."
+    },
+    {
+      "id": "airport",
+      "text": "At the Atlanta airport, an accomplice handed a buyer the files and a bottle of a secret new product.",
+      "say": "At the Atlanta airport, an accomplice handed a BUYER the files and a BOTTLE of a secret new product."
+    },
+    {
+      "id": "cookies",
+      "text": "The buyer paid $30,000 in cash, inside a Girl Scout cookie box.",
+      "say": "The buyer paid thirty THOUSAND dollars in cash, inside a GIRL SCOUT cookie box."
+    },
+    {
+      "id": "price",
+      "text": "The price for everything else: $1.5 million.",
+      "say": "The price for everything else: one point five MILLION dollars."
+    },
+    {
+      "id": "arrest",
+      "text": "Instead, the sellers were arrested, and the assistant got eight years in prison.",
+      "say": "Instead, the sellers were ARRESTED, and the assistant got EIGHT years in prison."
+    },
+    {
+      "id": "reveal",
+      "text": "The buyer was an FBI agent. Pepsi had handed the letter straight to Coca-Cola.",
+      "say": "The buyer was an F B I AGENT. Pepsi had handed the letter straight to COCA-COLA.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "DOJ indictment release (July 2006): on May 19, 2006 PepsiCo provided Coca-Cola a copy of a letter mailed to PepsiCo in Purchase, N.Y., in an official Coca-Cola business envelope, from 'Dirk', offering very detailed and confidential information",
+    "DOJ (July 2006): FBI undercover agents posing as Pepsi; June 16, 2006 at Hartsfield-Jackson International Airport 'Dirk' gave the agent documents marked highly confidential and a glass bottle with a liquid product sample from a new Coca-Cola project; the agent paid $30,000 in cash in a yellow Girl Scout cookie box; June 27, 2006 offer of $1.5 million for the remaining items; arrests July 5, 2006",
+    "DOJ: Joya Williams, executive administrative assistant to Coca-Cola's Global Brand Director; video surveillance showed her at her desk going through files and stuffing documents into bags",
+    "U.S. Attorney N.D. Ga. (Feb 2, 2007): Williams convicted; May 23, 2007: sentenced to 8 years in prison (Dimson 5 years; Duhaney 2 years later)"
+  ],
+  "careful": "It was not the Coca-Cola formula: documents and a sample of a new product; never say 'the recipe' or 'the formula'. The $1.5 million was the price set for the remaining items (the FBI agent's offer, June 27, 2006), not money paid. Pepsi was never the buyer: it handed the letter to Coca-Cola, and the FBI ran the sting with agents posing as Pepsi. No names on screen or in the voice (names the viewer does not know). 'FBI' and Pepsi's choice must not appear in the title, headline, description, thumbnail or anywhere before the last line.",
+  "sources": [
+    {
+      "claim": "U.S. Department of Justice (Computer Crime and Intellectual Property Section / U.S. Attorney, N.D. Georgia), arrest and indictment releases, July 2006: on May 19, 2006, PepsiCo provided to The Coca-Cola Company's headquarters in Atlanta a copy of a letter mailed to PepsiCo in Purchase, New York, in an official Coca-Cola business envelope, from someone calling himself 'Dirk', offering confidential information; an undercover FBI investigation; 'Dirk' (Ibrahim Dimson) gave an FBI undercover agent 14 pages of Coca-Cola documents marked 'Classified - Confidential' and 'Highly Restricted'; on June 16, 2006 at Hartsfield-Jackson International Airport he handed over a brown bag with a manila envelope of documents marked 'highly confidential' and a glass bottle with a white label holding a liquid product sample from a new Coca-Cola project, for which $75,000 was agreed and $30,000 paid in cash (in a yellow Girl Scout cookie box); on June 27, 2006 the undercover agent offered $1.5 million for the remaining trade secret items; Williams, Dimson and Duhaney were arrested in Atlanta on July 5, 2006. Video surveillance showed Joya Williams, an executive administrative assistant to Coca-Cola's Global Brand Director, at her desk going through files and stuffing documents into bags.",
+      "url": "https://www.justice.gov/archive/usao/gan/press/2006/07-05-06.pdf",
+      "checked": "2026-11-28, through web-search extracts of this release and of https://www.justice.gov/archive/criminal/cybercrime/press-releases/2006/dimsonind.htm; justice.gov could not be opened directly from this environment."
+    },
+    {
+      "claim": "U.S. Attorney's Office, Northern District of Georgia, February 2, 2007: a federal jury found Joya Williams guilty of conspiring to steal and sell The Coca-Cola Company's trade secrets; Dimson and Duhaney had pleaded guilty (October 2006). Sentencing, May 23, 2007: Williams 8 years in prison and 3 years of supervised release, $40,000 restitution; Dimson 5 years; Duhaney later 2 years.",
+      "url": "https://www.justice.gov/archive/usao/gan/press/2007/02-02-07.pdf",
+      "checked": "2026-11-28, through web-search extracts of this release, the sentencing release (cybercrime.gov williamsSent.pdf) and CNN Money, May 23, 2007 (https://money.cnn.com/2007/05/23/news/newsmakers/coke/index.htm)."
+    },
+    {
+      "claim": "Background: PepsiCo's statement (July 2006, reported widely): 'Competition can be fierce, but it must also be fair and legal.' Not used in the video.",
+      "url": "https://www.foxnews.com/story/pepsi-alerted-coca-cola-to-stolen-coke-secrets-offer",
+      "checked": "2026-11-28, through web search."
+    }
+  ],
+  "notes": "Money on screen: the $30,000 as three bundles of $10,000 in the cookie box; the $1.5 million as a price tag only (it was never paid), so no quantity is drawn for it. The buyer is shown as a figure in a hat with no name and no company badge until the last line; 'FBI' appears only on the last line. Pepsi and Coca-Cola appear as plain text, products as generic shapes (no logos, no bottle shape of either brand). Every figure was read through web-search extracts because justice.gov and the news sites are blocked here."
+}

@@ -1,0 +1,614 @@
+{
+ "duration": 38.714,
+ "wpm": 181,
+ "voice_speed": 1.101,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Someone tried to sell Coca-Cola's secrets to Pepsi.",
+   "start": 0.1,
+   "end": 3.068,
+   "match": 0.82,
+   "words": [
+    {
+     "w": "Someone",
+     "t": 0.1,
+     "end": 0.32
+    },
+    {
+     "w": "tried",
+     "t": 0.32,
+     "end": 0.6
+    },
+    {
+     "w": "to",
+     "t": 0.6,
+     "end": 0.82
+    },
+    {
+     "w": "sell",
+     "t": 0.82,
+     "end": 1.38
+    },
+    {
+     "w": "Coca-Cola's",
+     "t": 1.38,
+     "end": 1.94
+    },
+    {
+     "w": "secrets",
+     "t": 1.94,
+     "end": 2.24
+    },
+    {
+     "w": "to",
+     "t": 2.24,
+     "end": 2.52
+    },
+    {
+     "w": "Pepsi.",
+     "t": 2.52,
+     "end": 3.068
+    }
+   ]
+  },
+  {
+   "id": "letter",
+   "text": "In May 2006, Pepsi got a letter, mailed in a Coca-Cola envelope, offering secret Coke documents.",
+   "start": 3.228,
+   "end": 9.448,
+   "match": 0.91,
+   "words": [
+    {
+     "w": "In",
+     "t": 3.228,
+     "end": 3.308
+    },
+    {
+     "w": "May",
+     "t": 3.308,
+     "end": 3.448
+    },
+    {
+     "w": "2006,",
+     "t": 3.448,
+     "end": 4.028
+    },
+    {
+     "w": "Pepsi",
+     "t": 4.028,
+     "end": 4.668
+    },
+    {
+     "w": "got",
+     "t": 4.668,
+     "end": 5.008
+    },
+    {
+     "w": "a",
+     "t": 5.008,
+     "end": 5.128
+    },
+    {
+     "w": "letter,",
+     "t": 5.128,
+     "end": 5.348
+    },
+    {
+     "w": "mailed",
+     "t": 5.348,
+     "end": 5.728
+    },
+    {
+     "w": "in",
+     "t": 5.728,
+     "end": 5.988
+    },
+    {
+     "w": "a",
+     "t": 5.988,
+     "end": 6.358
+    },
+    {
+     "w": "Coca-Cola",
+     "t": 6.358,
+     "end": 6.728
+    },
+    {
+     "w": "envelope,",
+     "t": 6.728,
+     "end": 7.228
+    },
+    {
+     "w": "offering",
+     "t": 7.228,
+     "end": 7.768
+    },
+    {
+     "w": "secret",
+     "t": 7.768,
+     "end": 8.128
+    },
+    {
+     "w": "Coke",
+     "t": 8.128,
+     "end": 8.528
+    },
+    {
+     "w": "documents.",
+     "t": 8.528,
+     "end": 9.448
+    }
+   ]
+  },
+  {
+   "id": "insider",
+   "text": "The source was an assistant to a top Coca-Cola executive. A camera filmed her stuffing files into bags.",
+   "start": 9.608,
+   "end": 15.742,
+   "match": 0.92,
+   "words": [
+    {
+     "w": "The",
+     "t": 9.608,
+     "end": 9.668
+    },
+    {
+     "w": "source",
+     "t": 9.668,
+     "end": 9.908
+    },
+    {
+     "w": "was",
+     "t": 9.908,
+     "end": 10.228
+    },
+    {
+     "w": "an",
+     "t": 10.228,
+     "end": 10.348
+    },
+    {
+     "w": "assistant",
+     "t": 10.348,
+     "end": 10.708
+    },
+    {
+     "w": "to",
+     "t": 10.708,
+     "end": 11.048
+    },
+    {
+     "w": "a",
+     "t": 11.048,
+     "end": 11.148
+    },
+    {
+     "w": "top",
+     "t": 11.148,
+     "end": 11.648
+    },
+    {
+     "w": "Coca-Cola",
+     "t": 11.648,
+     "end": 12.148
+    },
+    {
+     "w": "executive.",
+     "t": 12.148,
+     "end": 12.948
+    },
+    {
+     "w": "A",
+     "t": 12.948,
+     "end": 13.008
+    },
+    {
+     "w": "camera",
+     "t": 13.008,
+     "end": 13.348
+    },
+    {
+     "w": "filmed",
+     "t": 13.348,
+     "end": 13.728
+    },
+    {
+     "w": "her",
+     "t": 13.728,
+     "end": 13.948
+    },
+    {
+     "w": "stuffing",
+     "t": 13.948,
+     "end": 14.208
+    },
+    {
+     "w": "files",
+     "t": 14.208,
+     "end": 14.748
+    },
+    {
+     "w": "into",
+     "t": 14.748,
+     "end": 15.068
+    },
+    {
+     "w": "bags.",
+     "t": 15.068,
+     "end": 15.742
+    }
+   ]
+  },
+  {
+   "id": "airport",
+   "text": "At the Atlanta airport, an accomplice handed a buyer the files and a bottle of a secret new product.",
+   "start": 15.902,
+   "end": 21.342,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "At",
+     "t": 15.902,
+     "end": 15.982
+    },
+    {
+     "w": "the",
+     "t": 15.982,
+     "end": 16.082
+    },
+    {
+     "w": "Atlanta",
+     "t": 16.082,
+     "end": 16.482
+    },
+    {
+     "w": "airport,",
+     "t": 16.482,
+     "end": 17.142
+    },
+    {
+     "w": "an",
+     "t": 17.142,
+     "end": 17.182
+    },
+    {
+     "w": "accomplice",
+     "t": 17.182,
+     "end": 17.762
+    },
+    {
+     "w": "handed",
+     "t": 17.762,
+     "end": 18.042
+    },
+    {
+     "w": "a",
+     "t": 18.042,
+     "end": 18.242
+    },
+    {
+     "w": "buyer",
+     "t": 18.242,
+     "end": 18.482
+    },
+    {
+     "w": "the",
+     "t": 18.482,
+     "end": 18.742
+    },
+    {
+     "w": "files",
+     "t": 18.742,
+     "end": 19.102
+    },
+    {
+     "w": "and",
+     "t": 19.102,
+     "end": 19.462
+    },
+    {
+     "w": "a",
+     "t": 19.462,
+     "end": 19.562
+    },
+    {
+     "w": "bottle",
+     "t": 19.562,
+     "end": 19.882
+    },
+    {
+     "w": "of",
+     "t": 19.882,
+     "end": 20.162
+    },
+    {
+     "w": "a",
+     "t": 20.162,
+     "end": 20.222
+    },
+    {
+     "w": "secret",
+     "t": 20.222,
+     "end": 20.582
+    },
+    {
+     "w": "new",
+     "t": 20.582,
+     "end": 20.822
+    },
+    {
+     "w": "product.",
+     "t": 20.822,
+     "end": 21.342
+    }
+   ]
+  },
+  {
+   "id": "cookies",
+   "text": "The buyer paid $30,000 in cash, inside a Girl Scout cookie box.",
+   "start": 21.502,
+   "end": 26.061,
+   "match": 0.88,
+   "words": [
+    {
+     "w": "The",
+     "t": 21.502,
+     "end": 21.562
+    },
+    {
+     "w": "buyer",
+     "t": 21.562,
+     "end": 21.742
+    },
+    {
+     "w": "paid",
+     "t": 21.742,
+     "end": 22.512
+    },
+    {
+     "w": "$30,000",
+     "t": 22.512,
+     "end": 23.282
+    },
+    {
+     "w": "in",
+     "t": 23.282,
+     "end": 23.482
+    },
+    {
+     "w": "cash,",
+     "t": 23.482,
+     "end": 23.802
+    },
+    {
+     "w": "inside",
+     "t": 23.802,
+     "end": 24.282
+    },
+    {
+     "w": "a",
+     "t": 24.282,
+     "end": 24.582
+    },
+    {
+     "w": "Girl",
+     "t": 24.582,
+     "end": 24.822
+    },
+    {
+     "w": "Scout",
+     "t": 24.822,
+     "end": 25.122
+    },
+    {
+     "w": "cookie",
+     "t": 25.122,
+     "end": 25.482
+    },
+    {
+     "w": "box.",
+     "t": 25.482,
+     "end": 26.061
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "text": "The price for everything else: $1.5 million.",
+   "start": 26.221,
+   "end": 29.677,
+   "match": 0.8,
+   "words": [
+    {
+     "w": "The",
+     "t": 26.221,
+     "end": 26.281
+    },
+    {
+     "w": "price",
+     "t": 26.281,
+     "end": 26.441
+    },
+    {
+     "w": "for",
+     "t": 26.441,
+     "end": 26.741
+    },
+    {
+     "w": "everything",
+     "t": 26.741,
+     "end": 27.101
+    },
+    {
+     "w": "else:",
+     "t": 27.101,
+     "end": 27.871
+    },
+    {
+     "w": "$1.5",
+     "t": 27.871,
+     "end": 28.641
+    },
+    {
+     "w": "million.",
+     "t": 28.641,
+     "end": 29.677
+    }
+   ]
+  },
+  {
+   "id": "arrest",
+   "text": "Instead, the sellers were arrested, and the assistant got eight years in prison.",
+   "start": 29.837,
+   "end": 33.803,
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Instead,",
+     "t": 29.837,
+     "end": 30.417
+    },
+    {
+     "w": "the",
+     "t": 30.417,
+     "end": 30.457
+    },
+    {
+     "w": "sellers",
+     "t": 30.457,
+     "end": 30.717
+    },
+    {
+     "w": "were",
+     "t": 30.717,
+     "end": 30.997
+    },
+    {
+     "w": "arrested,",
+     "t": 30.997,
+     "end": 31.357
+    },
+    {
+     "w": "and",
+     "t": 31.357,
+     "end": 31.677
+    },
+    {
+     "w": "the",
+     "t": 31.677,
+     "end": 31.757
+    },
+    {
+     "w": "assistant",
+     "t": 31.757,
+     "end": 32.017
+    },
+    {
+     "w": "got",
+     "t": 32.017,
+     "end": 32.457
+    },
+    {
+     "w": "eight",
+     "t": 32.457,
+     "end": 32.717
+    },
+    {
+     "w": "years",
+     "t": 32.717,
+     "end": 33.017
+    },
+    {
+     "w": "in",
+     "t": 33.017,
+     "end": 33.257
+    },
+    {
+     "w": "prison.",
+     "t": 33.257,
+     "end": 33.803
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "The buyer was an FBI agent. Pepsi had handed the letter straight to Coca-Cola.",
+   "start": 33.963,
+   "end": 38.594,
+   "match": 0.9,
+   "words": [
+    {
+     "w": "The",
+     "t": 33.963,
+     "end": 34.043
+    },
+    {
+     "w": "buyer",
+     "t": 34.043,
+     "end": 34.243
+    },
+    {
+     "w": "was",
+     "t": 34.243,
+     "end": 34.563
+    },
+    {
+     "w": "an",
+     "t": 34.563,
+     "end": 34.683
+    },
+    {
+     "w": "FBI",
+     "t": 34.683,
+     "end": 35.003
+    },
+    {
+     "w": "agent.",
+     "t": 35.003,
+     "end": 35.923
+    },
+    {
+     "w": "Pepsi",
+     "t": 35.923,
+     "end": 36.103
+    },
+    {
+     "w": "had",
+     "t": 36.103,
+     "end": 36.363
+    },
+    {
+     "w": "handed",
+     "t": 36.363,
+     "end": 36.703
+    },
+    {
+     "w": "the",
+     "t": 36.703,
+     "end": 36.843
+    },
+    {
+     "w": "letter",
+     "t": 36.843,
+     "end": 37.043
+    },
+    {
+     "w": "straight",
+     "t": 37.043,
+     "end": 37.423
+    },
+    {
+     "w": "to",
+     "t": 37.423,
+     "end": 38.009
+    },
+    {
+     "w": "Coca-Cola.",
+     "t": 38.009,
+     "end": 38.594
+    }
+   ]
+  }
+ ]
+}
