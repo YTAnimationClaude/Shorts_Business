@@ -1,6 +1,6 @@
 # American Airlines sold unlimited first class for life
 
-Series: The Scheme. Free-voice draft (Kokoro) built 2026-11-27 for the owner's Approve voice on the Idea Board. The final video gets the channel voice (Brian, ElevenLabs, one take) only after that tap.
+Series: The Scheme. Free-voice draft (Kokoro) built 2026-11-27; the owner tapped Approve voice on 2026-11-28 and the final video has the channel voice (Brian, ElevenLabs, one take).
 
 ## Title
 - **American Airlines sold unlimited first class for life** (53 characters; the first spoken line, with "once")
@@ -25,6 +25,7 @@ If YouTube refuses the custom thumbnail: the frame at 1.5 s (the gold pass with 
 - The buyer is not named. American's fraud claim is said as American's ("American says", "cancelled for fraud. He denied it and sued"); the case appears to have been settled by the end of 2012.
 - The LA Times, Time and Guardian pages could not be opened from the build environment; the figures were read from Wikipedia (which cites them and the court papers) and web search (`script.json`, "sources").
 - Free voice: 182 words per minute, 38.9 s, -14.1 LUFS. Estimated ElevenLabs cost of the final take: about 690 characters, roughly 310 credits at 0.45 per character.
+- One ElevenLabs take, 2026-11-28, history id `Bkq5t4IpDSkZDy0XwSfG` (Brian, `eleven_v4`). Estimate before the call: 694 characters, about 312 credits at 0.45 per character. Real cost: 305 credits (the take's history item: 78,049 to 78,354). Final: 184 words per minute (natural 150, pauses trimmed, x1.07 tempo), 38.33 s, -14.1 LUFS, last word ends at 38.25 s (0.08 s before the end).
 
 ## Sources (summary)
 Los Angeles Times, Ken Bensinger, "The frequent fliers who flew too much" (May 5, 2012); the AAirpass contract and termination letter filed in Rothstein v. American Airlines (N.D. Ill., No. 1:09-cv-02770); The Guardian (September 20, 2019) for the 1998 letter; Wikipedia "AAirpass". Full list in `script.json`.
