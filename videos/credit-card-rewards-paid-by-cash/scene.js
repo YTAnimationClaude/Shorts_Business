@@ -1,11 +1,11 @@
-// Who really pays for your credit card rewards? (Where Your Money Goes)
+// Your credit card rewards are paid by people who pay cash (Where Your Money Goes)
 // Every time comes from timing.json; nothing is hard-coded in seconds.
 //
 // The picture: a card and its reward coins; a $100 purchase drawn as a strip to true scale (900 px for $100, 9 px per dollar),
 // whose last 2% ($2 = 18 px) is the card fee. The fee goes to the bank, part of it comes back as rewards, then the store
-// builds it into its prices, so every tag on the shelf carries a gold sliver of it. Then the 2010 Federal Reserve study:
-// two houses, the credit card household on the right collecting $1,133 a year, the payer on the left hidden as a "?" until
-// the last line ("cash or debit").
+// builds it into its prices, so every tag on the shelf carries a gold sliver of it. Then the two houses: the cash-or-debit
+// household on the left paying it too, money flying to the credit card household on the right; the 2010 Federal Reserve
+// study; and on the last line, only the exact figure: $1,133 a year (the hook already says who pays; owner's lesson 2026-11-26).
 // Figures (Schuh, Shy and Stavins, Boston Fed Public Policy Discussion Paper 10-3, 2010, final version; sources in script.json):
 //   merchant fee about 2%, reward about 1% (the paper's calibration): 2% of $100 = $2 -> 18 px of 900; half of it comes back as coins
 //   each card-using household receives $1,133 a year from cash users; each cash-using household pays $149 (not shown)
@@ -30,16 +30,15 @@ module.exports = ({ timing }) => {
   const wt = (id, re, nth = 0) => { const ws = B[id].words.filter((w) => re.test(w.w)); return (ws[nth] || ws[ws.length - 1] || { t: B[id].start }).t; };
   const chunks = chunkWords(timing), D = timing.duration;
   const T = {
-    really: wt("hook", /really/), card0: wt("hook", /card/), rewards0: wt("hook", /rewards/),
+    card0: wt("hook", /card/), rewards0: wt("hook", /rewards/), paid0: wt("hook", /paid/), cash0: wt("hook", /cash/),
     swipe: B.swipe.start, swipeW: wt("swipe", /swipe/), costs: wt("swipe", /costs/), fee: wt("swipe", /fee/), pct: wt("swipe", /2%/),
     bank: wt("swipe", /bank/), back: wt("swipe", /back/), you: wt("swipe", /you/), rewards1: wt("swipe", /rewards/),
     store: B.store.start, storeW: wt("store", /store/), notq: wt("store", /Not/), builds: wt("store", /builds/), prices: wt("store", /prices/),
     shelf: B.shelf.start, every: wt("shelf", /every/), shelfW: wt("shelf", /shelf/), milk: wt("shelf", /milk/), gas: wt("shelf", /gas/), carries: wt("shelf", /carries/), fee2: wt("shelf", /fee/),
+    cashB: B.cash.start, cashW: wt("cash", /cash/), debitW: wt("cash", /debit/), too: wt("cash", /too/), without: wt("cash", /without/),
     study: B.study.start, y2010: wt("study", /2010/), fed: wt("study", /Federal/), added: wt("study", /added/), up: wt("study", /up/),
-    gain: B.gain.start, household: wt("gain", /household/), credit: wt("gain", /credit/), collected: wt("gain", /collected/), n1133: wt("gain", /\$1,133/), year: wt("gain", /year/),
-    not: B.not.start, bankX: wt("not", /bank/), not2: wt("not", /not/, 1), storeX: wt("not", /store/),
-    rev: B.reveal.start, came: wt("reveal", /came/), shoppers: wt("reveal", /shoppers/), cash: wt("reveal", /cash/),
-    debit: wt("reveal", /debit/), // the answer is the last word, and the video ends on it
+    gain: B.gain.start, household: wt("gain", /household/), credit: wt("gain", /credit/), collected: wt("gain", /collected/), n1133: wt("gain", /\$1,133/),
+    year: wt("gain", /year/), // the figure is the last line, and the video ends on it
   };
   const bump = (t, t0, d = 0.4) => (t < t0 ? 0 : (1 - clamp((t - t0) / d)) ** 2);
 
@@ -200,7 +199,7 @@ module.exports = ({ timing }) => {
     if (who === "card") card(ctx, 0, 0, 0.26, -0.08);
     else if (lit <= 0) text(ctx, "?", 0, 4, { font: FONT, size: 78 * (1 + 0.06 * Math.sin(t * 5)), fill: C.gold });
     else {
-      const kc = pop(t, T.cash - 0.05, 0.3), kd = pop(t, T.debit - 0.05, 0.3);
+      const kc = pop(t, T.cashW - 0.05, 0.3), kd = pop(t, T.debitW - 0.05, 0.3);
       if (kc > 0) { ctx.save(); ctx.translate(-55, 0); ctx.scale(kc, kc); rrect(ctx, -48, -26, 96, 52, 8); ctx.fillStyle = C.green; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = C.ink; ctx.stroke(); ctx.beginPath(); ctx.arc(0, 0, 13, 0, 7); ctx.lineWidth = 4; ctx.stroke(); ctx.restore(); }
       if (kd > 0) card(ctx, 60, 0, 0.23 * kd, 0.06, { fill: "#3D8BD9" });
     }
@@ -224,7 +223,7 @@ module.exports = ({ timing }) => {
   }
 
   // ---------- the $100 strip (swipe to shelf) ----------
-  const stripA = (t) => win(t, T.costs - 0.15, T.study + 0.15, 0.3, 0.35);
+  const stripA = (t) => win(t, T.costs - 0.15, T.cashB + 0.15, 0.3, 0.35);
   const feeLift = (t) => tw(t, T.fee - 0.15, T.fee + 0.25, ease.easeBackOut.overshoot(1.6));
   function strip(ctx, t) {
     const a = stripA(t); if (a <= 0) return;
@@ -319,7 +318,7 @@ module.exports = ({ timing }) => {
     }
     flow(ctx, t, T.builds - 0.05, T.prices + 0.1, [SX, SY + 60], [FEEX + 10, BY + 20], { kind: "bill", fill: C.gold, every: 0.12, dur: 0.6, arcH: 60 });
     // 4. the shelf: every price carries a gold sliver of the fee
-    const hA = win(t, T.shelf - 0.1, T.study + 0.05, 0.25, 0.3);
+    const hA = win(t, T.shelf - 0.1, T.cashB + 0.05, 0.25, 0.3);
     if (hA > 0) {
       ctx.save(); ctx.globalAlpha *= hA;
       const sy = SY + 150, k0 = pop(t, T.shelf - 0.1, 0.35);
@@ -344,53 +343,47 @@ module.exports = ({ timing }) => {
       study(ctx, SX, SY + 80 + 20 * Math.sin(t * 1.5), k, t, tw(t, T.y2010 - 0.05, T.y2010 + 0.2, ease.easeBackOut), tw(t, T.added - 0.1, T.up + 0.3));
       ctx.restore();
     }
-    // 6-8. the two houses: the payer (hidden) sends money to the credit card household
-    const houseA = clamp((t - (T.gain - 0.15)) / 0.3);
+    // 5 and 7. the two houses: the cash-or-debit household (left) pays the fee too, and money flies to the card household (right)
+    const houseA = Math.max(win(t, T.cashB - 0.15, T.study + 0.05, 0.3, 0.3), clamp((t - (T.gain - 0.15)) / 0.3));
     if (houseA > 0) {
       ctx.save(); ctx.globalAlpha *= houseA;
-      const lit = clamp((t - T.cash + 0.05) / 0.2);
-      const kl = (0.8 + 0.2 * pop(t, T.gain - 0.1, 0.4)) * (1 + 0.06 * bump(t, T.cash - 0.05, 0.5) + 0.06 * bump(t, T.debit - 0.05, 0.5)) * (1 + 0.04 * Math.sin(t * 5) * win(t, T.not, T.cash, 0.3, 0.1));
-      const kr = (0.8 + 0.2 * pop(t, T.household - 0.1, 0.4)) * (1 + 0.06 * bump(t, T.credit, 0.4));
+      const lit = clamp((t - T.cashW + 0.05) / 0.2);
+      const kl = (0.8 + 0.2 * pop(t, T.cashB - 0.1, 0.4)) * (1 + 0.06 * bump(t, T.cashW - 0.05, 0.5) + 0.06 * bump(t, T.debitW - 0.05, 0.5) + 0.05 * bump(t, T.too, 0.5));
+      const kr = (0.8 + 0.2 * pop(t, T.cashB, 0.4)) * (1 + 0.06 * bump(t, T.credit, 0.4) + 0.08 * bump(t, T.n1133, 0.5));
       house(ctx, HL[0], HL[1], kl * 0.9, t, "payer", lit);
       house(ctx, HR[0], HR[1], kr * 0.9, t, "card");
       ctx.restore();
     }
-    flow(ctx, t, T.collected - 0.1, D + 1, [HL[0] + 90, HL[1] - 40], [HR[0] - 90, HR[1] - 40], { kind: "bill", every: 0.16, dur: 0.9, arcH: 170, a: 1 + 0.4 * bump(t, T.shoppers, 0.6) });
-    // $1,133 a year, over the card household's side, counted up as it is spoken
-    const nA = win(t, T.n1133 - 0.2, T.not + 0.05, 0.2, 0.3);
-    if (nA > 0) {
-      const cnt = Math.round(GAIN * tw(t, T.n1133 - 0.2, T.n1133 + 0.5, ease.easeCubicOut));
-      const k = (0.7 + 0.3 * pop(t, T.n1133 - 0.2, 0.35)) * (1 + 0.08 * bump(t, T.n1133 + 0.5, 0.5));
-      ctx.save(); ctx.globalAlpha *= nA; ctx.translate(SX, 640); ctx.scale(k, k);
-      rrect(ctx, -300, -110, 600, 220, 30); ctx.fillStyle = C.ink; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = C.gold; ctx.stroke();
-      text(ctx, "$" + cnt.toLocaleString("en-US"), 0, -18, { font: FONT, size: 120, fill: C.gold });
-      text(ctx, "A YEAR", 0, 70, { font: FONT, size: 50, fill: C.white, alpha: clamp((t - T.year + 1.0) / 0.25) });
-      ctx.restore();
-    }
-    // not the bank, not the store
-    const xA = win(t, T.not - 0.1, T.came + 0.05, 0.2, 0.3);
-    if (xA > 0) {
-      ctx.save(); ctx.globalAlpha *= xA;
-      bank(ctx, SX - 230, 650, 0.6 * pop(t, T.not - 0.1, 0.3), t, { x: tw(t, T.bankX - 0.1, T.bankX + 0.25) });
-      store(ctx, SX + 230, 660, 0.55 * pop(t, T.not2 - 0.1, 0.3), t, { x: tw(t, T.storeX - 0.1, T.storeX + 0.25) });
-      ctx.restore();
-    }
-    // the answer, over the payer's house, on the last words
-    const rk = pop(t, T.cash - 0.05, 0.3);
-    if (rk > 0) {
-      const k = rk * (1 + 0.06 * bump(t, T.debit - 0.05, 0.4));
-      ctx.save(); ctx.translate(SX, 640); ctx.scale(k, k);
+    flow(ctx, t, T.too - 0.1, T.study - 0.2, [HL[0] + 90, HL[1] - 40], [HR[0] - 90, HR[1] - 40], { kind: "bill", every: 0.16, dur: 0.9, arcH: 170 });
+    flow(ctx, t, T.collected - 0.1, D + 1, [HL[0] + 90, HL[1] - 40], [HR[0] - 90, HR[1] - 40], { kind: "bill", every: 0.14, dur: 0.9, arcH: 170, a: 1 + 0.4 * bump(t, T.n1133, 0.6) });
+    // who pays (the hook already said it): CASH OR DEBIT over the payer's house while the line names them
+    const rA = win(t, T.cashW - 0.1, T.study + 0.05, 0.15, 0.3);
+    if (rA > 0) {
+      const k = pop(t, T.cashW - 0.05, 0.3) * (1 + 0.06 * bump(t, T.debitW - 0.05, 0.4));
+      ctx.save(); ctx.globalAlpha *= rA; ctx.translate(SX, 640); ctx.scale(k, k);
       rrect(ctx, -400, -90, 800, 180, 30); ctx.fillStyle = C.ink; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = C.gold; ctx.stroke();
       // three words centred on the panel as one line: CASH (gold) OR (white, smaller) DEBIT (gold)
-      const od = clamp((t - T.debit + 0.05) / 0.15), sp = 28;
+      const od = clamp((t - T.debitW + 0.05) / 0.15), sp = 28;
       const parts = [["CASH", 88, C.gold, 1], ["OR", 58, C.white, od], ["DEBIT", 88, C.gold, od]].map(([str, sz, fill, al]) => ({ str, sz, fill, al, w: measure(ctx, str, FONT, sz) }));
       const full = parts.reduce((a, q) => a + q.w, 0) + sp * 2, ease_ = ease.easeCubicOut(od);
       let x = -lerp(parts[0].w, full, ease_) / 2; // centred on what is shown: CASH alone, then the whole line
       parts.forEach((q) => { text(ctx, q.str, x, 4, { font: FONT, size: q.sz, fill: q.fill, alpha: q.al, align: "left" }); x += q.w + sp; });
       ctx.restore();
-      // pointer from the answer down to the payer's house
-      ctx.save(); ctx.globalAlpha *= rk; ctx.fillStyle = C.gold;
+      ctx.save(); ctx.globalAlpha *= rA * k; ctx.fillStyle = C.gold; // pointer down to the payer's house
       ctx.beginPath(); ctx.moveTo(HL[0] - 26, 735); ctx.lineTo(HL[0] + 26, 735); ctx.lineTo(HL[0], 770); ctx.fill(); ctx.restore();
+    }
+    // the reveal: $1,133 a year, over the card household's side, counted up as it is spoken; the video ends on "a year"
+    const nA = clamp((t - (T.n1133 - 0.2)) / 0.2);
+    if (nA > 0) {
+      const cnt = Math.round(GAIN * tw(t, T.n1133 - 0.2, T.n1133 + 0.5, ease.easeCubicOut));
+      const k = (0.7 + 0.3 * pop(t, T.n1133 - 0.2, 0.35)) * (1 + 0.08 * bump(t, T.n1133 + 0.5, 0.5) + 0.06 * bump(t, T.year - 0.05, 0.4));
+      ctx.save(); ctx.globalAlpha *= nA; ctx.translate(SX, 640); ctx.scale(k, k);
+      rrect(ctx, -300, -110, 600, 220, 30); ctx.fillStyle = C.ink; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = C.gold; ctx.stroke();
+      text(ctx, "$" + cnt.toLocaleString("en-US"), 0, -18, { font: FONT, size: 120, fill: C.gold });
+      text(ctx, "A YEAR", 0, 70, { font: FONT, size: 50, fill: C.white, alpha: clamp((t - T.year + 0.1) / 0.2) });
+      ctx.restore();
+      ctx.save(); ctx.globalAlpha *= nA; ctx.fillStyle = C.gold; // pointer down to the card household
+      ctx.beginPath(); ctx.moveTo(HR[0] - 26, 765); ctx.lineTo(HR[0] + 26, 765); ctx.lineTo(HR[0], 800); ctx.fill(); ctx.restore();
     }
   }
 
@@ -400,28 +393,28 @@ module.exports = ({ timing }) => {
     const stops = [
       [0, 830, 1020, 0.42], [T.swipe + 0.2, 660, 1040, 0.36], [T.fee - 0.1, FEEX - 80, BY - 75, 0.32], [T.bank - 0.05, SX - 200, BY - 75, 0.34],
       [T.back + 0.1, SX + 250, BY - 75, 0.34], [T.store, SX + 300, BY - 75, 0.34], [T.builds, FEEX - 70, BY - 75, 0.32],
-      [T.shelf + 0.2, 200, BY - 75, 0.32], [T.carries, 860, BY - 75, 0.32], [T.study, 840, 1110, 0.36], [T.gain - 0.15, SX, 1240, 0.34],
-      [T.collected - 0.2, HL[0] + 140, G, 0.34], [T.n1133 - 0.1, HR[0] - 150, G, 0.34], [T.not, SX, G, 0.36], [T.came, HL[0] + 170, G, 0.36],
+      [T.shelf + 0.2, 200, BY - 75, 0.32], [T.carries, 860, BY - 75, 0.32], [T.cashB - 0.1, SX, G, 0.34], [T.too - 0.1, HL[0] + 150, G, 0.34],
+      [T.study, 840, 1110, 0.36], [T.gain - 0.15, SX, G, 0.34], [T.collected - 0.2, HL[0] + 140, G, 0.34], [T.n1133 - 0.25, HR[0] - 150, G, 0.34],
     ];
     let i = 0; for (let j = 1; j < stops.length; j++) if (t >= stops[j][0]) i = j;
     const p = stops[Math.max(0, i - 1)], q = stops[i], k = i ? tw(t, q[0], q[0] + 0.55) : 1;
     let x = lerp(p[1], q[1], k), y = lerp(p[2], q[2], k), s = lerp(p[3], q[3], k);
     const run = i > 0 && k > 0 && k < 1;
-    y -= 50 * Math.sin(Math.PI * clamp((t - T.fee + 0.05) / 0.45)) + 50 * Math.sin(Math.PI * clamp((t - T.debit + 0.1) / 0.5));
-    const look = t < T.swipe ? [-0.7, -0.3] : t < T.gain ? [-0.2, -0.8] : t < T.not ? [0.8, -0.3] : t < T.came ? [0, -0.9] : [-0.9, -0.3];
+    y -= 50 * Math.sin(Math.PI * clamp((t - T.fee + 0.05) / 0.45)) + 50 * Math.sin(Math.PI * clamp((t - T.n1133 + 0.1) / 0.5));
+    const look = t < T.swipe ? [-0.7, -0.3] : t < T.cashB ? [-0.2, -0.8] : t < T.study ? [-0.8, -0.4] : t < T.gain ? [-0.2, -0.8] : [0.8, -0.4];
     drawBuck(ctx, x, y, { s, t, run, look, flip: run && q[1] < p[1], streaks: run && Math.abs(q[1] - p[1]) > 200 });
   }
 
   function draw(ctx, t) {
-    const shake = bump(t, T.debit - 0.05, 0.4) + 0.5 * bump(t, T.cash - 0.05, 0.3), sx = Math.sin(t * 90) * 10 * shake, sy = Math.cos(t * 70) * 8 * shake;
+    const shake = bump(t, T.n1133 - 0.05, 0.4) + 0.4 * bump(t, T.year - 0.05, 0.3), sx = Math.sin(t * 90) * 10 * shake, sy = Math.cos(t * 70) * 8 * shake;
     const z = 1 + 0.015 * Math.sin(t * 0.7) + 0.035 * (1 - tw(t, 0, 1.4, ease.easeCubicOut))
-      + 0.04 * (bump(t, T.really) + bump(t, T.fee) + bump(t, T.bank) + bump(t, T.notq) + bump(t, T.every) + bump(t, T.y2010) + bump(t, T.n1133, 0.5) + bump(t, T.bankX) + bump(t, T.storeX) + bump(t, T.cash - 0.05, 0.5))
-      + 0.04 * win(t, T.rev, D + 1, 0.8, 0.4);
-    const camX = -30 * win(t, T.rev, D + 1, 0.9, 0.4), camY = 14 * win(t, T.shelf, T.study, 0.6, 0.4);
+      + 0.04 * (bump(t, T.cash0) + bump(t, T.fee) + bump(t, T.bank) + bump(t, T.notq) + bump(t, T.every) + bump(t, T.cashW - 0.05, 0.5) + bump(t, T.y2010) + bump(t, T.n1133, 0.5))
+      + 0.04 * win(t, T.gain, D + 1, 0.8, 0.4);
+    const camX = 30 * win(t, T.gain, D + 1, 0.9, 0.4), camY = 14 * win(t, T.shelf, T.study, 0.6, 0.4);
     background(ctx, t);
     ctx.save(); ctx.translate(540 + sx - camX, 960 + sy - camY); ctx.scale(z, z); ctx.translate(-540, -960);
     // the title as a three-line headline (two lines would shrink it to half size): white, white, gold
-    [["WHO REALLY PAYS", C.white, 1 + 0.05 * bump(t, T.really)], ["FOR YOUR CREDIT", C.white, 1 + 0.05 * bump(t, T.card0)], ["CARD REWARDS?", C.gold, 1 + 0.07 * bump(t, T.rewards0)]].forEach(([str, fill, k], i) => {
+    [["YOUR CREDIT CARD", C.white, 1 + 0.05 * bump(t, T.card0)], ["REWARDS ARE PAID BY", C.white, 1 + 0.05 * bump(t, T.paid0)], ["PEOPLE WHO PAY CASH", C.gold, 1 + 0.07 * bump(t, T.cash0)]].forEach(([str, fill, k], i) => {
       const size = Math.min(104, 104 * 960 / measure(ctx, str, FONT, 104));
       ctx.save(); ctx.translate(540, 205 + i * 112); ctx.scale(k, k);
       text(ctx, str, 0, 0, { font: FONT, size, fill, stroke: C.ink, sw: 16, shadow: {} });
@@ -442,9 +435,8 @@ module.exports = ({ timing }) => {
     { t: T.store - 0.1, type: "whoosh", dur: 0.4 }, { t: T.notq, type: "beep" }, { t: T.builds, type: "swish" },
     { t: T.shelf - 0.1, type: "whoosh", dur: 0.4 }, { t: T.milk - 0.05, type: "pop" }, { t: T.gas - 0.05, type: "pop" }, { t: T.carries - 0.05, type: "pop" },
     { t: T.study - 0.1, type: "whoosh", dur: 0.4 }, { t: T.y2010 - 0.05, type: "thud" },
-    { t: T.gain - 0.15, type: "whoosh", dur: 0.4 }, { t: T.collected - 0.1, type: "rise", dur: 0.8 }, { t: T.n1133 - 0.2, type: "thud" },
-    { t: T.bankX - 0.1, type: "beep" }, { t: T.storeX - 0.1, type: "beep" },
-    { t: T.shoppers - 0.1, type: "rise", dur: Math.max(0.4, T.cash - T.shoppers) }, { t: T.cash - 0.05, type: "thud" }, { t: T.debit - 0.05, type: "pop" },
+    { t: T.cashB - 0.15, type: "whoosh", dur: 0.4 }, { t: T.cashW - 0.05, type: "pop" }, { t: T.debitW - 0.05, type: "pop" }, { t: T.too - 0.05, type: "thud" },
+    { t: T.gain - 0.15, type: "whoosh", dur: 0.4 }, { t: T.collected - 0.1, type: "rise", dur: Math.max(0.4, T.n1133 - T.collected - 0.1) }, { t: T.n1133 - 0.1, type: "thud" },
   ];
   return { width: W, height: H, fps: 30, duration: D, draw, sfx };
 };

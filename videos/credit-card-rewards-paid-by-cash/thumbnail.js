@@ -1,5 +1,6 @@
-// Thumbnail: a frame of this video's own scene before the reveal (the card household collecting $1,133 a year from a
-// dark house with a "?"), under two lines of huge type on an ink band. It never names who pays (cash or debit).
+// Thumbnail: a frame of this video's own scene before the reveal (money flying from the cash-or-debit household to the
+// credit card household), under two lines of huge type on an ink band. It says the hook's claim (who pays) and never
+// names the reveal, the exact figure ($1,133 a year).
 // Run: node videos/credit-card-rewards-paid-by-cash/thumbnail.js  ->  thumbnail.jpg (1080x1920)
 const path = require("path"), fs = require("fs");
 const L = path.resolve(__dirname, "../../engine/lib");
@@ -11,8 +12,8 @@ const vdir = __dirname;
 const timingFile = fs.existsSync(path.join(vdir, "build/timing.json")) ? path.join(vdir, "build/timing.json") : path.join(vdir, "narration/timing.json");
 const timing = JSON.parse(fs.readFileSync(timingFile, "utf8"));
 const scene = require(path.join(vdir, "scene.js"))({ timing });
-const gain = timing.beats.find((b) => b.id === "gain"), w = gain.words.find((x) => /\$1,133/.test(x.w));
-const T = w.t + 1.4; // $1,133 counted up, the money flying, the payer still a "?"
+const cash = timing.beats.find((b) => b.id === "cash"), w = cash.words.find((x) => /debit/.test(x.w));
+const T = w.t + 1.0; // CASH OR DEBIT over the payer's house, the money flying to the card household
 
 const frame = createCanvas(W, H), f = frame.getContext("2d");
 scene.draw(f, T);
@@ -26,9 +27,9 @@ g.drawImage(frame, sx, sy, sw, sh, 0, 690, W, sh * k);
 g.fillStyle = C.ink; g.fillRect(0, 0, W, 640);
 g.fillStyle = C.gold; g.fillRect(0, 634, W, 10);
 const fit = (s, size, max = 990) => Math.min(size, size * max / measure(g, s, FONT, size));
-const l1 = "WHO PAYS FOR", s1 = fit(l1, 150);
+const l1 = "CASH SHOPPERS", s1 = fit(l1, 150);
 text(g, l1, 540, 230, { font: FONT, size: s1, fill: C.white });
-const a = "YOUR ", b = "REWARDS?", s2 = fit(a + b, 150), wa = measure(g, a, FONT, s2), wb = measure(g, b, FONT, s2), x0 = 540 - (wa + wb) / 2;
+const a = "PAY YOUR ", b = "REWARDS", s2 = fit(a + b, 150), wa = measure(g, a, FONT, s2), wb = measure(g, b, FONT, s2), x0 = 540 - (wa + wb) / 2;
 text(g, a, x0, 450, { font: FONT, size: s2, fill: C.white, align: "left" });
 text(g, b, x0 + wa, 450, { font: FONT, size: s2, fill: C.gold, align: "left" });
 const gr = g.createLinearGradient(0, 1700, 0, 1920); gr.addColorStop(0, "rgba(3,11,8,0)"); gr.addColorStop(1, "rgba(3,11,8,1)");
