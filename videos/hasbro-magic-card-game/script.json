@@ -1,0 +1,77 @@
+{
+  "title": "Hasbro's toys aren't where Hasbro makes its money",
+  "series": "The Real Business",
+  "idea": "hasbro-magic-card-game",
+  "headline": [
+    "HASBRO'S MONEY",
+    "ISN'T IN TOYS"
+  ],
+  "reveal": "About $1 billion of Hasbro's $1.14 billion profit in 2025 came from Wizards of the Coast, the company that invented the card game Magic: The Gathering.",
+  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Hasbro's toys aren't where Hasbro makes its money.",
+      "say": "Hasbro's toys AREN'T where Hasbro makes its money."
+    },
+    {
+      "id": "aisle",
+      "text": "Hasbro sells Monopoly, Nerf, Play-Doh and Transformers: a whole aisle of the toy store.",
+      "say": "Hasbro sells Monopoly, Nerf, Play-Doh and Transformers: a whole AISLE of the toy store."
+    },
+    {
+      "id": "sales",
+      "text": "In 2025, those toys and games sold $2.4 billion worth.",
+      "say": "In twenty twenty-five, those toys and games sold two point four BILLION dollars' worth."
+    },
+    {
+      "id": "kept",
+      "text": "After costs, and leaving out a one-time write-down, they made just $113 million in profit.",
+      "say": "After costs, and leaving out a one-time write-down, they made just one hundred thirteen MILLION in profit."
+    },
+    {
+      "id": "cents",
+      "text": "That's less than 5 cents on every dollar.",
+      "say": "That's less than FIVE cents on every dollar."
+    },
+    {
+      "id": "total",
+      "text": "But the whole company made $1.14 billion that year.",
+      "say": "But the whole company made one point one four BILLION that year."
+    },
+    {
+      "id": "else",
+      "text": "Almost 9 of every 10 profit dollars came from somewhere else, and it isn't a toy.",
+      "say": "Almost NINE of every ten profit dollars came from somewhere else, and it ISN'T a toy."
+    },
+    {
+      "id": "reveal",
+      "text": "A billion dollars came from the company that invented a card game: Magic: The Gathering.",
+      "say": "A billion dollars came from the company that invented a CARD game: Magic: The GATHERING.",
+      "gap": 0
+    }
+  ],
+  "notes": [
+    "All profit figures are Hasbro's adjusted operating profit for fiscal 2025 (the year ended December 28, 2025), the measure Hasbro reports by segment. 'Made ... in profit' means adjusted operating profit, before interest and taxes. The toy figure leaves out the non-cash goodwill impairment of $1,021.9 million taken in the second quarter of 2025 ('a one-time write-down'); with it, Consumer Products reported an operating loss of $942.6 million and the whole company a GAAP operating profit of $11 million. The company total ($1.14 billion) is adjusted the same way, so both numbers in the video are on one basis.",
+    "'Those toys and games' = Hasbro's Consumer Products segment (Monopoly, Nerf, Play-Doh, Transformers toys and the other toy and board-game brands), net revenues $2,437.6 million in 2025 (spoken as $2.4 billion). 113 / 2,437.6 = 4.64 cents per dollar of sales ('less than 5 cents').",
+    "'Almost 9 of every 10 profit dollars': Wizards of the Coast and Digital Gaming segment operating profit $1,006.8 million (release: $1,007 million) / company adjusted operating profit $1,140 million = 88.3%. 'A billion dollars' = $1,007 million.",
+    "The rest of the $1,140 million (1,140 - 1,007 - 113 = 20 million) is the Entertainment segment plus Corporate and Other, derived here; it is drawn as an unlabeled grey sliver.",
+    "Careful wording: the Wizards segment is not only Magic. In 2025 its $2,186.9 million of revenue was $1,686.6 million Tabletop Gaming (Magic: The Gathering and Dungeons & Dragons) and $500.3 million Digital and Licensed Gaming (including $168 million from the Monopoly Go! licence). So the script never says Magic alone earned $1 billion: it says the billion came from 'the company that invented a card game', which is Wizards of the Coast (it created Magic: The Gathering in 1993 and is now the Hasbro unit that holds the segment). Magic revenue grew 59% in 2025, the release says.",
+    "Hasbro's filings and the release could not be opened directly from this environment (sec.gov, newsroom.hasbro.com and businesswire.com are blocked); every figure was read from web-search extracts of the 10-K segment table and the February 2026 release, and every ratio was recomputed here."
+  ],
+  "sources": [
+    {
+      "claim": "Hasbro full year 2025: Wizards of the Coast and Digital Gaming operating profit up 59% to $1,007 million, 46.0% margin, revenue up 45%; MAGIC: THE GATHERING revenues up 59%; Consumer Products adjusted operating profit $113 million (down 26%), reported operating loss $943 million including a second-quarter non-cash goodwill impairment, revenue down 4%; company adjusted operating profit $1,140 million (up 36%), reported operating profit $11 million; Monopoly Go! contributed $168 million.",
+      "url": "https://newsroom.hasbro.com/node/36306",
+      "checked": "2026-11-28, via web search of the release (Hasbro, 'Hasbro Reports Fourth Quarter and Full Year 2025 Financial Results', February 10, 2026; also on Business Wire)."
+    },
+    {
+      "claim": "Hasbro Form 10-K for fiscal 2025, segment table: consolidated net revenues $4,701.3 million; Consumer Products net revenues $2,437.6 million (2024: $2,543.9 million), operating loss $942.6 million including a $1,021.9 million goodwill impairment; Wizards of the Coast and Digital Gaming net revenues $2,186.9 million (Tabletop Gaming $1,686.6 million, Digital and Licensed Gaming $500.3 million), operating profit $1,006.8 million.",
+      "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000011/has-20251228.htm",
+      "checked": "2026-11-28, via web search of the filing text (the filing itself could not be opened from this environment)."
+    }
+  ]
+}
