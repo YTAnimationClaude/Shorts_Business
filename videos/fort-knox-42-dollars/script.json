@@ -1,0 +1,75 @@
+{
+  "title": "On paper, Fort Knox's gold is worth $6 billion",
+  "series": "To Scale",
+  "idea": "fort-knox-42-dollars",
+  "headline": [
+    "FORT KNOX GOLD",
+    "$6 BILLION ON PAPER"
+  ],
+  "reveal": "On the government's books, an ounce of gold still costs $42.22.",
+  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "On paper, all the gold in Fort Knox is worth $6 billion.",
+      "say": "On PAPER, all the gold in Fort Knox is worth six BILLION dollars."
+    },
+    {
+      "id": "size",
+      "text": "That's more than 5,000 tons, over half of all the gold the US government owns.",
+      "say": "That's more than five thousand TONS, over HALF of all the gold the U.S. government owns."
+    },
+    {
+      "id": "count",
+      "text": "The Treasury reports it every month, down to a thousandth of an ounce.",
+      "say": "The Treasury reports it every MONTH, down to a THOUSANDTH of an ounce."
+    },
+    {
+      "id": "market",
+      "text": "Sold at today's gold price, the same pile would bring in more than half a trillion dollars.",
+      "say": "Sold at today's gold price, the same pile would bring in more than half a TRILLION dollars."
+    },
+    {
+      "id": "sliver",
+      "text": "Next to that, the $6 billion barely shows.",
+      "say": "Next to that, the six billion BARELY shows."
+    },
+    {
+      "id": "law",
+      "text": "It isn't a mistake. A law from 1973 fixed the official price, and it never moved.",
+      "say": "It isn't a MISTAKE. A law from nineteen seventy-three fixed the official price, and it NEVER moved."
+    },
+    {
+      "id": "reveal",
+      "text": "On the government's books, an ounce of gold still costs $42.22.",
+      "say": "On the government's books, an ounce of gold still costs forty-two dollars and twenty-two CENTS.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "US Treasury, Bureau of the Fiscal Service, Status Report of U.S. Government Gold Reserve (monthly): Fort Knox, Kentucky (Mint-held deep storage) 147,341,858.382 fine troy ounces, book value $6,221,097,412.78, unchanged month to month in 2026. Recomputed here: 147,341,858.382 x $42.2222 = $6,221,097,413, 'six billion'. Total US government gold (report as of September 30, 2026): 261,498,926 fine troy ounces, book value about $11.04 billion; Fort Knox share 147,341,858.382 / 261,498,926 = 56.3%, 'over half'.",
+      "url": "https://fiscal.treasury.gov/resources/gold-report",
+      "checked": "2026-11-28. fiscal.treasury.gov and fred.stlouisfed.org could not be opened from this environment (proxy 403); the figures were read through web search from the FRED series FKKYGBV (Book Value of U.S. Mint Held Gold Deep Storage: Fort Knox, KY; October 2026: 6,221,097,412.78), FKKYGTA (troy ounces), BullionStar (147,341,858.382 oz, report of August 31, 2026) and Golden Ark Reserve (same count, July 31, 2026, unchanged over the year)."
+    },
+    {
+      "claim": "Weight: 147,341,858.382 troy ounces x 31.1034768 g = 4,582.8 metric tonnes = 5,051.7 US short tons, 'more than 5,000 tons'. 'Down to a thousandth of an ounce': the report lists the holding to three decimals (.382).",
+      "url": "https://fiscal.treasury.gov/resources/gold-report",
+      "checked": "2026-11-28, arithmetic from the report's ounce figure."
+    },
+    {
+      "claim": "Statutory price: 31 U.S.C. 5117(b): gold certificates may be not more than the value of the gold held against them at 42 and two-ninths dollars ($42.2222) a fine troy ounce; set by the Par Value Modification Act of 1973 (Public Law 93-110, September 21, 1973), unchanged since. The Treasury Financial Manual (Vol. 2, Part 6, Chapter 2000) values government gold at this par value 'as established by law', and the monthly Status Report states the book value of $42.2222 per ounce.",
+      "url": "https://www.govinfo.gov/link/uscode/31/5117",
+      "checked": "2026-11-28, via web search of the US Code text (govinfo, Justia, Cornell LII) and the Treasury Financial Manual (tfx.treasury.gov); the pages themselves could not be opened here."
+    },
+    {
+      "claim": "Market value: spot gold traded between about $3,720 and $4,150 an ounce in November 2026 (Kitco, November 16, 2026: $3,861.50; Reuters via NST, November 12: low of $3,880.93; November 5: $4,146.63; pricegold.net, November 18: $3,723.15). At $3,861.50: 147,341,858.382 x 3,861.50 = $569.0 billion. 'More than half a trillion' holds at any price above $500,000,000,000 / 147,341,858.382 = $3,393.47. The scene draws the market column at $569.0 billion and the book-value sliver at $6.22 billion to the same scale (6.22 / 569.0 = 1.09%).",
+      "url": "https://www.kitco.com/charts/gold",
+      "checked": "2026-11-28, via web search (Kitco, Reuters via New Straits Times, Nation Thailand, pricegold.net). Refresh the gold price on the day of publishing; the spoken claim only needs gold above $3,393."
+    }
+  ],
+  "notes": "Series To Scale. Careful line of the idea, followed: no market value stated to the dollar on screen or in speech ('more than half a trillion', 'over $500 billion'); no conspiracy angle (audits, 'is the gold there'); '$42' is not in the title, headline, description or thumbnail, only in the last line. 'A law from 1973 fixed the official price': the Par Value Modification Act of 1973 set the official gold price at $42.2222; it is still the statutory rate in 31 U.S.C. 5117 and the Treasury's book value. The 'official price of gold' stopped mattering for the dollar after 1976-78 (IMF Second Amendment), which the video does not claim otherwise. 'Today's gold price' is November 2026. The ounce count (147,341,858.382) is shown on screen for the 'thousandth of an ounce' line; it cannot be divided into the reveal by eye. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the '?' stands only inside the price tag."
+}
