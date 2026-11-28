@@ -1,0 +1,76 @@
+{
+  "title": "The Mets pay a retired player $1.19 million every July 1",
+  "series": "The Deal",
+  "idea": "bobby-bonilla-july-1",
+  "headline": [
+    "THE METS PAY A RETIRED PLAYER",
+    "$1.19 MILLION EVERY JULY 1"
+  ],
+  "reveal": "The owners reportedly figured that money would earn more with Bernie Madoff.",
+  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board, 2026-11-28.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.12,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "The Mets pay a retired player $1.19 million every July 1.",
+      "say": "The Mets pay a RETIRED player one point one nine million dollars, every July first."
+    },
+    {
+      "id": "cut",
+      "text": "In 2000, they released Bobby Bonilla and still owed him $5.9 million.",
+      "say": "In two thousand, they released Bobby Bonilla, and still owed him five point nine million dollars."
+    },
+    {
+      "id": "deal",
+      "text": "Instead of paying, they made a deal. Nothing until 2011, then 25 yearly checks, with 8% interest.",
+      "say": "Instead of paying, they made a deal: NOTHING until twenty eleven, then twenty-five yearly checks, with eight percent interest."
+    },
+    {
+      "id": "checks",
+      "text": "So every July 1 from 2011 to 2035, Bonilla gets $1.19 million.",
+      "say": "So every July first, from twenty eleven to twenty thirty-five, Bonilla gets one point one nine million."
+    },
+    {
+      "id": "total",
+      "text": "That's about $29.8 million, five times what they owed.",
+      "say": "That's about twenty-nine point eight million dollars. FIVE times what they owed."
+    },
+    {
+      "id": "age",
+      "text": "He last played for them in 1999. The last check comes when he's 72.",
+      "say": "He last played for them in nineteen ninety-nine. The last check comes when he's SEVENTY-TWO."
+    },
+    {
+      "id": "why",
+      "text": "So why agree to 8%?",
+      "say": "So why agree to eight PERCENT?"
+    },
+    {
+      "id": "reveal",
+      "text": "The owners reportedly figured that money would earn more with Bernie Madoff.",
+      "say": "The owners reportedly figured that money would earn more with Bernie MADOFF.",
+      "gap": 0
+    }
+  ],
+  "careful": "The Madoff reason is press reporting on the owners' thinking (ESPN The Magazine 2012; CBS Sports calls it the 'presumed back story'), so it is said as 'reportedly'. Madoff is not on screen or in any text before the last word. The Orioles pay Bonilla separately ($500,000 a year, 2004-2028): not mixed in. Bonilla is not framed as a villain or a fool; it is the deal that is told. No Mets logo, uniform or team colors: the team is plain text.",
+  "sources": [
+    {
+      "claim": "When the Mets released Bobby Bonilla (January 2000) they still owed him $5.9 million for 2000. His agent Dennis Gilbert and the Mets agreed to defer it: no payment until 2011, then 25 annual payments of $1,193,248.20 every July 1 from 2011 to 2035, at 8% interest.",
+      "url": "https://www.espn.com/mlb/story/_/id/7879021/mlb-new-york-mets-pay-bobby-bonilla-millions-years-come-espn-magazine",
+      "checked": "2026-11-28 via web search: ESPN The Magazine (2012), CBS Sports ('July 1 is Bobby Bonilla Day ...', 'What you don't know about Bonilla -- and Saberhagen -- Mets deals'), ABC7, Fox Sports, Baseball-Reference blog. The amount, the 8% and the 2011-2035 dates agree in every source."
+    },
+    {
+      "claim": "The reason, as reported: the owners (Fred Wilpon and Saul Katz) had money in Bernie Madoff's funds that were reporting double-digit returns (12% to 15%, by some accounts 18%), comfortably more than the 8% owed to Bonilla; Madoff's fraud collapsed in December 2008, before the first payment.",
+      "url": "https://www.cbssports.com/mlb/news/what-you-dont-know-about-bonilla-and-saberhagen-mets-deals",
+      "checked": "2026-11-28 via web search: ESPN The Magazine (2012), CBS Sports, Inc./AOL ('The Mets Have Bernie Madoff to Blame'). CBS Sports calls it a 'presumed back story', so the script says 'reportedly'."
+    },
+    {
+      "claim": "The July 1, 2026 payment ($1,193,248.20) was made as every year since 2011; Bonilla's last game for the Mets was in 1999 (he retired in 2001); born February 23, 1963, he is 72 on July 1, 2035, the last payment.",
+      "url": "https://www.cbssports.com/mlb/news/july-1-is-bobby-bonilla-day-why-the-mets-are-still-on-the-hook-for-1-19-million-until-hes-72-years-old",
+      "checked": "2026-11-28 via web search: CBS Sports, ABC7 New York (2026), Baseball-Reference (career)."
+    }
+  ],
+  "notes": "Arithmetic: $5.9 million compounded at 8% for 10 years (2000 to 2010) = 5.9 x 1.08^10 = $12.738 million; paid as 25 yearly payments at 8% starting a year later: 12.738 x 0.08 / (1 - 1.08^-25) = 12.738 x 0.093679 = $1.19325 million, matching $1,193,248.20. Total: 25 x 1,193,248.20 = $29,831,205, 'about $29.8 million'; 29.831 / 5.9 = 5.06, 'five times'. Age: born 1963-02-23, so 72 on 2035-07-01. The bars in the 'total' beat are drawn to scale ($5.9 million against $29.8 million); the 25 checks are 25 equal cards. On screen (owner, 2026-11-22): no source line or small print; the '?' stands inside the picture (the box the money waits in) until the last word."
+}
