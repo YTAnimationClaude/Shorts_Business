@@ -1,0 +1,69 @@
+{
+  "title": "Tesla's first profitable year wasn't paid for by its cars",
+  "series": "The Real Business",
+  "idea": "tesla-first-profit-credits",
+  "headline": [
+    "TESLA'S FIRST PROFIT",
+    "WASN'T FROM ITS CARS"
+  ],
+  "reveal": "They paid Tesla $1.58 billion that year: more than twice its profit.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Tesla's first profitable year wasn't paid for by its cars.",
+      "say": "Tesla's first profitable year WASN'T paid for by its cars."
+    },
+    {
+      "id": "rules",
+      "text": "Emissions rules in the US and Europe make carmakers sell enough clean cars, or buy credits from one that does.",
+      "say": "Emissions rules in the U.S. and Europe make carmakers sell enough CLEAN cars, or buy CREDITS from one that does."
+    },
+    {
+      "id": "spare",
+      "text": "Tesla sells only electric cars, so it has credits to spare.",
+      "say": "Tesla sells ONLY electric cars, so it has credits to SPARE."
+    },
+    {
+      "id": "buyers",
+      "text": "Rivals that sell too many gas cars buy them, so they don't pay fines.",
+      "say": "Rivals that sell too many GAS cars buy them, so they don't pay FINES."
+    },
+    {
+      "id": "profit",
+      "text": "In 2020, on nearly half a million cars, Tesla made its first full-year profit ever: $721 million.",
+      "say": "In twenty twenty, on nearly HALF a million cars, Tesla made its FIRST full-year profit ever: seven hundred twenty-one MILLION dollars."
+    },
+    {
+      "id": "setup",
+      "text": "Now put that profit next to what its rivals paid that year.",
+      "say": "Now put that profit next to what its rivals PAID that year."
+    },
+    {
+      "id": "reveal",
+      "text": "They paid Tesla $1.58 billion: more than twice its profit.",
+      "say": "They paid Tesla one point five eight BILLION dollars: more than TWICE its profit.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Tesla 2020 results: net income attributable to common stockholders $721 million (GAAP), its first full-year profit; automotive regulatory credits revenue $1,580 million in 2020 (2019: $594 million). Recomputed here: 1,580 / 721 = 2.19, so 'more than twice'; 721 - 1,580 = -859, the press reading that Tesla would otherwise have shown a loss (not said in the video).",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+      "checked": "2026-11-28. sec.gov and Tesla's investor site could not be opened from this environment (proxy); both figures were read through web search from Tesla's Q4 2020 Update (https://digitalassets.tesla.com/tesla-contents/image/upload/IR/TSLA-Q4-2020-Update) and the AP report of January 27, 2021 (corrected to $1.58 billion of regulatory credit payments from other automakers, https://www.ktvu.com/news/tesla-posts-1st-annual-profit-but-misses-analysts-estimates). FactSet, quoted by AP: 2020 ended a string of annual losses."
+    },
+    {
+      "claim": "Tesla delivered 499,550 vehicles in 2020 ('nearly half a million').",
+      "url": "https://ir.tesla.com/press-release/tesla-q4-2020-vehicle-production-deliveries",
+      "checked": "2026-11-28, via web search and Wikipedia (Tesla, Inc.)."
+    },
+    {
+      "claim": "How the credits work: US federal fuel-economy and greenhouse-gas rules, state zero-emission-vehicle programs and EU fleet CO2 limits require carmakers to meet targets or pay penalties; makers that fall short can buy credits from makers with a surplus (in the EU by pooling fleets, as Fiat Chrysler did with Tesla from 2019). Tesla sells only electric cars, so it earns a surplus.",
+      "url": "https://www.autocar.co.uk/car-news/industry/analysis-why-fca-group-paying-tesla",
+      "checked": "2026-11-28, via web search (Autocar on the FCA-Tesla pool; Axios, January 9, 2025, on Tesla's regulatory credit income; Tesla 10-K revenue note on regulatory credits)."
+    }
+  ],
+  "notes": "'Twice its profit' compares credit revenue with net income attributable to common stockholders, both FY2020 GAAP. The video does not say Tesla would have lost money without the credits (the press reading; credits have little cost, so it is a fair but simplified subtraction). The US federal penalty for missing fuel-economy rules was set to zero in 2025, shrinking this business; 2024 credits were a record $2.76 billion. Not needed for the 2020 story and left out. Rivals are not named on screen. On screen: no source line or small print; the credits column stays a '?' until the last line and is drawn to scale only then (profit 721 -> 303 px, credits 1,580 -> 664 px at 0.42 px per $1 million)."
+}
