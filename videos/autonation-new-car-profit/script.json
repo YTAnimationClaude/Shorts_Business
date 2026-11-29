@@ -7,7 +7,11 @@
     "SELLING NEW CARS"
   ],
   "reveal": "The fourth counter is the little office where you sign the loan and the extended warranty: 5% of AutoNation's sales, 30% of its gross profit.",
-  "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
+  "status": "Final voice (Brian, one take) after the owner's Approve voice on the Idea Board (2026-11-29). Waiting for the owner's Final check.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
@@ -67,5 +71,13 @@
       "checked": "2026-11-27, via web search excerpts of the annual report and the fourth-quarter release (https://www.businesswire.com/news/home/20260205773353/en/AutoNation-Reports-Fourth-Quarter-and-Full-Year-Results); the ratios were computed here."
     }
   ],
-  "notes": "'Profit' is gross profit throughout (the 10-K's own measure). The 49% is spoken as 'half' and shown as 49% in the bar. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the hidden counter waits as a '?' inside the picture. Brands are plain text; cars, the shop and the office are generic drawings."
+  "notes": "'Profit' is gross profit throughout (the 10-K's own measure). The 49% is spoken as 'half' and shown as 49% in the bar. On screen (owner's instruction, 2026-11-22): no source line, no small print and no '?' label under the headline; the hidden counter waits as a '?' inside the picture. Brands are plain text; cars, the shop and the office are generic drawings.",
+  "history_id": "qJTdaUQ8Pg55cYihDiG0",
+  "final_voice": {
+    "voice": "Brian (ElevenLabs)",
+    "takes": 1,
+    "history_id": "qJTdaUQ8Pg55cYihDiG0",
+    "generated": "2026-11-29, after the owner's Approve voice on the Idea Board",
+    "rebuild_free": "HISTORY_ID=qJTdaUQ8Pg55cYihDiG0 .venv/bin/python pipeline/tts_eleven.py videos/autonation-new-car-profit, then pipeline/build.sh videos/autonation-new-car-profit --no-tts"
+  }
 }
