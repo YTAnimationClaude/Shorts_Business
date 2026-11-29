@@ -1,6 +1,6 @@
 # What does Spotify pay for one play of a song?
 
-Free-voice draft (Kokoro, no credits) for the owner's **Approve voice** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later).
+Final voice: one ElevenLabs take (Brian, eleven_v4), generated 2026-11-29 after the owner's **Approve voice** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later).
 
 ## Title
 - **What does Spotify pay for one play of a song?** (the first spoken line; the headline says "WHAT DOES SPOTIFY PAY / FOR ONE PLAY?")
@@ -29,6 +29,7 @@ What does Spotify pay for one play of a song? #spotify #music #money
 - The pie of song shares in the last beat is a picture of the method, not data (no numbers on it).
 - The Spotify pages could not be opened from the build session; the figures were read from web search excerpts of Spotify's own pages (newsroom, Spotify for Artists royalties guide, support "Understanding Spotify royalties") and press coverage of the price change. Worth a glance before publishing.
 - Free-voice draft: 99 spoken words, 182 words per minute, 32.9 s, -14.4 LUFS. The ElevenLabs estimate for the final take: 568 characters, about 256 credits at 0.45 per character (the dry run counts 568 at 1 per character).
+- Final voice (2026-11-29): one ElevenLabs take, history id uX4vhBMCLIYvLCsisYue; estimate 568 characters, about 256 credits; real cost 250 credits (account history: 95,062 to 95,312).
 
 ## Sources
 See `script.json` ("sources"): Spotify Loud & Clear 2026 (newsroom, March 11, 2026), Spotify for Artists royalties guide, Spotify support "Understanding Spotify royalties" and "Track monetization eligibility", and MacRumors (and others) on the January 2026 US price change.
