@@ -7,10 +7,14 @@
     "$6 BILLION ON PAPER"
   ],
   "reveal": "On the government's books, an ounce of gold still costs $42.22.",
-  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "status": "Voice approved by the owner on the Idea Board (2026-11-29); one ElevenLabs take (Brian, eleven_v4).",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.1,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
