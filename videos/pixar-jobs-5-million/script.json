@@ -1,0 +1,96 @@
+{
+  "title": "Steve Jobs paid George Lucas $5 million for Pixar",
+  "series": "The Deal",
+  "idea": "pixar-jobs-5-million",
+  "headline": [
+    "JOBS PAID LUCAS",
+    "$5 MILLION FOR PIXAR"
+  ],
+  "reveal": "Twenty years after that $5 million, it made him Disney's largest individual shareholder.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Steve Jobs paid George Lucas $5 million for Pixar.",
+      "say": "Steve Jobs paid George Lucas FIVE million dollars for Pixar."
+    },
+    {
+      "id": "lucas",
+      "text": "In 1986 it was Lucasfilm's computer graphics group, and Lucas needed cash.",
+      "say": "In nineteen eighty-six, it was Lucasfilm's computer graphics group, and Lucas needed CASH."
+    },
+    {
+      "id": "deal",
+      "text": "Jobs, just pushed out of Apple, paid Lucasfilm $5 million and put $5 million more into the company.",
+      "say": "Jobs, just pushed out of Apple, paid Lucasfilm five million dollars, and put five million MORE into the company."
+    },
+    {
+      "id": "losses",
+      "text": "It kept losing money, and Jobs kept paying: close to $50 million of his own, by most accounts.",
+      "say": "It kept LOSING money, and Jobs kept paying: close to FIFTY million dollars of his own, by most accounts."
+    },
+    {
+      "id": "toystory",
+      "text": "In 1995 Pixar made Toy Story, the first feature film made entirely by computer.",
+      "say": "In nineteen ninety-five, Pixar made Toy Story: the first feature film made ENTIRELY by computer."
+    },
+    {
+      "id": "disney",
+      "text": "In 2006 Disney bought Pixar for $7.4 billion, paid in Disney stock.",
+      "say": "In two thousand six, Disney bought Pixar for seven point four BILLION dollars, paid in Disney STOCK."
+    },
+    {
+      "id": "half",
+      "text": "Jobs still owned just over half of Pixar.",
+      "say": "Jobs still owned just over HALF of Pixar."
+    },
+    {
+      "id": "reveal",
+      "text": "Twenty years after that $5 million it made him Disney's largest individual shareholder.",
+      "say": "Twenty years after that five million, it made him Disney's LARGEST individual shareholder.",
+      "gap": 0
+    }
+  ],
+  "careful": "'Paid George Lucas $5 million' simplifies: $5 million went to Lucasfilm for the technology rights and $5 million more went into the new company as capital ($10 million in all); the script says both. Alvy Ray Smith (co-founder) stresses that Pixar, not Jobs, bought the rights and that Jobs was the investor. The ~$50 million Jobs put in is an approximate figure (Lawrence Levy: 'close to $50 million'), told as 'by most accounts'. 'Largest individual shareholder', not 'largest shareholder' (index funds and institutions held more). 'Shareholder', 'largest', '#1' and the Disney share count must not appear before the last beat, nor in the title, headline, description or thumbnail.",
+  "sources": [
+    {
+      "claim": "On February 3, 1986 the Lucasfilm Computer Division's graphics group was spun out as Pixar: $5 million was paid to Lucasfilm for the technology rights and Steve Jobs, the investor, put $5 million more into the new company as capital. Jobs owned 70%, management and employees 30%.",
+      "url": "https://www.alvyray.com/Pixar/PixarMyth1.htm",
+      "checked": "2026-11-29 via web search excerpts of Alvy Ray Smith's 'Pixar myths' pages (co-founder) and Wikipedia 'Pixar' ('he paid $5 million of his own money to George Lucas for technology rights and invested $5 million cash as capital into the company')."
+    },
+    {
+      "claim": "Lucas sold the graphics group because Lucasfilm needed cash after his 1983 divorce.",
+      "url": "https://fortune.com/2011/10/06/george-lucas-on-steve-jobs/",
+      "checked": "2026-11-29 via web search: Fortune (George Lucas on Steve Jobs, October 6, 2011), Biography.com, Wikipedia 'Pixar'."
+    },
+    {
+      "claim": "Jobs had been pushed out of Apple in 1985 (resigned September 1985 after losing a boardroom fight).",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs",
+      "checked": "2026-11-29, common record."
+    },
+    {
+      "claim": "Pixar lost money for years and Jobs covered it personally: 'He had invested close to $50 million in the company and was still covering Pixar's monthly cash shortfall' (Lawrence Levy, Pixar's CFO, in Fortune); Biography.com: about $50 million through 1991.",
+      "url": "https://fortune.com/longform/steve-jobs-pixar-apple-lawrence-levy",
+      "checked": "2026-11-29 via web search excerpts (Fortune excerpt of Levy's book To Pixar and Beyond; Biography.com). An approximate figure: told as 'close to' and 'by most accounts'."
+    },
+    {
+      "claim": "Toy Story (November 1995) was the first feature-length film made entirely with computer animation.",
+      "url": "https://en.wikipedia.org/wiki/Toy_Story",
+      "checked": "2026-11-29, common record."
+    },
+    {
+      "claim": "Disney agreed on January 24, 2006 to buy Pixar in an all-stock deal, 2.3 Disney shares for each Pixar share, valued at $7.4 billion; closed May 5, 2006. Jobs owned about 50.6% of Pixar's shares and joined Disney's board.",
+      "url": "https://thewaltdisneycompany.com/disney-to-acquire-pixar/",
+      "checked": "2026-11-29 via web search: Disney press releases 'Disney to acquire Pixar' and 'Disney completes Pixar acquisition'; Pixar Form 425 (2006) for the 50.6%; CNN Money, January 24, 2006."
+    },
+    {
+      "claim": "Jobs received about 138 million Disney shares (138,000,004 per the closing filings), about 7% of Disney, and became its largest individual shareholder; the stake was worth about $3.9 billion at the time of the filing.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001001039/000119312506103659/d8k.htm",
+      "checked": "2026-11-29 via web search: CNN Money (January 24, 2006: 'Disney's largest individual shareholder'), NBC News ('Jobs stake in Disney valued at $3.9 billion', May 2006), Fox News on the shareholder vote (about 7%), TidBITS (about 6.5% at announcement). sec.gov cannot be opened from this environment; the share count is the idea card's check of Disney's 8-K."
+    }
+  ],
+  "notes": "Arithmetic: 2006 - 1986 = 20 years ('twenty years after'). $7.4 billion / $5 million = 1,480: the deal is drawn as 1,480 share certificates of $5 million each, the first one gold (the 1986 payment). Jobs's 50.6% of them is 749 certificates (0.506 x 1,480 = 748.9), drawn gold for 'just over half'. $50 million / $5 million = 10: the losses column is drawn 10 times the height of the first $5 million stack. 138 million Pixar-for-Disney shares: about 60 million Pixar shares x 2.3 = 138 million (138,000,004 / 2.3 = 60,000,002). Not on screen. 'Lucasfilm', 'Apple', 'Pixar', 'Toy Story' and 'Disney' appear as plain text in the channel type; the computer, studio, film reel and certificates are generic drawings (no logos, no characters, no castle). No source line or small print on screen; 'largest', '#1' and 'shareholder' appear only in the last beat."
+}
