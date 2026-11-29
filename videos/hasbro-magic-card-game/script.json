@@ -7,10 +7,14 @@
     "ISN'T IN TOYS"
   ],
   "reveal": "About $1 billion of Hasbro's $1.14 billion profit in 2025 came from Wizards of the Coast, the company that invented the card game Magic: The Gathering.",
-  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "status": "Final voice: ElevenLabs Brian (eleven_v4), one take after the owner's Approve voice on the Idea Board.",
   "target_wpm": 184,
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",

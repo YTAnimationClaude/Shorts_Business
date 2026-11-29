@@ -1,6 +1,6 @@
 # Hasbro's toys aren't where Hasbro makes its money
 
-**Status:** free-voice draft (Kokoro) for Approve voice on the Idea Board. Not approved, not scheduled (`publish_at` in `post.json` is a placeholder; the publish job sets the real slot).
+**Status:** final voice (ElevenLabs Brian, eleven_v4, one take after the owner's Approve voice on 2026-11-29, history id `q6GM1PT3m3F2s46RAu6K`; estimate about 280 credits at 0.45 per character for 618 characters, real cost 870 credits: 92,033 -> 92,903 used this month). Waiting for Final check; not approved, not scheduled (`publish_at` in `post.json` is a placeholder; the publish job sets the real slot).
 
 ## Title
 - **Hasbro's toys aren't where Hasbro makes its money** (49 characters; the first spoken line says it, the headline says "HASBRO'S MONEY / ISN'T IN TOYS")
