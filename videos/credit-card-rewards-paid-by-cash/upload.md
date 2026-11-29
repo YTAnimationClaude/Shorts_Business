@@ -21,7 +21,7 @@ Your credit card rewards are paid by people who pay cash. #creditcards #rewards 
 1.5 s: the gold card with its reward coins under the headline; the $1,133 is not shown yet.
 
 ## Notes for the owner
-- Reveal: the last line, "The average household paying by credit card collected $1,133 a year"; the $1,133 panel counts up on the number over the card household and the video ends on "a year". Who pays (cash or debit) is said in the hook and shown on the fifth line, as the owner's lesson asks; the exact figure is named nowhere earlier (title, headline, description, thumbnail, on-screen text). Gap from the end of the last word to the end of the video: 0.09 s (free voice).
+- Reveal: the last line, "The average household paying by credit card collected $1,133 a year"; the $1,133 panel counts up on the number over the card household and the video ends on "a year". Who pays (cash or debit) is said in the hook and shown on the fifth line, as the owner's lesson asks; the exact figure is named nowhere earlier (title, headline, description, thumbnail, on-screen text). Gap from the end of the last word to the end of the video: 0.14 s in the final (ElevenLabs) cut (0.09 s in the free-voice draft).
 - "How it works" comes right after the hook (owner's lesson of 2026-11-26): the swipe fee of about 2% and part of it coming back as rewards.
 - The numbers are a model calibration, not a measurement: Boston Fed Public Policy Discussion Paper 10-3 (Schuh, Shy and Stavins, 2010), built on 2008-era survey data, with an average merchant fee of 2% and rewards of 1%. The narration calls it "a 2010 Federal Reserve study" and "the average household".
 - Only the final version's figures are used: each credit card household receives $1,133 a year from cash users; each cash-using household pays $149 (not in the video). Earlier drafts of the paper had $151 / $1,482 and $23 / $756; RePEc still lists those.
@@ -34,3 +34,7 @@ Your credit card rewards are paid by people who pay cash. #creditcards #rewards 
 
 ## Sources
 See `script.json` ("sources"): the Boston Fed paper's abstract (final version), the paper's definition of "cash" and its 2% fee / 1% reward calibration, and the 2023 Federal Reserve Board paper that cites it.
+
+## Final voice (2026-11-29)
+- ElevenLabs Brian, `eleven_v4`, one take after the owner's Approve voice tap (2026-11-29): history id `93wqk33EnUj4WsJ9f3Bp`, text match 1.00, natural pace 178 wpm, pauses trimmed and one x0.94 tempo step to 184 wpm, narration 33.49 s, video 33.50 s, loudness -14.1 LUFS.
+- Credits: 547 characters, estimate about 246 (0.45 per character); real cost 241 (the take's history item: 93,157 to 93,398).
