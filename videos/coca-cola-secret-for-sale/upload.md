@@ -1,6 +1,8 @@
 # Someone tried to sell Coca-Cola's secrets to Pepsi
 
-**Series:** The Scheme · **Length:** 38.7 s · **Voice:** free local voice (Kokoro) draft for Approve voice; the final voice is one ElevenLabs take (Brian, `eleven_v4`) after the owner's tap.
+**Series:** The Scheme · **Length:** 38.1 s · **Voice:** one ElevenLabs take (Brian, `eleven_v4`, history id `c8RDTEUxISgMnAjHlpdi`), after the owner's Approve voice tap on 2026-11-29. Pauses trimmed, one light tempo step (x1.02) to 184 words per minute.
+
+**Credits (2026-11-29):** 667 characters; estimate about 300 credits at the measured 0.45 per character. The account's count went from 92,033 to 92,903 used (870 credits) around the take; the account is shared by the owner's channels, so another session may have spent part of that.
 
 ## Title
 - **Chosen:** Someone tried to sell Coca-Cola's secrets to Pepsi (50 characters; the first spoken line)
