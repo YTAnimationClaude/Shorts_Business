@@ -1,0 +1,72 @@
+{
+  "title": "Disney doesn't make most of its money from movies",
+  "series": "The Real Business",
+  "idea": "disney-parks-not-movies",
+  "headline": ["MOST DISNEY MONEY", "ISN'T MOVIES"],
+  "reveal": "Disney's American parks and resorts alone made $7.4 billion, more than all its movies, TV and Disney+ combined.",
+  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Disney doesn't make most of its money from movies.",
+      "say": "Disney DOESN'T make most of its money from MOVIES."
+    },
+    {
+      "id": "brands",
+      "text": "It owns Marvel, Star Wars and Pixar.",
+      "say": "It owns Marvel, Star Wars and Pixar."
+    },
+    {
+      "id": "total",
+      "text": "In its latest year, Disney's businesses made $19.7 billion in operating profit.",
+      "say": "In its latest year, Disney's businesses made nineteen point seven BILLION dollars in operating profit."
+    },
+    {
+      "id": "piles",
+      "text": "Disney splits that profit into three piles.",
+      "say": "Disney splits that profit into THREE piles."
+    },
+    {
+      "id": "screen",
+      "text": "Every movie, TV network and Disney+ together: $5.4 billion.",
+      "say": "Every movie, TV network and Disney Plus together: five point four billion."
+    },
+    {
+      "id": "sports",
+      "text": "ESPN and the rest of sports: $3.1 billion.",
+      "say": "E S P N and the rest of sports: three point one billion."
+    },
+    {
+      "id": "setup",
+      "text": "The biggest pile, $11.2 billion, doesn't come from a screen at all.",
+      "say": "The BIGGEST pile, eleven point two billion, doesn't come from a screen at ALL."
+    },
+    {
+      "id": "reveal",
+      "text": "Its American parks and resorts alone made $7.4 billion, more than all its movies, TV and Disney+ combined.",
+      "say": "Its American PARKS and resorts ALONE made seven point four billion, more than all its movies, TV and Disney Plus COMBINED.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Fiscal 2026 (53 weeks to October 3, 2026), segment operating income: Experiences $11,191 million (fiscal 2025: $9,995 million, up 12%); Entertainment $5,443 million (fiscal 2025: $4,674 million, up 16%); Sports $3,094 million (fiscal 2025: $2,882 million, up 7%); total segment operating income $19.7 billion (fiscal 2025: $17.6 billion, up 12%). Recomputed here: 11,191 + 5,443 + 3,094 = 19,728 = $19.7 billion; Experiences share 11,191 / 19,728 = 56.7%.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+      "checked": "2026-11-29, via web search of Disney's earnings release of November 17, 2026 and the fiscal 2026 Form 10-K (https://www.sec.gov/Archives/edgar/data/0001744489/000174448926000066/dis-20261003.htm). sec.gov and Disney's investor site could not be opened from this environment (blocked host)."
+    },
+    {
+      "claim": "Domestic Parks & Experiences operating income, fiscal 2026: $7,398 million (fiscal 2025: $6,375 million). Read as the sum of Disney's four quarterly releases of fiscal 2026: Q1 $2,149M + Q2 $1,909M + Q3 $2,088M + Q4 $1,252M = $7,398M; the same total is given by a summary of the 10-K's supplemental table, whose other lines (International $1,371M, Consumer Products $2,422M) add up with it to the segment's $11,191M. Fiscal 2025's $6,375M is in the fiscal 2025 10-K. Compared here: 7,398 > 5,443 (Entertainment), by $1,955 million; 7,398 / 5,443 = 1.36.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001744489/000174448926000066/dis-20261003.htm",
+      "checked": "2026-11-29, via web search (quarterly releases on sec.gov: fy2026_q1xprxex991, fy2026_q2xprxex991, fy2026_q3xerxex991, fy2026_q4xerxex991; crowdfundedwealth.com summary of the 10-K). Recheck against the 10-K's supplemental table if the filing can be opened."
+    },
+    {
+      "claim": "What the segments hold (Disney's 10-K segment descriptions): Entertainment = film studios (Walt Disney Studios, Marvel, Lucasfilm, Pixar, 20th Century), ABC and other TV networks, Disney+ and Hulu, content licensing. Sports = ESPN. Experiences = parks and resorts, Disney Cruise Line, Disney Vacation Club, and consumer products (merchandise licensing, games, publishing). Domestic Parks & Experiences = Walt Disney World Resort, Disneyland Resort, Disney Cruise Line, Disney Vacation Club, Aulani and Adventures by Disney ('American parks and resorts').",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000155/dis-20250927.htm",
+      "checked": "2026-11-29, from Disney's segment descriptions as reported; the filing could not be opened directly here."
+    }
+  ],
+  "notes": "'Latest year' is Disney's fiscal 2026, 53 weeks ended October 3, 2026 (reported November 17, 2026); the 53rd week added to every segment (Disney: about $230M to Entertainment, $80M to Sports, $180M to Experiences in Q4). The idea card used fiscal 2025 ($9,995M / $4,674M / $6,375M); the same comparison holds there (6,375 > 4,674), and fiscal 2026 is the latest year, so it is used. All figures are segment operating income, not net income ('operating profit'). 'American parks and resorts' is Disney's Domestic Parks & Experiences line, which also includes Disney Cruise Line and Disney Vacation Club. The biggest pile ($11.2B, Experiences) also includes international parks and consumer products (character merchandise, partly built on the films), so the reveal compares only the US parks and resorts line with Entertainment. Disney said its consumer products business moves to Entertainment from fiscal 2027; that does not change fiscal 2026. Stacks are drawn to scale: one bundle per $1 billion. Brands are named as plain text; no logos, characters or the real castle are drawn. On screen (owner, 2026-11-22): no source line or small print."
+}
