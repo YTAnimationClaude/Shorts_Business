@@ -75,5 +75,7 @@
   "engine": "elevenlabs",
   "voice_id": "nPczCjzI2devNBz1zQrb",
   "model": "eleven_v4",
-  "takes": 1
+  "takes": 1,
+  "history_id": "WwiJOzX1ySe7fopGOdKG",
+  "voice_note": "Channel voice: Brian (ElevenLabs, eleven_v4). One take, generated 2026-11-29 after the owner's Approve voice tap on the board. Saved in narration/ and in the account history as WwiJOzX1ySe7fopGOdKG: rebuild with `pipeline/build.sh videos/sony-marvel-25-million --no-tts`, or re-cut for free with `HISTORY_ID=WwiJOzX1ySe7fopGOdKG .venv/bin/python pipeline/tts_eleven.py videos/sony-marvel-25-million` then `--no-tts`. Do not generate it again."
 }
