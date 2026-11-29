@@ -1,6 +1,6 @@
 # Jeff Bezos' parents put $245,573 into Amazon
 
-Series: The Deal. Free-voice draft (Kokoro) built 2026-11-29 by the automatic build job; waiting for the owner's Approve voice on the Idea Board.
+Series: The Deal. Free-voice draft (Kokoro) built 2026-11-29 by the automatic build job; the owner approved the voice on the Idea Board, and the final video was voiced with Brian (ElevenLabs) on 2026-11-29 by the voice job.
 
 ## Title
 - **Jeff Bezos' parents put $245,573 into Amazon** (44 characters; the first spoken line and the headline)
@@ -29,3 +29,4 @@ If YouTube refuses the custom thumbnail: the frame at 1.5 s (the check to AMAZON
 
 ## Sources (summary)
 Amazon.com 1997 prospectus (SEC EDGAR) as reported by Bloomberg (July 31, 2018); Fortune (December 15, 2025) for Bezos' 70% quote; Amazon investor relations for the stock splits; Finviz/Investing.com for the November 27, 2026 close. Full list in `script.json`.
+- Final voice (2026-11-29): one ElevenLabs take, Brian, `eleven_v4`, history id `RfIvCdbqF6XB7yv7uaBU`. 704 characters; estimate about 317 credits at 0.45 per character; real cost 310 credits (the take's history item: 100,898 -> 101,208, 0.44 per character). Natural pace 159 wpm; pauses trimmed and one light tempo step (x1.045) to 184 wpm; 37.75 s; -14.3 LUFS; text match 1.00. The voice stops at about 37.56 s and the video ends at 37.77 s (0.2 s gap). The answer card counts up on the word "$80" (36.2 s).
