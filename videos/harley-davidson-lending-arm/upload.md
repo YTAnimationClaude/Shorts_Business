@@ -1,6 +1,6 @@
 # Harley-Davidson lost money selling motorcycles in 2025
 
-Free-voice draft (Kokoro) for the owner's **Approve voice** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later). `publish_at` in `post.json` is a placeholder; the publish job picks the real slot.
+Final video with the channel voice (ElevenLabs Brian, `eleven_v4`, one take after the owner's **Approve voice** tap on 2026-11-29), waiting for **Approve & publish** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later). `publish_at` in `post.json` is a placeholder; the publish job picks the real slot.
 
 ## Title
 - **Harley-Davidson lost money selling motorcycles in 2025** (the first spoken line; the headline says the same)
@@ -27,6 +27,7 @@ Harley-Davidson lost money selling motorcycles in 2025 #harleydavidson #motorcyc
 - Reveal: the last line, "It is the loan you take out to buy the Harley"; the "?" card in the green bar turns into a loan paper and a big LOAN paper appears on "loan". Title, headline, description, thumbnail and on-screen text never name the lender. Gap from the end of the last word to the end of the video: 0.16 s (measured on the sound).
 - "How it works" line (owner's lesson of 2026-11-26): the second line says the profit is three businesses added up, before the first number.
 - Draft: free voice, 183 words per minute, 33.2 s, -14.4 LUFS, no dings.
+- Final voice (2026-11-29): one ElevenLabs take, history id `JqzOfHwR80Adv9ioJpba`, 638 characters, estimate about 287 credits at 0.45 per character; the account history records 281 credits for this take. Natural pace 148 wpm; pauses trimmed (`max_pause` 0.12, `keep_pause` 0.07, `keep_sentence_pause` 0.15) and one time-domain speed-up of x1.10 to 184 wpm (the default pauses needed x1.12). Final: 33.17 s, 184 wpm, -14.1 LUFS, last sound ends 0.16 s before the end of the video, no dings.
 - No logos: generic motorcycles, a plain loan paper.
 
 ## Sources

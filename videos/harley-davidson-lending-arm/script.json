@@ -79,5 +79,8 @@
     }
   ],
   "notes": "All figures are Harley-Davidson's own segment results for full-year 2025 (operating income, not net income). On screen (owner's instruction, 2026-11-22): no source line, no small print; the sources are listed here only. Generic motorcycles and a generic loan paper, no Harley-Davidson logo or bar-and-shield.",
-  "history_id": "JqzOfHwR80Adv9ioJpba"
+  "history_id": "JqzOfHwR80Adv9ioJpba",
+  "max_pause": 0.12,
+  "keep_pause": 0.07,
+  "keep_sentence_pause": 0.15
 }
