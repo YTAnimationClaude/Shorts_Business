@@ -1,16 +1,20 @@
 {
   "title": "An engineer bought over 12,000 cups of pudding on purpose",
   "series": "The Scheme",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
   "idea": "pudding-million-miles",
   "headline": [
     "OVER 12,000 CUPS",
     "OF PUDDING"
   ],
   "reveal": "Healthy Choice paid up: 1,253,000 airline miles for about $3,140 of pudding (and the pudding went to the Salvation Army volunteers who peeled the barcodes).",
-  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "status": "Final voice: one ElevenLabs take (Brian, eleven_v4), approved on the Idea Board (Approve voice, 2026-11-29).",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
@@ -77,5 +81,6 @@
       "checked": "2026-11-27 via web search; the page could not be opened directly."
     }
   ],
-  "notes": "Arithmetic: at the May rate, 10 barcodes = 1,000 miles, so 1,253,000 miles = 12,530 barcodes (2,506 certificates x 500 miles, SFGate). $3,140 / $0.25 = 12,560 cups; 12,150 cups x $0.25 = $3,037.50, so some of the $3,140 went on other Healthy Choice products: hence 'over 12,000 cups' and 'about $3,140'. 1,253,000 / 3,140 = about 399 miles per dollar. Price bars: $2 against $0.25 is 8 to 1, drawn to scale. Healthy Choice is plain text; the cups, dinners and barcodes are generic drawings (no logos); the Salvation Army is named only in the narration (no shield or logo drawn). On screen: no source line, no small print; 1,253,000 appears only in the last beat."
+  "notes": "Arithmetic: at the May rate, 10 barcodes = 1,000 miles, so 1,253,000 miles = 12,530 barcodes (2,506 certificates x 500 miles, SFGate). $3,140 / $0.25 = 12,560 cups; 12,150 cups x $0.25 = $3,037.50, so some of the $3,140 went on other Healthy Choice products: hence 'over 12,000 cups' and 'about $3,140'. 1,253,000 / 3,140 = about 399 miles per dollar. Price bars: $2 against $0.25 is 8 to 1, drawn to scale. Healthy Choice is plain text; the cups, dinners and barcodes are generic drawings (no logos); the Salvation Army is named only in the narration (no shield or logo drawn). On screen: no source line, no small print; 1,253,000 appears only in the last beat.",
+  "history_id": "LlSNusmspAwE4reGWTTX"
 }
