@@ -1,6 +1,10 @@
 {
   "title": "The Mets pay a retired player $1.19 million every July 1",
   "series": "The Deal",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
   "idea": "bobby-bonilla-july-1",
   "headline": [
     "THE METS PAY A RETIRED PLAYER",
@@ -10,7 +14,7 @@
   "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board, 2026-11-28.",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.12,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
