@@ -1,0 +1,89 @@
+{
+  "title": "Google paid $1.65 billion for YouTube in 2006",
+  "series": "The Deal",
+  "idea": "youtube-1-65-billion (Idea Board)",
+  "headline": ["GOOGLE PAID $1.65 BILLION", "FOR YOUTUBE IN 2006"],
+  "reveal": "In 2025, YouTube's ads brought in the whole price Google paid for it every 15 days ($40.367 billion / 365 = $110.6 million a day; $1.65 billion / $110.6 million = 14.9 days).",
+  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Google paid $1.65 billion for YouTube in 2006.",
+      "say": "Google paid one point six five BILLION dollars for YouTube in two thousand six."
+    },
+    {
+      "id": "young",
+      "text": "The site was not even two years old, and it was the most Google had ever paid for a company.",
+      "say": "The site was not even TWO years old, and it was the MOST Google had ever paid for a company."
+    },
+    {
+      "id": "stock",
+      "text": "It didn't pay in cash. It paid in Google stock.",
+      "say": "It didn't pay in CASH. It paid in Google STOCK."
+    },
+    {
+      "id": "views",
+      "text": "Back then, YouTube had about 100 million video views a day.",
+      "say": "Back then, YouTube had about one hundred MILLION video views a day."
+    },
+    {
+      "id": "ads",
+      "text": "Today, companies pay YouTube to play their ads before and during videos.",
+      "say": "Today, companies PAY YouTube to play their ads before and during videos."
+    },
+    {
+      "id": "pile",
+      "text": "Pile up one year of that ad money, and the price Google paid looks tiny.",
+      "say": "Pile up ONE year of that ad money, and the price Google paid looks TINY."
+    },
+    {
+      "id": "count",
+      "text": "So count the days it takes those ads to bring in $1.65 billion.",
+      "say": "So COUNT the days it takes those ads to bring in one point six five billion."
+    },
+    {
+      "id": "reveal",
+      "text": "In 2025, YouTube's ads brought in the whole price Google paid every 15 days.",
+      "say": "In twenty twenty-five, YouTube's ads brought in the WHOLE price Google paid every FIFTEEN days.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Price: $1.65 billion in Google stock, announced October 9, 2006 (Google press release, SEC exhibit 99.1); closed November 13, 2006",
+    "Age: YouTube was founded on February 14, 2005; October 9, 2006 is 1 year and 8 months later ('not even two years old')",
+    "Record: the most expensive acquisition in Google's eight-year history at the time (NPR, October 9, 2006)",
+    "Views: 'more than 100 million video views every day' and 65,000 uploads a day (Google press release, October 9, 2006); said as 'about 100 million'",
+    "YouTube ads revenue, Alphabet Form 10-K for 2025: $40,367 million in 2025 ($36,147 million in 2024). Quarters 2025: 8.927 + 9.796 + 10.261 + 11.383 = 40.367",
+    "Per day: 40,367 / 365 = $110.59 million; 1,650 / 110.59 = 14.92 days ('every 15 days', a 2025 average)",
+    "To scale on screen: one year of ads / price = 40.367 / 1.65 = 24.47 price blocks; the price block fills linearly over 14.92 days",
+    "'YouTube ads' in Alphabet's 10-K is what advertisers pay YouTube (before YouTube pays creators their share); said as 'brought in', never 'kept' or 'profit'"
+  ],
+  "careful": "Ads revenue only (not subscriptions; YouTube's total with subscriptions passed $60 billion in 2025). 'Brought in' = revenue before creators' share, not profit. 'Every 15 days' is the 2025 average (14.9). No claim that critics laughed. No stock price, no investment talk, no advice. Names in plain text; a generic video screen and play triangle in channel colors, no YouTube or Google logo or brand colors.",
+  "sources": [
+    {
+      "claim": "Google to acquire YouTube for $1.65 billion in a stock-for-stock transaction; YouTube delivers more than 100 million video views every day with 65,000 new videos uploaded daily.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+      "checked": "2026-11-29, via web search excerpts of the press release (sec.gov cannot be opened from this environment)"
+    },
+    {
+      "claim": "The YouTube deal was the most expensive acquisition in Google's eight-year history.",
+      "url": "https://www.npr.org/transcripts/6227759",
+      "checked": "2026-11-29, via web search excerpt"
+    },
+    {
+      "claim": "YouTube was founded on February 14, 2005.",
+      "url": "https://en.wikipedia.org/wiki/YouTube",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Alphabet Form 10-K for 2025, revenue by type: YouTube ads $40,367 million (2025), $36,147 million (2024). Arithmetic in 'verify'.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "checked": "2026-11-29, via web search excerpts of the 10-K revenue table; the quarterly figures (Q1 $8.93B, Q2 $9.80B, Q3 $10.26B, Q4 $11.4B) from press coverage of each earnings release add up to it"
+    }
+  ],
+  "changes": [],
+  "notes": "Series: The Deal. The price is drawn as a gold Google stock certificate; one year of YouTube's 2025 ad money as a tower of 24.47 certificate-sized blocks, to scale, with no number; then a calendar counts the days while ad money fills the certificate at the true daily rate, full on the word 'days' (day 14.9 rounds to 15). On screen: no source line, no small print; names in plain text, no logos."
+}
