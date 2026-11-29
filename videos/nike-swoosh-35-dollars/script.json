@@ -4,10 +4,15 @@
   "idea": "nike-swoosh-35-dollars",
   "headline": ["NIKE PAID A STUDENT", "$35 FOR ITS LOGO"],
   "reveal": "Three years later, Knight gave her a gold swoosh ring with a diamond, and 500 shares of Nike stock.",
-  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board, 2026-11-28.",
+  "status": "Voice approved on the Idea Board 2026-11-29; one ElevenLabs take (Brian, eleven_v4) generated 2026-11-29, saved in narration/ and in the account history as DDrWAXyMlanKRjNPYgXP. Do not generate it again: rebuild with pipeline/build.sh videos/nike-swoosh-35-dollars --no-tts.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "DDrWAXyMlanKRjNPYgXP",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.12,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",

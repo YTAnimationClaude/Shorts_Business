@@ -1,6 +1,8 @@
 # Nike paid a student $35 for the most famous logo in sports
 
-Series: The Deal. Free-voice draft (Kokoro) for **Approve voice** on the Idea Board, 2026-11-28.
+Series: The Deal. Free-voice draft (Kokoro) for **Approve voice** on the Idea Board, 2026-11-28. Voice approved 2026-11-29.
+
+Voice: one ElevenLabs take (Brian, `eleven_v4`), generated 2026-11-29 after the owner's Approve voice tap: history id `DDrWAXyMlanKRjNPYgXP`, 614 characters, estimate about 276 credits (0.45 per character), real cost **270 credits** (93,924 to 94,194 on its history item; the account's total moved more because other channels were voicing at the same time). Saved in `narration/`; rebuild with `pipeline/build.sh videos/nike-swoosh-35-dollars --no-tts`, never generate again.
 
 ## Title
 - **Nike paid a student $35 for the most famous logo in sports** (the first spoken line; the headline on screen says "NIKE PAID A STUDENT / $35 FOR ITS LOGO")

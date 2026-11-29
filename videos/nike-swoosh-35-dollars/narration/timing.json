@@ -1,0 +1,574 @@
+{
+ "duration": 34.54,
+ "wpm": 185,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "DDrWAXyMlanKRjNPYgXP",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Nike paid a student $35 for the most famous logo in sports.",
+   "start": 0.1,
+   "end": 4.63,
+   "words": [
+    {
+     "w": "Nike",
+     "t": 0.1,
+     "end": 0.58
+    },
+    {
+     "w": "paid",
+     "t": 0.58,
+     "end": 0.78
+    },
+    {
+     "w": "a",
+     "t": 0.78,
+     "end": 0.9
+    },
+    {
+     "w": "student",
+     "t": 0.9,
+     "end": 1.74
+    },
+    {
+     "w": "$35",
+     "t": 1.74,
+     "end": 2.58
+    },
+    {
+     "w": "for",
+     "t": 2.58,
+     "end": 2.7
+    },
+    {
+     "w": "the",
+     "t": 2.7,
+     "end": 2.82
+    },
+    {
+     "w": "most",
+     "t": 2.82,
+     "end": 3.14
+    },
+    {
+     "w": "famous",
+     "t": 3.14,
+     "end": 3.54
+    },
+    {
+     "w": "logo",
+     "t": 3.54,
+     "end": 3.86
+    },
+    {
+     "w": "in",
+     "t": 3.86,
+     "end": 4.02
+    },
+    {
+     "w": "sports.",
+     "t": 4.02,
+     "end": 4.63
+    }
+   ]
+  },
+  {
+   "id": "start",
+   "text": "In 1971, Phil Knight's shoe company needed a logo for its new shoes.",
+   "start": 4.85,
+   "end": 9.6,
+   "words": [
+    {
+     "w": "In",
+     "t": 4.85,
+     "end": 5.685
+    },
+    {
+     "w": "1971,",
+     "t": 5.685,
+     "end": 6.52
+    },
+    {
+     "w": "Phil",
+     "t": 6.52,
+     "end": 6.76
+    },
+    {
+     "w": "Knight's",
+     "t": 6.76,
+     "end": 6.92
+    },
+    {
+     "w": "shoe",
+     "t": 6.92,
+     "end": 7.48
+    },
+    {
+     "w": "company",
+     "t": 7.48,
+     "end": 7.88
+    },
+    {
+     "w": "needed",
+     "t": 7.88,
+     "end": 8.0
+    },
+    {
+     "w": "a",
+     "t": 8.0,
+     "end": 8.36
+    },
+    {
+     "w": "logo",
+     "t": 8.36,
+     "end": 8.52
+    },
+    {
+     "w": "for",
+     "t": 8.52,
+     "end": 8.68
+    },
+    {
+     "w": "its",
+     "t": 8.68,
+     "end": 8.84
+    },
+    {
+     "w": "new",
+     "t": 8.84,
+     "end": 9.0
+    },
+    {
+     "w": "shoes.",
+     "t": 9.0,
+     "end": 9.6
+    }
+   ]
+  },
+  {
+   "id": "student",
+   "text": "He asked Carolyn Davidson, a design student he had met while teaching accounting at Portland State.",
+   "start": 9.68,
+   "end": 14.73,
+   "words": [
+    {
+     "w": "He",
+     "t": 9.68,
+     "end": 9.92
+    },
+    {
+     "w": "asked",
+     "t": 9.92,
+     "end": 10.32
+    },
+    {
+     "w": "Carolyn",
+     "t": 10.32,
+     "end": 10.8
+    },
+    {
+     "w": "Davidson,",
+     "t": 10.8,
+     "end": 11.21
+    },
+    {
+     "w": "a",
+     "t": 11.21,
+     "end": 11.45
+    },
+    {
+     "w": "design",
+     "t": 11.45,
+     "end": 12.01
+    },
+    {
+     "w": "student",
+     "t": 12.01,
+     "end": 12.17
+    },
+    {
+     "w": "he",
+     "t": 12.17,
+     "end": 12.33
+    },
+    {
+     "w": "had",
+     "t": 12.33,
+     "end": 12.57
+    },
+    {
+     "w": "met",
+     "t": 12.57,
+     "end": 12.81
+    },
+    {
+     "w": "while",
+     "t": 12.81,
+     "end": 12.89
+    },
+    {
+     "w": "teaching",
+     "t": 12.89,
+     "end": 13.53
+    },
+    {
+     "w": "accounting",
+     "t": 13.53,
+     "end": 13.77
+    },
+    {
+     "w": "at",
+     "t": 13.77,
+     "end": 14.09
+    },
+    {
+     "w": "Portland",
+     "t": 14.09,
+     "end": 14.49
+    },
+    {
+     "w": "State.",
+     "t": 14.49,
+     "end": 14.73
+    }
+   ]
+  },
+  {
+   "id": "pick",
+   "text": "She drew several marks. He picked a swoosh and said, I don't love it, but it will grow on me.",
+   "start": 14.81,
+   "end": 19.92,
+   "words": [
+    {
+     "w": "She",
+     "t": 14.81,
+     "end": 15.01
+    },
+    {
+     "w": "drew",
+     "t": 15.01,
+     "end": 15.29
+    },
+    {
+     "w": "several",
+     "t": 15.29,
+     "end": 15.85
+    },
+    {
+     "w": "marks.",
+     "t": 15.85,
+     "end": 16.25
+    },
+    {
+     "w": "He",
+     "t": 16.25,
+     "end": 16.49
+    },
+    {
+     "w": "picked",
+     "t": 16.49,
+     "end": 16.65
+    },
+    {
+     "w": "a",
+     "t": 16.65,
+     "end": 16.81
+    },
+    {
+     "w": "swoosh",
+     "t": 16.81,
+     "end": 17.37
+    },
+    {
+     "w": "and",
+     "t": 17.37,
+     "end": 17.77
+    },
+    {
+     "w": "said,",
+     "t": 17.77,
+     "end": 18.08
+    },
+    {
+     "w": "I",
+     "t": 18.08,
+     "end": 18.24
+    },
+    {
+     "w": "don't",
+     "t": 18.24,
+     "end": 18.56
+    },
+    {
+     "w": "love",
+     "t": 18.56,
+     "end": 18.72
+    },
+    {
+     "w": "it,",
+     "t": 18.72,
+     "end": 18.9
+    },
+    {
+     "w": "but",
+     "t": 18.9,
+     "end": 18.98
+    },
+    {
+     "w": "it",
+     "t": 18.98,
+     "end": 19.14
+    },
+    {
+     "w": "will",
+     "t": 19.14,
+     "end": 19.38
+    },
+    {
+     "w": "grow",
+     "t": 19.38,
+     "end": 19.54
+    },
+    {
+     "w": "on",
+     "t": 19.54,
+     "end": 19.7
+    },
+    {
+     "w": "me.",
+     "t": 19.7,
+     "end": 19.92
+    }
+   ]
+  },
+  {
+   "id": "bill",
+   "text": "She billed him $35.",
+   "start": 20.08,
+   "end": 21.84,
+   "words": [
+    {
+     "w": "She",
+     "t": 20.08,
+     "end": 20.24
+    },
+    {
+     "w": "billed",
+     "t": 20.24,
+     "end": 20.56
+    },
+    {
+     "w": "him",
+     "t": 20.56,
+     "end": 21.2
+    },
+    {
+     "w": "$35.",
+     "t": 21.2,
+     "end": 21.84
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "text": "Last year, the company behind that swoosh took in $46 billion.",
+   "start": 22.16,
+   "end": 26.65,
+   "words": [
+    {
+     "w": "Last",
+     "t": 22.16,
+     "end": 22.58
+    },
+    {
+     "w": "year,",
+     "t": 22.58,
+     "end": 22.71
+    },
+    {
+     "w": "the",
+     "t": 22.71,
+     "end": 23.11
+    },
+    {
+     "w": "company",
+     "t": 23.11,
+     "end": 23.27
+    },
+    {
+     "w": "behind",
+     "t": 23.27,
+     "end": 23.59
+    },
+    {
+     "w": "that",
+     "t": 23.59,
+     "end": 23.75
+    },
+    {
+     "w": "swoosh",
+     "t": 23.75,
+     "end": 24.39
+    },
+    {
+     "w": "took",
+     "t": 24.39,
+     "end": 24.63
+    },
+    {
+     "w": "in",
+     "t": 24.63,
+     "end": 25.15
+    },
+    {
+     "w": "$46",
+     "t": 25.15,
+     "end": 25.67
+    },
+    {
+     "w": "billion.",
+     "t": 25.67,
+     "end": 26.65
+    }
+   ]
+  },
+  {
+   "id": "ipo",
+   "text": "Nike went public in 1980.",
+   "start": 26.89,
+   "end": 28.67,
+   "words": [
+    {
+     "w": "Nike",
+     "t": 26.89,
+     "end": 27.13
+    },
+    {
+     "w": "went",
+     "t": 27.13,
+     "end": 27.45
+    },
+    {
+     "w": "public",
+     "t": 27.45,
+     "end": 27.61
+    },
+    {
+     "w": "in",
+     "t": 27.61,
+     "end": 28.14
+    },
+    {
+     "w": "1980.",
+     "t": 28.14,
+     "end": 28.67
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Three years later, Knight gave her a gold swoosh ring with a diamond, and 500 shares of Nike stock.",
+   "start": 28.79,
+   "end": 34.4,
+   "words": [
+    {
+     "w": "Three",
+     "t": 28.79,
+     "end": 29.03
+    },
+    {
+     "w": "years",
+     "t": 29.03,
+     "end": 29.55
+    },
+    {
+     "w": "later,",
+     "t": 29.55,
+     "end": 29.93
+    },
+    {
+     "w": "Knight",
+     "t": 29.93,
+     "end": 30.01
+    },
+    {
+     "w": "gave",
+     "t": 30.01,
+     "end": 30.25
+    },
+    {
+     "w": "her",
+     "t": 30.25,
+     "end": 30.49
+    },
+    {
+     "w": "a",
+     "t": 30.49,
+     "end": 30.57
+    },
+    {
+     "w": "gold",
+     "t": 30.57,
+     "end": 30.97
+    },
+    {
+     "w": "swoosh",
+     "t": 30.97,
+     "end": 31.45
+    },
+    {
+     "w": "ring",
+     "t": 31.45,
+     "end": 31.61
+    },
+    {
+     "w": "with",
+     "t": 31.61,
+     "end": 31.69
+    },
+    {
+     "w": "a",
+     "t": 31.69,
+     "end": 31.93
+    },
+    {
+     "w": "diamond,",
+     "t": 31.93,
+     "end": 32.52
+    },
+    {
+     "w": "and",
+     "t": 32.52,
+     "end": 32.96
+    },
+    {
+     "w": "500",
+     "t": 32.96,
+     "end": 33.4
+    },
+    {
+     "w": "shares",
+     "t": 33.4,
+     "end": 33.56
+    },
+    {
+     "w": "of",
+     "t": 33.56,
+     "end": 33.88
+    },
+    {
+     "w": "Nike",
+     "t": 33.88,
+     "end": 34.28
+    },
+    {
+     "w": "stock.",
+     "t": 34.28,
+     "end": 34.4
+    }
+   ]
+  }
+ ]
+}
