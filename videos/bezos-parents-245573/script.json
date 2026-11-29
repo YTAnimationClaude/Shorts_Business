@@ -1,0 +1,100 @@
+{
+  "title": "Jeff Bezos' parents put $245,573 into Amazon",
+  "series": "The Deal",
+  "idea": "bezos-parents-245573",
+  "headline": [
+    "BEZOS' PARENTS PUT",
+    "$245,573 INTO AMAZON"
+  ],
+  "reveal": "If they kept every share, that bet would be worth more than $80 billion today.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Jeff Bezos' parents put $245,573 into Amazon.",
+      "say": "Jeff Bezos' PARENTS put two hundred forty-five thousand, five hundred seventy-three dollars into Amazon."
+    },
+    {
+      "id": "garage",
+      "text": "In early 1995, Amazon was a bookstore in a garage near Seattle, with no website yet.",
+      "say": "In early nineteen ninety-five, Amazon was a bookstore in a GARAGE near Seattle, with no website yet."
+    },
+    {
+      "id": "odds",
+      "text": "Jeff said he told early investors there was a 70% chance they'd lose it all.",
+      "say": "Jeff said he told early investors there was a SEVENTY percent chance they'd lose it ALL."
+    },
+    {
+      "id": "bought",
+      "text": "His parents bought 1.4 million shares anyway.",
+      "say": "His parents bought one point four million shares ANYWAY."
+    },
+    {
+      "id": "ipo",
+      "text": "In 1997, Amazon went public at $18 a share.",
+      "say": "In nineteen ninety-seven, Amazon went public at eighteen dollars a share."
+    },
+    {
+      "id": "split",
+      "text": "Since then, every share has split into 240.",
+      "say": "Since then, EVERY share has split into two hundred forty."
+    },
+    {
+      "id": "grow",
+      "text": "So 1.4 million shares would now be 343 million.",
+      "say": "So one point four million shares would now be three hundred forty-three MILLION."
+    },
+    {
+      "id": "unknown",
+      "text": "Nobody outside the family knows how many they kept.",
+      "say": "Nobody outside the family knows how many they KEPT."
+    },
+    {
+      "id": "reveal",
+      "text": "If they kept every one, that bet would be worth more than $80 billion today.",
+      "say": "If they kept every one, that bet would be worth more than eighty BILLION dollars today.",
+      "gap": 0
+    }
+  ],
+  "careful": "The parents' current holdings are not disclosed (not since the end of 1999), so the last line is a hypothetical ('if they kept every one'), never a claim about what they own. They gave at least 595,027 shares (pre-2022 count) to the Bezos Family Foundation from 2001 to 2016. Jackie Bezos died in 2025: nothing in the video is about her death and nothing is framed as a joke at the family's expense. The 70% line is told as Jeff Bezos' own account ('Jeff said'). The $80 billion figure must not appear in the title, headline, description, thumbnail or anywhere before the last beat; no share price after 1997 is shown before it either.",
+  "sources": [
+    {
+      "claim": "Mike Bezos bought 582,528 Amazon shares in February 1995 and Jackie Bezos 847,716 shares five months later; together $245,573 (Amazon.com's 1997 prospectus, as reported by Bloomberg, July 31, 2018). 582,528 + 847,716 = 1,430,244 shares, said as '1.4 million'.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/0000891618-97-001309-index.htm",
+      "checked": "2026-11-29 via web search: Bloomberg (July 31, 2018, 'A Hidden Amazon Fortune: Bezos Parents May Be Worth Billions'), Fortune's reprint of it, CNBC (August 2, 2018), Business Insider (2018). sec.gov and bloomberg.com could not be opened directly from this environment. One secondary site gives Jackie's count as 874,716; Bloomberg's figure, 847,716, matches its own 16.6 million share estimate below and is used."
+    },
+    {
+      "claim": "Amazon started in 1994 in the garage of Jeff Bezos' rented house in Bellevue, Washington, near Seattle; the site opened to the public on July 16, 1995, so in early 1995 (Mike Bezos bought the first shares in February) it had no public website.",
+      "url": "https://en.wikipedia.org/wiki/History_of_Amazon",
+      "checked": "2026-11-29 via web search (Wikipedia, Amazon's own history page)."
+    },
+    {
+      "claim": "Jeff Bezos: 'I would always tell people I thought there was a 70% chance they would lose their investment.' Told in the video as his account ('Jeff said').",
+      "url": "https://fortune.com/2025/12/15/jeff-bezos-hardest-thing-ive-ever-done-60-meetings-amazon-seed-capital-funding-round/",
+      "checked": "2026-11-29 via web search: Fortune (December 15, 2025) quoting Bezos; the Academy of Achievement profile says the same about his original investors and his parents."
+    },
+    {
+      "claim": "Amazon's IPO: May 15, 1997, 3,000,000 shares at $18.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/0000891020-97-000839.txt",
+      "checked": "2026-11-29 via web search (the 1997 prospectus on EDGAR; widely reported)."
+    },
+    {
+      "claim": "Amazon's stock splits since the IPO: 2-for-1 (June 1998), 3-for-1 (January 1999), 2-for-1 (September 1999), 20-for-1 (June 2022): 2 x 3 x 2 x 20 = 240. 1,430,244 x 240 = 343,258,560 shares, said as '343 million'. Bloomberg's 2018 estimate used the same basis: 1,430,244 x 12 = 17.16 million, less about 600,000 donated, about 16.6 million shares worth $29.6 billion then.",
+      "url": "https://ir.aboutamazon.com/faqs/default.aspx",
+      "checked": "2026-11-29 via web search (Amazon investor relations FAQ on stock splits; Bloomberg 2018 for the method)."
+    },
+    {
+      "claim": "Amazon closed at $254.12 on November 27, 2026. 343,258,560 x $254.12 = $87.23 billion, said as 'more than $80 billion'.",
+      "url": "https://finviz.com/stock?t=AMZN",
+      "checked": "2026-11-29 via web search (Finviz and Investing.com: close $254.12 on November 27, 2026). Refresh if the video is rebuilt on a later day."
+    },
+    {
+      "claim": "The parents' holdings have not been disclosed since the end of 1999; they gave 595,027 shares to the Bezos Family Foundation from 2001 to 2016 (GuideStar filings, per Bloomberg 2018).",
+      "url": "https://www.bloomberg.com/news/articles/2018-07-31/a-hidden-amazon-fortune-bezos-parents-could-be-worth-billions",
+      "checked": "2026-11-29 via web search (Fortune's reprint of Bloomberg)."
+    }
+  ],
+  "notes": "Arithmetic: 582,528 + 847,716 = 1,430,244 shares; x 240 (splits 2, 3, 2, 20) = 343,258,560; x $254.12 (close, November 27, 2026) = $87.23 billion -> 'more than $80 billion' (holds while Amazon is above $233.07 a share). The 70/30 dial is drawn to scale. The bar of 1.4 million against 343 million shares is drawn to scale (1 : 240). The split grid shows exactly 240 squares. On screen (owner, 2026-11-22): no source line, no small print, no '?' label under the headline; the '?' stands inside the check's amount box until the answer. No Amazon logo or product: the company is a garage and a plain word."
+}
