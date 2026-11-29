@@ -1,6 +1,6 @@
 # The Mets pay a retired player $1.19 million every July 1
 
-Series: The Deal. Free-voice draft (Kokoro) for **Approve voice** on the Idea Board, 2026-11-28. 36.9 s, 112 spoken words at 183 words per minute (free voice), -14.4 LUFS.
+Series: The Deal. Final voice: Brian (ElevenLabs, eleven_v4), one take, 2026-11-29, after the owner's Approve voice tap; history id LFS4O67gaQpJxORpLhXJ (rebuild free from it). 36.77 s, 112 spoken words at 184 words per minute (one 1.05x tempo step), -14.3 LUFS, video ends 0.17 s after the last sound. Credits: estimate about 312 (694 characters x 0.45); the account's count rose by 870 during the call (92,033 to 92,903). That is about 1.25 per character, far above the 0.45 measured on 2026-11-22; other channels share the account, so part of it may be theirs.
 
 ## Title
 - **The Mets pay a retired player $1.19 million every July 1** (the first spoken line and the headline)
