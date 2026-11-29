@@ -1,6 +1,6 @@
 # Steve Jobs paid George Lucas $5 million for Pixar
 
-Free-voice draft (Kokoro, no credits) for the owner's **Approve voice** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later).
+Final voice: one ElevenLabs take (Brian, eleven_v4), after the owner's **Approve voice** on the Idea Board (2026-11-29). YouTube only (Instagram and TikTok are not connected; their captions are kept here for later).
 
 ## Title
 - **Steve Jobs paid George Lucas $5 million for Pixar** (the first spoken line; the headline says "JOBS PAID LUCAS / $5 MILLION FOR PIXAR")
@@ -31,3 +31,4 @@ Steve Jobs paid George Lucas $5 million for Pixar #pixar #stevejobs #disney
 
 ## Sources
 See `script.json` ("sources"): Alvy Ray Smith's "Pixar myths" and Wikipedia "Pixar" for the 1986 deal, Fortune (George Lucas on Steve Jobs, 2011) for why Lucas sold, Fortune (Lawrence Levy) for the roughly $50 million, Disney's press releases and Pixar's Form 425 for the 2006 deal and the 50.6%, Disney's 8-K, CNN Money and NBC News for the Disney shares and "largest individual shareholder".
+- Final voice (2026-11-29): one ElevenLabs take, history id `1ugDaDyglPGYjiF8h2od`. Estimate 700 characters, about 315 credits at 0.45 per character; real cost 308 credits (the take moved the account from 100,590 to 100,898). Brian read this script slowly (145 words per minute natural), so pauses were cut a little tighter (`max_pause` 0.11, `keep_pause` 0.06, `keep_sentence_pause` 0.15) and one tempo step of x1.10 brings it to 184 words per minute. 37.43 s, first word at 0.1 s, the video ends 0.16 s after the last word, -14.2 LUFS.
