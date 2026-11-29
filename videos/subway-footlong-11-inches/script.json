@@ -7,10 +7,15 @@
     "WAS 11 INCHES"
   ],
   "reveal": "Nearly all the deal's cash was for the lawyers: $520,000.",
-  "status": "Free-voice draft for the owner's Approve voice on the Idea Board (2026-11-28).",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "1jbDWzLnLEPpasmNoNDP",
+  "status": "Voice approved by the owner on the Idea Board (Approve voice, 2026-11-29); final voice: one ElevenLabs take (Brian).",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
