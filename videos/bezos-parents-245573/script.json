@@ -9,7 +9,12 @@
   "reveal": "If they kept every share, that bet would be worth more than $80 billion today.",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.1,
+  "tail": 0.08,
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "RfIvCdbqF6XB7yv7uaBU",
   "beats": [
     {
       "id": "hook",
