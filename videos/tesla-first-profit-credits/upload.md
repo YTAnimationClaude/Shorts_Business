@@ -1,6 +1,6 @@
 # Tesla's first profitable year wasn't paid for by its cars
 
-Series: The Real Business. Free-voice draft (Kokoro) for Approve voice on the Idea Board; the final voice (Brian, one ElevenLabs take) comes after approval.
+Series: The Real Business. Final voice: Brian (eleven_v4), one ElevenLabs take after the owner's Approve voice on 2026-11-29, history id `wcxwMc6nQjRMcmAfdRrt`. Credits: estimate about 260 (578 characters at the measured 0.45 per character); the account's used-credit count went from 92,033 to 92,903 (870) across the take. The account is shared by the owner's channels, so part of that may be another session's use at the same time.
 
 ## Title
 - **Tesla's first profitable year wasn't paid for by its cars** (spoken as the first line; the headline says "TESLA'S FIRST PROFIT / WASN'T FROM ITS CARS")
@@ -20,7 +20,7 @@ Tesla's first profitable year wasn't paid for by its cars #tesla #business #mone
 0.5 s: the white electric car on the road under the headline (no reveal). Use it if YouTube refuses the thumbnail.
 
 ## Notes for the owner
-- Reveal: the last line, "They paid Tesla $1.58 billion: more than twice its profit." (30.1 s; the video ends 0.16 s after the last word, 33.7 s in total). Named nowhere earlier (title, headline, description, thumbnail, on-screen text). Under the owner's hook rule the hook states the surprise (the profit wasn't from its cars); only the figure waits for the end.
+- Reveal: the last line, "They paid Tesla $1.58 billion: more than twice its profit." (28.4 s; the video ends 0.17 s after the last word, 33.5 s in total). Named nowhere earlier (title, headline, description, thumbnail, on-screen text). Under the owner's hook rule the hook states the surprise (the profit wasn't from its cars); only the figure waits for the end.
 - How it works is said right after the hook (3.5 s, owner's lesson "Say how it works, early and briefly"): carmakers must sell enough clean cars or buy credits from one that does.
 - "More than twice": $1,580M / $721M = 2.19. The video does not claim Tesla would have lost money without the credits (the press reading); it only compares the two figures.
 - Rivals are not named on screen or in the voice (Fiat Chrysler, GM and others bought credits; not needed for the story).
