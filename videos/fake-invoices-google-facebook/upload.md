@@ -30,3 +30,6 @@ If YouTube refuses the thumbnail: the frame at **1.5 s** (the two towers, the mo
 - SDNY plea release, March 20, 2019: https://www.justice.gov/usao-sdny/pr/lithuanian-man-pleads-guilty-wire-fraud-theft-over-100-million-fraudulent-business
 - SDNY arrest release, March 21, 2017: https://www.justice.gov/usao-sdny/pr/lithuanian-man-arrested-theft-over-100-million-fraudulent-email-compromise-scheme
 - Fortune, March 27, 2017 (Quanta): https://fortune.com/2017/03/27/taiwan-quanta-fraud-impersonation/
+
+## Final voice
+One ElevenLabs take on 2026-11-29 after the owner's Approve voice: Brian, eleven_v4, history id `cF852ijjCY8dwu3f1fp3`. 613 characters; estimate about 276 credits (0.45 per character); real cost 270 credits (account count 94,460 -> 94,730 for this take). Pauses trimmed, no tempo change: 182 words per minute.

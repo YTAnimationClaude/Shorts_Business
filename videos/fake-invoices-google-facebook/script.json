@@ -1,10 +1,18 @@
 {
   "title": "One man got Google and Facebook to wire him $100 million",
   "series": "The Scheme",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "cF852ijjCY8dwu3f1fp3",
   "idea": "fake-invoices-google-facebook (Idea Board)",
-  "headline": ["GOOGLE AND FACEBOOK", "WIRED ONE MAN $100M"],
+  "headline": [
+    "GOOGLE AND FACEBOOK",
+    "WIRED ONE MAN $100M"
+  ],
   "reveal": "He had registered a company in Latvia with the exact same name as their real supplier.",
-  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board, 2026-11-28.",
+  "status": "Final voice: one ElevenLabs take (Brian, eleven_v4) after the owner's Approve voice on the Idea Board, 2026-11-29.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
