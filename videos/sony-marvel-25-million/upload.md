@@ -30,3 +30,6 @@ If YouTube refuses the custom thumbnail: the frame at 2.2 s (the full display ca
 
 ## Sources (summary)
 Ben Fritz, "The Big Picture" (2018), WSJ excerpt as reported by Quartz (February 2018) and others; Marvel Enterprises Form 10-K for 1998 (merger with Toy Biz out of bankruptcy, October 1, 1998); Disney press release, August 31, 2009 ($4 billion). Full list in `script.json`.
+
+## Voice (2026-11-29)
+ElevenLabs Brian (eleven_v4), one take after the owner's Approve voice tap: history id `WwiJOzX1ySe7fopGOdKG`, 605 characters, **266 credits** (estimate 272 at 0.45 per character). Pauses trimmed, one tempo step x1.09 to 184 words per minute; 33.53 s, last word ends at 33.36 s (0.17 s before the end), -14.3 LUFS.
