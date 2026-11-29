@@ -27,7 +27,7 @@ If YouTube refuses the custom thumbnail: the frame at 1.5 s (the mountain of pud
 - The UC Davis, Snopes and SFGate pages could not be opened from the build environment; their figures were read through web search, and Wikipedia's article was read directly (`script.json`, "sources").
 - Free voice: 183 words per minute, 36.4 s; the video ends about 0.17 s after the last sound; loudness -14.4 LUFS.
 - ElevenLabs estimate for the final voice (one take, after Approve voice): 660 characters, roughly 300 credits at 0.45 per character.
-- ElevenLabs take (2026-11-29): 667 characters; the account's credit count went from 102,999 to 104,167 used, so it cost 1,168 credits (about 1.75 per character, well above the 0.45 estimate; 26,833 left). Final voice: 184 words per minute (pauses trimmed, one x1.05 tempo step), 36.1 s, the video ends 0.13 s after the last word, loudness -14.4 LUFS.
+- ElevenLabs take (2026-11-29): 667 characters; the account's credit count went from 102,999 to 104,167 used, a difference of 1,168 credits (about 1.75 per character, well above the 0.45 estimate; 26,833 left). The owner's channels share one ElevenLabs account, so other sessions working at the same minute may account for part of that difference. Final voice: 184 words per minute (pauses trimmed, one x1.05 tempo step), 36.1 s, the video ends 0.13 s after the last word, loudness -14.4 LUFS.
 
 ## Sources (summary)
 Dateline UC Davis, "Engineer Finds Sweet Travel Deal in Cups of Pudding" (Kathleen Holder, February 4, 2000); Wikipedia, "David Phillips (entrepreneur)" (citing Snopes, Phillips's FlyerTalk account and Martin Sloane's column); SFGate, "Proof of the pudding is in the miles"; Snopes, "Pudding on the Ritz". Full list in `script.json`.
