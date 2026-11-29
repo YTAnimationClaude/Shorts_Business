@@ -2,9 +2,12 @@
   "title": "Google paid $1.65 billion for YouTube in 2006",
   "series": "The Deal",
   "idea": "youtube-1-65-billion (Idea Board)",
-  "headline": ["GOOGLE PAID $1.65 BILLION", "FOR YOUTUBE IN 2006"],
+  "headline": [
+    "GOOGLE PAID $1.65 BILLION",
+    "FOR YOUTUBE IN 2006"
+  ],
   "reveal": "In 2025, YouTube's ads brought in the whole price Google paid for it every 15 days ($40.367 billion / 365 = $110.6 million a day; $1.65 billion / $110.6 million = 14.9 days).",
-  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "status": "Final voice: ElevenLabs Brian (eleven_v4), one take, after the owner's Approve voice on the Idea Board.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
@@ -85,5 +88,10 @@
     }
   ],
   "changes": [],
-  "notes": "Series: The Deal. The price is drawn as a gold Google stock certificate; one year of YouTube's 2025 ad money as a tower of 24.47 certificate-sized blocks, to scale, with no number; then a calendar counts the days while ad money fills the certificate at the true daily rate, full on the word 'days' (day 14.9 rounds to 15). On screen: no source line, no small print; names in plain text, no logos."
+  "notes": "Series: The Deal. The price is drawn as a gold Google stock certificate; one year of YouTube's 2025 ad money as a tower of 24.47 certificate-sized blocks, to scale, with no number; then a calendar counts the days while ad money fills the certificate at the true daily rate, full on the word 'days' (day 14.9 rounds to 15). On screen: no source line, no small print; names in plain text, no logos.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "iVNfqq2cIiUiR8vFuZkS"
 }
