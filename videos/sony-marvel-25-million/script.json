@@ -71,5 +71,9 @@
     }
   ],
   "notes": "Arithmetic: $4,000,000,000 / $25,000,000 = 160 ('160 times that price'). 1998 to 2009 = 11 years. On screen: the two amounts are drawn to true scale (the $4 billion column is 160 times as tall as the $25 million sliver). No source line or small print; generic hero figures only.",
-  "tail": 0.12
+  "tail": 0.1,
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1
 }
