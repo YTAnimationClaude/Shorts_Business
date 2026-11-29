@@ -7,8 +7,12 @@
     "SELLING MOTORCYCLES"
   ],
   "reveal": "Harley's best-earning business in 2025 was Harley-Davidson Financial Services: the loan you take out to buy the bike ($490 million operating income, more than the whole company's $387 million).",
-  "status": "Free-voice draft for the owner's Approve voice on the Idea Board.",
+  "status": "Final voice: one ElevenLabs take (Brian, eleven_v4) after the owner tapped Approve voice on 2026-11-29.",
   "target_wpm": 184,
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
   "lead_in": 0.1,
   "tail": 0.08,
   "beats": [
@@ -74,5 +78,6 @@
       "checked": "2026-11-27, via web search excerpts"
     }
   ],
-  "notes": "All figures are Harley-Davidson's own segment results for full-year 2025 (operating income, not net income). On screen (owner's instruction, 2026-11-22): no source line, no small print; the sources are listed here only. Generic motorcycles and a generic loan paper, no Harley-Davidson logo or bar-and-shield."
+  "notes": "All figures are Harley-Davidson's own segment results for full-year 2025 (operating income, not net income). On screen (owner's instruction, 2026-11-22): no source line, no small print; the sources are listed here only. Generic motorcycles and a generic loan paper, no Harley-Davidson logo or bar-and-shield.",
+  "history_id": "JqzOfHwR80Adv9ioJpba"
 }
