@@ -13,6 +13,7 @@
   "voice_id": "nPczCjzI2devNBz1zQrb",
   "model": "eleven_v4",
   "takes": 1,
+  "history_id": "q6GM1PT3m3F2s46RAu6K",
   "lead_in": 0.1,
   "tail": 0.08,
   "beats": [
