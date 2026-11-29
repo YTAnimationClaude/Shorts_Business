@@ -1,0 +1,526 @@
+{
+ "duration": 32.48,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "052kouYf2sBbYyIeoQYL",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "On paper, all the gold in Fort Knox is worth $6 billion.",
+   "start": 0.1,
+   "end": 4.34,
+   "words": [
+    {
+     "w": "On",
+     "t": 0.1,
+     "end": 0.42
+    },
+    {
+     "w": "paper,",
+     "t": 0.42,
+     "end": 1.04
+    },
+    {
+     "w": "all",
+     "t": 1.04,
+     "end": 1.24
+    },
+    {
+     "w": "the",
+     "t": 1.24,
+     "end": 1.36
+    },
+    {
+     "w": "gold",
+     "t": 1.36,
+     "end": 1.64
+    },
+    {
+     "w": "in",
+     "t": 1.64,
+     "end": 1.76
+    },
+    {
+     "w": "Fort",
+     "t": 1.76,
+     "end": 2.08
+    },
+    {
+     "w": "Knox",
+     "t": 2.08,
+     "end": 2.48
+    },
+    {
+     "w": "is",
+     "t": 2.48,
+     "end": 2.68
+    },
+    {
+     "w": "worth",
+     "t": 2.68,
+     "end": 3.02
+    },
+    {
+     "w": "$6",
+     "t": 3.02,
+     "end": 3.36
+    },
+    {
+     "w": "billion.",
+     "t": 3.36,
+     "end": 4.34
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "text": "That's more than 5,000 tons, over half of all the gold the US government owns.",
+   "start": 4.54,
+   "end": 9.61,
+   "words": [
+    {
+     "w": "That's",
+     "t": 4.54,
+     "end": 4.78
+    },
+    {
+     "w": "more",
+     "t": 4.78,
+     "end": 4.94
+    },
+    {
+     "w": "than",
+     "t": 4.94,
+     "end": 5.5
+    },
+    {
+     "w": "5,000",
+     "t": 5.5,
+     "end": 6.06
+    },
+    {
+     "w": "tons,",
+     "t": 6.06,
+     "end": 6.77
+    },
+    {
+     "w": "over",
+     "t": 6.77,
+     "end": 7.17
+    },
+    {
+     "w": "half",
+     "t": 7.17,
+     "end": 7.53
+    },
+    {
+     "w": "of",
+     "t": 7.53,
+     "end": 7.73
+    },
+    {
+     "w": "all",
+     "t": 7.73,
+     "end": 7.93
+    },
+    {
+     "w": "the",
+     "t": 7.93,
+     "end": 8.05
+    },
+    {
+     "w": "gold",
+     "t": 8.05,
+     "end": 8.33
+    },
+    {
+     "w": "the",
+     "t": 8.33,
+     "end": 8.45
+    },
+    {
+     "w": "US",
+     "t": 8.45,
+     "end": 8.77
+    },
+    {
+     "w": "government",
+     "t": 8.77,
+     "end": 9.17
+    },
+    {
+     "w": "owns.",
+     "t": 9.17,
+     "end": 9.61
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "text": "The Treasury reports it every month, down to a thousandth of an ounce.",
+   "start": 9.67,
+   "end": 13.6,
+   "words": [
+    {
+     "w": "The",
+     "t": 9.67,
+     "end": 9.83
+    },
+    {
+     "w": "Treasury",
+     "t": 9.83,
+     "end": 10.31
+    },
+    {
+     "w": "reports",
+     "t": 10.31,
+     "end": 10.79
+    },
+    {
+     "w": "it",
+     "t": 10.79,
+     "end": 11.03
+    },
+    {
+     "w": "every",
+     "t": 11.03,
+     "end": 11.27
+    },
+    {
+     "w": "month,",
+     "t": 11.27,
+     "end": 11.68
+    },
+    {
+     "w": "down",
+     "t": 11.68,
+     "end": 12.0
+    },
+    {
+     "w": "to",
+     "t": 12.0,
+     "end": 12.16
+    },
+    {
+     "w": "a",
+     "t": 12.16,
+     "end": 12.32
+    },
+    {
+     "w": "thousandth",
+     "t": 12.32,
+     "end": 12.88
+    },
+    {
+     "w": "of",
+     "t": 12.88,
+     "end": 13.04
+    },
+    {
+     "w": "an",
+     "t": 13.04,
+     "end": 13.12
+    },
+    {
+     "w": "ounce.",
+     "t": 13.12,
+     "end": 13.6
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "text": "Sold at today's gold price, the same pile would bring in more than half a trillion dollars.",
+   "start": 13.83,
+   "end": 18.58,
+   "words": [
+    {
+     "w": "Sold",
+     "t": 13.83,
+     "end": 14.07
+    },
+    {
+     "w": "at",
+     "t": 14.07,
+     "end": 14.27
+    },
+    {
+     "w": "today's",
+     "t": 14.27,
+     "end": 14.55
+    },
+    {
+     "w": "gold",
+     "t": 14.55,
+     "end": 14.79
+    },
+    {
+     "w": "price,",
+     "t": 14.79,
+     "end": 15.31
+    },
+    {
+     "w": "the",
+     "t": 15.31,
+     "end": 15.63
+    },
+    {
+     "w": "same",
+     "t": 15.63,
+     "end": 15.87
+    },
+    {
+     "w": "pile",
+     "t": 15.87,
+     "end": 16.19
+    },
+    {
+     "w": "would",
+     "t": 16.19,
+     "end": 16.43
+    },
+    {
+     "w": "bring",
+     "t": 16.43,
+     "end": 16.59
+    },
+    {
+     "w": "in",
+     "t": 16.59,
+     "end": 16.75
+    },
+    {
+     "w": "more",
+     "t": 16.75,
+     "end": 16.95
+    },
+    {
+     "w": "than",
+     "t": 16.95,
+     "end": 17.19
+    },
+    {
+     "w": "half",
+     "t": 17.19,
+     "end": 17.39
+    },
+    {
+     "w": "a",
+     "t": 17.39,
+     "end": 17.55
+    },
+    {
+     "w": "trillion",
+     "t": 17.55,
+     "end": 17.95
+    },
+    {
+     "w": "dollars.",
+     "t": 17.95,
+     "end": 18.58
+    }
+   ]
+  },
+  {
+   "id": "sliver",
+   "text": "Next to that, the $6 billion barely shows.",
+   "start": 18.66,
+   "end": 21.5,
+   "words": [
+    {
+     "w": "Next",
+     "t": 18.66,
+     "end": 18.98
+    },
+    {
+     "w": "to",
+     "t": 18.98,
+     "end": 19.22
+    },
+    {
+     "w": "that,",
+     "t": 19.22,
+     "end": 19.47
+    },
+    {
+     "w": "the",
+     "t": 19.47,
+     "end": 19.71
+    },
+    {
+     "w": "$6",
+     "t": 19.71,
+     "end": 19.95
+    },
+    {
+     "w": "billion",
+     "t": 19.95,
+     "end": 20.51
+    },
+    {
+     "w": "barely",
+     "t": 20.51,
+     "end": 20.91
+    },
+    {
+     "w": "shows.",
+     "t": 20.91,
+     "end": 21.5
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "text": "It isn't a mistake. A law from 1973 fixed the official price, and it never moved.",
+   "start": 21.54,
+   "end": 27.11,
+   "words": [
+    {
+     "w": "It",
+     "t": 21.54,
+     "end": 21.66
+    },
+    {
+     "w": "isn't",
+     "t": 21.66,
+     "end": 21.9
+    },
+    {
+     "w": "a",
+     "t": 21.9,
+     "end": 21.98
+    },
+    {
+     "w": "mistake.",
+     "t": 21.98,
+     "end": 22.74
+    },
+    {
+     "w": "A",
+     "t": 22.74,
+     "end": 22.9
+    },
+    {
+     "w": "law",
+     "t": 22.9,
+     "end": 23.14
+    },
+    {
+     "w": "from",
+     "t": 23.14,
+     "end": 23.92
+    },
+    {
+     "w": "1973",
+     "t": 23.92,
+     "end": 24.7
+    },
+    {
+     "w": "fixed",
+     "t": 24.7,
+     "end": 24.9
+    },
+    {
+     "w": "the",
+     "t": 24.9,
+     "end": 25.167
+    },
+    {
+     "w": "official",
+     "t": 25.167,
+     "end": 25.38
+    },
+    {
+     "w": "price,",
+     "t": 25.38,
+     "end": 25.92
+    },
+    {
+     "w": "and",
+     "t": 25.92,
+     "end": 26.12
+    },
+    {
+     "w": "it",
+     "t": 26.12,
+     "end": 26.32
+    },
+    {
+     "w": "never",
+     "t": 26.32,
+     "end": 26.76
+    },
+    {
+     "w": "moved.",
+     "t": 26.76,
+     "end": 27.11
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "On the government's books, an ounce of gold still costs $42.22.",
+   "start": 27.19,
+   "end": 32.34,
+   "words": [
+    {
+     "w": "On",
+     "t": 27.19,
+     "end": 27.31
+    },
+    {
+     "w": "the",
+     "t": 27.31,
+     "end": 27.55
+    },
+    {
+     "w": "government's",
+     "t": 27.55,
+     "end": 28.11
+    },
+    {
+     "w": "books,",
+     "t": 28.11,
+     "end": 28.59
+    },
+    {
+     "w": "an",
+     "t": 28.59,
+     "end": 28.83
+    },
+    {
+     "w": "ounce",
+     "t": 28.83,
+     "end": 29.03
+    },
+    {
+     "w": "of",
+     "t": 29.03,
+     "end": 29.19
+    },
+    {
+     "w": "gold",
+     "t": 29.19,
+     "end": 29.59
+    },
+    {
+     "w": "still",
+     "t": 29.59,
+     "end": 29.91
+    },
+    {
+     "w": "costs",
+     "t": 29.91,
+     "end": 31.125
+    },
+    {
+     "w": "$42.22.",
+     "t": 31.125,
+     "end": 32.34
+    }
+   ]
+  }
+ ]
+}

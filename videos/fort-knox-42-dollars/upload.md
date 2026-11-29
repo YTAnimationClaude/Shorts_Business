@@ -27,3 +27,6 @@ Fort Knox is not even all of it: the Treasury's report for September 30, 2026 li
 - US Treasury, Bureau of the Fiscal Service, Status Report of U.S. Government Gold Reserve (2026): Fort Knox 147,341,858.382 fine troy ounces, book value $6,221,097,412.78; all US government gold 261,498,926 ounces (September 30, 2026), 56.3% at Fort Knox.
 - 31 U.S.C. 5117 and the Par Value Modification Act of 1973: $42.2222 (42 and two-ninths dollars) per fine troy ounce; Treasury Financial Manual, Vol. 2, Part 6, Chapter 2000.
 - Gold price, November 2026: Kitco ($3,861.50 on November 16), Reuters via New Straits Times, Nation Thailand, pricegold.net.
+
+## Voice
+- ElevenLabs, Brian (eleven_v4), one take on 2026-11-29 after the owner's Approve voice tap: history id 052kouYf2sBbYyIeoQYL. 557 characters, estimate about 250 credits (0.45 per character); real cost 245 credits (account history: 93,398 to 93,643). Natural pace 165 wpm; pauses trimmed to 184 wpm, no tempo change.
