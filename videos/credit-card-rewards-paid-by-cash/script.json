@@ -1,6 +1,11 @@
 {
   "title": "Your credit card rewards are paid by people who pay cash",
   "series": "Where Your Money Goes",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "93wqk33EnUj4WsJ9f3Bp",
   "idea": "credit-card-rewards-paid-by-cash (Idea Board)",
   "headline": [
     "YOUR CREDIT CARD REWARDS",
