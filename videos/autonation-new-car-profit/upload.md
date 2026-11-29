@@ -1,6 +1,6 @@
 # Car dealers make surprisingly little selling new cars
 
-Free-voice draft (Kokoro, no credits) for the owner's **Approve voice** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later). `publish_at` in `post.json` is a placeholder (the next free slot when the draft was made); the publish job sets the real one.
+Final voice: Brian (ElevenLabs, `eleven_v4`), one take after the owner's **Approve voice** on the Idea Board (2026-11-29); waiting for the owner's **Final check**. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later). `publish_at` in `post.json` is a placeholder (the next free slot when the draft was made); the publish job sets the real one.
 
 ## Title
 - **Car dealers make surprisingly little selling new cars** (the first spoken line; the headline says "CAR DEALERS MAKE LITTLE / SELLING NEW CARS")
@@ -33,3 +33,4 @@ Car dealers make surprisingly little selling new cars #cars #cardealership #mone
 
 ## Sources
 See `script.json` ("sources"): AutoNation's Form 10-K for 2025 (Item 7) and its 2025 annual report and fourth-quarter release.
+- Final voice (2026-11-29): one ElevenLabs take, history id `qJTdaUQ8Pg55cYihDiG0`, 620 characters; estimate about 280 credits (0.45 per character), real cost 273 credits (the take's own history entry: 96,469 to 96,742). Pauses trimmed and one x1.03 tempo step to 184 words per minute; 33.8 s, -14.2 LUFS, the video ends 0.14 s after the last word. Rebuild for free: `HISTORY_ID=qJTdaUQ8Pg55cYihDiG0 .venv/bin/python pipeline/tts_eleven.py videos/autonation-new-car-profit`, then `pipeline/build.sh videos/autonation-new-car-profit --no-tts`.
