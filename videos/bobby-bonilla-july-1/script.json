@@ -11,7 +11,7 @@
     "$1.19 MILLION EVERY JULY 1"
   ],
   "reveal": "The owners reportedly figured that money would earn more with Bernie Madoff.",
-  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board, 2026-11-28.",
+  "status": "Final voice: Brian (ElevenLabs), one take, generated 2026-11-29 after the owner's Approve voice tap on the Idea Board.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
@@ -76,5 +76,7 @@
       "checked": "2026-11-28 via web search: CBS Sports, ABC7 New York (2026), Baseball-Reference (career)."
     }
   ],
-  "notes": "Arithmetic: $5.9 million compounded at 8% for 10 years (2000 to 2010) = 5.9 x 1.08^10 = $12.738 million; paid as 25 yearly payments at 8% starting a year later: 12.738 x 0.08 / (1 - 1.08^-25) = 12.738 x 0.093679 = $1.19325 million, matching $1,193,248.20. Total: 25 x 1,193,248.20 = $29,831,205, 'about $29.8 million'; 29.831 / 5.9 = 5.06, 'five times'. Age: born 1963-02-23, so 72 on 2035-07-01. The bars in the 'total' beat are drawn to scale ($5.9 million against $29.8 million); the 25 checks are 25 equal cards. On screen (owner, 2026-11-22): no source line or small print; the '?' stands inside the picture (the box the money waits in) until the last word."
+  "notes": "Arithmetic: $5.9 million compounded at 8% for 10 years (2000 to 2010) = 5.9 x 1.08^10 = $12.738 million; paid as 25 yearly payments at 8% starting a year later: 12.738 x 0.08 / (1 - 1.08^-25) = 12.738 x 0.093679 = $1.19325 million, matching $1,193,248.20. Total: 25 x 1,193,248.20 = $29,831,205, 'about $29.8 million'; 29.831 / 5.9 = 5.06, 'five times'. Age: born 1963-02-23, so 72 on 2035-07-01. The bars in the 'total' beat are drawn to scale ($5.9 million against $29.8 million); the 25 checks are 25 equal cards. On screen (owner, 2026-11-22): no source line or small print; the '?' stands inside the picture (the box the money waits in) until the last word.",
+  "history_id": "LFS4O67gaQpJxORpLhXJ",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-29 after the owner's Approve voice tap (870 credits). Saved in narration/ and in the account history as LFS4O67gaQpJxORpLhXJ: rebuild with `pipeline/build.sh videos/bobby-bonilla-july-1 --no-tts`, or for free from the history with `HISTORY_ID=LFS4O67gaQpJxORpLhXJ .venv/bin/python pipeline/tts_eleven.py videos/bobby-bonilla-july-1` then `--no-tts`. Do not generate it again."
 }
