@@ -1,6 +1,8 @@
 # Subway's footlong was sometimes only 11 inches long
 
-**Status:** free-voice draft (Kokoro, no credits) for Approve voice on the Idea Board. Not approved, not scheduled (`publish_at` in `post.json` is a placeholder; the publish job sets the real slot).
+**Status:** final voice (2026-11-29): the owner tapped Approve voice; one ElevenLabs take (Brian, `eleven_v4`, history id `1jbDWzLnLEPpasmNoNDP`), pauses trimmed and one light x1.03 tempo step to 184 wpm; 38.07 s, -14.3 LUFS, ends 0.14 s after the last word. Waiting for Approve & publish (`publish_at` in `post.json` is still a placeholder; the publish job sets the real slot).
+
+**Credits:** 666 characters, estimate about 300 credits (0.45 per character). The account's used-credit count went from 90,003 before the call to 91,180 right after (+1,177), and on to 92,033 a few minutes later, so other channels on the shared account were generating at the same time: this take's own cost cannot be separated from the count.
 
 ## Title
 - **Subway's footlong was sometimes only 11 inches long** (51 characters; the first spoken line says it, the headline says "SUBWAY'S FOOTLONG / WAS 11 INCHES")
