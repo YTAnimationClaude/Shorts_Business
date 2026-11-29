@@ -7,6 +7,11 @@
     "WASN'T FROM ITS CARS"
   ],
   "reveal": "They paid Tesla $1.58 billion that year: more than twice its profit.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "wcxwMc6nQjRMcmAfdRrt",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.1,
