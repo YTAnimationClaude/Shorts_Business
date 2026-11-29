@@ -28,3 +28,6 @@ A year earlier, in fiscal 2025, the same three piles came to $17.6 billion; fisc
 ## Sources (full detail in script.json)
 - Walt Disney Co., earnings release of November 17, 2026 and Form 10-K for fiscal 2026: segment operating income Experiences $11,191M, Entertainment $5,443M, Sports $3,094M (total $19.7 billion).
 - Disney's fiscal 2026 quarterly releases: Domestic Parks & Experiences operating income $2,149M + $1,909M + $2,088M + $1,252M = $7,398M.
+
+## Final voice (2026-11-29)
+One ElevenLabs take (Brian, eleven_v4), after the owner's Approve voice tap on the Idea Board: history id `ZpTGPQkL1jwHU0gj9Fi1`, 568 characters, estimate about 256 credits (0.45 per character), real cost **250 credits** (account history: 105,651 -> 105,901). Natural pace 151 wpm; pauses trimmed and one x1.07 tempo step to 184 wpm. Saved in `narration/`.

@@ -2,9 +2,12 @@
   "title": "Disney doesn't make most of its money from movies",
   "series": "The Real Business",
   "idea": "disney-parks-not-movies",
-  "headline": ["MOST DISNEY MONEY", "ISN'T MOVIES"],
+  "headline": [
+    "MOST DISNEY MONEY",
+    "ISN'T MOVIES"
+  ],
   "reveal": "Disney's American parks and resorts alone made $7.4 billion, more than all its movies, TV and Disney+ combined.",
-  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "status": "Final voice (ElevenLabs, Brian) after the owner's Approve voice on the Idea Board, 2026-11-29.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.1,
@@ -68,5 +71,11 @@
       "checked": "2026-11-29, from Disney's segment descriptions as reported; the filing could not be opened directly here."
     }
   ],
-  "notes": "'Latest year' is Disney's fiscal 2026, 53 weeks ended October 3, 2026 (reported November 17, 2026); the 53rd week added to every segment (Disney: about $230M to Entertainment, $80M to Sports, $180M to Experiences in Q4). The idea card used fiscal 2025 ($9,995M / $4,674M / $6,375M); the same comparison holds there (6,375 > 4,674), and fiscal 2026 is the latest year, so it is used. All figures are segment operating income, not net income ('operating profit'). 'American parks and resorts' is Disney's Domestic Parks & Experiences line, which also includes Disney Cruise Line and Disney Vacation Club. The biggest pile ($11.2B, Experiences) also includes international parks and consumer products (character merchandise, partly built on the films), so the reveal compares only the US parks and resorts line with Entertainment. Disney said its consumer products business moves to Entertainment from fiscal 2027; that does not change fiscal 2026. Stacks are drawn to scale: one bundle per $1 billion. Brands are named as plain text; no logos, characters or the real castle are drawn. On screen (owner, 2026-11-22): no source line or small print."
+  "notes": "'Latest year' is Disney's fiscal 2026, 53 weeks ended October 3, 2026 (reported November 17, 2026); the 53rd week added to every segment (Disney: about $230M to Entertainment, $80M to Sports, $180M to Experiences in Q4). The idea card used fiscal 2025 ($9,995M / $4,674M / $6,375M); the same comparison holds there (6,375 > 4,674), and fiscal 2026 is the latest year, so it is used. All figures are segment operating income, not net income ('operating profit'). 'American parks and resorts' is Disney's Domestic Parks & Experiences line, which also includes Disney Cruise Line and Disney Vacation Club. The biggest pile ($11.2B, Experiences) also includes international parks and consumer products (character merchandise, partly built on the films), so the reveal compares only the US parks and resorts line with Entertainment. Disney said its consumer products business moves to Entertainment from fiscal 2027; that does not change fiscal 2026. Stacks are drawn to scale: one bundle per $1 billion. Brands are named as plain text; no logos, characters or the real castle are drawn. On screen (owner, 2026-11-22): no source line or small print.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "ZpTGPQkL1jwHU0gj9Fi1",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-11-29 after the owner's Approve voice tap on the Idea Board. It is saved in narration/ and in the account history as ZpTGPQkL1jwHU0gj9Fi1: rebuild with `pipeline/build.sh videos/disney-parks-not-movies --no-tts`, or for free from the history with `HISTORY_ID=ZpTGPQkL1jwHU0gj9Fi1 .venv/bin/python pipeline/tts_eleven.py videos/disney-parks-not-movies`. Do not generate it again."
 }
