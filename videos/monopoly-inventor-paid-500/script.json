@@ -1,0 +1,83 @@
+{
+  "title": "The real inventor of Monopoly was paid just $500",
+  "series": "The Deal",
+  "idea": "monopoly-inventor-paid-500",
+  "headline": ["THE REAL INVENTOR OF MONOPOLY", "WAS PAID JUST $500"],
+  "reveal": "And she had designed it as a warning: a monopoly makes one player rich, and everyone else broke.",
+  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board, 2026-11-30.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "The real inventor of Monopoly was paid just $500.",
+      "say": "The REAL inventor of Monopoly was paid just FIVE HUNDRED dollars."
+    },
+    {
+      "id": "darrow",
+      "text": "In 1935, Charles Darrow sold Monopoly to Parker Brothers and said he had invented it.",
+      "say": "In nineteen thirty-five, Charles Darrow sold Monopoly to Parker Brothers, and said HE had invented it."
+    },
+    {
+      "id": "rich",
+      "text": "The royalties on every set made him a millionaire.",
+      "say": "The royalties on every set made him a MILLIONAIRE."
+    },
+    {
+      "id": "patent",
+      "text": "But the game came from one a Maryland woman had patented in 1904.",
+      "say": "But the game came from one a Maryland WOMAN had patented in nineteen oh four."
+    },
+    {
+      "id": "board",
+      "text": "Same square board, same railroads, same rent, even Go to Jail.",
+      "say": "Same square board, same railroads, same rent, even GO to JAIL."
+    },
+    {
+      "id": "sale",
+      "text": "Parker Brothers bought her patent too, for $500.",
+      "say": "Parker Brothers bought HER patent too, for five hundred dollars."
+    },
+    {
+      "id": "sold",
+      "text": "Monopoly has since sold more than 275 million copies.",
+      "say": "Monopoly has since sold more than two hundred seventy-five MILLION copies."
+    },
+    {
+      "id": "reveal",
+      "text": "And she had designed it as a warning: a monopoly makes one player rich, and everyone else broke.",
+      "say": "And she had designed it as a WARNING: a monopoly makes ONE player rich, and everyone else BROKE.",
+      "gap": 0
+    }
+  ],
+  "careful": "Darrow did not invent the game: Monopoly came down from Magie's Landlord's Game through homemade versions (Atlantic City Quakers and others), so the script says 'came from'. Parker Brothers bought her 1924 patent (US 1,509,312) in 1935 for $500 (some accounts 1936; 'no royalties' is 'reportedly', so it is not said). Her surname's pronunciation is not documented, so it is not spoken: the voice says 'a Maryland woman' (the 1904 patent gives her as of Brentwood, Maryland) and the screen shows LIZZIE MAGIE once. Her purpose (the reveal: a warning against land monopoly, Henry George's single tax) must not appear in the title, headline, description, thumbnail or on screen before the last beat; a '?' stands in the middle of her board until then. Monopoly (a Hasbro trademark) is never drawn: no box art, no mascot, no logo; the board is a generic square track, the name only plain text in the channel type.",
+  "sources": [
+    {
+      "claim": "U.S. Patent 748,626, 'Game-Board', filed March 23, 1903, issued January 5, 1904, to Lizzie J. Magie of Brentwood, Prince George's County, Maryland: The Landlord's Game. A square track with four corners (including Go to Jail and the jail), four railroads, two utilities and rent paid on property.",
+      "url": "https://patents.google.com/patent/US748626A",
+      "checked": "2026-11-30 via web search: Google Patents US748626, the National Archives (DocsTeach, drawing identifier 595519; education.blogs.archives.gov 'A Game Board Patent'), landlordsgame.info (1904 patent rules: Brentwood, Maryland), Wikipedia 'The Landlord's Game' (twenty-two properties, four railroads, two utilities, four corners; Go to Jail)."
+    },
+    {
+      "claim": "In 1935 Charles Darrow sold Monopoly to Parker Brothers and claimed he had invented it; the royalties made him a millionaire (often called the first millionaire game designer).",
+      "url": "https://www.theguardian.com/lifeandstyle/2015/apr/11/secret-history-monopoly-capitalist-game-leftwing-origins",
+      "checked": "2026-11-30 via web search: The Guardian (April 11, 2015, extract from Mary Pilon, 'The Monopolists', 2015), Smithsonian Magazine, History.com, National Women's History Museum ('Monopoly's Lost Female Inventor'), University of Iowa Libraries blog."
+    },
+    {
+      "claim": "Parker Brothers bought Magie's (1924) Landlord's Game patent for $500 in 1935; she reportedly received no royalties and never made more than that $500 from it.",
+      "url": "https://www.womenshistory.org/articles/monopolys-lost-female-inventor",
+      "checked": "2026-11-30 via web search: National Women's History Museum, History.com, British Library blog 'Lizzie Magie and the history of Monopoly', UK IPO blog (December 22, 2023). Some accounts date the sale 1936 or 1933; the year is not spoken."
+    },
+    {
+      "claim": "More than 275 million Monopoly games have been sold (Hasbro's figure, which owns Parker Brothers since 1991).",
+      "url": "https://time.com/3546303/monopoly-1935/",
+      "checked": "2026-11-30 via web search: Time ('according to Hasbro ... more than 275 million'), Wikipedia (Monopoly: an estimated 275 million copies as of 2015); Hasbro's 2008 release gave 250 million. A company figure, said as 'more than 275 million'."
+    },
+    {
+      "claim": "Magie designed the game to demonstrate Henry George's single-tax ideas: in her words (The Single Tax Review, 1902), 'a practical demonstration of the present system of land-grabbing with all its usual outcomes and consequences'. Under the monopolist rules the winner takes everything and the others are forced out.",
+      "url": "https://en.wikipedia.org/wiki/The_Landlord%27s_Game",
+      "checked": "2026-11-30 via web search: Wikipedia 'The Landlord's Game', Public Domain Review, Smithsonian Magazine ('Monopoly was designed to teach the 99% about income inequality'), The Guardian (2015)."
+    }
+  ],
+  "notes": "Arithmetic: no ratios are spoken. $500 against Darrow's royalties: his total is not documented as a figure ('a millionaire' only), so no quantities are drawn against each other: the $500 is a cheque, Darrow's money a top hat with MILLIONAIRE, the 275 million a counter. 1904 patent to the 1935 sale = 31 years (not said). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands inside the picture (the middle of her board) until the reveal."
+}
