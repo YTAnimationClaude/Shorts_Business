@@ -1,0 +1,81 @@
+{
+  "title": "Domino's started with two brothers. One traded his half away",
+  "series": "The Deal",
+  "idea": "dominos-half-for-a-beetle",
+  "headline": [
+    "DOMINO'S: TWO BROTHERS",
+    "ONE TRADED HIS HALF AWAY"
+  ],
+  "reveal": "And for his half, James got one used Volkswagen Beetle.",
+  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Domino's started with two brothers. One traded his half away.",
+      "say": "Domino's started with TWO brothers. One TRADED his half away."
+    },
+    {
+      "id": "buy",
+      "text": "In 1960, Tom and James Monaghan borrowed $900 and bought a tiny pizza shop in Ypsilanti, Michigan.",
+      "say": "In nineteen sixty, Tom and James Monahan borrowed NINE hundred dollars and bought a tiny pizza shop in Ipsilanti, Michigan."
+    },
+    {
+      "id": "split",
+      "text": "They owned it fifty-fifty. Tom ran the shop. James kept his day job, delivering mail.",
+      "say": "They owned it fifty-fifty. Tom ran the shop. James kept his DAY job, delivering mail."
+    },
+    {
+      "id": "out",
+      "text": "About eight months later, by Tom's own account, James wanted out of the pizza business.",
+      "say": "About EIGHT months later, by Tom's own account, James wanted OUT of the pizza business."
+    },
+    {
+      "id": "rename",
+      "text": "Tom took over his brother's half, and in 1965 he renamed the shop Domino's.",
+      "say": "Tom took over his brother's half, and in nineteen sixty-five he renamed the shop DOMINO'S."
+    },
+    {
+      "id": "today",
+      "text": "Today, Domino's has more than 22,000 stores, and in 2025 they rang up over $20 billion in sales.",
+      "say": "Today, Domino's has more than twenty-two THOUSAND stores, and in twenty twenty-five they rang up over twenty BILLION dollars in sales."
+    },
+    {
+      "id": "reveal",
+      "text": "And for his half, James got one used Volkswagen Beetle.",
+      "say": "And for his half, James got one used Volkswagen BEETLE.",
+      "gap": 0
+    }
+  ],
+  "careful": "The story rests on Tom Monaghan's own account (his 1986 memoir 'Pizza Tiger'), retold by Domino's itself: the script says 'by Tom's own account'. No dollar value is put on James's half or on the Beetle (the '$500 million Beetle' is a Jalopnik estimate). The purchase price is told differently in different retellings ($500 down; $500 plus about $400 of debts; $900 borrowed); the script uses only the $900 the brothers borrowed (Entrepreneur, Wikipedia; it matches $500 + $400). Sources differ on whose car it was (the shop's delivery car or Tom's); the script says only 'one used Volkswagen Beetle'. The Beetle is never shown, named or hinted at before the last beat (no car in the delivery line: James delivered mail, not pizza). The 2025 figures describe the whole Domino's system today, not what James's half would be worth.",
+  "sources": [
+    {
+      "claim": "In 1960 brothers Tom and James Monaghan bought DomiNick's, a pizza store in Ypsilanti, Michigan; in 1961 James traded his half of the business to Tom for a Volkswagen Beetle; in 1965 Tom renamed the business Domino's Pizza, Inc.",
+      "url": "https://media.dominos.com/stories/60th-birthday/",
+      "checked": "2026-11-30 via web search (Domino's 60th-birthday story, read through search; the page could not be opened directly from this environment). The same in EBSCO Research Starters (rename in 1965) and Mental Floss."
+    },
+    {
+      "claim": "The brothers borrowed $900 to buy DomiNick's in Ypsilanti, Michigan (Tom Monaghan was still a student).",
+      "url": "https://en.wikipedia.org/wiki/Tom_Monaghan",
+      "checked": "2026-11-30, page read directly. Entrepreneur ('Tom Monaghan: In 30 Minutes or Less', 2008, based on 'Pizza Tiger') says the same, read through web search. Other retellings: $500 down (Mental Floss, Jalopnik), $500 down and a $900 loan (The Daily Meal, total $1,400), $500 plus about $400 of debts (Autoblog). Only the $900 borrowed is said."
+    },
+    {
+      "claim": "After about eight months of running the business as a partnership, James traded his stake to Tom for a used Volkswagen Beetle (1961). Several accounts give a 1959 Beetle bought as the shop's delivery car; others call it Tom's car.",
+      "url": "https://www.mentalfloss.com/food/pizza/50-stake-dominos-pizza-was-once-traded-used-vw-beetle",
+      "checked": "2026-11-30, page read directly ('After eight months of running the business as a partnership, James Monaghan decided to trade his stake to his brother for a used Volkswagen Beetle'). Encyclopedia.com (Monaghan, Thomas) via web search: a 1959 Volkswagen Beetle bought as a delivery car."
+    },
+    {
+      "claim": "James kept his job as a mail carrier, which left him too little time for the business.",
+      "url": "https://www.encyclopedia.com/education/economics-magazines/monaghan-thomas",
+      "checked": "2026-11-30 via web search (encyclopedia.com entry on Thomas Monaghan: 'Jim's job as a mailman kept him from having time enough to devote to the business'); the post-office job also in Mashed and Mental Floss ('11 facts', the $900 loan from a post office credit union)."
+    },
+    {
+      "claim": "Domino's at the end of fiscal 2025 (December 28, 2025): 22,142 stores (7,186 U.S., 14,956 international); global retail sales $20,126.8 million in fiscal 2025.",
+      "url": "https://ir.dominos.com/node/24181",
+      "checked": "2026-11-30 via web search: Domino's fourth-quarter and fiscal 2025 results (February 23, 2026), the same figures as the fiscal 2025 Form 10-K. Said as 'more than 22,000 stores' and 'over $20 billion in sales' (global retail sales: all Domino's stores, company and franchise)."
+    }
+  ],
+  "notes": "Arithmetic: 7,186 + 14,956 = 22,142 stores, so 'more than 22,000'. $20,126.8 million = $20.13 billion, so 'over $20 billion'. The ownership is drawn as one pizza cut into two equal halves (50/50, to scale). The store field draws 22,142 dots, one per store. No dollar value is put on James's half. Pronunciation: 'Monahan' and 'Ipsilanti' are respellings for the voice; captions keep the real spelling. No logos: Domino's appears as plain text on a generic shop sign; the car is a generic round-backed small car."
+}
