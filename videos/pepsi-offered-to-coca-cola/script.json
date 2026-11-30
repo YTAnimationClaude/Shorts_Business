@@ -1,0 +1,96 @@
+{
+  "title": "Pepsi went bankrupt and offered itself to Coca-Cola",
+  "series": "The Deal",
+  "idea": "pepsi-offered-to-coca-cola",
+  "headline": [
+    "PEPSI WENT BANKRUPT",
+    "AND OFFERED ITSELF TO COKE"
+  ],
+  "reveal": "In 2025 PepsiCo, chips included, took in $94 billion. Almost twice as much as Coca-Cola.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.12,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Pepsi went bankrupt and offered itself to Coca-Cola.",
+      "say": "Pepsi went BANKRUPT, and offered itself to Coca-Cola."
+    },
+    {
+      "id": "sugar",
+      "text": "In 1923 a bad bet on sugar prices sank the company.",
+      "say": "In nineteen twenty-three, a bad bet on SUGAR prices sank the company."
+    },
+    {
+      "id": "again",
+      "text": "In 1931 it went bankrupt again, and a candy-store boss bought it for $10,500.",
+      "say": "In nineteen thirty-one it went bankrupt AGAIN, and a candy-store boss bought it for ten thousand five hundred dollars."
+    },
+    {
+      "id": "offer",
+      "text": "Sales went nowhere. Nearly broke himself, he offered the whole company to Coca-Cola.",
+      "say": "Sales went nowhere. Nearly broke himself, he offered the WHOLE company to Coca-Cola."
+    },
+    {
+      "id": "nobid",
+      "text": "Coca-Cola didn't even make a bid.",
+      "say": "Coca-Cola didn't even make a BID."
+    },
+    {
+      "id": "nickel",
+      "text": "So he sold 12 ounces of Pepsi for a nickel. A Coke was 6.5.",
+      "say": "So he sold TWELVE ounces of Pepsi for a nickel. A Coke was six and a half."
+    },
+    {
+      "id": "chips",
+      "text": "In 1965 Pepsi merged with the chip maker Frito-Lay.",
+      "say": "In nineteen sixty-five, Pepsi merged with the chip maker Frito-Lay."
+    },
+    {
+      "id": "reveal",
+      "text": "In 2025 PepsiCo, chips included, took in $94 billion. Almost twice as much as Coca-Cola.",
+      "say": "In twenty twenty-five, PepsiCo, chips included, took in ninety-four BILLION dollars. Almost TWICE as much as Coca-Cola.",
+      "gap": 0
+    }
+  ],
+  "careful": "PepsiCo's revenue includes Frito-Lay, Quaker and other snacks (merged with Frito-Lay in 1965), so the video says 'chips included' and compares revenue only ('took in'), never 'bigger', 'worth more' or 'makes more': Coca-Cola earns more profit (net income about $13.1 billion in 2025, against PepsiCo's lower figure after a $2 billion impairment). The offer to Coca-Cola is told without a year: Guth's offer is in Wikipedia (citing the St. James Encyclopedia of Popular Culture) and Pendergrast's history says Coca-Cola was offered Pepsi three times between 1922 and 1933 and declined each time. '$94 billion', 'twice' and the two columns must not appear before the last beat, nor in the title, headline, description or thumbnail. Guth is not named (a name the viewer does not know); he is 'a candy-store boss' (president of Loft, Inc., a candy maker with retail stores and soda fountains).",
+  "sources": [
+    {
+      "claim": "In 1923 the Pepsi-Cola Company went bankrupt, in large part because of losses from speculating on sugar prices that swung wildly after World War I; Roy C. Megargel bought the trademark.",
+      "url": "https://en.wikipedia.org/wiki/Pepsi",
+      "checked": "2026-11-30, Wikipedia 'Pepsi' read directly (History section); also NCpedia 'Pepsi-Cola' and the UNC library blog via web search."
+    },
+    {
+      "claim": "Pepsi-Cola went bankrupt for the second time on June 8, 1931; Charles Guth, president of the Loft candy company (candy stores with soda fountains), bought it from Roy Megargel for $10,500.",
+      "url": "https://en.wikipedia.org/wiki/Charles_Guth",
+      "checked": "2026-11-30, Wikipedia 'Charles Guth' read directly (cites gono.com, 'Brief History of Pepsi-Cola', and the St. James Encyclopedia of Popular Culture). NCpedia gives $14,000 for the purchase; the video uses $10,500, the figure in most accounts."
+    },
+    {
+      "claim": "Guth had no success with the company and almost declared bankruptcy himself; he offered to sell Pepsi to Coca-Cola, whose officials declined, not even placing a bid. Pendergrast: on three occasions between 1922 and 1933 Coca-Cola was offered Pepsi-Cola and declined each time.",
+      "url": "https://en.wikipedia.org/wiki/Charles_Guth",
+      "checked": "2026-11-30, Wikipedia 'Charles Guth' (St. James Encyclopedia of Popular Culture, 2002) and Wikipedia 'Pepsi' (Mark Pendergrast, For God, Country and Coca-Cola, Basic Books 2000, pp. 192-193), read directly."
+    },
+    {
+      "claim": "In 1934 Pepsi sold a 12-ounce bottle for a nickel, the price of Coca-Cola's 6.5-ounce bottle ('Twice as much for a nickel, too'). Coca-Cola's bottle was 6.5 ounces at 5 cents from 1886 to 1959.",
+      "url": "https://www.slate.com/articles/news_and_politics/explainer/2012/09/new_york_city_soda_ban_when_did_soft_drinks_get_so_big_in_the_first_place_.html",
+      "checked": "2026-11-30 via web search: Slate Explainer (September 2012), NPR Planet Money 'Why Coke cost a nickel for 70 years' (November 15, 2012), Wikipedia 'Pepsi' and 'Fixed price of Coca-Cola from 1886 to 1959'."
+    },
+    {
+      "claim": "PepsiCo was formed in 1965 by the merger of Pepsi-Cola and Frito-Lay.",
+      "url": "https://en.wikipedia.org/wiki/Pepsi",
+      "checked": "2026-11-30, Wikipedia 'Pepsi' read directly ('after its merger with Frito-Lay in 1965'; PepsiCo 'created in 1965')."
+    },
+    {
+      "claim": "PepsiCo full-year 2025 net revenue $93.9 billion (up 2.3%).",
+      "url": "https://investors.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-earnings-release.pdf",
+      "checked": "2026-11-30 via web search excerpts of PepsiCo's Q4 2025 earnings release (February 3, 2026) and press coverage (Zacks, Just Food); the PDF cannot be opened from this environment."
+    },
+    {
+      "claim": "The Coca-Cola Company full-year 2025 net revenues $47.9 billion (up 2%).",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1151/coca-cola-reports-fourth-quarter-and-full-year-2025-results",
+      "checked": "2026-11-30 via web search excerpts of Coca-Cola's press release 'Coca-Cola Reports Fourth Quarter and Full Year 2025 Results' (February 10, 2026); the page cannot be opened from this environment."
+    }
+  ],
+  "notes": "Arithmetic: $93.9 billion / $47.9 billion = 1.96, so 'almost twice'. The video says '$94 billion' (93.9 rounded). The final columns are drawn to true scale: Coca-Cola's column is 47.9 / 93.9 = 0.510 of PepsiCo's. 12 ounces against 6.5 ounces: the two bottles are drawn with their heights in that ratio (6.5 / 12 = 0.542). 1931 purchase: $10,500. Names are plain text in the channel type; bottles, the sugar sack, the candy store and the chip bag are generic drawings (no logos, no brand colors, no contour bottle). On screen: no source line, no small print."
+}
