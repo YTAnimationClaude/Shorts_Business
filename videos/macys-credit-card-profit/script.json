@@ -1,0 +1,77 @@
+{
+  "title": "Macy's whole profit fits inside one side business",
+  "series": "The Real Business",
+  "idea": "macys-credit-card-profit (Idea Board)",
+  "headline": [
+    "MACY'S WHOLE PROFIT",
+    "FITS INSIDE ONE SIDE BUSINESS"
+  ],
+  "reveal": "The side business is the Macy's credit card: Citibank runs it and paid Macy's $669 million in fiscal 2025, more than Macy's whole $642 million net income.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.12,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Macy's whole profit fits inside one side business.",
+      "say": "Macy's WHOLE profit fits inside ONE side business."
+    },
+    {
+      "id": "how",
+      "text": "Profit is everything a company brings in, minus everything it pays out.",
+      "say": "Profit is everything a company brings IN, minus everything it pays OUT."
+    },
+    {
+      "id": "sales",
+      "text": "In 2025, Macy's sold $21.8 billion of clothes, shoes and makeup.",
+      "say": "In twenty twenty-five, Macy's sold twenty-one point eight BILLION dollars of clothes, shoes and makeup."
+    },
+    {
+      "id": "profit",
+      "text": "Its profit for the year was $642 million: less than three cents on every dollar of sales.",
+      "say": "Its profit for the year was six hundred forty-two million dollars: less than THREE cents on every dollar of sales."
+    },
+    {
+      "id": "side",
+      "text": "Then there's the side business. It never sells a single shirt.",
+      "say": "Then there's the side business. It never sells a SINGLE shirt."
+    },
+    {
+      "id": "work",
+      "text": "Another company does most of the work and sends Macy's a share.",
+      "say": "ANOTHER company does most of the work, and sends Macy's a share."
+    },
+    {
+      "id": "share",
+      "text": "In 2025, that share came to $669 million. More than Macy's whole profit.",
+      "say": "In twenty twenty-five, that share came to six hundred sixty-nine MILLION dollars. More than Macy's WHOLE profit."
+    },
+    {
+      "id": "reveal",
+      "text": "That side business is the Macy's credit card.",
+      "say": "That side business is the Macy's CREDIT CARD.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Macy's, Inc. fiscal 2025 (52 weeks ended January 31, 2026): net sales $21.8 billion (down 2.4%)",
+    "Fiscal 2025 GAAP net income $642 million (2.8% of total revenue); fiscal 2024 $582 million",
+    "Fiscal 2025 credit card revenues, net $669 million, up $132 million or 24.6% (2024: $537 million; 2023: $619 million)",
+    "Arithmetic: 642 / 21,800 = 2.94 cents per dollar of net sales, so 'less than three cents' holds (2.8 cents per dollar of total revenue); 669 > 642 by $27 million; 669 / 21,800 = 3.07% of net sales"
+  ],
+  "careful": "Card revenue is revenue, not profit, and net income is after all costs: the video says the card's share was 'more than Macy's whole profit', never that the card is all of Macy's profit, and never 'without the card Macy's would have lost money' (taxes and the card's own small costs make that claim loose). 'In 2025' is Macy's fiscal 2025, the year ended January 31, 2026. The comparison holds for fiscal 2025 only (fiscal 2024: card $537 million, net income $582 million); the video keeps every claim to 2025. The card program is run by Citibank, which owns the accounts and the loans; Macy's provides marketing and some services and receives fees and a share of the program's profit (agreement to March 31, 2030). 'Credit card' and 'Citibank' appear only in the last line and the pinned comment: not in the title, headline, description, tags or thumbnail. No logos: a generic store front, a generic card with no brand mark and no star.",
+  "sources": [
+    {
+      "claim": "Macy's, Inc. press release, March 18, 2026, 'Macy's, Inc. and Macy's Return to Annual Comparable Sales Growth; Fourth Quarter and Fiscal Year 2025 Results Exceed Guidance': fiscal 2025 net sales $21.8 billion, down 2.4%; credit card revenues, net $669 million, up $132 million or 24.6%; GAAP net income $642 million, 2.8% of total revenue; adjusted net income $643 million; fiscal 2024 GAAP net income $582 million.",
+      "url": "https://www.businesswire.com/news/home/20260318878750/en/",
+      "checked": "2026-12-03, via web-search extracts of this release and of the Zacks/Nasdaq and Yahoo Finance reports of it (businesswire.com and sec.gov cannot be opened from this environment). Two separate searches agreed on $669M, $642M and $21.8B."
+    },
+    {
+      "claim": "Macy's, Inc. Form 10-K for fiscal 2025 (year ended January 31, 2026): credit card revenues, net were $669 million, $537 million and $619 million for 2025, 2024 and 2023; net income $642 million; the credit card program agreement with Citibank, dating to the 2005 sale of most of Macy's credit card accounts and receivables to Citibank, under which Macy's receives payments for a combination of services and intellectual property; it runs to March 31, 2030.",
+      "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/m-20260131.htm",
+      "checked": "2026-12-03, via web-search extracts of the filing text (the filing itself could not be opened from this environment). The agreement's end date is from the idea card's research of 2026-11-26."
+    }
+  ],
+  "notes": "Fiscal 2025 figures from Macy's own results (net sales; GAAP net income; credit card revenues, net). On screen (owner's instruction, 2026-11-22): no source line, no small print; sources only here. The bars are drawn to scale. Generic store, shirt, shoe, lipstick, office tower and card; no Macy's star or Citi mark."
+}
