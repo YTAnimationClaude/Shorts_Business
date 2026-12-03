@@ -1,0 +1,62 @@
+{
+  "title": "Most of Live Nation's profit doesn't come from concerts",
+  "series": "The Real Business",
+  "idea": "live-nation-ticketmaster-fees",
+  "headline": ["MOST LIVE NATION PROFIT", "ISN'T CONCERTS"],
+  "reveal": "Ticketmaster, 12 cents of every dollar Live Nation took in, made $1.1 billion: nearly half of all its profit.",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Most of Live Nation's profit doesn't come from concerts.",
+      "say": "MOST of Live Nation's profit DOESN'T come from concerts."
+    },
+    {
+      "id": "how",
+      "text": "It puts on the shows, and it owns Ticketmaster, which sells the tickets and adds the fees.",
+      "say": "It puts on the shows, and it OWNS Ticketmaster, which sells the tickets and adds the FEES."
+    },
+    {
+      "id": "total",
+      "text": "In 2025, Live Nation took in $25.2 billion.",
+      "say": "In twenty twenty-five, Live Nation took in twenty-five point two BILLION dollars."
+    },
+    {
+      "id": "split",
+      "text": "Concerts brought in 83 cents of every dollar. Ticketmaster, just 12.",
+      "say": "Concerts brought in eighty-three cents of every dollar. Ticketmaster, just TWELVE."
+    },
+    {
+      "id": "costs",
+      "text": "But after paying artists, venues and crews, concerts kept just $687 million, about 3 cents on the dollar.",
+      "say": "But after paying artists, venues and crews, concerts kept just six hundred eighty-seven million, about THREE cents on the dollar."
+    },
+    {
+      "id": "profit",
+      "text": "The whole company's adjusted profit: $2.4 billion.",
+      "say": "The whole company's adjusted profit: two point four billion."
+    },
+    {
+      "id": "reveal",
+      "text": "Ticketmaster's 12 cents made $1.1 billion of it, nearly half of all its profit.",
+      "say": "Ticketmaster's twelve cents made ONE point one BILLION of it, NEARLY HALF of all its profit.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Full year 2025: revenue $25.2 billion (up 9%); adjusted operating income (AOI) $2.4 billion (up $220.5 million, 10%). Ticketing (Ticketmaster) revenue $3.1 billion (up $92.5 million, 3%), AOI $1.1 billion (up 1%; up $10.8 million), AOI margin 37%. Concerts revenue including intersegment $20.9 billion, 83% of total revenue; Concerts AOI $687.1 million (2024: $529.7 million, up 30%). Sponsorship & Advertising revenue $1.3 billion, AOI $845 million. Recomputed here: Ticketing share of revenue 3.1 / 25.2 = 12.3% -> '12 cents of every dollar'; Concerts 83% -> '83 cents'; Concerts AOI per dollar of company revenue 687.1 / 25,200 = 2.7 cents, per dollar of concerts revenue 687.1 / 20,900 = 3.3% -> 'about 3 cents on the dollar' (both round to about 3); Ticketing AOI share of company AOI 1.1 / 2.4 = 46% -> 'nearly half'.",
+      "url": "https://news.livenationentertainment.com/news/live-nation-entertainment-full-year-and-fourth-quarter-2025-results",
+      "checked": "2026-12-03, via web search extracts of the release (February 19, 2026; also as 8-K exhibit 99.1 and the PDF on the company's investor site) and of the Form 10-K for 2025 (https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm) and the 2025 annual report (Form ARS). sec.gov and Live Nation's sites could not be opened from this environment (blocked hosts)."
+    },
+    {
+      "claim": "What the segments are (Live Nation 10-K): Concerts promotes live music events and operates venues, paying artists, venue and production costs; Ticketing (Ticketmaster) sells tickets for clients and earns service fees and charges on top of the ticket's face value, which goes to the event; Live Nation owns Ticketmaster (merged 2010).",
+      "url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm",
+      "checked": "2026-12-03, from the 10-K's business description as reported in search extracts."
+    }
+  ],
+  "notes": "'Profit' in this video is Live Nation's adjusted operating income (AOI), the measure it reports for each segment: operating income before depreciation, amortization, stock-based pay and certain acquisition costs; it is not net income, and the video says 'adjusted profit' once. 'Nearly half' compares Ticketing AOI ($1.1B) with the company's total AOI ($2.4B), which is the segments' AOI minus corporate costs; Sponsorship & Advertising ($845M) is the third, unnamed part of the column and is not called small anywhere. Ticketmaster's revenue is its fees and its share of charges, not the face value of the tickets it sells (fee-bearing GTV for concerts was $26 billion). 83 + 12 + 5 = 100 cents (Concerts 83% as the company states it, including intersegment revenue; Ticketing 12.3%; Sponsorship 5.2%). The DOJ antitrust case against Live Nation is not mentioned (idea card's 'careful' note). On screen (owner, 2026-11-22): no source line or small print; no logos (Ticketmaster and Live Nation appear only as spoken names and in the headline)."
+}
