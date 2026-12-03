@@ -1,0 +1,83 @@
+{
+  "title": "MoviePass let you see a movie every day for $9.95",
+  "series": "The Scheme",
+  "idea": "moviepass-9-95",
+  "headline": ["MOVIEPASS: A MOVIE A DAY", "FOR $9.95 A MONTH"],
+  "reveal": "For 75,000 of its most frequent users, it reset their passwords, falsely claiming suspicious activity (the FTC's allegation).",
+  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "MoviePass let you see a movie every day for $9.95 a month.",
+      "say": "MoviePass let you see a movie EVERY day, for nine ninety-five a month."
+    },
+    {
+      "id": "how",
+      "text": "You paid MoviePass. MoviePass paid the theater full price for every ticket.",
+      "say": "You paid MoviePass. MoviePass paid the theater FULL price, for every ticket."
+    },
+    {
+      "id": "math",
+      "text": "The average ticket cost about $9. See two movies and MoviePass lost money on you.",
+      "say": "The average ticket cost about nine dollars. See TWO movies, and MoviePass lost money on you."
+    },
+    {
+      "id": "growth",
+      "text": "In under a year more than 3 million people signed up.",
+      "say": "In under a year, more than THREE MILLION people signed up."
+    },
+    {
+      "id": "burn",
+      "text": "Its owner was burning about $21.7 million a month.",
+      "say": "Its owner was burning about twenty-one point seven MILLION dollars a month."
+    },
+    {
+      "id": "turn",
+      "text": "Then, the FTC says, it went after its own customers.",
+      "say": "Then, the F T C says, it went after its OWN customers."
+    },
+    {
+      "id": "stubs",
+      "text": "Some had to photograph every ticket stub.",
+      "say": "Some had to PHOTOGRAPH every ticket stub."
+    },
+    {
+      "id": "reveal",
+      "text": "And for 75,000 of its most frequent users, it reset their passwords, falsely claiming suspicious activity.",
+      "say": "And for seventy-five thousand of its MOST frequent users, it reset their passwords, falsely claiming SUSPICIOUS activity.",
+      "gap": 0
+    }
+  ],
+  "careful": "Say 'the FTC says' for the 2018 programs: the FTC's 2021 complaint was settled (consent order finalized October 2021) without the operators admitting the allegations. This is the original MoviePass (Helios and Matheson era, 2017-2019), shut down in September 2019 and later relaunched by its co-founder; the script uses past tense and the description names 2017-2018. The $21.7 million is the parent company's own estimate of its average monthly cash deficit (Form 8-K, May 8, 2018), said as 'burning'. The 75,000 and 'suspicious activity or potential fraud' are the FTC's allegations. The ticket-stub photo requirement applied to some subscribers ('Some had to'). The 75,000 and the password reset must not appear in the title, headline, description, thumbnail or on screen before the last beat.",
+  "sources": [
+    {
+      "claim": "On August 15, 2017 MoviePass cut its price to $9.95 a month for one movie a day at any US theater that accepts debit cards (no 3D or IMAX); MoviePass paid theaters the full price of each ticket used.",
+      "url": "https://fortune.com/2017/08/15/netflix-cofounder-moviepass/",
+      "checked": "2026-12-03 via web search summaries of Fortune (Aug 15, 2017: 'MoviePass will pay theaters the full price of each ticket used by subscribers'); chief executive Mitch Lowe: 'MoviePass pays movie theaters full price for every movie ticket purchased'. Fortune (Nov 2017): a subscriber who sees even two films a month is probably costing the company money. Pages could not be opened from this environment."
+    },
+    {
+      "claim": "Average US movie ticket price: $8.97 in 2017 and $9.11 in 2018 (National Association of Theatre Owners).",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/average-price-a-movie-ticket-soars-897-2017-1075458",
+      "checked": "2026-12-03 via web search summaries (Hollywood Reporter on 2017; Screen Daily on 2018, citing NATO). Said as 'about $9'."
+    },
+    {
+      "claim": "MoviePass passed 3 million paying subscribers (Helios and Matheson press release, June 13, 2018), under ten months after the $9.95 price began.",
+      "url": "https://stockhouse.com/news/press-releases/2018/06/13/moviepass-surpasses-3-million-paying-subscribers",
+      "checked": "2026-12-03 via web search summaries of the press release (Stockhouse copy, 24/7 Wall St, New York Post)."
+    },
+    {
+      "claim": "Helios and Matheson (MoviePass's majority owner) estimated its average cash deficit at approximately $21.7 million per month from September 30, 2017 to April 30, 2018 (Form 8-K, May 8, 2018).",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001040792/000121390018005649/f8k050818_heliosandmath.htm",
+      "checked": "2026-12-03 via web search summaries quoting the filing ('We believe that our average cash deficit has been approximately $21.7 million per month from September 30, 2017 to April 30, 2018'); sec.gov could not be opened from this environment."
+    },
+    {
+      "claim": "FTC complaint (In the Matter of MoviePass, Inc., File No. 192 3000, June 2021; final order October 2021): in April 2018 the operators devised 'password disruption' and 'ticket verification' programs to limit frequent users; they invalidated the passwords of 75,000 of the most frequent users, falsely telling them 'we have detected suspicious activity or potential fraud'; the reset often failed; ticket verification required subscribers to photograph their physical ticket stubs and submit them through the app; 'trip wires' cut off heavy users.",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2021/10/ftc-finalizes-settlement-operators-moviepass-related-allegations-they-blocked-subscribers-using",
+      "checked": "2026-12-03 via web search summaries of the FTC complaint PDF and press releases, Hunton, Variety, Deseret News and Complex; ftc.gov could not be opened from this environment."
+    }
+  ],
+  "notes": "Arithmetic: two tickets at the 2018 average $9.11 = $18.22 against a $9.95 month: $8.27 short (the bar in beat 3 is drawn to that scale: month 9.95, each ticket 9.11). $9.95 - $9.11 = $0.84 left after one movie. 3 million subscribers by June 13, 2018, the $9.95 price began August 15, 2017: about 10 months. MoviePass is named as plain text; the pass card, tickets, theater and phone are generic drawings (no logos). On screen: no source line, no small print; the 75,000, the password and 'suspicious activity' appear only in the last beat."
+}
