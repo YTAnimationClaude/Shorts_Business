@@ -10,7 +10,7 @@ or any file holding that JSON. Prints one JSON object:
   budget      20 - active, never below 0 (owner, 2026-11-27: up to 20 workers at once)
   archive     ids to archive now, oldest updated first, at most 40 (owner, 2026-11-29)
   rows        how many rows the file held
-Rules for "archive": tagged idea-board-auto; not RUNNING, not PENDING, bucket not WORKING;
+Rules for "archive": tagged idea-board-auto (or titled "Idea Board dispatcher"); not RUNNING, not PENDING, bucket not WORKING;
 untouched for over 2 hours (workers) or 20 minutes (earlier dispatchers); never the newest
 "Idea Board dispatcher" row (that is the session running this script).
 """
@@ -45,7 +45,8 @@ def when(value):
 def main():
     rows = load(sys.argv[1])
     now = datetime.now(timezone.utc)
-    mine = [r for r in rows if TAG in (r.get("tags") or [])]
+    # Dispatcher rounds are started by a scheduled task and may carry no tag; their title marks them.
+    mine = [r for r in rows if TAG in (r.get("tags") or []) or r.get("title") == DISPATCHER]
     workers = [r for r in mine if r.get("title") != DISPATCHER]
     dispatchers = sorted((r for r in mine if r.get("title") == DISPATCHER),
                          key=lambda r: r.get("created_at", ""))
