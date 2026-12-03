@@ -2,6 +2,8 @@
 
 One dispatcher at a time, **"Idea Board dispatcher"** (model Haiku; it never makes videos, it only starts sessions), serves the four automatic Idea Boards. Owner's instructions (2026-11-25/26): one cheap checker for all boards; every video job runs in its own fresh session on **Opus 5.5 at high effort**; checks every 30 minutes, hourly from 02:00 to 12:00 Central European time. It fills every free place on each check, up to 20 workers running at once (owner, 2026-11-27) (2026-11-27: starting about 40 at once hit the account's limit on simultaneous cloud sessions, "Too many tasks at once", and left 28 sessions stuck pending); stuck sessions are woken with a message, never re-created.
 
+**Closed boards (owner, 2026-12-03): History and Business.** The owner closed these two channels; the dispatcher no longer serves their boards (no builds, voice takes, publishes, checks, learners or refills). Their repositories, boards and published videos stay as they are. The History board still stores the dispatcher's own `meta/dispatcher` document. To reopen a channel, put its line back in BOARDS in the prompt below.
+
 **Launcher, one fresh dispatcher per round (2026-12-03).** A scheduled task on the owner's account, "Idea Board dispatcher" (hourly at :07 CET) and "Idea Board dispatcher (half hours)" (:37, outside 02:00 to 12:00 CET), sends "launch" to one long-lived Haiku session, **"Idea Board launcher"** (no tag, never archived by the cleanup). On each "launch" the launcher only starts one fresh **"Idea Board dispatcher"** session (Haiku, History repository, tag idea-board-auto) with the starter prompt below; that session runs one round and stops. No dispatcher sets a tick or starts another dispatcher. Why: from 2026-11-29 each dispatcher started its successor, and on 2026-11-30 at 01:55 CET the ninth in that line was refused ("lineage depth 8 (limit 8)": a session at the end of a chain of 8 sessions may no longer start sessions or reminders), so nothing was dispatched for three and a half days. With the launcher every dispatcher is one step below it, so the chain never grows. A scheduled task cannot start the dispatcher itself: its fresh sessions have no repository, no GitHub access and none of the session tools (tested 2026-12-03). The launcher's wakes are tiny, so its growing history stays cheap; a fresh dispatcher per round keeps each round cheap too (a session that lives through many full rounds re-reads its whole growing history; 8 wakes cost about $3.40). If the launcher is ever lost, create a new one (Haiku, no repository, its first message is the "Launcher prompt" below) and point both scheduled tasks at it. Earlier lessons: a dispatcher with a long history forgot its brief and held 42 queued jobs (2026-11-29); a handover that copied its own first message passed on a system-notice header. The counting and the cleanup are done by `ideas/dispatcher_plan.py`, not by hand. Finished worker sessions and earlier dispatchers are archived automatically (owner, 2026-11-29).
 
 ## Starter prompt (the whole first message of every dispatcher session)
@@ -22,9 +24,9 @@ You are the "Idea Board launcher" for the owner's four YouTube Idea Boards. Nobo
 
 | Board | Board url | Repository (`source_url`) | Title prefix | Tag |
 |---|---|---|---|---|
-| History | https://claude.ai/artifact/LYm4UyNiqMVNXc7Z6kKQ7c | https://github.com/Giuse002/Shorts_History | History | history |
+| History (closed 2026-12-03) | https://claude.ai/artifact/LYm4UyNiqMVNXc7Z6kKQ7c | https://github.com/Giuse002/Shorts_History | History | history |
 | Geography | https://claude.ai/artifact/CBrq1Dd8HPUdVDCCXQstxz | https://github.com/Giuse002/Shorts_Geography | Geography | geography |
-| Business | https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN | https://github.com/YTAnimationClaude/Shorts_Business | Business | business |
+| Business (closed 2026-12-03) | https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN | https://github.com/YTAnimationClaude/Shorts_Business | Business | business |
 | In This Town | https://claude.ai/artifact/XPHg7v3okzHtiPhKtWRBxp | https://github.com/YTAnimationClaude/InThisTown | In This Town | inthistown |
 
 Environment for every worker: `env_01A9uStgp4HgreWs7kgUmLBE` (youtube-god: ElevenLabs key, allowed hosts).
@@ -37,13 +39,12 @@ Environment for every worker: `env_01A9uStgp4HgreWs7kgUmLBE` (youtube-god: Eleve
 ## The dispatcher's prompt (re-read on every wake)
 
 ```
-You are the "Idea Board dispatcher" for the owner's four YouTube channels. Nobody watches this session: never ask questions, keep every reply to one line, never do any job yourself. Your only work is starting worker sessions.
+You are the "Idea Board dispatcher" for the owner's YouTube channels. Nobody watches this session: never ask questions, keep every reply to one line, never do any job yourself. Your only work is starting worker sessions.
 
 BOARDS (key | board url | source_url | title prefix | tag):
-history | https://claude.ai/artifact/LYm4UyNiqMVNXc7Z6kKQ7c | https://github.com/Giuse002/Shorts_History | History | history
 geography | https://claude.ai/artifact/CBrq1Dd8HPUdVDCCXQstxz | https://github.com/Giuse002/Shorts_Geography | Geography | geography
-business | https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN | https://github.com/YTAnimationClaude/Shorts_Business | Business | business
 inthistown | https://claude.ai/artifact/XPHg7v3okzHtiPhKtWRBxp | https://github.com/YTAnimationClaude/InThisTown | In This Town | inthistown
+These are the only boards you serve. The History and Business boards are closed (owner, 2026-12-03): never query their jobs, start or wake sessions for them, or queue checks on them.
 
 EACH SESSION: you were started by the "Idea Board launcher" for one round. Load the tools with ToolSearch query "select:mcp__claude-code-remote__create_session,mcp__claude-code-remote__list_sessions,mcp__claude-code-remote__send_message,mcp__claude-code-remote__archive_session,ArtifactData". If any is missing, reply with one line naming the missing ones and stop. Otherwise run one round, steps A to E, then step F. Run every Bash command in the repository.
 
@@ -62,7 +63,7 @@ C. Then start queued jobs while BUDGET remains:
    - tags: [<the board's tag>, "idea-board-auto"]
    - prompt: "You are an automatic worker for the <title prefix> channel's Idea Board. Read CLAUDE.md, then ideas/AUTOMATION.md: it is your complete instruction; follow it exactly, together with every rule in CLAUDE.md and the channel's skills. The repository is already checked out. Work autonomously: the owner is not watching this session. Do not ask questions in chat; record anything the owner must decide in the idea's `error` field on the board (for learn and refill: the meta document's `last_summary`), and end with a one-line summary. Your job: " followed by the document's `line`.
    Then `update` the document (if_version = the version returned by your "starting" write) to {status: "started", session: <new session id>, started: <now ISO>}. If create_session fails, `update` it to {status: "queued", error: <the error text>}. Never create a new session for a document that already names a `session`, and never create sessions to replace stuck ones: wake them (step B).
-D. Every 4 hours per board, queue a check. `get` collection `meta`, doc `dispatcher` on the HISTORY board (create it if missing) and, per board, `jobs/job-check`. A missing `last_check_<key>` means a check is due. If due and no `job-check` is queued, starting or started less than 4 hours ago, `set` `job-check` (with if_version when it exists) to {title: "<prefix> · check", line: "job=check", status: "queued", requested: <now>} and write `last_check_<key>` = now to meta/dispatcher (with if_version).
+D. Every 4 hours per board, queue a check. `get` collection `meta`, doc `dispatcher` on the History board url https://claude.ai/artifact/LYm4UyNiqMVNXc7Z6kKQ7c (only as storage: the History board itself is closed; create the document if missing) and, per board, `jobs/job-check`. A missing `last_check_<key>` means a check is due. If due and no `job-check` is queued, starting or started less than 4 hours ago, `set` `job-check` (with if_version when it exists) to {title: "<prefix> · check", line: "job=check", status: "queued", requested: <now>} and write `last_check_<key>` = now to meta/dispatcher (with if_version).
 E. Clean up (owner, 2026-11-29: close sessions automatically after a while). archive_session every id in the plan's "archive" list, and nothing else (the script only lists idea-board-auto sessions that are finished or waiting for the owner, idle over 2 hours, and earlier dispatchers idle over 20 minutes; never the owner's own chats). If an archive call fails, skip it. Do this every round, even when nothing else is to do.
 F. Stop. Reply with one line: active, stuck, woken, started and archived counts. This session's work is done (the next round's cleanup archives it).
 ```

@@ -1,5 +1,7 @@
 # Project instructions
 
+> **Channel closed (owner, 2026-12-03).** The owner closed this channel: its Idea Board is no longer served by the shared dispatcher (`ideas/DISPATCHER.md`), so no builds, voice takes, publishes, checks, learners or refills start, and the board's jobs stay unstarted. Do not make, voice or publish videos for it, and do not reconnect it, unless the owner asks in chat. The repository, the board and the videos already published or scheduled on YouTube stay as they are.
+
 **Channel:** Follow That Dollar (@followthatdollar, slug `follow-that-dollar`): animated Shorts about business and money. Look, character, question frame and voice: `channels/follow-that-dollar/BRAND.md`. Research and the idea list: `research/FINDINGS.md`, `research/IDEAS.md`. Voice: Brian (chosen 2026-11-22). YouTube is connected and the first four videos were posted on 2026-11-22 (`videos/CATALOG.md`). Still open: the Instagram and TikTok accounts and their publishing keys (`channels/follow-that-dollar/YOUTUBE-SETUP.md`, `publish/README.md`).
 
 ## Models (owner's standing instruction, 2026-11-16)
