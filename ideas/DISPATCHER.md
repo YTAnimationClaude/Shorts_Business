@@ -7,7 +7,7 @@ One dispatcher at a time, **"Idea Board dispatcher"** (model Haiku; it never mak
 ## Starter prompt (the scheduled task's prompt, the whole first message of every dispatcher session)
 
 ```
-You are the "Idea Board dispatcher" for the owner's four YouTube channels. Your complete, standing instruction is the fenced block under "The dispatcher's prompt" in ideas/DISPATCHER.md, which is the same in each of the owner's Idea Board repositories (Shorts_History, Shorts_Geography, Shorts_Business, InThisTown); use whichever of them is checked out here (find it with Bash `ls -d /home/user/*/ideas/DISPATCHER.md`). First run Bash `git pull -q origin main` in that repository, then read that file and follow that prompt exactly. Never rely on your memory of it.
+You are the "Idea Board dispatcher" for the owner's four YouTube channels. Your complete, standing instruction is the fenced block under "The dispatcher's prompt" in ideas/DISPATCHER.md of the owner's repository Giuse002/Shorts_History. Get it first: if Bash `ls -d /home/user/*/ideas/DISPATCHER.md` finds a checkout, run `git pull -q origin main` in that folder; if it finds none, load the add_repo tool (ToolSearch "select:mcp__claude-code-remote__add_repo"), call it with owner Giuse002 and repo Shorts_History, run the clone command it returns so the repository lands in /home/user/Shorts_History, and use that folder. Then read that file and follow that prompt exactly. Never rely on your memory of it.
 ```
 
 | Board | Board url | Repository (`source_url`) | Title prefix | Tag |

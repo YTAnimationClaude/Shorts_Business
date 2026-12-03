@@ -35,6 +35,11 @@ def load(path):
     return data.get("data", data if isinstance(data, list) else [])
 
 
+def is_dispatcher(r):
+    # Scheduled-task sessions get a marker before the task name ("\u26a1 Idea Board dispatcher").
+    return (r.get("title") or "").strip().lstrip("\u26a1 ").startswith(DISPATCHER)
+
+
 def when(value):
     try:
         return datetime.fromisoformat(str(value).replace("Z", "+00:00"))
@@ -46,9 +51,9 @@ def main():
     rows = load(sys.argv[1])
     now = datetime.now(timezone.utc)
     # Dispatcher rounds are started by a scheduled task and may carry no tag; their title marks them.
-    mine = [r for r in rows if TAG in (r.get("tags") or []) or r.get("title") == DISPATCHER]
-    workers = [r for r in mine if r.get("title") != DISPATCHER]
-    dispatchers = sorted((r for r in mine if r.get("title") == DISPATCHER),
+    mine = [r for r in rows if TAG in (r.get("tags") or []) or is_dispatcher(r)]
+    workers = [r for r in mine if not is_dispatcher(r)]
+    dispatchers = sorted((r for r in mine if is_dispatcher(r)),
                          key=lambda r: r.get("created_at", ""))
     newest_dispatcher = dispatchers[-1]["id"] if dispatchers else None
 
@@ -69,7 +74,7 @@ def main():
             continue
         if status(r).endswith(("RUNNING", "PENDING")) or bucket(r).endswith("WORKING"):
             continue
-        idle = timedelta(minutes=20) if r.get("title") == DISPATCHER else timedelta(hours=2)
+        idle = timedelta(minutes=20) if is_dispatcher(r) else timedelta(hours=2)
         updated = when(r.get("updated_at"))
         if updated and updated < now - idle:
             archive.append(r)
