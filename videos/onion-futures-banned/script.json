@@ -1,0 +1,76 @@
+{
+  "title": "One food is illegal to trade on Wall Street",
+  "series": "The Scheme",
+  "idea": "onion-futures-banned",
+  "headline": [
+    "ONE FOOD IS ILLEGAL",
+    "TO TRADE ON WALL STREET"
+  ],
+  "reveal": "Onions: the only food banned from futures trading, by the Onion Futures Act of 1958, after two traders cornered and crashed the Chicago market until a 50-pound bag sold for about 10 cents, less than the empty sack.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "One food is illegal to trade on Wall Street.",
+      "say": "ONE food is ILLEGAL to trade on Wall Street."
+    },
+    {
+      "id": "how",
+      "text": "Futures lock in what something will cost months from now. Traders buy them on oil, gold, cattle, even orange juice.",
+      "say": "Futures lock in what something will cost, MONTHS from now. Traders buy them on oil, gold, cattle, even ORANGE juice."
+    },
+    {
+      "id": "corner",
+      "text": "In 1955, two traders bought up this food in Chicago until they held about 30 million pounds.",
+      "say": "In nineteen fifty-five, two traders bought up this food in Chicago, until they held about THIRTY MILLION pounds."
+    },
+    {
+      "id": "flip",
+      "text": "Then they bet the price would crash, and flooded the market.",
+      "say": "Then they bet the price would CRASH, and flooded the market."
+    },
+    {
+      "id": "crash",
+      "text": "A 50-pound bag fell from $2.75 to about 10 cents, less than the empty sack.",
+      "say": "A fifty-pound bag fell from two seventy-five, to about TEN CENTS. Less than the EMPTY sack."
+    },
+    {
+      "id": "ruin",
+      "text": "Farmers were ruined. The two traders reportedly made millions.",
+      "say": "Farmers were RUINED. The two traders reportedly made millions."
+    },
+    {
+      "id": "law",
+      "text": "So in 1958 Congress banned futures on this one food, and the ban still stands.",
+      "say": "So in nineteen fifty-eight, Congress BANNED futures on this one food, and the ban STILL stands."
+    },
+    {
+      "id": "reveal",
+      "text": "To this day, the only food banned from futures trading is onions.",
+      "say": "To this day, the ONLY food banned from futures trading, is ONIONS.",
+      "gap": 0
+    }
+  ],
+  "careful": "The 30 million pounds, the $2.75 peak (August 1955) and the 10-cent bottom (March 1956) come from later accounts of the corner (Wikipedia, Time-era reports), not from the statute; 'about' is said for both. 'Made millions' is said as 'reportedly'. The traders are not named. 'Wall Street' is figurative: onion futures traded on the Chicago Mercantile Exchange (said 'in Chicago'). Onions are the only food named in the ban; the same section has also banned futures on motion picture box office receipts since 2010 (not food). The word 'onion' and any picture of an onion must not appear in the title, headline, description, thumbnail or on screen before the last line: the food is a burlap sack with a '?' until then.",
+  "sources": [
+    {
+      "claim": "No contract for the sale of onions for future delivery shall be made on or subject to the rules of any board of trade in the United States; violation is a misdemeanor (Onion Futures Act, Pub. L. 85-839, August 28, 1958, 7 U.S.C. 13-1); the same section now also bans motion picture box office receipts.",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title7/html/USCODE-2023-title7-chap1-sec13-1.htm",
+      "checked": "From the idea card (checked Nov 26, 2026 via search summaries: signed August 28, 1958, still in effect). Not re-verified in the fast flow."
+    },
+    {
+      "claim": "Onion futures traded on the Chicago Mercantile Exchange; Congress banned them in 1958 after the market was manipulated; the ban stands.",
+      "url": "https://www.cftc.gov/About/HistoryoftheCFTC/history_precftc.html",
+      "checked": "From the idea card (CFTC history of pre-CFTC futures regulation). Not re-verified in the fast flow."
+    },
+    {
+      "claim": "In 1955 two traders bought onions and onion futures in Chicago until they controlled about 30 million pounds; they then took short positions and flooded the market; the price of a 50-pound bag fell from $2.75 (August 1955) to about 10 cents (March 1956), less than the bags themselves; growers were ruined and the traders reportedly made millions.",
+      "url": "https://en.wikipedia.org/wiki/Onion_Futures_Act",
+      "checked": "From the idea card summary and Wikipedia's account (Time-era reports); the card notes these figures are not from the statute. Not re-verified in the fast flow."
+    }
+  ],
+  "notes": "Arithmetic: $2.75 to $0.10 is a 96.4% fall; $2.75 / $0.10 = 27.5. The two price bars in beat 5 are drawn to that scale (2.75 -> 660 px, 0.10 -> 24 px, i.e. 240 px per dollar). 1958 - 1955 = 3 years from the corner to the ban; the law has stood 68 years in 2026. No quantity is drawn for the empty sack (its price is not known): it is shown outweighing the 10-cent coin on a balance. On screen: no source line, no small print; the food is a '?' sack until the last line."
+}
