@@ -1,6 +1,6 @@
 # Domino's started with two brothers. One traded his half away
 
-Series: The Deal. Free-voice draft (Kokoro) for **Approve voice** on the Idea Board, 2026-11-30. 35.0 s, 99 spoken words at 183 words per minute (free voice), -14.2 LUFS.
+Series: The Deal. Final voice: one ElevenLabs take (Brian, eleven_v4, history id pLcSpXGK0G11mLLpQFdx), paid for by the owner's Keep on the Idea Board (fast flow, 2026-12-06). 34.8 s, 184 words per minute (one x1.08 tempo step after trimming pauses), -14.2 LUFS. Credits: 641 characters, estimated about 290 credits at 0.45 per character.
 
 ## Title
 - **Domino's started with two brothers. One traded his half away** (the first spoken line; the headline reads "DOMINO'S: TWO BROTHERS / ONE TRADED HIS HALF AWAY")
@@ -25,7 +25,7 @@ Domino's started with two brothers. One traded his half away. #dominos #pizza #b
 - The story rests on Tom Monaghan's own account (his 1986 memoir "Pizza Tiger"), which Domino's repeats in its own history; the script says "by Tom's own account". No dollar value is put on James's half or on the car.
 - The purchase price differs between retellings ($500 down; $500 plus about $400 of debts; $900 borrowed). The script says only "borrowed $900" (Wikipedia, Entrepreneur). Whose car it was also differs (the shop's delivery car or Tom's), so the script says only "one used Volkswagen Beetle".
 - "Monaghan" and "Ypsilanti" are respelled for the voice ("Monahan", "Ipsilanti"); listen for both in the take.
-- Video ends 0.18 s after the last spoken sound (free voice).
+- Video ends 0.19 s after the last spoken sound (final voice).
 
 ## Sources (full list in script.json)
 - 1960 purchase, 1961 trade of James's half for a Volkswagen Beetle, 1965 rename: Domino's 60th-birthday story (media.dominos.com), Mental Floss, EBSCO.
