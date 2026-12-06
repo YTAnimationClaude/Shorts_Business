@@ -7,6 +7,10 @@
     "IS NOT THE $1 BILL"
   ],
   "reveal": "It's the $100 bill.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (history_id): rebuild from it for free.",
   "target_wpm": 184,
   "takes": 1,
   "lead_in": 0.1,
@@ -85,5 +89,6 @@
       "url": "https://www.federalreserve.gov/econres/ifdp/files/ifdp1387.pdf",
       "checked": "Idea card: from the 2026-11-22 check of IFDP 1387 (2024), not re-opened."
     }
-  ]
+  ],
+  "history_id": "igAyFmMf0IdIV7sHXOBS"
 }
