@@ -1,0 +1,81 @@
+{
+  "title": "Charles Ponzi raised $15 million promising 50% in 45 days",
+  "series": "The Scheme",
+  "idea": "ponzi-61-dollars",
+  "headline": [
+    "PONZI RAISED $15 MILLION",
+    "PROMISING 50% IN 45 DAYS"
+  ],
+  "reveal": "The final audit, according to his biographer, found postal reply coupons worth just $61.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Charles Ponzi raised $15 million promising 50% in 45 days.",
+      "say": "Charles Ponzi raised FIFTEEN million dollars, promising FIFTY percent, in forty-five days."
+    },
+    {
+      "id": "how",
+      "text": "His plan: buy postal reply coupons cheap in Italy and trade them for American stamps worth more.",
+      "say": "His plan: buy postal reply coupons CHEAP in Italy, and trade them for American stamps worth MORE."
+    },
+    {
+      "id": "crowd",
+      "text": "In eight months of 1920 some 40,000 people bought in.",
+      "say": "In eight months of nineteen twenty, some FORTY THOUSAND people bought in."
+    },
+    {
+      "id": "paid",
+      "text": "Early investors really did get their 50%, paid with the money of the people who came after them.",
+      "say": "Early investors really DID get their fifty percent, paid with the money of the people who came AFTER them."
+    },
+    {
+      "id": "crash",
+      "text": "That summer a Boston newspaper started digging and it all collapsed.",
+      "say": "That summer, a Boston newspaper started digging, and it all COLLAPSED."
+    },
+    {
+      "id": "back",
+      "text": "His investors got back less than 30 cents on the dollar.",
+      "say": "His investors got back LESS than thirty cents on the dollar."
+    },
+    {
+      "id": "reveal",
+      "text": "And the final audit, his biographer says, found postal coupons worth just $61.",
+      "say": "And the final audit, his biographer says, found postal coupons worth just SIXTY-ONE dollars.",
+      "gap": 0
+    }
+  ],
+  "careful": "The $61 rests on one biography (Donald H. Dunn, 'Ponzi! The Boston Swindler', 1975) as reported by Smithsonian Magazine; it is said as the biographer's account ('his biographer says'). The circulating '$30' figure is wrong and is not used. The $15 million is Smithsonian's estimate for eight months (other accounts say up to $20 million); investor counts vary from about 15,000 to 40,000, so the script says 'some 40,000' as Smithsonian does. 'Less than 30 cents on the dollar' is Smithsonian's figure for what note holders got back. The $61, the audit's finding and the coupons he actually held must not appear in the title, headline, description, thumbnail or on screen before the last beat.",
+  "sources": [
+    {
+      "claim": "In 1920 Charles Ponzi's Securities Exchange Company in Boston promised investors 50% interest in 45 days (100% in 90 days), saying the profits came from buying international postal reply coupons cheaply abroad (Italy's postwar currency was weak) and redeeming them for US postage worth more.",
+      "url": "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+      "checked": "From the idea card (read Nov 26, 2026) and general knowledge of the case; Smithsonian Magazine, 'In Ponzi We Trust' (Mary Darby, December 1998). Not re-read on build day (fast flow, no fact-checking round)."
+    },
+    {
+      "claim": "Ponzi 'raked in an estimated $15 million in eight months' from 'some 40,000 people'; early investors were paid with later investors' money; note holders got 'less than 30 cents on the dollar'.",
+      "url": "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+      "checked": "Quoted on the idea card from Smithsonian (read Nov 26, 2026)."
+    },
+    {
+      "claim": "The Boston Post began investigating Ponzi in late July 1920; the company collapsed and Ponzi was arrested on August 12, 1920. The Post won the 1921 Pulitzer Prize for Public Service for the investigation.",
+      "url": "https://www.pulitzer.org/prize-winners-by-year/1921",
+      "checked": "General knowledge of the case; not re-read on build day."
+    },
+    {
+      "claim": "'A final audit of his funds turned up $61 worth of the coupons, according to Dunn' (Donald H. Dunn, Ponzi! The Boston Swindler, 1975).",
+      "url": "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+      "checked": "Quoted on the idea card from Smithsonian (read Nov 26, 2026)."
+    },
+    {
+      "claim": "Background: US Postal Inspection Service history of the Ponzi case.",
+      "url": "https://www.uspis.gov/",
+      "checked": "Listed on the idea card as a source; not opened on build day."
+    }
+  ],
+  "notes": "Arithmetic: 50% in 45 days turns $100 into $150 (beat 1 picture). $15 million / $61 = about 246,000 times. Beat 6: a dollar bill cut at 30% of its width, drawn to scale (less than 30 cents back). Ponzi is drawn as a generic 1920s figure (straw boater hat and cane), no photo; the Boston Post is not named on screen (a generic newspaper); coupons and stamps are generic drawings. On screen: no source line, no small print; the $61 appears only on the last word."
+}
