@@ -2,12 +2,15 @@
   "title": "Most of Live Nation's profit doesn't come from concerts",
   "series": "The Real Business",
   "idea": "live-nation-ticketmaster-fees",
-  "headline": ["MOST LIVE NATION PROFIT", "ISN'T CONCERTS"],
+  "headline": [
+    "MOST LIVE NATION PROFIT",
+    "ISN'T CONCERTS"
+  ],
   "reveal": "Ticketmaster, 12 cents of every dollar Live Nation took in, made $1.1 billion: nearly half of all its profit.",
-  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, then scheduled at the next free slot.",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.1,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
@@ -58,5 +61,11 @@
       "checked": "2026-12-03, from the 10-K's business description as reported in search extracts."
     }
   ],
-  "notes": "'Profit' in this video is Live Nation's adjusted operating income (AOI), the measure it reports for each segment: operating income before depreciation, amortization, stock-based pay and certain acquisition costs; it is not net income, and the video says 'adjusted profit' once. 'Nearly half' compares Ticketing AOI ($1.1B) with the company's total AOI ($2.4B), which is the segments' AOI minus corporate costs; Sponsorship & Advertising ($845M) is the third, unnamed part of the column and is not called small anywhere. Ticketmaster's revenue is its fees and its share of charges, not the face value of the tickets it sells (fee-bearing GTV for concerts was $26 billion). 83 + 12 + 5 = 100 cents (Concerts 83% as the company states it, including intersegment revenue; Ticketing 12.3%; Sponsorship 5.2%). The DOJ antitrust case against Live Nation is not mentioned (idea card's 'careful' note). On screen (owner, 2026-11-22): no source line or small print; no logos (Ticketmaster and Live Nation appear only as spoken names and in the headline)."
+  "notes": "'Profit' in this video is Live Nation's adjusted operating income (AOI), the measure it reports for each segment: operating income before depreciation, amortization, stock-based pay and certain acquisition costs; it is not net income, and the video says 'adjusted profit' once. 'Nearly half' compares Ticketing AOI ($1.1B) with the company's total AOI ($2.4B), which is the segments' AOI minus corporate costs; Sponsorship & Advertising ($845M) is the third, unnamed part of the column and is not called small anywhere. Ticketmaster's revenue is its fees and its share of charges, not the face value of the tickets it sells (fee-bearing GTV for concerts was $26 billion). 83 + 12 + 5 = 100 cents (Concerts 83% as the company states it, including intersegment revenue; Ticketing 12.3%; Sponsorship 5.2%). The DOJ antitrust case against Live Nation is not mentioned (idea card's 'careful' note). On screen (owner, 2026-11-22): no source line or small print; no logos (Ticketmaster and Live Nation appear only as spoken names and in the headline).",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "1DvfvzJpHYHhdBW5RYoM",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-12-06 on the owner's Keep (fast flow), 596 characters (about 270 credits at 0.45 per character). Saved in narration/ and in the account history as 1DvfvzJpHYHhdBW5RYoM: rebuild with `pipeline/build.sh videos/live-nation-ticketmaster-fees --no-tts`, or for free from the history with `HISTORY_ID=1DvfvzJpHYHhdBW5RYoM .venv/bin/python pipeline/tts_eleven.py videos/live-nation-ticketmaster-fees`. Do not generate it again."
 }
