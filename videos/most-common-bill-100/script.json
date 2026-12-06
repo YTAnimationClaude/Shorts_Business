@@ -1,0 +1,89 @@
+{
+  "title": "America's most common bill is not the $1 bill",
+  "series": "To Scale",
+  "idea": "most-common-bill-100",
+  "headline": [
+    "AMERICA'S MOST COMMON BILL",
+    "IS NOT THE $1 BILL"
+  ],
+  "reveal": "It's the $100 bill.",
+  "target_wpm": 184,
+  "takes": 1,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "America's most common bill is not the $1 bill.",
+      "say": "America's MOST common bill is NOT the one-dollar bill."
+    },
+    {
+      "id": "count",
+      "text": "The Federal Reserve counts every paper bill in circulation: about 55 billion at the end of 2024.",
+      "say": "The Federal Reserve counts every paper bill in circulation: about FIFTY-FIVE BILLION at the end of twenty twenty-four."
+    },
+    {
+      "id": "ones",
+      "text": "Ones are everywhere: in tips, tills and vending machines. Yet there are only about 15 billion of them.",
+      "say": "Ones are EVERYWHERE: in tips, tills and vending machines. Yet there are only about FIFTEEN billion of them."
+    },
+    {
+      "id": "winner",
+      "text": "One bill beats them easily, with more than 19 billion out there.",
+      "say": "One bill beats them EASILY, with more than NINETEEN billion out there."
+    },
+    {
+      "id": "kept",
+      "text": "And it's rarely spent. A one wears out in about seven years. This bill lasts 24.",
+      "say": "And it's RARELY spent. A one wears out in about SEVEN years. This bill lasts TWENTY-FOUR."
+    },
+    {
+      "id": "abroad",
+      "text": "Most of them aren't even in America. By the Fed's estimate, up to 70% are held abroad.",
+      "say": "MOST of them aren't even in America. By the Fed's estimate, up to SEVENTY percent are held ABROAD."
+    },
+    {
+      "id": "reveal",
+      "text": "It's the $100 bill.",
+      "say": "It's the HUNDRED-dollar bill.",
+      "gap": 0
+    }
+  ],
+  "careful": "The reveal is which bill: the $100. It must not appear in the title, headline, description, thumbnail or on screen before the last beat; until then the winning bill is a generic bill with a gold '?' where its number would be. Left out on purpose because they let the viewer work the answer out: the value of the hundreds ($1.99 trillion, which divided by 19 billion notes gives $100). The 70% foreign share is an estimate (studies range about 60-70%), said as 'by the Fed's estimate, up to 70%'. Old lifespans (5.8/15.0 or 6.6/22.9 years) are outdated; the 2025 method gives 7.2 and 24.0 years. Bills are drawn generic: no portraits, seals or real artwork.",
+  "arithmetic": {
+    "total": "Federal Reserve notes in circulation at the end of 2024: 55.4 billion notes ($2,322.9 billion). Said 'about 55 billion'; the grid draws 55.4 bill icons, one per billion (55 whole, the last 40%).",
+    "ones": "$1 notes: about 14.8 billion (Treasury, March 31, 2025; the Fed's end-2024 volume is of the same size). Said 'about 15 billion', labelled 15 BILLION, drawn at 14.8.",
+    "hundreds": "$100 notes: 19.2 billion at the end of 2024 (18.9 billion end-2023). Said 'more than 19 billion', labelled 19 BILLION, drawn at 19.2. 19.2 / 14.8 = 1.30: 30% more hundreds than ones. 19.2 / 55.4 = 35% of all notes.",
+    "lifespan": "uscurrency.gov estimated lifespan (method updated 2025): $1 7.2 years, $100 24.0 years. Said 'about seven' and '24'; bars drawn at 7.2 and 24.0 years (34 px a year: 245 px and 816 px). 24.0 / 7.2 = 3.3 times as long.",
+    "abroad": "Fed IFDP 1387 (2024) estimate of the share of $100 notes held outside the US: about 70% (other estimates about 60%). Shown as 7 of 10 bills leaving the US on the globe.",
+    "scale": "Stacks: 34 px a billion notes ($1 14.8 -> 503 px, $100 19.2 -> 653 px)."
+  },
+  "notes": "Fast-flow build (2026-12-06): numbers come from the idea card (checked 2026-11-26 from search snippets) and were not re-verified on the web. Same date for the comparison: end of 2024 for the total and the hundreds; the ones count is the Treasury's March 31, 2025 figure. On screen (owner, 2026-11-22): no source line, no small print; the '?' stands inside the bill until the reveal.",
+  "sources": [
+    {
+      "claim": "Volume of $100 Federal Reserve notes in circulation: 19.2 billion at the end of 2024 (18.9 billion end-2023); value of $100 notes $1,988.8 billion in 2025.",
+      "url": "https://fred.stlouisfed.org/series/CURRVOL100",
+      "checked": "Idea card, 2026-11-26, from search snippets (FRED CURRVOL100, CURRVAL100; Federal Reserve 'Currency in Circulation: Volume')."
+    },
+    {
+      "claim": "Total Federal Reserve notes in circulation at the end of 2024: 55.4 billion notes worth $2,322.9 billion.",
+      "url": "https://www.federalreserve.gov/paymentsystems/coin_currcircvolume.htm",
+      "checked": "Idea card, 2026-11-26, from search snippets."
+    },
+    {
+      "claim": "About 14.8 billion $1 notes in circulation at March 31, 2025 (Treasury, Status Report of U.S. Government Currency).",
+      "url": "https://fiscal.treasury.gov/reports-statements/",
+      "checked": "Idea card, 2026-11-26, from search snippets."
+    },
+    {
+      "claim": "Estimated lifespan of Federal Reserve notes (method updated 2025): $1 7.2 years, $100 24.0 years.",
+      "url": "https://www.uscurrency.gov/life-cycle/data/circulation",
+      "checked": "Idea card, 2026-11-26, from search snippets."
+    },
+    {
+      "claim": "Federal Reserve research estimates that around 70% of $100 notes are held outside the United States (estimates range about 60-70%).",
+      "url": "https://www.federalreserve.gov/econres/ifdp/files/ifdp1387.pdf",
+      "checked": "Idea card: from the 2026-11-22 check of IFDP 1387 (2024), not re-opened."
+    }
+  ]
+}
