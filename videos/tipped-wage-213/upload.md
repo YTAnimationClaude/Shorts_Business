@@ -1,6 +1,6 @@
 # A waiter's federal minimum wage is $2.13 an hour
 
-Series: Where Your Money Goes. Made in the fast flow on 2026-12-06 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4), scheduled at the next free slot.
+Series: Where Your Money Goes. Made in the fast flow on 2026-12-06 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4), scheduled for 2026-12-10 11:00 CET; history id Q0RmEk1GOiTxi2nlnhRz. ElevenLabs cost: 593 characters of `say` text (estimate about 267 credits at 0.45 per character); the account showed 143,109 credits used this month after the take.
 
 ## Title
 - **A waiter's federal minimum wage is $2.13 an hour** (48 characters; the first spoken line)
