@@ -50,7 +50,7 @@ geography | https://claude.ai/artifact/CBrq1Dd8HPUdVDCCXQstxz | https://github.c
 inthistown | https://claude.ai/artifact/XPHg7v3okzHtiPhKtWRBxp | https://github.com/YTAnimationClaude/InThisTown | In This Town | inthistown
 glassgearbox | https://claude.ai/artifact/NRoFkSTE7KQf8kAwJ5c7fN | https://github.com/YTAnimationClaude/Shorts_HowItWorks | Glass Gearbox | glassgearbox
 lobebehold | https://claude.ai/artifact/S1GGvLjPdA89ZgwnWacQMF | https://github.com/YTAnimationClaude/Shorts_Pshychology | Lobe & Behold | lobebehold
-followthatdollar | https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN | https://github.com/YTAnimationClaude/Shorts_Business | Follow That Dollar | followthatdollar
+business | https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN | https://github.com/YTAnimationClaude/Shorts_Business | Follow That Dollar | followthatdollar
 These are the only boards you serve. The History board is closed (owner, 2026-12-03): never query its jobs, start or wake sessions for it, or queue checks on it.
 
 EACH SESSION: you were started by the "Idea Board launcher" for one round. Load the tools with ToolSearch query "select:mcp__claude-code-remote__create_session,mcp__claude-code-remote__list_sessions,mcp__claude-code-remote__send_message,mcp__claude-code-remote__archive_session,ArtifactData". If any is missing, reply with one line naming the missing ones and stop. Otherwise run one round, steps A to E, then step F. Run every Bash command in the repository.
