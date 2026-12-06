@@ -4,7 +4,7 @@
 
 The Idea Board is a page where the owner reviews video ideas for this channel: one tap to **Keep**, **★ Priority** or **Drop**. Claude sessions fill it with ideas and produce the kept ones. The owner works on the page; sessions work on its database with the `ArtifactData` tool (load it with ToolSearch: `select:ArtifactData`). The `idea-board` skill (`.claude/skills/idea-board/`) walks through each job step by step.
 
-**Automatic production (2026-11-26):** kept ideas are made automatically (free-voice draft, **Approve voice**, one ElevenLabs take, **Final check**, **Approve & publish**), with the statuses and fields in `ideas/AUTOMATION.md`, the complete instruction for those sessions; the shared Idea Board dispatcher (`ideas/DISPATCHER.md`) starts one worker session per job. A chat request such as "make the next 5" also queues builds through the board (the `idea-board` skill, Job 2), never the old manual draft flow. The board's page source is `ideas/idea-board.html`.
+**Automatic production, the fast flow (owner, 2026-12-06):** every kept idea is made automatically, voiced with one ElevenLabs take and published on YouTube the moment it is finished, with no review: the owner's **Keep** is the consent for the take and the yes to publish. The statuses and fields are in `ideas/AUTOMATION.md`, the complete instruction for those sessions; the shared Idea Board dispatcher (`ideas/DISPATCHER.md`) starts one worker session per job. (Until 2026-12-03 the channel had the review flow: free-voice draft, Approve voice, one take, Final check, Approve & publish.) A chat request such as "make the next 5" also queues builds through the board (the `idea-board` skill, Job 2), never the old manual draft flow. The board's page source is `ideas/idea-board.html`.
 
 ## The data
 
@@ -19,18 +19,21 @@ One collection, `ideas`, one document per idea. The document id is the idea's **
 | `why` | Claude | Why it can go viral: the proven pattern or comparable hit |
 | `source`, `source_url` | Claude | Where the main fact can be checked |
 | `seconds` | Claude | Expected length |
-| `rank` | Claude | Optional: lower = more promising; the board shows ideas to review in this order |
+| `rank` | Claude | 1 = most promising; the board shows To review in this order, and the automatic keep (from 2026-12-12) takes the lowest |
 | `added`, `added_by` | Claude | ISO time; the session that added it |
-| `status` | see below | `new`, `kept`, `dropped`, then the pipeline statuses in `ideas/AUTOMATION.md` (`in_production`, `voice_review`, `voicing`, `final_review`, `revising`, `publishing`), `published`; `draft` is legacy |
+| `status` | see below | `new`, `kept`, `dropped`, `in_production`, `published` (`ideas/AUTOMATION.md`); `voice_review`, `voicing`, `final_review`, `revising`, `publishing` and `draft` are from the old flows and no longer used |
 | `priority` | owner | `true` when starred |
-| `note`, `note_at` | owner | Free text for Claude: an angle, a change, why it was dropped. **Read it before making the video.** The board records when it was saved in `note_at`; the feedback learner reads every note (`ideas/AUTOMATION.md`, job `learn`). Messages for the owner go in `error`, not here. |
+| `note`, `note_at` | owner | Free text for Claude: an angle, a change, why it was dropped. **Read it before making the video.** The board records when it was saved in `note_at`; every build reads it and follows it. Messages for the owner go in `error`, not here. |
 | `decided`, `updated` | page / Claude | ISO times |
 | `branch` | Claude | The video's branch (`short-<slug>`) |
-| `video_url` | Claude | The published video |
+| `video_url`, `youtube_id`, `yt_title`, `publish_at`, `publish_at_utc` | Claude | The published video and when it went public (Central European time and UTC) |
+| `kept_by` | Claude | `"auto"` when the `check` job kept it (from 2026-12-12); absent when the owner did |
+| `error` | Claude | Anything the owner must read or decide, in plain words (shown on the card) |
+| `job`, `job_requested`, `worker`, `worker_started`, `heartbeat`, `progress`, `restarts`, `queue_failed`, `voice_take_started`, `upload_note`, `thumbnail_note` | board / Claude | The automatic job and the session doing it (`ideas/AUTOMATION.md`) |
 | `claimed_by`, `claimed_at`, `draft_url` | legacy | The earlier manual flow; the pipeline uses `worker`, `worker_started` and `preview_url` (`ideas/AUTOMATION.md`) |
 
-**Status flow:** `new` → owner: `kept` or `dropped` → automatic: `in_production` → owner: Approve voice (`voice_review`) → `voicing` → owner: Approve & publish (`final_review`) → `publishing` → `published` (details: `ideas/AUTOMATION.md`).
-- Only the owner moves an idea out of `new`, and only the owner drops or restores ideas. Claude never keeps, stars or drops an idea itself.
+**Status flow:** `new` → owner: Keep (the consent for the video's one ElevenLabs take and the yes to publish it) or Drop → `kept` → automatic: `in_production` (made, voiced, handed to the hub) → `published` (public at once) (details: `ideas/AUTOMATION.md`).
+- Only the owner moves an idea out of `new`, and only the owner drops or restores ideas, except the `check` job's automatic keep from 2026-12-12 (owner, 2026-12-06, as on Glass Gearbox and Lobe & Behold). Claude never stars or drops an idea itself.
 - Claude sets `new` (when adding); the pipeline statuses are set by the board and the worker sessions as `ideas/AUTOMATION.md` says. If a video cannot be made, write the reason in `error` (the owner sees it on the card); do not delete the idea.
 - Never delete documents: the board is the record of what was considered.
 
