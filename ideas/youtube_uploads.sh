@@ -29,7 +29,7 @@ attempt() {   # $1 = 4-second checks while waiting for the run to start, $2 = 5-
   [ "$st" = completed ] || { echo "The uploads run $run did not finish in time." >&2; return 1; }
   [ "$(gh api "repos/$repo/actions/runs/$run" --jq .conclusion)" = success ] || { echo "The uploads run $run did not succeed." >&2; return 1; }
   job=$(gh api "repos/$repo/actions/runs/$run/jobs" --jq '.jobs[0].id') || return 1
-  out=$(gh api "repos/$repo/actions/jobs/$job/logs" | grep -E "UPLOAD|videos$|not set up|ERROR" | sed -E 's/^[0-9TZ:.-]+ //') || true
+  out=$(gh api "repos/$repo/actions/jobs/$job/logs" | grep -E "UPLOAD|STATS|TEXT|videos$|not set up|ERROR" | sed -E 's/^[0-9TZ:.-]+ //') || true
   [ -n "$out" ] || { echo "The uploads run $run printed no list." >&2; return 1; }
   printf '%s\n' "$out"
 }
