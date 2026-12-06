@@ -34,7 +34,7 @@
     {
       "id": "rent",
       "text": "$2.39 covers rent, delivery app fees, marketing and the lights.",
-      "say": "Two thirty-nine covers rent, delivery app fees, marketing and the lights."
+      "say": "Two dollars thirty-nine covers rent, delivery app fees, marketing and the lights."
     },
     {
       "id": "office",
@@ -75,5 +75,12 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm",
       "checked": "From the structure of Chipotle's annual reports as known to this session (fast flow, no web check)."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "bxDkws3VNNnZtB3gj3YT",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-12-06 in the fast flow (the owner's Keep). Saved in narration/ and in the account history as bxDkws3VNNnZtB3gj3YT: rebuild with `pipeline/build.sh videos/chipotle-bowl-food-cost --no-tts`. Do not generate it again."
 }

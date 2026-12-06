@@ -1,6 +1,6 @@
 # How much of a $12 Chipotle bowl is the food?
 
-Series: Where Your Money Goes. Made in the fast flow on 2026-12-06 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4).
+Series: Where Your Money Goes. Made in the fast flow on 2026-12-06 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4), history id bxDkws3VNNnZtB3gj3YT. ElevenLabs cost: 615 characters of `say` text (estimate about 277 credits at 0.45 per character); the account showed 142,547 credits used this month after the take.
 
 ## Title
 - **How much of a $12 Chipotle bowl is the food?** (44 characters; the first spoken line)
