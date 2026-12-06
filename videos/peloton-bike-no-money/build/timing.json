@@ -1,0 +1,509 @@
+{
+ "duration": 31.536,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "fXlzZTWR4YdpQqbfCvE6",
+ "tempo_factor": 1.049,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Peloton's famous bike makes it almost no money.",
+   "start": 0.1,
+   "end": 3.113,
+   "words": [
+    {
+     "w": "Peloton's",
+     "t": 0.1,
+     "end": 0.825
+    },
+    {
+     "w": "famous",
+     "t": 0.825,
+     "end": 1.244
+    },
+    {
+     "w": "bike",
+     "t": 1.244,
+     "end": 1.626
+    },
+    {
+     "w": "makes",
+     "t": 1.626,
+     "end": 1.854
+    },
+    {
+     "w": "it",
+     "t": 1.854,
+     "end": 2.007
+    },
+    {
+     "w": "almost",
+     "t": 2.007,
+     "end": 2.465
+    },
+    {
+     "w": "no",
+     "t": 2.465,
+     "end": 2.694
+    },
+    {
+     "w": "money.",
+     "t": 2.694,
+     "end": 3.113
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "Peloton sells the bike, a treadmill and a rower, then charges a monthly membership for the classes.",
+   "start": 3.228,
+   "end": 8.424,
+   "words": [
+    {
+     "w": "Peloton",
+     "t": 3.228,
+     "end": 3.723
+    },
+    {
+     "w": "sells",
+     "t": 3.723,
+     "end": 4.029
+    },
+    {
+     "w": "the",
+     "t": 4.029,
+     "end": 4.257
+    },
+    {
+     "w": "bike,",
+     "t": 4.257,
+     "end": 4.601
+    },
+    {
+     "w": "a",
+     "t": 4.601,
+     "end": 4.715
+    },
+    {
+     "w": "treadmill",
+     "t": 4.715,
+     "end": 5.287
+    },
+    {
+     "w": "and",
+     "t": 5.287,
+     "end": 5.44
+    },
+    {
+     "w": "a",
+     "t": 5.44,
+     "end": 5.516
+    },
+    {
+     "w": "rower,",
+     "t": 5.516,
+     "end": 6.031
+    },
+    {
+     "w": "then",
+     "t": 6.031,
+     "end": 6.336
+    },
+    {
+     "w": "charges",
+     "t": 6.336,
+     "end": 6.603
+    },
+    {
+     "w": "a",
+     "t": 6.603,
+     "end": 6.794
+    },
+    {
+     "w": "monthly",
+     "t": 6.794,
+     "end": 7.29
+    },
+    {
+     "w": "membership",
+     "t": 7.29,
+     "end": 7.557
+    },
+    {
+     "w": "for",
+     "t": 7.557,
+     "end": 7.671
+    },
+    {
+     "w": "the",
+     "t": 7.671,
+     "end": 8.205
+    },
+    {
+     "w": "classes.",
+     "t": 8.205,
+     "end": 8.424
+    }
+   ]
+  },
+  {
+   "id": "sales",
+   "text": "In fiscal 2025, those machines sold about $818 million worth.",
+   "start": 8.501,
+   "end": 13.545,
+   "words": [
+    {
+     "w": "In",
+     "t": 8.501,
+     "end": 8.653
+    },
+    {
+     "w": "fiscal",
+     "t": 8.653,
+     "end": 9.368
+    },
+    {
+     "w": "2025,",
+     "t": 9.368,
+     "end": 10.083
+    },
+    {
+     "w": "those",
+     "t": 10.083,
+     "end": 10.312
+    },
+    {
+     "w": "machines",
+     "t": 10.312,
+     "end": 10.846
+    },
+    {
+     "w": "sold",
+     "t": 10.846,
+     "end": 11.151
+    },
+    {
+     "w": "about",
+     "t": 11.151,
+     "end": 11.838
+    },
+    {
+     "w": "$818",
+     "t": 11.838,
+     "end": 12.524
+    },
+    {
+     "w": "million",
+     "t": 12.524,
+     "end": 13.516
+    },
+    {
+     "w": "worth.",
+     "t": 13.516,
+     "end": 13.545
+    }
+   ]
+  },
+  {
+   "id": "kept",
+   "text": "After the cost of building and delivering them, Peloton kept just $111 million.",
+   "start": 13.659,
+   "end": 18.246,
+   "words": [
+    {
+     "w": "After",
+     "t": 13.659,
+     "end": 13.85
+    },
+    {
+     "w": "the",
+     "t": 13.85,
+     "end": 14.002
+    },
+    {
+     "w": "cost",
+     "t": 14.002,
+     "end": 14.308
+    },
+    {
+     "w": "of",
+     "t": 14.308,
+     "end": 14.613
+    },
+    {
+     "w": "building",
+     "t": 14.613,
+     "end": 14.803
+    },
+    {
+     "w": "and",
+     "t": 14.803,
+     "end": 14.918
+    },
+    {
+     "w": "delivering",
+     "t": 14.918,
+     "end": 15.376
+    },
+    {
+     "w": "them,",
+     "t": 15.376,
+     "end": 15.681
+    },
+    {
+     "w": "Peloton",
+     "t": 15.681,
+     "end": 16.291
+    },
+    {
+     "w": "kept",
+     "t": 16.291,
+     "end": 16.52
+    },
+    {
+     "w": "just",
+     "t": 16.52,
+     "end": 17.13
+    },
+    {
+     "w": "$111",
+     "t": 17.13,
+     "end": 17.74
+    },
+    {
+     "w": "million.",
+     "t": 17.74,
+     "end": 18.246
+    }
+   ]
+  },
+  {
+   "id": "cents",
+   "text": "That's less than 14 cents on every dollar.",
+   "start": 18.284,
+   "end": 20.877,
+   "words": [
+    {
+     "w": "That's",
+     "t": 18.284,
+     "end": 18.627
+    },
+    {
+     "w": "less",
+     "t": 18.627,
+     "end": 18.856
+    },
+    {
+     "w": "than",
+     "t": 18.856,
+     "end": 19.218
+    },
+    {
+     "w": "14",
+     "t": 19.218,
+     "end": 19.581
+    },
+    {
+     "w": "cents",
+     "t": 19.581,
+     "end": 19.924
+    },
+    {
+     "w": "on",
+     "t": 19.924,
+     "end": 20.115
+    },
+    {
+     "w": "every",
+     "t": 20.115,
+     "end": 20.382
+    },
+    {
+     "w": "dollar.",
+     "t": 20.382,
+     "end": 20.877
+    }
+   ]
+  },
+  {
+   "id": "total",
+   "text": "Counted the same way, the whole company kept $1.27 billion.",
+   "start": 20.916,
+   "end": 24.997,
+   "words": [
+    {
+     "w": "Counted",
+     "t": 20.916,
+     "end": 21.221
+    },
+    {
+     "w": "the",
+     "t": 21.221,
+     "end": 21.373
+    },
+    {
+     "w": "same",
+     "t": 21.373,
+     "end": 21.678
+    },
+    {
+     "w": "way,",
+     "t": 21.678,
+     "end": 22.107
+    },
+    {
+     "w": "the",
+     "t": 22.107,
+     "end": 22.26
+    },
+    {
+     "w": "whole",
+     "t": 22.26,
+     "end": 22.718
+    },
+    {
+     "w": "company",
+     "t": 22.718,
+     "end": 23.099
+    },
+    {
+     "w": "kept",
+     "t": 23.099,
+     "end": 23.748
+    },
+    {
+     "w": "$1.27",
+     "t": 23.748,
+     "end": 24.396
+    },
+    {
+     "w": "billion.",
+     "t": 24.396,
+     "end": 24.997
+    }
+   ]
+  },
+  {
+   "id": "rest",
+   "text": "The rest didn't come from a machine at all.",
+   "start": 25.035,
+   "end": 26.97,
+   "words": [
+    {
+     "w": "The",
+     "t": 25.035,
+     "end": 25.225
+    },
+    {
+     "w": "rest",
+     "t": 25.225,
+     "end": 25.416
+    },
+    {
+     "w": "didn't",
+     "t": 25.416,
+     "end": 25.721
+    },
+    {
+     "w": "come",
+     "t": 25.721,
+     "end": 25.874
+    },
+    {
+     "w": "from",
+     "t": 25.874,
+     "end": 26.026
+    },
+    {
+     "w": "a",
+     "t": 26.026,
+     "end": 26.103
+    },
+    {
+     "w": "machine",
+     "t": 26.103,
+     "end": 26.446
+    },
+    {
+     "w": "at",
+     "t": 26.446,
+     "end": 26.637
+    },
+    {
+     "w": "all.",
+     "t": 26.637,
+     "end": 26.97
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Of every dollar Peloton kept, the monthly membership brought in 91 cents.",
+   "start": 27.009,
+   "end": 31.404,
+   "words": [
+    {
+     "w": "Of",
+     "t": 27.009,
+     "end": 27.237
+    },
+    {
+     "w": "every",
+     "t": 27.237,
+     "end": 27.504
+    },
+    {
+     "w": "dollar",
+     "t": 27.504,
+     "end": 27.848
+    },
+    {
+     "w": "Peloton",
+     "t": 27.848,
+     "end": 28.382
+    },
+    {
+     "w": "kept,",
+     "t": 28.382,
+     "end": 28.744
+    },
+    {
+     "w": "the",
+     "t": 28.744,
+     "end": 29.087
+    },
+    {
+     "w": "monthly",
+     "t": 29.087,
+     "end": 29.545
+    },
+    {
+     "w": "membership",
+     "t": 29.545,
+     "end": 29.85
+    },
+    {
+     "w": "brought",
+     "t": 29.85,
+     "end": 30.155
+    },
+    {
+     "w": "in",
+     "t": 30.155,
+     "end": 30.556
+    },
+    {
+     "w": "91",
+     "t": 30.556,
+     "end": 30.956
+    },
+    {
+     "w": "cents.",
+     "t": 30.956,
+     "end": 31.404
+    }
+   ]
+  }
+ ]
+}
