@@ -1,6 +1,6 @@
 # One food is illegal to trade on Wall Street
 
-Series: The Scheme. Made in the fast flow on 2026-12-06 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4).
+Series: The Scheme. Made in the fast flow on 2026-12-06 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4), history id dOyq5ViAoeqwxLrRcYmI. Scheduled for 2026-12-10 03:00 CET.
 
 ## Title
 - **One food is illegal to trade on Wall Street** (43 characters; the first spoken line)
@@ -26,6 +26,8 @@ If YouTube refuses the custom thumbnail: the frame at 1.6 s (the "?" sack under 
 - The 30 million pounds, $2.75 and 10 cents come from later accounts of the corner (Wikipedia, Time-era reports), not the statute; "about" is said for both, and "made millions" is said as "reportedly". The traders are not named.
 - "Wall Street" is figurative (the title on the card): onion futures traded on the Chicago Mercantile Exchange, and the script says "in Chicago".
 - Fast flow: numbers taken from the idea card, not re-verified on the web.
+- Final voice: Brian, one take, natural 150 wpm, pauses trimmed and x1.08 tempo to 184 words per minute; 36.8 s, -14.2 LUFS, text match 1.00; the last sound ends about 0.2 s before the end of the video.
+- ElevenLabs cost: 661 characters of `say` text (estimate about 300 credits at 0.45 per character); the account showed 142,547 credits used this month after the take.
 
 ## Sources (summary)
 Onion Futures Act, Pub. L. 85-839 (August 28, 1958), 7 U.S.C. 13-1 (govinfo.gov); CFTC history of pre-CFTC futures regulation; Wikipedia, "Onion Futures Act" (the 1955-56 corner and crash). Full list in `script.json`.
