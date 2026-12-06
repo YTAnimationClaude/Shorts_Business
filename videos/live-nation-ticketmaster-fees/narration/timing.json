@@ -1,5 +1,5 @@
 {
- "duration": 30.832,
+ "duration": 30.7,
  "wpm": 184,
  "engine": "elevenlabs",
  "take": 1,
@@ -408,7 +408,7 @@
    "id": "reveal",
    "text": "Ticketmaster's 12 cents made $1.1 billion of it, nearly half of all its profit.",
    "start": 25.92,
-   "end": 30.752,
+   "end": 30.6,
    "words": [
     {
      "w": "Ticketmaster's",
@@ -478,9 +478,10 @@
     {
      "w": "profit.",
      "t": 30.172,
-     "end": 30.752
+     "end": 30.6
     }
    ]
   }
- ]
+ ],
+ "trim_note": "2026-12-06: silent tail cut so the video ends 0.16 s after the audible end of 'profit' (30.54 s); the take itself is unchanged."
 }
