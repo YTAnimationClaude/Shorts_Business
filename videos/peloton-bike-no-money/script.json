@@ -1,0 +1,70 @@
+{
+  "title": "Peloton's famous bike makes it almost no money",
+  "series": "The Real Business",
+  "idea": "peloton-bike-no-money",
+  "headline": [
+    "PELOTON'S BIKE",
+    "MAKES ALMOST NO MONEY"
+  ],
+  "reveal": "Of every dollar of gross profit Peloton kept in fiscal 2025, the monthly membership brought in 91 cents.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Peloton's famous bike makes it almost no money.",
+      "say": "Peloton's famous bike makes it almost NO money."
+    },
+    {
+      "id": "how",
+      "text": "Peloton sells the bike, a treadmill and a rower, then charges a monthly membership for the classes.",
+      "say": "Peloton sells the bike, a treadmill and a rower, then charges a MONTHLY membership for the classes."
+    },
+    {
+      "id": "sales",
+      "text": "In fiscal 2025, those machines sold about $818 million worth.",
+      "say": "In fiscal twenty twenty-five, those machines sold about eight hundred eighteen MILLION dollars' worth."
+    },
+    {
+      "id": "kept",
+      "text": "After the cost of building and delivering them, Peloton kept just $111 million.",
+      "say": "After the cost of building and delivering them, Peloton kept just one hundred eleven MILLION."
+    },
+    {
+      "id": "cents",
+      "text": "That's less than 14 cents on every dollar.",
+      "say": "That's less than FOURTEEN cents on every dollar."
+    },
+    {
+      "id": "total",
+      "text": "Counted the same way, the whole company kept $1.27 billion.",
+      "say": "Counted the same way, the WHOLE company kept one point two seven BILLION."
+    },
+    {
+      "id": "rest",
+      "text": "The rest didn't come from a machine at all.",
+      "say": "The rest didn't come from a machine AT ALL."
+    },
+    {
+      "id": "reveal",
+      "text": "Of every dollar Peloton kept, the monthly membership brought in 91 cents.",
+      "say": "Of every dollar Peloton kept, the monthly membership brought in NINETY-ONE cents.",
+      "gap": 0
+    }
+  ],
+  "notes": [
+    "Fiscal 2025 = Peloton's year ended June 30, 2025. 'Kept' means gross profit: revenue minus the cost of revenue (building, delivering and, for the membership, content and streaming costs). It is NOT net profit: Peloton still had an operating and a net loss in fiscal 2025, so the script never says the membership makes Peloton 'profitable'. Beat 'total' says 'counted the same way' so the $1.27 billion is read as the same measure.",
+    "'Those machines' = Peloton's Connected Fitness Products segment (Bike, Bike+, Tread, Tread+, Row and accessories). Its revenue is not quoted on the idea card; it is derived from the reported gross profit and margin: 111.2 / 0.136 = $817.6 million, spoken as 'about $818 million'. The membership's implied revenue (1,157.1 / 0.691 = $1,674.5 million) is not used in the video.",
+    "'Less than 14 cents on every dollar' = the Connected Fitness Products gross margin, 13.6%.",
+    "'91 cents': Subscription gross profit $1,157.1 million / total gross profit $1,268.3 million = 91.23%. Check: 111.2 + 1,157.1 = 1,268.3, so 'the rest' of the company's gross profit is exactly the subscription segment. Hardware's share: 111.2 / 1,268.3 = 8.77%.",
+    "The membership price is deliberately not stated (Peloton changed its prices in 2025).",
+    "Fast flow (2026-12-06): figures taken from the idea card ('checked', read from search-result extracts of the 10-K and the fiscal 2025 results release by the session that wrote the idea); not re-verified on the web in this build. Every ratio above was recomputed here."
+  ],
+  "sources": [
+    {
+      "claim": "Peloton fiscal 2025 (year ended June 30, 2025): Connected Fitness Products gross profit $111.2 million (fiscal 2024: $48.8 million), gross margin 13.6%; Subscription gross profit $1,157.1 million, gross margin 69.1%; total gross profit $1,268.3 million; total revenue $2,490.8 million.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639825/000163982525000138/pton-20250630.htm",
+      "checked": "Peloton Interactive, Form 10-K for fiscal 2025; figures from the idea card (read from search-result extracts of the filing on 2026-11-26)."
+    }
+  ]
+}
