@@ -27,3 +27,6 @@ By the World Gold Council's count for the end of 2025, about 97,645 of the 219,8
 - World Gold Council (Metals Focus), above-ground stocks, 2026: about 224,200 tonnes at end-Q3 2026; 219,891 t at end-2025, jewelry 97,645 t (44%).
 - Gold density 19.32 g/cm3.
 - Official Baseball Rules: 90 feet between the bases.
+
+## Voice
+- ElevenLabs, Brian (eleven_v4), one take on 2026-12-06 (the owner's Keep is the consent): history id O9mAMcWYmV9uwCjWZIaa. 566 characters, estimate about 255 credits (0.45 per character). Natural pace 159 wpm; pauses trimmed and one x1.04 tempo step to 184 wpm.
