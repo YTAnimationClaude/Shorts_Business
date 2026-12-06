@@ -2,9 +2,17 @@
   "title": "The real inventor of Monopoly was paid just $500",
   "series": "The Deal",
   "idea": "monopoly-inventor-paid-500",
-  "headline": ["THE REAL INVENTOR OF MONOPOLY", "WAS PAID JUST $500"],
+  "headline": [
+    "THE REAL INVENTOR OF MONOPOLY",
+    "WAS PAID JUST $500"
+  ],
   "reveal": "And she had designed it as a warning: a monopoly makes one player rich, and everyone else broke.",
   "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board, 2026-11-30.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (history_id): rebuild from it for free.",
+  "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
@@ -79,5 +87,6 @@
       "checked": "2026-11-30 via web search: Wikipedia 'The Landlord's Game', Public Domain Review, Smithsonian Magazine ('Monopoly was designed to teach the 99% about income inequality'), The Guardian (2015)."
     }
   ],
-  "notes": "Arithmetic: no ratios are spoken. $500 against Darrow's royalties: his total is not documented as a figure ('a millionaire' only), so no quantities are drawn against each other: the $500 is a cheque, Darrow's money a top hat with MILLIONAIRE, the 275 million a counter. 1904 patent to the 1935 sale = 31 years (not said). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands inside the picture (the middle of her board) until the reveal."
+  "notes": "Arithmetic: no ratios are spoken. $500 against Darrow's royalties: his total is not documented as a figure ('a millionaire' only), so no quantities are drawn against each other: the $500 is a cheque, Darrow's money a top hat with MILLIONAIRE, the 275 million a counter. 1904 patent to the 1935 sale = 31 years (not said). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands inside the picture (the middle of her board) until the reveal.",
+  "history_id": "QFIEraCDufHjdRhhWRz9"
 }
