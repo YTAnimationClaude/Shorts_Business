@@ -7,10 +7,15 @@
     "FITS INSIDE ONE SIDE BUSINESS"
   ],
   "reveal": "The side business is the Macy's credit card: Citibank runs it and paid Macy's $669 million in fiscal 2025, more than Macy's whole $642 million net income.",
-  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, then scheduled.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice_note": "Channel voice: Brian (ElevenLabs, eleven_v4), one take paid by the owner's Keep. After the take, build only with --no-tts; rebuild free from history_id.",
+  "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.12,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
