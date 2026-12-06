@@ -102,7 +102,7 @@ a { color: var(--accent) }
 <script>
 const BOARD = { channel: "Business", repo: "YTAnimationClaude/Shorts_Business", url: "https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN",
   labels: { summary: "What it's about", hook: "Hook (first line)", reveal: "Reveal at the end", why: "Why it can go viral" } /*LABELS*/,
-  auto: { threshold: 1, cap: 6, working: 6, refillAt: 50, refillAdd: 50, skipVoice: true, fast: true, immediate: true } /*AUTO*/ };
+  auto: { threshold: 1, cap: 6, working: 6, refillAt: 50, refillAdd: 50, skipVoice: true, fast: true, slots: "03:00, 11:00 or 19:00" } /*AUTO*/ };
 const PIPE = BOARD.auto && BOARD.auto.fast ? ["in_production"] : ["in_production", "voicing", "revising", "publishing"];
 const STATUSES = BOARD.auto && BOARD.auto.fast ? [
   ["new", "To review"], ["kept", "Kept"], ["pipeline", "Being made"], ["scheduled", "Scheduled"],
@@ -533,7 +533,7 @@ function renderStart() {
   p.textContent = "";
   if (BOARD.auto) {
     const waiting = kept.filter(i => !i.job && !i.error).length, need = Math.max(0, BOARD.auto.threshold - waiting);
-    if (BOARD.auto.fast && BOARD.auto.immediate) p.append(el("strong", null, "Automatic production is on"), el("div", "sub", `Every kept idea is made by Claude, voiced with one ElevenLabs take (your Keep pays for it) and published on YouTube as soon as it is done. Up to ${BOARD.auto.working} are made at once; ${waiting} waiting.`));
+    if (BOARD.auto.fast && BOARD.auto.slots) p.append(el("strong", null, "Automatic production is on"), el("div", "sub", `Every kept idea is made by Claude, voiced with one ElevenLabs take (your Keep pays for it) and scheduled on YouTube at the next free slot: ${BOARD.auto.slots} Central European time, one video every 8 hours. Up to ${BOARD.auto.working} are made at once; ${waiting} waiting.`));
     else if (BOARD.auto.fast) p.append(el("strong", null, "Automatic production is on"), el("div", "sub", `Every kept idea is made by Claude, voiced with one ElevenLabs take (your Keep pays for it) and scheduled on YouTube at the next free slot: 18:00, 02:00 or 10:00 Central European time (the channel's first video goes out at once). Up to ${BOARD.auto.working} are made at once; ${waiting} waiting.`));
     else p.append(el("strong", null, "Automatic production is on"), el("div", "sub", need ? `${waiting} kept. Claude starts making videos when ${BOARD.auto.threshold} are kept (${need} more). Up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once. Drafts arrive in Approve voice.` : `${waiting} kept ideas are waiting for a free place (up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once).`));
     const go = el("button", "btn primary", "Start now"); go.type = "button"; go.disabled = !waiting;
