@@ -1,0 +1,534 @@
+{
+ "duration": 32.856,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "POZMMXkknmwahNiaH4jW",
+ "tempo_factor": 1.079,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "MoviePass let you see a movie every day for $9.95 a month.",
+   "start": 0.1,
+   "end": 3.892,
+   "words": [
+    {
+     "w": "MoviePass",
+     "t": 0.1,
+     "end": 0.693
+    },
+    {
+     "w": "let",
+     "t": 0.693,
+     "end": 0.842
+    },
+    {
+     "w": "you",
+     "t": 0.842,
+     "end": 0.99
+    },
+    {
+     "w": "see",
+     "t": 0.99,
+     "end": 1.138
+    },
+    {
+     "w": "a",
+     "t": 1.138,
+     "end": 1.287
+    },
+    {
+     "w": "movie",
+     "t": 1.287,
+     "end": 1.806
+    },
+    {
+     "w": "every",
+     "t": 1.806,
+     "end": 2.103
+    },
+    {
+     "w": "day",
+     "t": 2.103,
+     "end": 2.529
+    },
+    {
+     "w": "for",
+     "t": 2.529,
+     "end": 2.956
+    },
+    {
+     "w": "$9.95",
+     "t": 2.956,
+     "end": 3.382
+    },
+    {
+     "w": "a",
+     "t": 3.382,
+     "end": 3.531
+    },
+    {
+     "w": "month.",
+     "t": 3.531,
+     "end": 3.892
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "You paid MoviePass. MoviePass paid the theater full price for every ticket.",
+   "start": 4.04,
+   "end": 8.482,
+   "words": [
+    {
+     "w": "You",
+     "t": 4.04,
+     "end": 4.189
+    },
+    {
+     "w": "paid",
+     "t": 4.189,
+     "end": 4.486
+    },
+    {
+     "w": "MoviePass.",
+     "t": 4.486,
+     "end": 5.283
+    },
+    {
+     "w": "MoviePass",
+     "t": 5.283,
+     "end": 5.95
+    },
+    {
+     "w": "paid",
+     "t": 5.95,
+     "end": 6.136
+    },
+    {
+     "w": "the",
+     "t": 6.136,
+     "end": 6.247
+    },
+    {
+     "w": "theater",
+     "t": 6.247,
+     "end": 6.692
+    },
+    {
+     "w": "full",
+     "t": 6.692,
+     "end": 6.989
+    },
+    {
+     "w": "price",
+     "t": 6.989,
+     "end": 7.517
+    },
+    {
+     "w": "for",
+     "t": 7.517,
+     "end": 7.814
+    },
+    {
+     "w": "every",
+     "t": 7.814,
+     "end": 8.037
+    },
+    {
+     "w": "ticket.",
+     "t": 8.037,
+     "end": 8.482
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "text": "The average ticket cost about $9. See two movies and MoviePass lost money on you.",
+   "start": 8.565,
+   "end": 13.479,
+   "words": [
+    {
+     "w": "The",
+     "t": 8.565,
+     "end": 8.713
+    },
+    {
+     "w": "average",
+     "t": 8.713,
+     "end": 9.01
+    },
+    {
+     "w": "ticket",
+     "t": 9.01,
+     "end": 9.307
+    },
+    {
+     "w": "cost",
+     "t": 9.307,
+     "end": 9.604
+    },
+    {
+     "w": "about",
+     "t": 9.604,
+     "end": 10.197
+    },
+    {
+     "w": "$9.",
+     "t": 10.197,
+     "end": 10.79
+    },
+    {
+     "w": "See",
+     "t": 10.79,
+     "end": 11.087
+    },
+    {
+     "w": "two",
+     "t": 11.087,
+     "end": 11.31
+    },
+    {
+     "w": "movies",
+     "t": 11.31,
+     "end": 11.847
+    },
+    {
+     "w": "and",
+     "t": 11.847,
+     "end": 11.996
+    },
+    {
+     "w": "MoviePass",
+     "t": 11.996,
+     "end": 12.663
+    },
+    {
+     "w": "lost",
+     "t": 12.663,
+     "end": 12.96
+    },
+    {
+     "w": "money",
+     "t": 12.96,
+     "end": 13.182
+    },
+    {
+     "w": "on",
+     "t": 13.182,
+     "end": 13.331
+    },
+    {
+     "w": "you.",
+     "t": 13.331,
+     "end": 13.479
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "text": "In under a year more than 3 million people signed up.",
+   "start": 13.618,
+   "end": 16.585,
+   "words": [
+    {
+     "w": "In",
+     "t": 13.618,
+     "end": 13.841
+    },
+    {
+     "w": "under",
+     "t": 13.841,
+     "end": 14.1
+    },
+    {
+     "w": "a",
+     "t": 14.1,
+     "end": 14.286
+    },
+    {
+     "w": "year",
+     "t": 14.286,
+     "end": 14.731
+    },
+    {
+     "w": "more",
+     "t": 14.731,
+     "end": 14.879
+    },
+    {
+     "w": "than",
+     "t": 14.879,
+     "end": 15.176
+    },
+    {
+     "w": "3",
+     "t": 15.176,
+     "end": 15.473
+    },
+    {
+     "w": "million",
+     "t": 15.473,
+     "end": 15.769
+    },
+    {
+     "w": "people",
+     "t": 15.769,
+     "end": 16.066
+    },
+    {
+     "w": "signed",
+     "t": 16.066,
+     "end": 16.363
+    },
+    {
+     "w": "up.",
+     "t": 16.363,
+     "end": 16.585
+    }
+   ]
+  },
+  {
+   "id": "burn",
+   "text": "Its owner was burning about $21.7 million a month.",
+   "start": 16.696,
+   "end": 20.405,
+   "words": [
+    {
+     "w": "Its",
+     "t": 16.696,
+     "end": 17.03
+    },
+    {
+     "w": "owner",
+     "t": 17.03,
+     "end": 17.216
+    },
+    {
+     "w": "was",
+     "t": 17.216,
+     "end": 17.475
+    },
+    {
+     "w": "burning",
+     "t": 17.475,
+     "end": 17.809
+    },
+    {
+     "w": "about",
+     "t": 17.809,
+     "end": 18.588
+    },
+    {
+     "w": "$21.7",
+     "t": 18.588,
+     "end": 19.367
+    },
+    {
+     "w": "million",
+     "t": 19.367,
+     "end": 19.96
+    },
+    {
+     "w": "a",
+     "t": 19.96,
+     "end": 20.108
+    },
+    {
+     "w": "month.",
+     "t": 20.108,
+     "end": 20.405
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "text": "Then, the FTC says, it went after its own customers.",
+   "start": 20.581,
+   "end": 24.003,
+   "words": [
+    {
+     "w": "Then,",
+     "t": 20.581,
+     "end": 21.1
+    },
+    {
+     "w": "the",
+     "t": 21.1,
+     "end": 21.471
+    },
+    {
+     "w": "FTC",
+     "t": 21.471,
+     "end": 21.842
+    },
+    {
+     "w": "says,",
+     "t": 21.842,
+     "end": 22.334
+    },
+    {
+     "w": "it",
+     "t": 22.334,
+     "end": 22.482
+    },
+    {
+     "w": "went",
+     "t": 22.482,
+     "end": 22.63
+    },
+    {
+     "w": "after",
+     "t": 22.63,
+     "end": 22.964
+    },
+    {
+     "w": "its",
+     "t": 22.964,
+     "end": 23.15
+    },
+    {
+     "w": "own",
+     "t": 23.15,
+     "end": 23.372
+    },
+    {
+     "w": "customers.",
+     "t": 23.372,
+     "end": 24.003
+    }
+   ]
+  },
+  {
+   "id": "stubs",
+   "text": "Some had to photograph every ticket stub.",
+   "start": 24.169,
+   "end": 26.172,
+   "words": [
+    {
+     "w": "Some",
+     "t": 24.169,
+     "end": 24.392
+    },
+    {
+     "w": "had",
+     "t": 24.392,
+     "end": 24.54
+    },
+    {
+     "w": "to",
+     "t": 24.54,
+     "end": 24.689
+    },
+    {
+     "w": "photograph",
+     "t": 24.689,
+     "end": 25.282
+    },
+    {
+     "w": "every",
+     "t": 25.282,
+     "end": 25.505
+    },
+    {
+     "w": "ticket",
+     "t": 25.505,
+     "end": 25.801
+    },
+    {
+     "w": "stub.",
+     "t": 25.801,
+     "end": 26.172
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "And for 75,000 of its most frequent users, it reset their passwords, falsely claiming suspicious activity.",
+   "start": 26.293,
+   "end": 32.709,
+   "words": [
+    {
+     "w": "And",
+     "t": 26.293,
+     "end": 26.441
+    },
+    {
+     "w": "for",
+     "t": 26.441,
+     "end": 27.071
+    },
+    {
+     "w": "75,000",
+     "t": 27.071,
+     "end": 27.702
+    },
+    {
+     "w": "of",
+     "t": 27.702,
+     "end": 27.85
+    },
+    {
+     "w": "its",
+     "t": 27.85,
+     "end": 27.999
+    },
+    {
+     "w": "most",
+     "t": 27.999,
+     "end": 28.221
+    },
+    {
+     "w": "frequent",
+     "t": 28.221,
+     "end": 28.592
+    },
+    {
+     "w": "users,",
+     "t": 28.592,
+     "end": 29.13
+    },
+    {
+     "w": "it",
+     "t": 29.13,
+     "end": 29.278
+    },
+    {
+     "w": "reset",
+     "t": 29.278,
+     "end": 29.723
+    },
+    {
+     "w": "their",
+     "t": 29.723,
+     "end": 29.872
+    },
+    {
+     "w": "passwords,",
+     "t": 29.872,
+     "end": 30.613
+    },
+    {
+     "w": "falsely",
+     "t": 30.613,
+     "end": 31.133
+    },
+    {
+     "w": "claiming",
+     "t": 31.133,
+     "end": 31.578
+    },
+    {
+     "w": "suspicious",
+     "t": 31.578,
+     "end": 32.171
+    },
+    {
+     "w": "activity.",
+     "t": 32.171,
+     "end": 32.709
+    }
+   ]
+  }
+ ]
+}

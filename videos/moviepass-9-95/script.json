@@ -2,12 +2,15 @@
   "title": "MoviePass let you see a movie every day for $9.95",
   "series": "The Scheme",
   "idea": "moviepass-9-95",
-  "headline": ["MOVIEPASS: A MOVIE A DAY", "FOR $9.95 A MONTH"],
+  "headline": [
+    "MOVIEPASS: A MOVIE A DAY",
+    "FOR $9.95 A MONTH"
+  ],
   "reveal": "For 75,000 of its most frequent users, it reset their passwords, falsely claiming suspicious activity (the FTC's allegation).",
-  "status": "Free-voice draft (Kokoro) for the owner's Approve voice on the Idea Board.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
@@ -79,5 +82,11 @@
       "checked": "2026-12-03 via web search summaries of the FTC complaint PDF and press releases, Hunton, Variety, Deseret News and Complex; ftc.gov could not be opened from this environment."
     }
   ],
-  "notes": "Arithmetic: two tickets at the 2018 average $9.11 = $18.22 against a $9.95 month: $8.27 short (the bar in beat 3 is drawn to that scale: month 9.95, each ticket 9.11). $9.95 - $9.11 = $0.84 left after one movie. 3 million subscribers by June 13, 2018, the $9.95 price began August 15, 2017: about 10 months. MoviePass is named as plain text; the pass card, tickets, theater and phone are generic drawings (no logos). On screen: no source line, no small print; the 75,000, the password and 'suspicious activity' appear only in the last beat."
+  "notes": "Arithmetic: two tickets at the 2018 average $9.11 = $18.22 against a $9.95 month: $8.27 short (the bar in beat 3 is drawn to that scale: month 9.95, each ticket 9.11). $9.95 - $9.11 = $0.84 left after one movie. 3 million subscribers by June 13, 2018, the $9.95 price began August 15, 2017: about 10 months. MoviePass is named as plain text; the pass card, tickets, theater and phone are generic drawings (no logos). On screen: no source line, no small print; the 75,000, the password and 'suspicious activity' appear only in the last beat.",
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "POZMMXkknmwahNiaH4jW"
 }
