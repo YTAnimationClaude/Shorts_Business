@@ -1,8 +1,8 @@
 # The real inventor of Monopoly was paid just $500
 
-Series: The Deal. Free-voice draft (Kokoro) for **Approve voice** on the Idea Board, 2026-11-30. 33.7 s, 101 spoken words at 181 words per minute (target 184, within 2%), -14.2 LUFS, the video ends 0.12 s after the last word ("broke").
+Series: The Deal. Fast flow (2026-12-06): one ElevenLabs take (Brian, `eleven_v4`, history id `QFIEraCDufHjdRhhWRz9`) paid by the owner's Keep on the Idea Board. Final: 33.2 s, 101 spoken words at 184 words per minute (one x1.05 tempo step), -14.0 LUFS, the video ends about 0.2 s after the last sound ("broke").
 
-ElevenLabs estimate for the voice job: 590 characters, about 265 credits at the measured 0.45 credits per character (one take, Brian, `eleven_v4`).
+ElevenLabs estimate: 597 characters, about 270 credits at the measured 0.45 credits per character (one take).
 
 ## Title
 - **The real inventor of Monopoly was paid just $500** (the first spoken line; the headline on screen says "THE REAL INVENTOR OF MONOPOLY / WAS PAID JUST $500")

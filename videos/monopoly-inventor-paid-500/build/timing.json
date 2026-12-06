@@ -1,0 +1,534 @@
+{
+ "duration": 33.183,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "QFIEraCDufHjdRhhWRz9",
+ "tempo_factor": 1.055,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "The real inventor of Monopoly was paid just $500.",
+   "start": 0.1,
+   "end": 3.827,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.1,
+     "end": 0.328
+    },
+    {
+     "w": "real",
+     "t": 0.328,
+     "end": 0.631
+    },
+    {
+     "w": "inventor",
+     "t": 0.631,
+     "end": 1.086
+    },
+    {
+     "w": "of",
+     "t": 1.086,
+     "end": 1.162
+    },
+    {
+     "w": "Monopoly",
+     "t": 1.162,
+     "end": 1.845
+    },
+    {
+     "w": "was",
+     "t": 1.845,
+     "end": 2.072
+    },
+    {
+     "w": "paid",
+     "t": 2.072,
+     "end": 2.3
+    },
+    {
+     "w": "just",
+     "t": 2.3,
+     "end": 3.063
+    },
+    {
+     "w": "$500.",
+     "t": 3.063,
+     "end": 3.827
+    }
+   ]
+  },
+  {
+   "id": "darrow",
+   "text": "In 1935, Charles Darrow sold Monopoly to Parker Brothers and said he had invented it.",
+   "start": 3.893,
+   "end": 9.204,
+   "words": [
+    {
+     "w": "In",
+     "t": 3.893,
+     "end": 4.657
+    },
+    {
+     "w": "1935,",
+     "t": 4.657,
+     "end": 5.42
+    },
+    {
+     "w": "Charles",
+     "t": 5.42,
+     "end": 5.723
+    },
+    {
+     "w": "Darrow",
+     "t": 5.723,
+     "end": 6.217
+    },
+    {
+     "w": "sold",
+     "t": 6.217,
+     "end": 6.406
+    },
+    {
+     "w": "Monopoly",
+     "t": 6.406,
+     "end": 6.861
+    },
+    {
+     "w": "to",
+     "t": 6.861,
+     "end": 6.975
+    },
+    {
+     "w": "Parker",
+     "t": 6.975,
+     "end": 7.317
+    },
+    {
+     "w": "Brothers",
+     "t": 7.317,
+     "end": 7.762
+    },
+    {
+     "w": "and",
+     "t": 7.762,
+     "end": 7.914
+    },
+    {
+     "w": "said",
+     "t": 7.914,
+     "end": 8.142
+    },
+    {
+     "w": "he",
+     "t": 8.142,
+     "end": 8.445
+    },
+    {
+     "w": "had",
+     "t": 8.445,
+     "end": 8.597
+    },
+    {
+     "w": "invented",
+     "t": 8.597,
+     "end": 9.052
+    },
+    {
+     "w": "it.",
+     "t": 9.052,
+     "end": 9.204
+    }
+   ]
+  },
+  {
+   "id": "rich",
+   "text": "The royalties on every set made him a millionaire.",
+   "start": 9.289,
+   "end": 11.944,
+   "words": [
+    {
+     "w": "The",
+     "t": 9.289,
+     "end": 9.441
+    },
+    {
+     "w": "royalties",
+     "t": 9.441,
+     "end": 10.01
+    },
+    {
+     "w": "on",
+     "t": 10.01,
+     "end": 10.199
+    },
+    {
+     "w": "every",
+     "t": 10.199,
+     "end": 10.503
+    },
+    {
+     "w": "set",
+     "t": 10.503,
+     "end": 10.882
+    },
+    {
+     "w": "made",
+     "t": 10.882,
+     "end": 11.11
+    },
+    {
+     "w": "him",
+     "t": 11.11,
+     "end": 11.224
+    },
+    {
+     "w": "a",
+     "t": 11.224,
+     "end": 11.413
+    },
+    {
+     "w": "millionaire.",
+     "t": 11.413,
+     "end": 11.944
+    }
+   ]
+  },
+  {
+   "id": "patent",
+   "text": "But the game came from one a Maryland woman had patented in 1904.",
+   "start": 12.125,
+   "end": 15.946,
+   "words": [
+    {
+     "w": "But",
+     "t": 12.125,
+     "end": 12.314
+    },
+    {
+     "w": "the",
+     "t": 12.314,
+     "end": 12.428
+    },
+    {
+     "w": "game",
+     "t": 12.428,
+     "end": 12.731
+    },
+    {
+     "w": "came",
+     "t": 12.731,
+     "end": 12.959
+    },
+    {
+     "w": "from",
+     "t": 12.959,
+     "end": 13.187
+    },
+    {
+     "w": "one",
+     "t": 13.187,
+     "end": 13.338
+    },
+    {
+     "w": "a",
+     "t": 13.338,
+     "end": 13.528
+    },
+    {
+     "w": "Maryland",
+     "t": 13.528,
+     "end": 13.869
+    },
+    {
+     "w": "woman",
+     "t": 13.869,
+     "end": 14.211
+    },
+    {
+     "w": "had",
+     "t": 14.211,
+     "end": 14.401
+    },
+    {
+     "w": "patented",
+     "t": 14.401,
+     "end": 14.818
+    },
+    {
+     "w": "in",
+     "t": 14.818,
+     "end": 15.382
+    },
+    {
+     "w": "1904.",
+     "t": 15.382,
+     "end": 15.946
+    }
+   ]
+  },
+  {
+   "id": "board",
+   "text": "Same square board, same railroads, same rent, even Go to Jail.",
+   "start": 16.06,
+   "end": 19.806,
+   "words": [
+    {
+     "w": "Same",
+     "t": 16.06,
+     "end": 16.326
+    },
+    {
+     "w": "square",
+     "t": 16.326,
+     "end": 16.553
+    },
+    {
+     "w": "board,",
+     "t": 16.553,
+     "end": 17.151
+    },
+    {
+     "w": "same",
+     "t": 17.151,
+     "end": 17.378
+    },
+    {
+     "w": "railroads,",
+     "t": 17.378,
+     "end": 18.203
+    },
+    {
+     "w": "same",
+     "t": 18.203,
+     "end": 18.583
+    },
+    {
+     "w": "rent,",
+     "t": 18.583,
+     "end": 18.858
+    },
+    {
+     "w": "even",
+     "t": 18.858,
+     "end": 19.123
+    },
+    {
+     "w": "Go",
+     "t": 19.123,
+     "end": 19.237
+    },
+    {
+     "w": "to",
+     "t": 19.237,
+     "end": 19.389
+    },
+    {
+     "w": "Jail.",
+     "t": 19.389,
+     "end": 19.806
+    }
+   ]
+  },
+  {
+   "id": "sale",
+   "text": "Parker Brothers bought her patent too, for $500.",
+   "start": 19.891,
+   "end": 23.267,
+   "words": [
+    {
+     "w": "Parker",
+     "t": 19.891,
+     "end": 20.271
+    },
+    {
+     "w": "Brothers",
+     "t": 20.271,
+     "end": 20.612
+    },
+    {
+     "w": "bought",
+     "t": 20.612,
+     "end": 20.877
+    },
+    {
+     "w": "her",
+     "t": 20.877,
+     "end": 21.105
+    },
+    {
+     "w": "patent",
+     "t": 21.105,
+     "end": 21.484
+    },
+    {
+     "w": "too,",
+     "t": 21.484,
+     "end": 21.93
+    },
+    {
+     "w": "for",
+     "t": 21.93,
+     "end": 22.599
+    },
+    {
+     "w": "$500.",
+     "t": 22.599,
+     "end": 23.267
+    }
+   ]
+  },
+  {
+   "id": "sold",
+   "text": "Monopoly has since sold more than 275 million copies.",
+   "start": 23.381,
+   "end": 27.677,
+   "words": [
+    {
+     "w": "Monopoly",
+     "t": 23.381,
+     "end": 23.874
+    },
+    {
+     "w": "has",
+     "t": 23.874,
+     "end": 24.102
+    },
+    {
+     "w": "since",
+     "t": 24.102,
+     "end": 24.405
+    },
+    {
+     "w": "sold",
+     "t": 24.405,
+     "end": 24.709
+    },
+    {
+     "w": "more",
+     "t": 24.709,
+     "end": 24.898
+    },
+    {
+     "w": "than",
+     "t": 24.898,
+     "end": 25.714
+    },
+    {
+     "w": "275",
+     "t": 25.714,
+     "end": 26.529
+    },
+    {
+     "w": "million",
+     "t": 26.529,
+     "end": 26.909
+    },
+    {
+     "w": "copies.",
+     "t": 26.909,
+     "end": 27.677
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "And she had designed it as a warning: a monopoly makes one player rich, and everyone else broke.",
+   "start": 27.715,
+   "end": 33.035,
+   "words": [
+    {
+     "w": "And",
+     "t": 27.715,
+     "end": 27.829
+    },
+    {
+     "w": "she",
+     "t": 27.829,
+     "end": 28.056
+    },
+    {
+     "w": "had",
+     "t": 28.056,
+     "end": 28.246
+    },
+    {
+     "w": "designed",
+     "t": 28.246,
+     "end": 28.587
+    },
+    {
+     "w": "it",
+     "t": 28.587,
+     "end": 28.701
+    },
+    {
+     "w": "as",
+     "t": 28.701,
+     "end": 28.815
+    },
+    {
+     "w": "a",
+     "t": 28.815,
+     "end": 28.967
+    },
+    {
+     "w": "warning:",
+     "t": 28.967,
+     "end": 29.422
+    },
+    {
+     "w": "a",
+     "t": 29.422,
+     "end": 29.536
+    },
+    {
+     "w": "monopoly",
+     "t": 29.536,
+     "end": 30.142
+    },
+    {
+     "w": "makes",
+     "t": 30.142,
+     "end": 30.522
+    },
+    {
+     "w": "one",
+     "t": 30.522,
+     "end": 30.749
+    },
+    {
+     "w": "player",
+     "t": 30.749,
+     "end": 31.053
+    },
+    {
+     "w": "rich,",
+     "t": 31.053,
+     "end": 31.565
+    },
+    {
+     "w": "and",
+     "t": 31.565,
+     "end": 31.792
+    },
+    {
+     "w": "everyone",
+     "t": 31.792,
+     "end": 32.286
+    },
+    {
+     "w": "else",
+     "t": 32.286,
+     "end": 32.551
+    },
+    {
+     "w": "broke.",
+     "t": 32.551,
+     "end": 33.035
+    }
+   ]
+  }
+ ]
+}
