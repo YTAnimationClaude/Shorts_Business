@@ -1,0 +1,79 @@
+{
+  "title": "How much of a $12 Chipotle bowl is the food?",
+  "series": "Where Your Money Goes",
+  "idea": "chipotle-bowl-food-cost",
+  "headline": [
+    "A $12 CHIPOTLE BOWL",
+    "THE FOOD IS ?"
+  ],
+  "reveal": "The food and its packaging: about $3.55 of the $12 (29.6% of Chipotle's 2025 revenue). It is the last thing said and the video ends on it.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "How much of a $12 Chipotle bowl is the food?",
+      "say": "How much of a twelve-dollar Chipotle bowl is the FOOD?"
+    },
+    {
+      "id": "fill",
+      "text": "Rice, beans, chicken, salsa, cheese. That's what you think you're paying for."
+    },
+    {
+      "id": "report",
+      "text": "But Chipotle's annual report splits every dollar it takes in, so let's cut your bowl the same way.",
+      "say": "But Chipotle's annual report splits EVERY dollar it takes in, so let's cut your bowl the same way."
+    },
+    {
+      "id": "crew",
+      "text": "About $3 pays the crew who cook it, scoop it and ring you up.",
+      "say": "About three dollars pays the crew who cook it, scoop it and ring you up."
+    },
+    {
+      "id": "rent",
+      "text": "$2.39 covers rent, delivery app fees, marketing and the lights.",
+      "say": "Two thirty-nine covers rent, delivery app fees, marketing and the lights."
+    },
+    {
+      "id": "office",
+      "text": "Another $1.10 runs the head office and pays for building the restaurants.",
+      "say": "Another dollar ten runs the head office and pays for building the restaurants."
+    },
+    {
+      "id": "profit",
+      "text": "Then Chipotle keeps $1.94 as profit, before tax.",
+      "say": "Then Chipotle keeps a dollar ninety-four as PROFIT, before tax."
+    },
+    {
+      "id": "reveal",
+      "text": "And the food itself, bowl and lid included? About $3.55.",
+      "say": "And the food itself, bowl and lid included? About three dollars and fifty-five cents.",
+      "gap": 0
+    }
+  ],
+  "shares_of_12": {
+    "basis": "Chipotle Mexican Grill, Form 10-K for 2025, each line as a share of total revenue (as on the idea card); a $12 bowl cut by the same shares",
+    "food_beverage_packaging": "29.6% -> 12 x 0.296 = $3.552 -> $3.55",
+    "labor": "25.1% -> 12 x 0.251 = $3.012 -> about $3 ($3.01 on screen)",
+    "occupancy_and_other_operating_costs": "100 - 29.6 - 25.1 - 25.4 (restaurant-level margin) = 19.9% -> 12 x 0.199 = $2.388 -> $2.39",
+    "above_the_restaurants": "restaurant-level margin 25.4% - operating margin 16.2% = 9.2% (general and administrative, depreciation and amortization, pre-opening, impairment and closures) -> 12 x 0.092 = $1.104 -> $1.10",
+    "operating_profit": "16.2% -> 12 x 0.162 = $1.944 -> $1.94",
+    "sum": "29.6 + 25.1 + 19.9 + 9.2 + 16.2 = 100.0; 3.552 + 3.012 + 2.388 + 1.104 + 1.944 = 12.000 (rounded cents on screen add to $11.99)"
+  },
+  "careful": "Say 'food' with 'bowl and lid included' (the 10-K line is food, beverage and packaging). Bowl prices vary by city ($10-$14): the video uses a $12 bowl and never claims it is the price everywhere. 'Profit' is operating profit, said 'before tax'. Occupancy and other operating costs are spoken as one slice ($2.39, derived from the margin), so no split between them is claimed. The $3.55 must not appear in the title, headline, description, thumbnail or on screen before the last beat.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: 2025 food, beverage and packaging 29.6% of total revenue, labor 25.1%, restaurant-level operating margin 25.4%, operating margin 16.2%), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. The bowl is drawn as a generic bowl (no logo, no foil-and-paper design); Chipotle is named as plain text. The bowl on screen is cut into wedges whose angles are the shares above (true scale). On screen: no source line, no small print; the food's dollar amount appears only in the last beat.",
+  "sources": [
+    {
+      "claim": "Chipotle 2025: food, beverage and packaging costs 29.6% of total revenue (2024: 29.8%); labor 25.1% (24.7%); restaurant-level operating margin 25.4% (26.7%); operating margin 16.2% (16.9%).",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm",
+      "checked": "Figures from the idea card, which read them from search excerpts of the Form 10-K for 2025 and the Q4/full-year 2025 results of February 3, 2026; sec.gov cannot be opened from the build environment. The shares of a $12 bowl were recomputed here (shares_of_12)."
+    },
+    {
+      "claim": "What the cost lines hold: occupancy costs (rent and related) and other operating costs (among them delivery service fees, marketing and promotional costs, utilities, maintenance and payment processing); general and administrative expenses (the head office) and depreciation and amortization (the cost of building the restaurants, spread over the years), plus pre-opening costs and impairment and closure costs, sit between the restaurant-level margin and operating income.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm",
+      "checked": "From the structure of Chipotle's annual reports as known to this session (fast flow, no web check)."
+    }
+  ]
+}
