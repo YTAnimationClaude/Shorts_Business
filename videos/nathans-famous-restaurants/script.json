@@ -1,0 +1,79 @@
+{
+  "title": "Nathan's Famous gets 8% of its money from its restaurants",
+  "series": "The Real Business",
+  "idea": "nathans-famous-restaurants",
+  "headline": [
+    "NATHAN'S RESTAURANTS",
+    "BRING ONLY 8%"
+  ],
+  "reveal": "65 cents of every dollar comes from selling its hot dogs to other people's counters: stadiums, schools and snack bars.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Nathan's Famous gets only 8% of its money from its own restaurants.",
+      "say": "Nathan's Famous gets only EIGHT percent of its money from its OWN restaurants."
+    },
+    {
+      "id": "who",
+      "text": "It's the Coney Island hot dog stand behind the Fourth of July eating contest.",
+      "say": "It's the Coney Island hot dog stand behind the Fourth of July EATING contest."
+    },
+    {
+      "id": "total",
+      "text": "In the year to March 2026 it took in $162 million.",
+      "say": "In the year to March twenty twenty-six, it took in a hundred and sixty-two MILLION dollars."
+    },
+    {
+      "id": "slice",
+      "text": "Turn one of those dollars into a hot dog and slice it by where it came from.",
+      "say": "Turn one of those dollars into a hot dog, and SLICE it by where it came from."
+    },
+    {
+      "id": "own",
+      "text": "Its own restaurants: just 8 cents.",
+      "say": "Its own restaurants: just EIGHT cents."
+    },
+    {
+      "id": "fees",
+      "text": "Franchise fees and other bits add 4 more.",
+      "say": "Franchise fees and other bits add FOUR more."
+    },
+    {
+      "id": "packs",
+      "text": "Royalties, mostly on supermarket packs made by another company: 23 cents.",
+      "say": "Royalties, mostly on SUPERMARKET packs made by another company: twenty-three cents."
+    },
+    {
+      "id": "left",
+      "text": "That leaves the biggest bite.",
+      "say": "That leaves the BIGGEST bite."
+    },
+    {
+      "id": "reveal",
+      "text": "65 cents comes from selling its hot dogs to other people's counters: stadiums, schools and snack bars.",
+      "say": "SIXTY-FIVE cents comes from selling its hot dogs to OTHER people's counters: stadiums, schools and snack bars.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Nathan's Famous, Inc., Form 10-K for fiscal 2026 (52 weeks ended March 29, 2026): total revenues $162,063,000 (fiscal 2025: $148,182,000); Branded Product Program sales $105,768,000 (fiscal 2025: $91,828,000); license royalties $37,417,000; company-operated restaurant sales $12,508,000 (fiscal 2025: $12,714,000); franchise fee income about $0.42 million. Recomputed here: restaurants 12,508 / 162,063 = 7.72% -> 8 cents; license royalties 37,417 / 162,063 = 23.09% -> 23 cents; Branded Product Program 105,768 / 162,063 = 65.26% -> 65 cents; everything else 162,063 - 105,768 - 37,417 - 12,508 = 6,370 = 3.93% -> 4 cents (franchise fees and royalties, advertising fund revenue). 8 + 4 + 23 + 65 = 100.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000069733/000143774926019923/nath20260329_10k.htm",
+      "checked": "Figures from the idea card ('checked' field), read there from search-result extracts of the 10-K and the fiscal 2026 results release; sec.gov cannot be opened from this environment. Automatic fast-flow build (2026-12-06): no further web check."
+    },
+    {
+      "claim": "License royalties: the main retail licence (Nathan's hot dogs and sausages sold in supermarkets, made and sold by a licensee) brought about $31.9 million, about 20% of revenue, the bulk of the $37.4 million royalty line ('mostly on supermarket packs').",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000069733/000143774926019923/nath20260329_10k.htm",
+      "checked": "From the idea card. The licensee is not named in the video (the card says to confirm it first)."
+    },
+    {
+      "claim": "Branded Product Program: Nathan's sells its hot dogs and other products to food-service operators (stadiums and arenas, schools and cafeterias, snack bars and other retailers) that sell them at their own counters; this is the program's description in the 10-K's business section, summarised.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000069733/000143774926019923/nath20260329_10k.htm",
+      "checked": "From the idea card's summary and reveal; not re-read here."
+    }
+  ],
+  "notes": "'Money' and 'took in' are revenue, not profit. 'The year to March 2026' is Nathan's fiscal 2026, ended March 29, 2026. The 8% is company-operated restaurant sales only; sales at franchised Nathan's restaurants ($70.1 million) are the franchisees' revenue, not Nathan's, and Nathan's own take from them is inside the 4 cents ('franchise fees and other bits': franchise fees and royalties plus advertising fund revenue). The 23 cents is the whole license royalty line, mostly the supermarket retail licence ('mostly'). The supermarket licensee is not named. Nathan's announced it was being taken private with these results; the video does not mention the deal (not checked on script day in the fast flow). The hot dog is drawn to scale: one dollar cut 8 / 4 / 23 / 65. On screen (owner, 2026-11-22): no source line or small print; the sources are listed here only. Products drawn as generic shapes; no logo."
+}
