@@ -97,5 +97,8 @@
   "voice_id": "nPczCjzI2devNBz1zQrb",
   "model": "eleven_v4",
   "takes": 1,
-  "history_id": "weCVKtDLasKB1Z9QVT63"
+  "history_id": "weCVKtDLasKB1Z9QVT63",
+  "max_pause": 0.12,
+  "keep_pause": 0.07,
+  "keep_sentence_pause": 0.15
 }

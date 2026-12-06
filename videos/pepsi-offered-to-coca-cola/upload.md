@@ -1,6 +1,6 @@
 # Pepsi went bankrupt and offered itself to Coca-Cola
 
-Free-voice draft (Kokoro, no credits) for the owner's **Approve voice** on the Idea Board. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later). Series: The Deal.
+Made in the fast flow (the owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later). Series: The Deal.
 
 ## Title
 - **Pepsi went bankrupt and offered itself to Coca-Cola** (51 characters; the first spoken line, and the headline "PEPSI WENT BANKRUPT AND / OFFERED ITSELF TO COKE")
@@ -27,7 +27,7 @@ Pepsi went bankrupt and offered itself to Coca-Cola #pepsi #cocacola #business
 - The offer to Coca-Cola is told without a year. Accounts agree Coca-Cola turned it down without a bid (St. James Encyclopedia of Popular Culture, via Wikipedia); Mark Pendergrast's history says Coca-Cola was offered Pepsi three times between 1922 and 1933.
 - The 1931 price: $10,500 in most accounts; NCpedia gives $14,000. The buyer, Charles Guth of the Loft candy company, is not named (a name the viewer does not know): "a candy-store boss".
 - 12 ounces of Pepsi for a nickel against Coca-Cola's 6.5-ounce bottle (1934); the two bottles are drawn with their heights in the ratio 6.5 : 12.
-- Free voice: 102 spoken words, 184 words per minute, 33.5 s, first word at 0.1 s, the video ends 0.16 s after the last sound, -14.3 LUFS. An ElevenLabs take of this script (624 characters) would cost about 280 credits at the measured 0.45 credits per character.
+- Final voice (2026-12-06): one ElevenLabs take (Brian, eleven_v4), history id `weCVKtDLasKB1Z9QVT63`, 624 characters, estimate about 280 credits at 0.45 per character (`DRY_RUN` counts 624); the account's character count went from 140,127 to 140,652, so the take cost **525 credits**. Natural pace 142 wpm; pauses trimmed (`max_pause` 0.12, `keep_pause` 0.07, `keep_sentence_pause` 0.15, rebuilt from history for free) and one time-domain speed-up of x1.12 to 184 wpm. 33.5 s, first word at 0.1 s, the video ends about 0.14 s after the last word, -14.3 LUFS.
 - The PepsiCo and Coca-Cola results pages could not be opened from the build session; their 2025 figures were read from web search excerpts of the companies' own releases (February 2026).
 
 ## Sources
