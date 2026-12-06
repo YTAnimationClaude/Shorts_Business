@@ -13,6 +13,7 @@
   "model": "eleven_v4",
   "voice_note": "Channel voice: Brian (ElevenLabs, eleven_v4), one take paid by the owner's Keep. After the take, build only with --no-tts; rebuild free from history_id.",
   "takes": 1,
+  "history_id": "DhqBUZc131sj4zg6u2ND",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
