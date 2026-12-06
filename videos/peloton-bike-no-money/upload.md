@@ -1,6 +1,6 @@
 # Peloton's famous bike makes it almost no money
 
-**Status:** made automatically from the owner's Keep on the Idea Board (fast flow, 2026-12-06). Voice and slot: see below once filled in.
+**Status:** made automatically from the owner's Keep on the Idea Board (fast flow, 2026-12-06). Final voice: ElevenLabs Brian (eleven_v4), one take on 2026-12-06, history id `fXlzZTWR4YdpQqbfCvE6`; estimate about 267 credits (593 characters at about 0.45 per character); credits used this month after the take: 143,370.
 
 ## Title
 - **Peloton's famous bike makes it almost no money** (46 characters; the first spoken line says it, the headline says "PELOTON'S BIKE MAKES / ALMOST NO MONEY")

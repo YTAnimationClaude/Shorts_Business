@@ -8,7 +8,13 @@
   ],
   "reveal": "Of every dollar of gross profit Peloton kept in fiscal 2025, the monthly membership brought in 91 cents.",
   "target_wpm": 184,
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "fXlzZTWR4YdpQqbfCvE6",
   "lead_in": 0.1,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
