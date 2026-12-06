@@ -24,6 +24,17 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
   const B = Object.fromEntries(timing.beats.map((b) => [b.id, b]));
   const wt = (id, re, nth = 0) => { const ws = B[id].words.filter((w) => re.test(w.w)); return (ws[nth] || ws[ws.length - 1] || { t: B[id].start }).t; };
   const chunks = chunkWords(timing), D = timing.duration;
+  // the reveal word gets its own caption chunk, so "$61" is not on screen before it is spoken
+  { const i = chunks.findIndex((c) => c.words.some((w) => /61|sixty/i.test(w.w)));
+    if (i >= 0 && chunks[i].words.length > 1) {
+      const c = chunks[i], j = c.words.findIndex((w) => /61|sixty/i.test(w.w));
+      if (j > 0) {
+        const r = c.words.slice(j), first = { words: c.words.slice(0, j) };
+        first.start = c.start; first.end = first.words[first.words.length - 1].end; first.hold = r[0].t;
+        const rest = { words: r, start: r[0].t, end: c.end, hold: c.hold };
+        chunks.splice(i, 1, first, rest);
+      }
+    } }
   const T = {
     ponzi: wt("hook", /Ponzi/), raised: wt("hook", /raised/), n15: wt("hook", /15|fifteen/i), mil: wt("hook", /million/), promising: wt("hook", /promising/), p50: wt("hook", /50|fifty/i), n45: wt("hook", /45|forty/i), days: wt("hook", /days/),
     how: B.how.start, buy: wt("how", /buy/), postal: wt("how", /postal/), coupons: wt("how", /coupons/), cheap: wt("how", /cheap/), italy: wt("how", /Italy/), trade: wt("how", /trade/), american: wt("how", /American/), stamps: wt("how", /stamps/), worth: wt("how", /worth/), more: wt("how", /more/),
