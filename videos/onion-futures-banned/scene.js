@@ -295,7 +295,8 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
   }
 
   // ---------- layout ----------
-  const SACK_X = 540, SACK_Y = 1300; // the hero sack (hook, law, reveal)
+  const SACK_X = 540, SACK_Y = 1320, HS = 1.3, BR = 330; // the hero sack (hook, law, reveal) and its ban sign
+  const TOP_Y = 525; // the big number boxes above the sign
   // the pile in beat 3: rows of small sacks (bottom row first)
   const PILE = []; [[5, 0], [4, 1], [3, 2], [2, 3], [1, 4]].forEach(([n, r]) => { for (let i = 0; i < n; i++) PILE.push({ x: 540 + (i - (n - 1) / 2) * 128, y: 1330 - r * 112, from: i % 2 ? 1 : -1 }); });
   const LEFT_TR = 190, RIGHT_TR = 890, TR_Y = 1330; // traders in beat 3
@@ -324,9 +325,9 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
     // crash: on top of the tall bar, then he drops with the price
     if (t < T.ruin) {
       const up = tw(t, T.p275 - 0.1, T.p275 + 0.4, out), down = tw(t, T.n10 - 0.05, T.n10 + 0.45, inn);
-      const bx = lerp(lane.x, BAR1_X, up), by = lerp(lane.y, BAR_BASE - HIGH * PXD - 40, up) - Math.sin(Math.PI * up) * 100;
-      const away = tw(t, T.less - 0.1, T.less + 0.4, out);
-      const x = lerp(lerp(bx, BAR2_X, down), lane.x, away), y = lerp(lerp(by, BAR_BASE - 60, down), lane.y, away);
+      const bx = lerp(lane.x, BAR1_X + 175, up), by = lerp(lane.y, BAR_BASE - 40, up) - Math.sin(Math.PI * up) * 100;
+      const away = tw(t, Math.max(T.less, T.empty - 0.4) - 0.1, Math.max(T.less, T.empty - 0.4) + 0.4, out);
+      const x = lerp(lerp(bx, BAR2_X + 175, down), lane.x, away), y = lerp(by, lane.y, away);
       return { x, y, run: (up > 0 && up < 1) || (away > 0 && away < 1), look: [0.8, 0.3], shake: t > T.n10 && t < T.n10 + 0.5 };
     }
     // ruin: by the farmer, then runs to the traders' cash on "made"
@@ -352,9 +353,9 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
     if (h1 > 0) {
       const gone = tw(t, T.how - 0.15, T.how + 0.25, inn);
       ctx.save(); ctx.globalAlpha = h1; ctx.translate(0, 900 * gone * gone);
-      sack(ctx, SACK_X, SACK_Y - 40 + Math.sin(t * 1.6) * 6, 1.45 * (1 + 0.04 * bump(t, T.food, 0.4)), { rot: 0.03 * Math.sin(t * 1.1), glow: bump(t, T.food - 0.05, 0.7) });
+      sack(ctx, SACK_X, SACK_Y - 40 + Math.sin(t * 1.6) * 6, HS * (1 + 0.04 * bump(t, T.food, 0.4)), { rot: 0.03 * Math.sin(t * 1.1), glow: bump(t, T.food - 0.05, 0.7) });
       const bk = t < T.illegal - 0.08 ? 0 : tw(t, T.illegal - 0.08, T.illegal + 0.18, back);
-      banSign(ctx, SACK_X, SACK_Y - 40 - 1.45 * 210, 380, lerp(1.6, 1, bk) * (bk > 0 ? 1 : 0) * (1 + 0.05 * bump(t, T.wall, 0.5)), clamp(bk * 3));
+      banSign(ctx, SACK_X, SACK_Y - 40 - HS * 210, BR, lerp(1.6, 1, bk) * (bk > 0 ? 1 : 0) * (1 + 0.05 * bump(t, T.wall, 0.5)), clamp(bk * 3));
       ctx.restore();
     }
     // ===== beat 2: the contract, the padlock, the calendar; then four tiles =====
@@ -429,12 +430,13 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
         sack(ctx, 540, 1300, 1.2 * bagA, { q: true });
         chip(ctx, "50 LB", 540, 1300 - 1.2 * 380 - 70, bagA * (1 + 0.08 * bump(t, T.bag, 0.4)), { size: 64, ...CHIP.gold });
       }
-      const barsA = 1 - tw(t, T.less - 0.1, T.less + 0.25);
+      const SW = Math.max(T.less, T.empty - 0.4); // the bars give way to the balance
+      const barsA = 1 - tw(t, SW - 0.1, SW + 0.25);
       if (barsA > 0 && t > T.from - 0.15) {
         const h1b = HIGH * PXD * tw(t, T.from - 0.05, T.p275 + 0.1, out), h2b = LOW * PXD * tw(t, T.n10 - 0.05, T.n10 + 0.2, out);
         ctx.save(); ctx.globalAlpha *= barsA;
         rrect(ctx, BAR1_X - BAR_W / 2, BAR_BASE - h1b, BAR_W, Math.max(1, h1b), 16); ctx.fillStyle = C.green; ctx.shadowColor = "rgba(43,227,138,.45)"; ctx.shadowBlur = 30; ctx.fill(); ctx.shadowColor = "transparent"; ctx.lineWidth = 6; ctx.strokeStyle = C.ink; ctx.stroke();
-        text(ctx, "$2.75", BAR1_X, BAR_BASE - HIGH * PXD - 110, { font: FONT, size: 96, fill: C.white, stroke: C.ink, sw: 12, alpha: pop(t, T.p275 - 0.1, 0.3) > 0 ? 1 : 0 });
+        text(ctx, "$2.75", BAR1_X, BAR_BASE - HIGH * PXD - 120, { font: FONT, size: 96, fill: C.white, stroke: C.ink, sw: 12, alpha: pop(t, T.p275 - 0.1, 0.3) > 0 ? 1 : 0 });
         if (t > T.n10 - 0.05) {
           rrect(ctx, BAR2_X - BAR_W / 2, BAR_BASE - Math.max(h2b, 1), BAR_W, Math.max(1, h2b), 8); ctx.fillStyle = C.red; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = C.ink; ctx.stroke();
           const lk = pop(t, T.n10 - 0.05, 0.3);
@@ -447,7 +449,7 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
         ctx.restore();
       }
       // the balance: the empty sack outweighs the 10-cent coin
-      const balA = tw(t, T.less - 0.05, T.less + 0.3, out);
+      const balA = tw(t, SW - 0.05, SW + 0.3, out);
       if (balA > 0) {
         const tilt = 0.22 * tw(t, T.empty - 0.05, T.sack + 0.3, back);
         ctx.save(); ctx.globalAlpha *= balA; ctx.translate(540, 820 + 300 * (1 - balA));
@@ -503,7 +505,7 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
     if (yA > 0) {
       const roll = tw(t, T.still - 0.05, T.stands + 0.35, ease.easeCubicInOut);
       const yr = Math.round(lerp(1958, 2026, roll));
-      bigBox(ctx, String(yr), 540, 620, pop(t, T.y58 - 0.05, 0.3) * (1 + 0.08 * bump(t, T.still, 0.5)) * yA, { size: 150, color: roll > 0.98 ? C.green : C.gold });
+      bigBox(ctx, String(yr), 540, TOP_Y, pop(t, T.y58 - 0.05, 0.3) * (1 + 0.08 * bump(t, T.still, 0.5)) * yA, { size: 150, color: roll > 0.98 ? C.green : C.gold });
     }
     // the hero sack returns (law) and stays for the reveal; bursts open on the last word
     const s8 = clamp((t - (T.this2 - 0.15)) / 0.3);
@@ -520,12 +522,9 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
           onion(ctx, lerp(540, 540 + dx, out(k)), lerp(1100, y, out(k)) - Math.sin(Math.PI * k) * 160, r * back(k) * 1.05, rot * k, red);
         });
       }
-      sack(ctx, SACK_X, sy, 1.45 * (1 + 0.05 * bump(t, T.food2, 0.4) + 0.04 * bump(t, T.only, 0.4)), { rot: 0.03 * Math.sin(t * 1.1) + wob, a: 1 - burstK, burst: burstK, glow: 0.6 * bump(t, T.only, 0.8) });
+      sack(ctx, SACK_X, sy, HS * (1 + 0.05 * bump(t, T.food2, 0.4) + 0.04 * bump(t, T.only, 0.4)), { rot: 0.03 * Math.sin(t * 1.1) + wob, a: 1 - burstK, burst: burstK, glow: 0.6 * bump(t, T.only, 0.8) });
       const bk = t < T.food2 - 0.1 ? 0 : tw(t, T.food2 - 0.1, T.food2 + 0.16, back);
-      banSign(ctx, SACK_X, SACK_Y - 40 - 1.45 * 210, 380, lerp(1.6, 1, bk) * (bk > 0 ? 1 : 0) * (1 + 0.05 * bump(t, T.banned3, 0.5) + 0.06 * bump(t, T.onions, 0.5)), clamp(bk * 3));
-      // the word, last
-      const wk = pop(t, T.onions - 0.06, 0.3);
-      bigBox(ctx, "ONIONS", 540, 620, wk * (1 + 0.04 * Math.sin(t * 6)), { size: 170, maxW: 760 });
+      banSign(ctx, SACK_X, SACK_Y - 40 - HS * 210, BR, lerp(1.6, 1, bk) * (bk > 0 ? 1 : 0) * (1 + 0.05 * bump(t, T.banned3, 0.5) + 0.06 * bump(t, T.onions, 0.5)), clamp(bk * 3));
     }
 
     const b = buckPos(t);
@@ -533,6 +532,8 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
     ctx.restore();
     // the headline stays outside the camera moves, so a punch-in never crops it
     if (!bare) headline(ctx, "ONE FOOD IS ILLEGAL", "TO TRADE ON WALL STREET", 1, { k2: 1 + 0.05 * bump(t, T.illegal, 0.5) });
+    // the word, last: outside the camera moves, so the reveal punch-in never pushes it into the headline
+    bigBox(ctx, "ONIONS", 540, 548, pop(t, T.onions - 0.06, 0.3) * (1 + 0.03 * Math.sin(t * 6)), { size: 140, maxW: 760 });
     vignette(ctx);
     if (!bare) drawCaptions(ctx, t, chunks);
   }
@@ -543,7 +544,7 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
     { t: T.traders - 0.15, type: "whoosh", dur: 0.45 }, { t: T.oil - 0.12, type: "pop" }, { t: T.gold - 0.12, type: "pop" }, { t: T.cattle - 0.12, type: "pop" }, { t: T.orange - 0.12, type: "pop" },
     { t: T.corner - 0.1, type: "whoosh", dur: 0.45 }, { t: T.y55 - 0.05, type: "pop" }, { t: T.two - 0.08, type: "swish" }, { t: T.bought - 0.1, type: "rise", dur: 1.6 }, { t: T.about + 0.1, type: "thud" },
     { t: T.crash - 0.12, type: "thud" }, { t: T.flooded - 0.12, type: "whoosh", dur: 0.6 },
-    { t: T.cr - 0.1, type: "whoosh", dur: 0.45 }, { t: T.fifty - 0.15, type: "pop" }, { t: T.from - 0.05, type: "rise", dur: 0.5 }, { t: T.n10 - 0.05, type: "thud" }, { t: T.less - 0.05, type: "swish" }, { t: T.empty - 0.05, type: "thud" },
+    { t: T.cr - 0.1, type: "whoosh", dur: 0.45 }, { t: T.fifty - 0.15, type: "pop" }, { t: T.from - 0.05, type: "rise", dur: 0.5 }, { t: T.n10 - 0.05, type: "thud" }, { t: Math.max(T.less, T.empty - 0.4) - 0.05, type: "swish" }, { t: T.empty - 0.05, type: "thud" },
     { t: T.ruin - 0.1, type: "whoosh", dur: 0.45 }, { t: T.ruined - 0.1, type: "thud" }, { t: T.made - 0.1, type: "rise", dur: 0.8 },
     { t: T.law - 0.05, type: "whoosh", dur: 0.45 }, { t: T.y58 - 0.05, type: "pop" }, { t: T.banned + 0.08, type: "thud" }, { t: T.this2 - 0.15, type: "whoosh", dur: 0.4 }, { t: T.food2 - 0.1, type: "thud" }, { t: T.still - 0.05, type: "swish" },
     { t: T.rev, type: "rise", dur: 3.0 }, { t: T.onions - 0.12, type: "pop" }, { t: T.onions - 0.06, type: "thud" },
