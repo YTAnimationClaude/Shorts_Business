@@ -77,5 +77,11 @@
       "checked": "Listed on the idea card as a source; not opened on build day."
     }
   ],
-  "notes": "Arithmetic: 50% in 45 days turns $100 into $150 (beat 1 picture). $15 million / $61 = about 246,000 times. Beat 6: a dollar bill cut at 30% of its width, drawn to scale (less than 30 cents back). Ponzi is drawn as a generic 1920s figure (straw boater hat and cane), no photo; the Boston Post is not named on screen (a generic newspaper); coupons and stamps are generic drawings. On screen: no source line, no small print; the $61 appears only on the last word."
+  "notes": "Arithmetic: 50% in 45 days turns $100 into $150 (beat 1 picture). $15 million / $61 = about 246,000 times. Beat 6: a dollar bill cut at 30% of its width, drawn to scale (less than 30 cents back). Ponzi is drawn as a generic 1920s figure (straw boater hat and cane), no photo; the Boston Post is not named on screen (a generic newspaper); coupons and stamps are generic drawings. On screen: no source line, no small print; the $61 appears only on the last word.",
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "xRL3B5Ht6HmYNAnifASN"
 }
