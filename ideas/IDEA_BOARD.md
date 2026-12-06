@@ -18,6 +18,8 @@ One collection, `ideas`, one document per idea. The document id is the idea's **
 | `reveal` | Claude | The fact held back for the last line (CLAUDE.md, "Retention") |
 | `why` | Claude | Why it can go viral: the proven pattern or comparable hit |
 | `source`, `source_url` | Claude | Where the main fact can be checked |
+| `series` | Claude | Which of the five series in `BRAND.md` it belongs to |
+| `checked`, `careful` | Claude | What was checked when the idea was added, and what to be careful with when the script is written |
 | `seconds` | Claude | Expected length |
 | `rank` | Claude | 1 = most promising; the board shows To review in this order, and the automatic keep (from 2026-12-12) takes the lowest |
 | `added`, `added_by` | Claude | ISO time; the session that added it |
@@ -26,6 +28,8 @@ One collection, `ideas`, one document per idea. The document id is the idea's **
 | `note`, `note_at` | owner | Free text for Claude: an angle, a change, why it was dropped. **Read it before making the video.** The board records when it was saved in `note_at`; every build reads it and follows it. Messages for the owner go in `error`, not here. |
 | `decided`, `updated` | page / Claude | ISO times |
 | `branch` | Claude | The video's branch (`short-<slug>`) |
+| `yt_description`, `pinned_comment`, `episode` | Claude | The video's description and pinned comment; `episode` = the video folder when it differs from the slug |
+| `publish_when` | owner / Claude | A time the owner named for this one video (`"now"` or "YYYY-MM-DD HH:MM"); it wins over the next free slot |
 | `video_url`, `youtube_id`, `yt_title`, `publish_at`, `publish_at_utc` | Claude | The published video and when it went public (Central European time and UTC) |
 | `kept_by` | Claude | `"auto"` when the `check` job kept it (from 2026-12-12); absent when the owner did |
 | `error` | Claude | Anything the owner must read or decide, in plain words (shown on the card) |
