@@ -296,7 +296,6 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
 
   // ---------- layout ----------
   const SACK_X = 540, SACK_Y = 1320, HS = 1.3, BR = 330; // the hero sack (hook, law, reveal) and its ban sign
-  const TOP_Y = 525; // the big number boxes above the sign
   // the pile in beat 3: rows of small sacks (bottom row first)
   const PILE = []; [[5, 0], [4, 1], [3, 2], [2, 3], [1, 4]].forEach(([n, r]) => { for (let i = 0; i < n; i++) PILE.push({ x: 540 + (i - (n - 1) / 2) * 128, y: 1330 - r * 112, from: i % 2 ? 1 : -1 }); });
   const LEFT_TR = 190, RIGHT_TR = 890, TR_Y = 1330; // traders in beat 3
@@ -500,13 +499,6 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
       gavel(ctx, 820 - 1100 * capOut * capOut, 1000, 0.9 * pop(t, T.congress - 0.1, 0.3), swing);
       ctx.restore();
     }
-    // the year chip: 1958, then rolls to 2026 on "still stands" (beats 7-8)
-    const yA = win(t, T.y58 - 0.1, T.rev + 0.1, 0.1, 0.25);
-    if (yA > 0) {
-      const roll = tw(t, T.still - 0.05, T.stands + 0.35, ease.easeCubicInOut);
-      const yr = Math.round(lerp(1958, 2026, roll));
-      bigBox(ctx, String(yr), 540, TOP_Y, pop(t, T.y58 - 0.05, 0.3) * (1 + 0.08 * bump(t, T.still, 0.5)) * yA, { size: 150, color: roll > 0.98 ? C.green : C.gold });
-    }
     // the hero sack returns (law) and stays for the reveal; bursts open on the last word
     const s8 = clamp((t - (T.this2 - 0.15)) / 0.3);
     if (s8 > 0) {
@@ -532,6 +524,13 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
     ctx.restore();
     // the headline stays outside the camera moves, so a punch-in never crops it
     if (!bare) headline(ctx, "ONE FOOD IS ILLEGAL", "TO TRADE ON WALL STREET", 1, { k2: 1 + 0.05 * bump(t, T.illegal, 0.5) });
+    // the year box: 1958, then rolls to 2026 on "still stands" (beats 7-8); outside the camera moves, clear of the headline
+    const yA = win(t, T.y58 - 0.1, T.rev + 0.1, 0.1, 0.25);
+    if (yA > 0) {
+      const roll = tw(t, T.still - 0.05, T.stands + 0.35, ease.easeCubicInOut);
+      const yr = Math.round(lerp(1958, 2026, roll));
+      bigBox(ctx, String(yr), 540, 548, pop(t, T.y58 - 0.05, 0.3) * (1 + 0.05 * bump(t, T.still, 0.5)) * yA, { size: 140, color: roll > 0.98 ? C.green : C.gold });
+    }
     // the word, last: outside the camera moves, so the reveal punch-in never pushes it into the headline
     bigBox(ctx, "ONIONS", 540, 548, pop(t, T.onions - 0.06, 0.3) * (1 + 0.03 * Math.sin(t * 6)), { size: 140, maxW: 760 });
     vignette(ctx);
