@@ -35,6 +35,12 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "publish" / "config.json").read_text())
 PLATFORMS = ("youtube", "instagram", "tiktok")
 MAX_ATTEMPTS = 3  # per platform per video; after that a human must look
+QUOTA_RETRY = dt.timedelta(hours=2)  # YouTube's upload cap ("uploadLimitExceeded"): wait, never give up
+
+
+def quota_limited(err) -> bool:
+    """True for YouTube's daily upload cap, which lifts by itself (not a failure of the video)."""
+    return bool(err) and ("uploadLimitExceeded" in err or "exceeded the number of videos they may upload" in err)
 
 
 class PublishError(Exception):
@@ -514,7 +520,14 @@ def due(post, state, platform, now):
     if not post.get("approved") or not post.get(platform):
         return False
     s = state.get(platform, {})
-    if s.get("done") or s.get("attempts", 0) >= MAX_ATTEMPTS:
+    if s.get("done"):
+        return False
+    if platform == "youtube" and quota_limited(s.get("last_error")):
+        # YouTube's daily upload cap is a wait, not a failure: try again once QUOTA_RETRY has passed,
+        # however many attempts were recorded before (videos refused on 2026-11-29 counted 3).
+        last = s.get("last_attempt")
+        return not last or now >= parse_when(last) + QUOTA_RETRY
+    if s.get("attempts", 0) >= MAX_ATTEMPTS:
         return False
     if platform == "youtube":
         return True  # uploaded at once; YouTube itself releases it at publish_at
@@ -603,6 +616,14 @@ def run(http=None, now=None, fetch=fetch_video):
                     state.pop(platform)
                 continue
             except Exception as e:  # record and move on to the next platform
+                if platform == "youtube" and quota_limited(str(e)):
+                    s["quota_waits"] = s.get("quota_waits", 0) + 1   # not an attempt: retried after QUOTA_RETRY
+                    s["last_error"] = str(e)[:500]
+                    s["last_attempt"] = iso_utc(now)
+                    print(f"  waiting: YouTube's daily upload limit is reached; tried again on a run after "
+                          f"{QUOTA_RETRY} (wait {s['quota_waits']})")
+                    save_state(state_file, state, slug, platform)
+                    continue
                 s["attempts"] = s.get("attempts", 0) + 1
                 s["last_error"] = str(e)[:500]
                 s["last_attempt"] = iso_utc(now)
@@ -696,12 +717,17 @@ def uploads(http=None):
         if not page:
             break
     for k in range(0, len(ids), 50):
-        _, _, r = http.request("GET", "https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails"
+        _, _, r = http.request("GET", "https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails,statistics"
                                f"&id={','.join(ids[k:k + 50])}", headers=yt.auth)
         for v in r.get("items", []):
             st = v["status"]
             when = st.get("publishAt") or v["snippet"]["publishedAt"]
             print(f"UPLOAD\t{v['id']}\t{when}\t{st['privacyStatus']}\t{v['contentDetails']['duration']}\t{v['snippet']['title']}")
+            sn, stt = v["snippet"], v.get("statistics", {})
+            print(f"TEXT\t{v['id']}\t" + json.dumps({"title": sn.get("title"), "description": sn.get("description"),
+                                                     "tags": sn.get("tags", [])}, ensure_ascii=False))
+            print(f"STATS\t{v['id']}\tviews={stt.get('viewCount', '?')}\tlikes={stt.get('likeCount', '?')}"
+                  f"\tcomments={stt.get('commentCount', '?')}")
     print(f"{len(ids)} videos")
 
 
