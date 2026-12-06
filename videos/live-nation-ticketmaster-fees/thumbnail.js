@@ -17,8 +17,8 @@ const T = scene.T, t = T.n24 + 0.6; // the column stands with its "?", nothing r
 
 const cv = createCanvas(W, H), g = cv.getContext("2d");
 background(g, 1.2);
-// ticket and column, a little larger, filling the top of the frame
-g.save(); g.translate(540, 960); g.scale(1.08, 1.08); g.translate(-540, -960); g.translate(-30, -110);
+// ticket and column at video size, so the "$2.4 BILLION" label stays inside the frame and centred on its column
+g.save(); g.translate(540, 960); g.translate(-540, -960); g.translate(-20, -110);
 const tk = bigTicket(g, t); column(g, t, tk);
 g.restore();
 drawBuck(g, 560, 1450, { s: 0.36, t: 0.3, run: false, look: [0.7, -0.8] });
