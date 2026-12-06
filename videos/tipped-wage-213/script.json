@@ -71,5 +71,12 @@
       "url": "https://www.dol.gov/agencies/whd/minimum-wage/history/chart",
       "checked": "From the idea card ('since 1991', 'a 1996 law froze the $2.13') and what this session knows (fast flow, no web check)."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "Q0RmEk1GOiTxi2nlnhRz",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-12-06 in the fast flow (the owner's Keep). Saved in narration/ and in the account history as Q0RmEk1GOiTxi2nlnhRz: rebuild with `pipeline/build.sh videos/tipped-wage-213 --no-tts`. Do not generate it again."
 }
