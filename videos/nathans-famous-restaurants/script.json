@@ -7,9 +7,14 @@
     "BRING ONLY 8%"
   ],
   "reveal": "65 cents of every dollar comes from selling its hot dogs to other people's counters: stadiums, schools and snack bars.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "X5mklKG2ut7GaG8RF60X",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.1,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
@@ -75,5 +80,6 @@
       "checked": "From the idea card's summary and reveal; not re-read here."
     }
   ],
-  "notes": "'Money' and 'took in' are revenue, not profit. 'The year to March 2026' is Nathan's fiscal 2026, ended March 29, 2026. The 8% is company-operated restaurant sales only; sales at franchised Nathan's restaurants ($70.1 million) are the franchisees' revenue, not Nathan's, and Nathan's own take from them is inside the 4 cents ('franchise fees and other bits': franchise fees and royalties plus advertising fund revenue). The 23 cents is the whole license royalty line, mostly the supermarket retail licence ('mostly'). The supermarket licensee is not named. Nathan's announced it was being taken private with these results; the video does not mention the deal (not checked on script day in the fast flow). The hot dog is drawn to scale: one dollar cut 8 / 4 / 23 / 65. On screen (owner, 2026-11-22): no source line or small print; the sources are listed here only. Products drawn as generic shapes; no logo."
+  "notes": "'Money' and 'took in' are revenue, not profit. 'The year to March 2026' is Nathan's fiscal 2026, ended March 29, 2026. The 8% is company-operated restaurant sales only; sales at franchised Nathan's restaurants ($70.1 million) are the franchisees' revenue, not Nathan's, and Nathan's own take from them is inside the 4 cents ('franchise fees and other bits': franchise fees and royalties plus advertising fund revenue). The 23 cents is the whole license royalty line, mostly the supermarket retail licence ('mostly'). The supermarket licensee is not named. Nathan's announced it was being taken private with these results; the video does not mention the deal (not checked on script day in the fast flow). The hot dog is drawn to scale: one dollar cut 8 / 4 / 23 / 65. On screen (owner, 2026-11-22): no source line or small print; the sources are listed here only. Products drawn as generic shapes; no logo.",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-12-06 in the automatic fast flow (the owner's Keep on the Idea Board is the consent). Saved in narration/ and in the account history as X5mklKG2ut7GaG8RF60X: rebuild with `pipeline/build.sh videos/nathans-famous-restaurants --no-tts`, or for free from the history with `HISTORY_ID=X5mklKG2ut7GaG8RF60X .venv/bin/python pipeline/tts_eleven.py videos/nathans-famous-restaurants`. Do not generate it again."
 }

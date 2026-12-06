@@ -1,0 +1,587 @@
+{
+ "duration": 35.46,
+ "wpm": 182,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "X5mklKG2ut7GaG8RF60X",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Nathan's Famous gets only 8% of its money from its own restaurants.",
+   "start": 0.1,
+   "end": 4.49,
+   "words": [
+    {
+     "w": "Nathan's",
+     "t": 0.1,
+     "end": 0.66
+    },
+    {
+     "w": "Famous",
+     "t": 0.66,
+     "end": 1.18
+    },
+    {
+     "w": "gets",
+     "t": 1.18,
+     "end": 1.5
+    },
+    {
+     "w": "only",
+     "t": 1.5,
+     "end": 1.94
+    },
+    {
+     "w": "8%",
+     "t": 1.94,
+     "end": 2.38
+    },
+    {
+     "w": "of",
+     "t": 2.38,
+     "end": 2.5
+    },
+    {
+     "w": "its",
+     "t": 2.5,
+     "end": 2.66
+    },
+    {
+     "w": "money",
+     "t": 2.66,
+     "end": 2.98
+    },
+    {
+     "w": "from",
+     "t": 2.98,
+     "end": 3.18
+    },
+    {
+     "w": "its",
+     "t": 3.18,
+     "end": 3.38
+    },
+    {
+     "w": "own",
+     "t": 3.38,
+     "end": 3.86
+    },
+    {
+     "w": "restaurants.",
+     "t": 3.86,
+     "end": 4.49
+    }
+   ]
+  },
+  {
+   "id": "who",
+   "text": "It's the Coney Island hot dog stand behind the Fourth of July eating contest.",
+   "start": 4.53,
+   "end": 8.53,
+   "words": [
+    {
+     "w": "It's",
+     "t": 4.53,
+     "end": 4.73
+    },
+    {
+     "w": "the",
+     "t": 4.73,
+     "end": 4.89
+    },
+    {
+     "w": "Coney",
+     "t": 4.89,
+     "end": 5.21
+    },
+    {
+     "w": "Island",
+     "t": 5.21,
+     "end": 5.53
+    },
+    {
+     "w": "hot",
+     "t": 5.53,
+     "end": 5.77
+    },
+    {
+     "w": "dog",
+     "t": 5.77,
+     "end": 6.01
+    },
+    {
+     "w": "stand",
+     "t": 6.01,
+     "end": 6.41
+    },
+    {
+     "w": "behind",
+     "t": 6.41,
+     "end": 6.65
+    },
+    {
+     "w": "the",
+     "t": 6.65,
+     "end": 6.81
+    },
+    {
+     "w": "Fourth",
+     "t": 6.81,
+     "end": 7.01
+    },
+    {
+     "w": "of",
+     "t": 7.01,
+     "end": 7.13
+    },
+    {
+     "w": "July",
+     "t": 7.13,
+     "end": 7.53
+    },
+    {
+     "w": "eating",
+     "t": 7.53,
+     "end": 7.85
+    },
+    {
+     "w": "contest.",
+     "t": 7.85,
+     "end": 8.53
+    }
+   ]
+  },
+  {
+   "id": "total",
+   "text": "In the year to March 2026 it took in $162 million.",
+   "start": 8.61,
+   "end": 13.45,
+   "words": [
+    {
+     "w": "In",
+     "t": 8.61,
+     "end": 8.73
+    },
+    {
+     "w": "the",
+     "t": 8.73,
+     "end": 8.85
+    },
+    {
+     "w": "year",
+     "t": 8.85,
+     "end": 9.09
+    },
+    {
+     "w": "to",
+     "t": 9.09,
+     "end": 9.29
+    },
+    {
+     "w": "March",
+     "t": 9.29,
+     "end": 9.97
+    },
+    {
+     "w": "2026",
+     "t": 9.97,
+     "end": 10.65
+    },
+    {
+     "w": "it",
+     "t": 10.65,
+     "end": 10.81
+    },
+    {
+     "w": "took",
+     "t": 10.81,
+     "end": 10.97
+    },
+    {
+     "w": "in",
+     "t": 10.97,
+     "end": 11.73
+    },
+    {
+     "w": "$162",
+     "t": 11.73,
+     "end": 12.49
+    },
+    {
+     "w": "million.",
+     "t": 12.49,
+     "end": 13.45
+    }
+   ]
+  },
+  {
+   "id": "slice",
+   "text": "Turn one of those dollars into a hot dog and slice it by where it came from.",
+   "start": 13.53,
+   "end": 17.46,
+   "words": [
+    {
+     "w": "Turn",
+     "t": 13.53,
+     "end": 13.85
+    },
+    {
+     "w": "one",
+     "t": 13.85,
+     "end": 13.97
+    },
+    {
+     "w": "of",
+     "t": 13.97,
+     "end": 14.09
+    },
+    {
+     "w": "those",
+     "t": 14.09,
+     "end": 14.33
+    },
+    {
+     "w": "dollars",
+     "t": 14.33,
+     "end": 14.73
+    },
+    {
+     "w": "into",
+     "t": 14.73,
+     "end": 14.89
+    },
+    {
+     "w": "a",
+     "t": 14.89,
+     "end": 15.09
+    },
+    {
+     "w": "hot",
+     "t": 15.09,
+     "end": 15.45
+    },
+    {
+     "w": "dog",
+     "t": 15.45,
+     "end": 15.79
+    },
+    {
+     "w": "and",
+     "t": 15.79,
+     "end": 15.95
+    },
+    {
+     "w": "slice",
+     "t": 15.95,
+     "end": 16.27
+    },
+    {
+     "w": "it",
+     "t": 16.27,
+     "end": 16.43
+    },
+    {
+     "w": "by",
+     "t": 16.43,
+     "end": 16.59
+    },
+    {
+     "w": "where",
+     "t": 16.59,
+     "end": 16.71
+    },
+    {
+     "w": "it",
+     "t": 16.71,
+     "end": 16.83
+    },
+    {
+     "w": "came",
+     "t": 16.83,
+     "end": 17.19
+    },
+    {
+     "w": "from.",
+     "t": 17.19,
+     "end": 17.46
+    }
+   ]
+  },
+  {
+   "id": "own",
+   "text": "Its own restaurants: just 8 cents.",
+   "start": 17.58,
+   "end": 19.94,
+   "words": [
+    {
+     "w": "Its",
+     "t": 17.58,
+     "end": 17.78
+    },
+    {
+     "w": "own",
+     "t": 17.78,
+     "end": 17.94
+    },
+    {
+     "w": "restaurants:",
+     "t": 17.94,
+     "end": 18.7
+    },
+    {
+     "w": "just",
+     "t": 18.7,
+     "end": 18.98
+    },
+    {
+     "w": "8",
+     "t": 18.98,
+     "end": 19.26
+    },
+    {
+     "w": "cents.",
+     "t": 19.26,
+     "end": 19.94
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "text": "Franchise fees and other bits add 4 more.",
+   "start": 20.02,
+   "end": 22.44,
+   "words": [
+    {
+     "w": "Franchise",
+     "t": 20.02,
+     "end": 20.58
+    },
+    {
+     "w": "fees",
+     "t": 20.58,
+     "end": 20.86
+    },
+    {
+     "w": "and",
+     "t": 20.86,
+     "end": 20.98
+    },
+    {
+     "w": "other",
+     "t": 20.98,
+     "end": 21.3
+    },
+    {
+     "w": "bits",
+     "t": 21.3,
+     "end": 21.54
+    },
+    {
+     "w": "add",
+     "t": 21.54,
+     "end": 21.78
+    },
+    {
+     "w": "4",
+     "t": 21.78,
+     "end": 22.02
+    },
+    {
+     "w": "more.",
+     "t": 22.02,
+     "end": 22.44
+    }
+   ]
+  },
+  {
+   "id": "packs",
+   "text": "Royalties, mostly on supermarket packs made by another company: 23 cents.",
+   "start": 22.52,
+   "end": 27.13,
+   "words": [
+    {
+     "w": "Royalties,",
+     "t": 22.52,
+     "end": 23.35
+    },
+    {
+     "w": "mostly",
+     "t": 23.35,
+     "end": 23.79
+    },
+    {
+     "w": "on",
+     "t": 23.79,
+     "end": 24.07
+    },
+    {
+     "w": "supermarket",
+     "t": 24.07,
+     "end": 24.67
+    },
+    {
+     "w": "packs",
+     "t": 24.67,
+     "end": 24.95
+    },
+    {
+     "w": "made",
+     "t": 24.95,
+     "end": 25.15
+    },
+    {
+     "w": "by",
+     "t": 25.15,
+     "end": 25.35
+    },
+    {
+     "w": "another",
+     "t": 25.35,
+     "end": 25.87
+    },
+    {
+     "w": "company:",
+     "t": 25.87,
+     "end": 26.225
+    },
+    {
+     "w": "23",
+     "t": 26.225,
+     "end": 26.58
+    },
+    {
+     "w": "cents.",
+     "t": 26.58,
+     "end": 27.13
+    }
+   ]
+  },
+  {
+   "id": "left",
+   "text": "That leaves the biggest bite.",
+   "start": 27.25,
+   "end": 28.84,
+   "words": [
+    {
+     "w": "That",
+     "t": 27.25,
+     "end": 27.45
+    },
+    {
+     "w": "leaves",
+     "t": 27.45,
+     "end": 27.81
+    },
+    {
+     "w": "the",
+     "t": 27.81,
+     "end": 28.01
+    },
+    {
+     "w": "biggest",
+     "t": 28.01,
+     "end": 28.33
+    },
+    {
+     "w": "bite.",
+     "t": 28.33,
+     "end": 28.84
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "65 cents comes from selling its hot dogs to other people's counters: stadiums, schools and snack bars.",
+   "start": 28.92,
+   "end": 35.32,
+   "words": [
+    {
+     "w": "65",
+     "t": 29.28,
+     "end": 29.64
+    },
+    {
+     "w": "cents",
+     "t": 29.64,
+     "end": 30.04
+    },
+    {
+     "w": "comes",
+     "t": 30.04,
+     "end": 30.28
+    },
+    {
+     "w": "from",
+     "t": 30.28,
+     "end": 30.52
+    },
+    {
+     "w": "selling",
+     "t": 30.52,
+     "end": 30.84
+    },
+    {
+     "w": "its",
+     "t": 30.84,
+     "end": 31.04
+    },
+    {
+     "w": "hot",
+     "t": 31.04,
+     "end": 31.32
+    },
+    {
+     "w": "dogs",
+     "t": 31.32,
+     "end": 31.6
+    },
+    {
+     "w": "to",
+     "t": 31.6,
+     "end": 31.8
+    },
+    {
+     "w": "other",
+     "t": 31.8,
+     "end": 32.04
+    },
+    {
+     "w": "people's",
+     "t": 32.04,
+     "end": 32.48
+    },
+    {
+     "w": "counters:",
+     "t": 32.48,
+     "end": 33.02
+    },
+    {
+     "w": "stadiums,",
+     "t": 33.02,
+     "end": 33.82
+    },
+    {
+     "w": "schools",
+     "t": 33.82,
+     "end": 34.46
+    },
+    {
+     "w": "and",
+     "t": 34.46,
+     "end": 34.7
+    },
+    {
+     "w": "snack",
+     "t": 34.7,
+     "end": 34.94
+    },
+    {
+     "w": "bars.",
+     "t": 34.94,
+     "end": 35.32
+    }
+   ]
+  }
+ ]
+}
