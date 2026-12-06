@@ -27,4 +27,4 @@ A year earlier, in fiscal 2025, Nathan's took in $148.2 million and its own rest
 - Nathan's Famous, Inc., Form 10-K for fiscal 2026: https://www.sec.gov/Archives/edgar/data/0000069733/000143774926019923/nath20260329_10k.htm
 
 ## Final voice (2026-12-06)
-One ElevenLabs take (Brian, eleven_v4) in the automatic fast flow (the owner's Keep is the consent): history id `X5mklKG2ut7GaG8RF60X`, 635 characters, estimate about 286 credits (0.45 per character). Natural pace 163 wpm; pauses trimmed, no tempo change needed (x1.00), 182 wpm. Saved in `narration/`.
+One ElevenLabs take (Brian, eleven_v4) in the automatic fast flow (the owner's Keep is the consent): history id `X5mklKG2ut7GaG8RF60X`, 635 characters, estimate about 286 credits (0.45 per character), real cost **279 credits** (history item: 143,631 -> 143,910). Natural pace 163 wpm; pauses trimmed, no tempo change needed (x1.00), 182 wpm. Saved in `narration/`.
