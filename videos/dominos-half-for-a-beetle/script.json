@@ -7,10 +7,15 @@
     "ONE TRADED HIS HALF AWAY"
   ],
   "reveal": "And for his half, James got one used Volkswagen Beetle.",
-  "status": "Free-voice draft (Kokoro) for Approve voice on the Idea Board.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "pLcSpXGK0G11mLLpQFdx",
+  "status": "Final voice: ElevenLabs Brian (eleven_v4), one take, paid for by the owner's Keep on the Idea Board (fast flow, 2026-12-06).",
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.1,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
