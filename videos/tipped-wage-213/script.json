@@ -1,0 +1,75 @@
+{
+  "title": "A waiter's federal minimum wage is $2.13 an hour",
+  "series": "Where Your Money Goes",
+  "idea": "tipped-wage-213",
+  "headline": [
+    "A WAITER'S MINIMUM WAGE",
+    "$2.13 AN HOUR"
+  ],
+  "reveal": "The tip pays the other 71% of the federal minimum wage ($5.12 of every $7.25), in states that follow the federal rule. It is the last thing said and the video ends on it.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "A waiter's federal minimum wage is $2.13 an hour.",
+      "say": "A waiter's federal minimum wage is two dollars and THIRTEEN cents an hour."
+    },
+    {
+      "id": "rule",
+      "text": "Most workers get at least $7.25, but the law lets restaurants count tips toward the gap.",
+      "say": "Most workers get at least seven twenty-five, but the law lets restaurants count TIPS toward the gap."
+    },
+    {
+      "id": "frozen",
+      "text": "And that $2.13 hasn't gone up since 1991. A 1996 law froze it there.",
+      "say": "And that two thirteen hasn't gone up since nineteen ninety-one. A nineteen ninety-six law FROZE it there."
+    },
+    {
+      "id": "states",
+      "text": "California makes restaurants pay the full wage, but Texas and Alabama still use $2.13.",
+      "say": "California makes restaurants pay the FULL wage, but Texas and Alabama still use two thirteen."
+    },
+    {
+      "id": "topup",
+      "text": "If tips come up short, the restaurant has to make up the difference."
+    },
+    {
+      "id": "hour",
+      "text": "So follow one hour of minimum pay. The restaurant's part is that $2.13.",
+      "say": "So follow ONE hour of minimum pay. The restaurant's part is that two thirteen."
+    },
+    {
+      "id": "reveal",
+      "text": "Your tip isn't a bonus on top. It pays the other 71%.",
+      "say": "Your tip isn't a bonus on top. It pays the other SEVENTY-ONE percent.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "tip_credit": "$7.25 federal minimum wage - $2.13 cash wage = $5.12 maximum federal tip credit",
+    "share": "5.12 / 7.25 = 0.7062 -> 71% (the restaurant's $2.13 is 2.13 / 7.25 = 0.2938 -> 29%)",
+    "on_screen": "the hour jar is drawn to scale: $7.25 = the full jar, $2.13 = 29.4% of its height, the tip's part 70.6%"
+  },
+  "careful": "Federal rule only: say 'federal' in the hook; California pays tipped workers the full state minimum before tips; Texas and Alabama use the federal $2.13 (Texas sets $2.13 by state law; Alabama has no state minimum wage law, so the federal rule applies). If tips do not bring the hour to $7.25 the employer must make up the difference (said in the 'topup' beat). The 71% is of the federal minimum wage in states that follow the federal rule, not of what a server earns in total (tips above the minimum are on top). No advice on how much to tip. The 71% must not appear in the title, headline, description, thumbnail or on screen before the last word.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: federal cash wage for tipped employees $2.13/hour since 1991, maximum federal tip credit $5.12, federal minimum wage $7.25 since 2009, a 1996 law froze the $2.13), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. The waiter is drawn as a generic figure; no restaurant brand. On screen: no source line, no small print; the 71% appears only in the last beat.",
+  "sources": [
+    {
+      "claim": "Federal minimum cash wage for tipped employees $2.13 an hour; maximum tip credit $5.12; federal minimum wage $7.25; the employer must make up any shortfall if tips plus the cash wage do not reach $7.25; state rules (California: no tip credit; Texas: $2.13; Alabama: no state minimum wage, federal rule applies).",
+      "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+      "checked": "Figures from the idea card (fast flow, no new web check); US Department of Labor, Wage and Hour Division, 'Minimum Wages for Tipped Employees'."
+    },
+    {
+      "claim": "How the FLSA tip credit works (section 3(m)): the employer pays at least $2.13 in direct wages and may count tips toward the rest of the $7.25 minimum wage.",
+      "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa",
+      "checked": "US Department of Labor, Fact Sheet #15; from the idea card and what this session knows (fast flow)."
+    },
+    {
+      "claim": "The $2.13 cash wage dates from April 1, 1991 (half of the then $4.25 minimum wage); the Small Business Job Protection Act of 1996 fixed the tipped cash wage at $2.13, separating it from later minimum wage increases; the federal minimum wage has been $7.25 since July 24, 2009.",
+      "url": "https://www.dol.gov/agencies/whd/minimum-wage/history/chart",
+      "checked": "From the idea card ('since 1991', 'a 1996 law froze the $2.13') and what this session knows (fast flow, no web check)."
+    }
+  ]
+}
