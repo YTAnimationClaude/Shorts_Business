@@ -318,8 +318,8 @@ module.exports = ({ timing }) => {
     if (t < T.cB) { // on the second step, looking up at first place
       const o = hookOut(t); x = 300; y = stand(1140 + 30 * (1 - tw(t, 0, 0.8, ease.easeCubicOut))) + 1100 * o - 30 * bump(t, T.d1, 0.4); look = t > T.not ? [0.4, 0.6] : [0.9, -0.8];
     } else if (t < T.oB + 0.4) { // runs in under the grid
-      const k = tw(t, T.cB + 0.1, T.counts + 0.4); x = lerp(-150, 175, k); y = stand(1390); run = k > 0 && k < 1; look = [0.6, -0.9];
-      if (t > T.oB) { const k2 = tw(t, T.oB, T.oB + 0.4); x = lerp(175, SX[0] - 60, k2); run = true; }
+      const k = tw(t, T.cB + 0.1, T.counts + 0.4); x = lerp(-150, 105, k); y = stand(1400); run = k > 0 && k < 1; look = [0.6, -0.9];
+      if (t > T.oB) { const k2 = tw(t, T.oB, T.oB + 0.4); x = lerp(105, SX[0] - 60, k2); run = true; }
     } else if (t < T.kB) { // on top of the ones
       const top = FLOOR - Math.min(ONES, 15 * clamp((t - T.oB - 0.45) / 0.55)) * PX;
       const k = tw(t, T.oB + 0.4, T.oB + 1.0, ease.easeCubicOut);
