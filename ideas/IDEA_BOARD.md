@@ -1,6 +1,6 @@
 # Idea Board
 
-**This channel's board:** [Idea Board Business](https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN) — `https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN`
+**This channel's board:** [Idea Board Follow That Dollar](https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN) — `https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN`
 
 The Idea Board is a page where the owner reviews video ideas for this channel: one tap to **Keep**, **★ Priority** or **Drop**. Claude sessions fill it with ideas and produce the kept ones. The owner works on the page; sessions work on its database with the `ArtifactData` tool (load it with ToolSearch: `select:ArtifactData`). The `idea-board` skill (`.claude/skills/idea-board/`) walks through each job step by step.
 
