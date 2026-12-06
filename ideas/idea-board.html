@@ -100,7 +100,7 @@ a { color: var(--accent) }
 <div class="toast" id="toast" hidden><span id="toastText"></span><button type="button" id="toastUndo">Undo</button></div>
 
 <script>
-const BOARD = { channel: "Business", repo: "YTAnimationClaude/Shorts_Business", url: "https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN",
+const BOARD = { channel: "Follow That Dollar", repo: "YTAnimationClaude/Shorts_Business", url: "https://claude.ai/artifact/AjLmjEzNvGQYrQVMnQPRHN",
   labels: { summary: "What it's about", hook: "Hook (first line)", reveal: "Reveal at the end", why: "Why it can go viral" } /*LABELS*/,
   auto: { threshold: 1, cap: 6, working: 6, refillAt: 50, refillAdd: 50, skipVoice: true, fast: true, slots: "03:00, 11:00 or 19:00" } /*AUTO*/ };
 const PIPE = BOARD.auto && BOARD.auto.fast ? ["in_production"] : ["in_production", "voicing", "revising", "publishing"];
