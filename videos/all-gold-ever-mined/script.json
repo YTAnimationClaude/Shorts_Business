@@ -1,0 +1,79 @@
+{
+  "title": "All the gold humans ever mined fits in one small cube",
+  "series": "To Scale",
+  "idea": "all-gold-ever-mined",
+  "headline": [
+    "ALL THE GOLD EVER MINED",
+    "FITS IN ONE CUBE"
+  ],
+  "reveal": "That cube is just 74 feet on each side: small enough to sit inside a baseball diamond.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "All the gold humans ever mined fits in one small cube.",
+      "say": "All the GOLD humans ever mined fits in one SMALL cube."
+    },
+    {
+      "id": "every",
+      "text": "Every ring, every coin, every bar in every bank vault, all melted down together.",
+      "say": "Every RING, every COIN, every BAR in every bank vault, all MELTED down together."
+    },
+    {
+      "id": "tons",
+      "text": "The World Gold Council puts it at about 247,000 tons, and almost all of it still exists.",
+      "say": "The World Gold Council puts it at about two hundred forty-seven thousand TONS, and almost all of it STILL exists."
+    },
+    {
+      "id": "jewelry",
+      "text": "Nearly half of it is jewelry.",
+      "say": "Nearly HALF of it is jewelry."
+    },
+    {
+      "id": "worth",
+      "text": "At today's price, it's worth more than $25 trillion.",
+      "say": "At today's price, it's worth more than twenty-five TRILLION dollars."
+    },
+    {
+      "id": "stadium",
+      "text": "You'd think it would fill a stadium.",
+      "say": "You'd think it would fill a STADIUM."
+    },
+    {
+      "id": "dense",
+      "text": "But gold is heavy. A single cubic foot of it weighs about 1,200 pounds.",
+      "say": "But gold is HEAVY. A single cubic foot of it weighs about twelve hundred POUNDS."
+    },
+    {
+      "id": "reveal",
+      "text": "So that cube is just 74 feet on each side: small enough to sit inside a baseball diamond.",
+      "say": "So that cube is just seventy-four FEET on each side: small enough to sit inside a baseball DIAMOND.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Above-ground stocks: about 224,200 metric tonnes of gold mined in all of history at the end of Q3 2026 (219,891 t at end-2025); jewelry about 97,645 t of the end-2025 total = 44.4%, 'nearly half'. The World Gold Council (with Metals Focus) notes that almost all gold ever mined still exists. Converted for US viewers: 224,200 t x 1.10231 = 247,138 US short tons, 'about 247,000 tons'.",
+      "url": "https://www.gold.org/goldhub/data/above-ground-stocks",
+      "checked": "From the idea card (checked 2026-11-26 through search snippets; gold.org could not be opened from this environment). Not re-verified in this automatic build (fast flow, ideas/AUTOMATION.md build step 2); the arithmetic was recomputed."
+    },
+    {
+      "claim": "Size of the cube: gold's density is 19.32 g/cm3 (19.32 t per cubic meter). 224,200 / 19.32 = 11,604.6 m3; cube root = 22.64 m = 74.3 ft, '74 feet on each side'. Weight of one cubic foot: 28,316.8 cm3 x 19.32 g = 547.1 kg = 1,206 lb, 'about 1,200 pounds'.",
+      "url": "https://en.wikipedia.org/wiki/Gold",
+      "checked": "2026-12-06, arithmetic from the density and the WGC tonnage."
+    },
+    {
+      "claim": "A baseball infield ('diamond') is a 90-foot square between the bases (Official Baseball Rules, rule 2.01 and diagram 1). A 74-foot square footprint fits inside it with 8 feet to spare on every side.",
+      "url": "https://www.mlb.com/glossary/rules",
+      "checked": "From the idea card; standard rule."
+    },
+    {
+      "claim": "Value: 224,200 t = 224,200,000,000 g / 31.1034768 g = 7.208 billion troy ounces. Spot gold traded between about $3,720 and $4,150 an ounce in November 2026 (as recorded in videos/fort-knox-42-dollars/script.json). 'More than $25 trillion' holds at any price above $25,000,000,000,000 / 7,208,100,000 = $3,468 an ounce; at $3,861.50 it is $27.8 trillion.",
+      "url": "https://www.kitco.com/charts/gold",
+      "checked": "2026-12-06, from the November 2026 prices already recorded by this channel; not refreshed (fast flow). The spoken claim only needs gold above $3,468."
+    }
+  ],
+  "notes": "Series To Scale. Careful line of the idea, followed: no dollar value in the reveal (the reveal is a size, 74 feet, and the baseball diamond); the value line uses a floor ('more than $25 trillion') that holds at any gold price above $3,468. The superseded IDEAS.md figure (222,600 t) is not used. The hook states the surprise (the cube is small), the exact size and the baseball diamond wait for the last line (CLAUDE.md, Hooks point 6). '74' and 'baseball' are in no title, headline, description, thumbnail or on-screen text before the last line; the ballpark in the 'stadium' beat is a generic oval stadium. On screen (owner's instruction, 2026-11-22): no source line, no small print, no '?' label under the headline; the '?' stands only on the cube's edge where '74 FT' appears."
+}
