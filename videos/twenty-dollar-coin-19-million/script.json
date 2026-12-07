@@ -7,6 +7,12 @@
     "SOLD FOR $18.9 MILLION"
   ],
   "reveal": "A deal with the government made it the only one you're legally allowed to own.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "42yBpf0M9HbgueDtKRpP",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-12-07 by the automatic build after the owner's Keep on the Idea Board (fast flow). Saved in narration/ and in the account history as 42yBpf0M9HbgueDtKRpP: rebuild with `pipeline/build.sh videos/twenty-dollar-coin-19-million --no-tts`, or for free from the history with `HISTORY_ID=42yBpf0M9HbgueDtKRpP .venv/bin/python pipeline/tts_eleven.py videos/twenty-dollar-coin-19-million` then `--no-tts`. Do not generate it again.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
@@ -19,7 +25,7 @@
     {
       "id": "what",
       "text": "It's a 1933 Double Eagle, a gold coin the US Mint made to spend just like a $20 bill.",
-      "say": "It's a nineteen thirty-three DOUBLE EAGLE, a GOLD coin the US Mint made to spend just like a twenty-dollar BILL."
+      "say": "It's a nineteen thirty-three DOUBLE EAGLE, a GOLD coin the U.S. Mint made to spend just like a twenty-dollar BILL."
     },
     {
       "id": "times",
