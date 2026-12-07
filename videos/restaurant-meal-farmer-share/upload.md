@@ -1,6 +1,6 @@
 # How much of a $20 restaurant meal reaches a farm?
 
-Series: Where Your Money Goes. Made in the fast flow on 2026-12-07 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4), scheduled at the next free slot.
+Series: Where Your Money Goes. Made in the fast flow on 2026-12-07 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4), scheduled at the next free slot. History id SjohIBcU66NcKQGKQVMm. ElevenLabs cost: 567 characters of `say` text (estimate about 255 credits at 0.45 per character); the account showed 149,123 credits used this month after the take.
 
 ## Title
 - **How much of a $20 restaurant meal reaches a farm?** (49 characters; the first spoken line)
@@ -8,7 +8,7 @@ Series: Where Your Money Goes. Made in the fast flow on 2026-12-07 (owner's Keep
 - Alternative: Follow $20 from a restaurant table back to the farm
 
 ## Pinned comment
-At the grocery store, farms get 18.5 cents of each food dollar; across all food Americans bought in 2024, it was 11.8 cents (USDA Economic Research Service, Food Dollar Series, 2024 data).
+The USDA revised how it measures the farm share in 2024: its old model put 2023's farm share of all US food spending at 15.9 cents per dollar, the revised one at 12.1 cents (USDA Economic Research Service, Food Dollar Series).
 
 ## Instagram caption (for later; Instagram is not connected)
 How much of a $20 restaurant meal reaches a farm? One meal followed from the table back to the field. #restaurant #farming #money

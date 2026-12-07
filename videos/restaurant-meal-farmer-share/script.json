@@ -71,5 +71,12 @@
       "url": "https://ers.usda.gov/data-products/food-dollar",
       "checked": "Structure of the series as known to this session (fast flow, no web check)."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "SjohIBcU66NcKQGKQVMm",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-12-07 in the fast flow (the owner's Keep). Saved in narration/ and in the account history as SjohIBcU66NcKQGKQVMm: rebuild with `pipeline/build.sh videos/restaurant-meal-farmer-share --no-tts`. Do not generate it again."
 }
