@@ -1,0 +1,85 @@
+{
+  "title": "One line in your iPhone's settings is worth $20 billion",
+  "series": "The Real Business",
+  "idea": "iphone-setting-20-billion",
+  "headline": [
+    "ONE IPHONE SETTING",
+    "WORTH $20 BILLION"
+  ],
+  "reveal": "The name in the line (Safari's default search engine) and the company paying Apple for it: Google. It is the last word said and the video ends on it; the title, headline, description, thumbnail and pinned comment never name it.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "One line in your iPhone's settings is worth $20 billion.",
+      "say": "ONE line in your iPhone's settings is worth twenty BILLION dollars."
+    },
+    {
+      "id": "how",
+      "text": "When you search in Safari, your phone sends it to one search engine, already chosen in Settings.",
+      "say": "When you search in Safari, your phone sends it to ONE search engine, already chosen in Settings."
+    },
+    {
+      "id": "ads",
+      "text": "That engine shows ads beside your results, and gets paid each time someone taps one.",
+      "say": "That engine shows ADS beside your results, and gets PAID each time someone taps one."
+    },
+    {
+      "id": "pays",
+      "text": "Most people never change that line, so one company pays Apple to stay in it.",
+      "say": "Most people NEVER change that line, so one company pays APPLE to stay in it."
+    },
+    {
+      "id": "court",
+      "text": "A US government lawsuit made the price public: $20 billion, in 2022 alone.",
+      "say": "A U.S. government lawsuit made the price public: twenty billion dollars, in twenty twenty-two ALONE."
+    },
+    {
+      "id": "nothing",
+      "text": "Apple doesn't build the engine or sell the ads. It just leaves one word in place.",
+      "say": "Apple doesn't build the engine, or sell the ads. It just leaves ONE WORD in place."
+    },
+    {
+      "id": "ruling",
+      "text": "In 2025 a judge banned deals that shut other engines out, but let the payments go on.",
+      "say": "In twenty twenty-five a judge banned deals that shut other engines OUT, but let the payments go ON."
+    },
+    {
+      "id": "reveal",
+      "text": "The word in that line, and the company paying for it? Google.",
+      "say": "The word in that line, and the company paying for it? GOOGLE.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "payment": "$20 billion is the 2022 figure (no later annual figure is public); said as 'in 2022 alone' and the hook's 'is worth $20 billion' is not called a yearly figure",
+    "pinned_comment": "Apple's operating income in fiscal 2022 was $119.4 billion (Form 10-K); 20 / 119.4 = 0.167, about a sixth. Apple's fiscal year ends in September, the payment is for calendar 2022, so the comment says 'about a sixth' and names both."
+  },
+  "careful": "Say 'in 2022' (no later annual figure is public). Do not say the deal is exclusive any more. The 36%-of-Safari-ad-revenue figure is left out. 'Google' is kept out of the title, headline, description, thumbnail, tags and pinned comment and is named only in the last word; the phone's settings row shows a '?' until then.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: $20 billion in 2022 from court documents unsealed in May 2024 in US v. Google, Bloomberg May 1, 2024; the September 2, 2025 remedies ruling bars exclusive default deals and lets payments continue), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. The phone, the search engine (a server tower) and Apple (a plain bank building with the name in plain text) are generic drawings: no logos, no real interface. On screen: no source line, no small print.",
+  "sources": [
+    {
+      "claim": "Google paid Apple $20 billion in 2022 to be the default search engine in Safari (court documents unsealed in May 2024 in United States v. Google LLC; the same figure is in Judge Amit Mehta's liability opinion of August 5, 2024).",
+      "url": "https://www.bloomberg.com/news/articles/2024-05-01/google-paid-apple-20-billion-in-2022-for-search-default",
+      "checked": "From the idea card (Bloomberg, May 1, 2024, via search excerpts); not opened again in the fast flow."
+    },
+    {
+      "claim": "Remedies ruling of September 2, 2025: Google may not enter or keep exclusive contracts for the distribution of Search (including default placement deals), but may keep paying for default placement.",
+      "url": "https://www.npr.org/2025/09/02/nx-s1-5478625/google-chrome-doj-antitrust-ruling",
+      "checked": "From the idea card (NPR, TechCrunch, 9to5Mac via search excerpts)."
+    },
+    {
+      "claim": "How it works: Safari sends searches typed in its address bar to the search engine chosen in Settings > Safari > Search Engine; search engines earn money from ads shown with results, paid per click.",
+      "url": "https://support.apple.com/guide/iphone/change-safari-settings-iph5ed3f7f6e/ios",
+      "checked": "General knowledge of iOS and search advertising as known to this session (fast flow, no web check)."
+    },
+    {
+      "claim": "Apple's operating income in fiscal 2022 (year ended September 24, 2022): $119.437 billion (used only in the pinned comment).",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+      "checked": "As known to this session (fast flow, no web check)."
+    }
+  ]
+}
