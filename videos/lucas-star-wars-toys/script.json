@@ -1,0 +1,75 @@
+{
+  "title": "George Lucas turned down a raise to make Star Wars",
+  "series": "The Deal",
+  "idea": "lucas-star-wars-toys",
+  "headline": [
+    "LUCAS TURNED DOWN",
+    "A RAISE"
+  ],
+  "reveal": "Instead of more money he asked for the sequel rights and the rights to the toys (merchandising), which Fox thought were nearly worthless; Star Wars merchandise has since sold an estimated $20 billion.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "George Lucas turned down a raise to make Star Wars.",
+      "say": "George Lucas turned DOWN a raise, to make Star Wars."
+    },
+    {
+      "id": "how",
+      "text": "In Hollywood a director gets a fee. What the movie earns goes to the studio.",
+      "say": "In Hollywood, a director gets a FEE. What the movie EARNS goes to the studio."
+    },
+    {
+      "id": "fee",
+      "text": "Fox agreed to pay Lucas $150,000 to write and direct it.",
+      "say": "Fox agreed to pay Lucas a hundred and fifty THOUSAND dollars, to write and direct it."
+    },
+    {
+      "id": "hit",
+      "text": "Then his last movie American Graffiti became a surprise hit.",
+      "say": "Then his last movie, American Graffiti, became a surprise HIT."
+    },
+    {
+      "id": "more",
+      "text": "He could have asked Fox for about $500,000 more.",
+      "say": "He could have asked Fox for about FIVE hundred thousand dollars more."
+    },
+    {
+      "id": "instead",
+      "text": "Instead he kept his fee and asked for two things Fox thought were worth almost nothing.",
+      "say": "Instead, he kept his fee, and asked for two things Fox thought were worth almost NOTHING."
+    },
+    {
+      "id": "sequels",
+      "text": "The rights to the sequels.",
+      "say": "The rights to the SEQUELS."
+    },
+    {
+      "id": "reveal",
+      "text": "And the rights to the toys. Star Wars merchandise has since sold an estimated $20 billion.",
+      "say": "And the rights to the TOYS. Star Wars merchandise has since sold an estimated TWENTY BILLION dollars.",
+      "gap": 0
+    }
+  ],
+  "careful": "He gave up a raise, he did not take a pay cut: the fee stayed at $150,000 (said: 'he kept his fee'). The early merchandising income was shared with Fox at first (sources differ on how fully Lucas held the rights at the start), so the script says only that he ASKED for the rights to the toys, not that he kept all the money. The $20 billion is retail sales of Star Wars merchandise (Guinness, from Lucas Licensing, by 2012), not Lucas's income, and is said as 'an estimated'. The $500,000 is the card's 'roughly' figure for the raise he could have pushed for, said as 'about'. Kenner's licence terms are left out. Spaceships, toys and the director are generic shapes: no trademarked character, ship design, logo or likeness. 'Toys', 'merchandise' and '$20 billion' appear nowhere before the last beat (title, headline, description, thumbnail, on screen).",
+  "sources": [
+    {
+      "claim": "Lucas was paid $150,000 to write and direct Star Wars; after American Graffiti's success (1973) he did not push 20th Century Fox for a much larger fee (roughly $500,000 more is the commonly reported figure) and instead negotiated the sequel and merchandising rights, which the studio thought were worth little.",
+      "url": "https://www.guinnessworldrecords.com/world-records/102445-most-successful-film-merchandising-franchise",
+      "checked": "Idea card: research/IDEAS.md #25 (checked 2026-11-22), re-checked 2026-11-26 via web search: the $150,000 fee and the trade of a raise for sequel and merchandising rights confirmed by several accounts. Not re-verified in this automatic build (fast flow, ideas/AUTOMATION.md build step 2)."
+    },
+    {
+      "claim": "Star Wars is the most successful film merchandising franchise: over $20 billion of merchandise sold by 2012, per Lucas Licensing (Guinness World Records). Other estimates differ (a Hollywood Reporter estimate of $12 billion); the script says 'an estimated $20 billion'.",
+      "url": "https://www.guinnessworldrecords.com/world-records/102445-most-successful-film-merchandising-franchise",
+      "checked": "Idea card, 2026-11-26."
+    },
+    {
+      "claim": "Disney agreed on October 30, 2012 to buy Lucasfilm for $4.05 billion (pinned comment only).",
+      "url": "https://thewaltdisneycompany.com/disney-to-acquire-lucasfilm-ltd/",
+      "checked": "Idea card source line (Disney press release, October 30, 2012)."
+    }
+  ],
+  "notes": "Arithmetic: $150,000 + about $500,000 = about $650,000, the fee he could have had (not said on screen). The reveal figure ($20 billion) is shown as a number only; no bar or stack is drawn, so nothing is out of proportion. No source line or small print on screen.",
+  "tail": 0.08
+}
