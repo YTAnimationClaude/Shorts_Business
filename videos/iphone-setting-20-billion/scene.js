@@ -4,7 +4,7 @@
 // The picture: a generic phone (no real interface, no logos) shows a settings list with one gold row holding a "?".
 // The phone searches, the question flies to a search engine (a generic server tower with a "?"), the results come back
 // with ads, a tap pays the engine. Then the engine pays Apple (a plain bank building, its name in plain text) a steady
-// stream of bills while a padlock holds the gold row in place; the price counts up to $20 billion (2022); red crosses
+// stream of bills while a padlock holds the gold row in place; the lawsuit's paper gives way to the price, $20 billion (2022); red crosses
 // show what Apple does not do; a gavel breaks the padlock but the bills keep flowing. On the last line the gold row
 // lifts out of the phone as a card, "SEARCH ENGINE / ?", and the "?" becomes the answer on the last word.
 // Numbers: $20 billion, paid in 2022 (court documents unsealed May 2024, US v. Google). No other figure is drawn,
@@ -306,12 +306,11 @@ module.exports = ({ timing, bare = false }) => {
       ctx.beginPath(); ctx.arc(60, 100, 34, 0, 7); ctx.fillStyle = C.red; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = C.ink; ctx.stroke();
       ctx.restore();
     }
-    const numA = win(t, T.pub - 0.05, T.nothing + 0.1, 0.15, 0.3);
-    if (numA > 0) {
-      const v = 20 * tw(t, T.pub, T.c20e, ease.easeCubicOut);
-      const k = (0.8 + 0.2 * pop(t, T.pub - 0.05, 0.3)) * (1 + 0.1 * bump(t, T.c20, 0.4));
+    const numA = win(t, T.c20 - 0.15, T.nothing + 0.1, 0.1, 0.3);
+    if (numA > 0) { // appears whole on the spoken "$20 billion" (no count-up: no other figure on screen)
+      const k = (0.6 + 0.4 * pop(t, T.c20 - 0.15, 0.3)) * (1 + 0.1 * bump(t, T.c20e, 0.4));
       ctx.save(); ctx.translate(540, 1268); ctx.scale(k, k);
-      text(ctx, `$${Math.round(v)} BILLION`, 0, 0, { font: FONT, size: 112, fill: C.gold, alpha: numA, stroke: C.ink, sw: 18 }); ctx.restore();
+      text(ctx, "$20 BILLION", 0, 0, { font: FONT, size: 112, fill: C.gold, alpha: numA, stroke: C.ink, sw: 18 }); ctx.restore();
       const yk = pop(t, T.y2022 - 0.1, 0.3);
       if (yk > 0) { ctx.save(); ctx.translate(540, 1368); ctx.scale(yk * (1 + 0.1 * bump(t, T.alone, 0.4)), yk * (1 + 0.1 * bump(t, T.alone, 0.4))); text(ctx, "IN 2022", 0, 0, { font: FONT, size: 66, fill: C.white, alpha: numA, stroke: C.ink, sw: 14 }); ctx.restore(); }
     }
@@ -357,7 +356,7 @@ module.exports = ({ timing, bare = false }) => {
     { t: T.how - 0.05, type: "whoosh", dur: 0.5 }, { t: T.search - 0.1, type: "pop" }, { t: T.sends - 0.05, type: "swish" }, { t: T.engine - 0.15, type: "pop" }, { t: T.settings - 0.15, type: "pop" },
     { t: T.ads - 0.1, type: "swish" }, { t: T.adsW - 0.05, type: "pop" }, { t: T.taps, type: "pop" }, { t: T.paid, type: "thud" },
     { t: T.most - 0.1, type: "whoosh", dur: 0.5 }, { t: T.paysW - 0.1, type: "swish" }, { t: T.apple - 0.15, type: "pop" }, { t: T.stay - 0.1, type: "thud" },
-    { t: T.lawsuit - 0.25, type: "swish" }, { t: T.pub, type: "rise", dur: Math.max(0.4, T.c20e - T.pub) }, { t: T.c20, type: "thud" }, { t: T.y2022 - 0.1, type: "pop" },
+    { t: T.lawsuit - 0.25, type: "swish" }, { t: T.pub - 0.3, type: "rise", dur: Math.max(0.4, T.c20 - T.pub + 0.1) }, { t: T.c20 - 0.1, type: "thud" }, { t: T.y2022 - 0.1, type: "pop" },
     { t: T.build - 0.05, type: "thud" }, { t: T.nAds - 0.05, type: "thud" }, { t: T.word - 0.05, type: "pop" },
     { t: T.judge - 0.2, type: "whoosh", dur: 0.4 }, { t: T.banned, type: "thud" }, { t: T.other - 0.1, type: "pop" }, { t: T.payments - 0.1, type: "swish" },
     { t: T.reveal - 0.05, type: "whoosh", dur: 0.5 }, { t: T.reveal + 0.2, type: "rise", dur: Math.max(0.5, T.google - T.reveal - 0.3) }, { t: T.google - 0.02, type: "thud" },
