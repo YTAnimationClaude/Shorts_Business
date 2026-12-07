@@ -1,0 +1,75 @@
+{
+  "title": "How much of a $20 restaurant meal reaches a farm?",
+  "series": "Where Your Money Goes",
+  "idea": "restaurant-meal-farmer-share",
+  "headline": [
+    "A $20 RESTAURANT MEAL",
+    "THE FARM GETS ?"
+  ],
+  "reveal": "On average about 7 cents of every dollar spent eating out reaches farms (USDA ERS Food Dollar, 2024, food away from home: 7.1 cents): about $1.42 of a $20 meal. It is the last thing said and the video ends on it.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "How much of a $20 restaurant meal reaches a farm?",
+      "say": "How much of a twenty-dollar restaurant meal reaches a FARM?"
+    },
+    {
+      "id": "track",
+      "text": "The government tracks every dollar Americans spend on food, from the field to the plate.",
+      "say": "The government tracks EVERY dollar Americans spend on food, from the field to the plate."
+    },
+    {
+      "id": "grocery",
+      "text": "At the grocery store, farms get 18.5 cents of each dollar.",
+      "say": "At the grocery store, farms get eighteen and a half cents of each dollar."
+    },
+    {
+      "id": "out",
+      "text": "But eat out, and your $20 pays for a lot more than food.",
+      "say": "But eat OUT, and your twenty dollars pays for a lot more than food."
+    },
+    {
+      "id": "kitchen",
+      "text": "The cooks, the servers and the dishwashers."
+    },
+    {
+      "id": "rent",
+      "text": "The rent, the gas for the stoves and the electric bill."
+    },
+    {
+      "id": "trucks",
+      "text": "The trucks, the packaging and the plants that wash, cut and freeze it on the way."
+    },
+    {
+      "id": "reveal",
+      "text": "And the farms that grew it? On average, about 7 cents of every dollar. $1.42",
+      "say": "And the farms that grew it? On average, about SEVEN cents of every dollar. A dollar forty-two.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "basis": "USDA ERS Food Dollar Series, 2024 data, revised model (as on the idea card): farm share of the food-away-from-home dollar 7.1 cents; of the food-at-home dollar 18.5 cents; of all food 11.8 cents",
+    "farm_share_of_20": "20 x 0.071 = $1.42",
+    "rest_of_20": "20 - 1.42 = $18.58 (92.9 cents of each dollar): food services, processing, packaging, transport, wholesale, energy and the rest; not split on screen (no amounts per payee are drawn)",
+    "grocery_dollar": "18.5 cents of $1 -> the gold part of the one-dollar bill is 18.5% of its width",
+    "bill_strip": "the farm's strip of the $20 bill is 7.1% of its width"
+  },
+  "careful": "Farm share is the value of the farm commodities (what farms are paid for what they grow), not farm profit: spoken as 'farms get' and 'reaches a farm', never 'farmers keep'. 7.1 cents is a national average over all food eaten away from home: said 'on average'; one $20 meal is that average applied to $20. Only revised-model numbers (the old 15.9-cent figure is not used). $1.42 must not appear in the title, headline, description, thumbnail or on screen before the last beat. The other payees are shown as who gets paid, with no amounts (their split for food away from home is not on the card).",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: 2024 farm share 11.8 cents per food dollar; food at home 18.5 cents to farm establishments, food away from home 7.1 cents; food services 38.6 cents of the overall food dollar), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. The meal is drawn as a generic plate (burger and fries); the bills are generic banknotes. No source line or small print on screen.",
+  "sources": [
+    {
+      "claim": "2024: farms received 11.8 cents of the US food dollar; 18.5 cents of each dollar spent on food at home and 7.1 cents of each dollar spent on food away from home (revised model; 2023 farm share revised to 12.1 cents from 15.9 in the old model).",
+      "url": "https://ers.usda.gov/data-products/food-dollar/summary-findings",
+      "checked": "Figures from the idea card, read there from search excerpts of the USDA Economic Research Service Food Dollar Series summary findings; ers.usda.gov could not be opened. Not re-verified in this fast-flow build."
+    },
+    {
+      "claim": "The Food Dollar Series splits each food dollar among the industries that bring food from farm to plate (farm production, food processing, packaging, transportation, wholesale and retail trade, food services, energy and others).",
+      "url": "https://ers.usda.gov/data-products/food-dollar",
+      "checked": "Structure of the series as known to this session (fast flow, no web check)."
+    }
+  ]
+}
