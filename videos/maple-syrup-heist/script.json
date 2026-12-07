@@ -72,5 +72,11 @@
       "checked": "From what the session knows (EIA annual average 2012: $94.05); not re-verified in the fast flow."
     }
   ],
-  "notes": "Arithmetic: C$18.7 million / 9,500 barrels = C$1,968 a barrel (9,571 barrels: C$1,954), said 'almost $2,000'. 1,968 / 94.05 (WTI, 2012 average) = 20.9, said 'about 20 times'. In 2012 C$1 was about US$1.00 (Bank of Canada annual average 2012 about 0.9996 CAD per USD), so the amounts read the same in US dollars. Hook says '$18 million' for C$18.7 million. On screen: no source line, no small print; 'maple syrup', the leaf and the pancakes appear only in the last beat."
+  "notes": "Arithmetic: C$18.7 million / 9,500 barrels = C$1,968 a barrel (9,571 barrels: C$1,954), said 'almost $2,000'. 1,968 / 94.05 (WTI, 2012 average) = 20.9, said 'about 20 times'. In 2012 C$1 was about US$1.00 (Bank of Canada annual average 2012 about 0.9996 CAD per USD), so the amounts read the same in US dollars. Hook says '$18 million' for C$18.7 million. On screen: no source line, no small print; 'maple syrup', the leaf and the pancakes appear only in the last beat.",
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "xV0vaFISn366Kx58lpK9"
 }

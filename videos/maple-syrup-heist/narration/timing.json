@@ -1,0 +1,529 @@
+{
+ "duration": 32.856,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "xV0vaFISn366Kx58lpK9",
+ "tempo_factor": 1.059,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Thieves stole $18 million from one warehouse in Quebec.",
+   "start": 0.1,
+   "end": 3.914,
+   "words": [
+    {
+     "w": "Thieves",
+     "t": 0.1,
+     "end": 0.553
+    },
+    {
+     "w": "stole",
+     "t": 0.553,
+     "end": 1.044
+    },
+    {
+     "w": "$18",
+     "t": 1.044,
+     "end": 1.535
+    },
+    {
+     "w": "million",
+     "t": 1.535,
+     "end": 2.404
+    },
+    {
+     "w": "from",
+     "t": 2.404,
+     "end": 2.592
+    },
+    {
+     "w": "one",
+     "t": 2.592,
+     "end": 2.97
+    },
+    {
+     "w": "warehouse",
+     "t": 2.97,
+     "end": 3.234
+    },
+    {
+     "w": "in",
+     "t": 3.234,
+     "end": 3.348
+    },
+    {
+     "w": "Quebec.",
+     "t": 3.348,
+     "end": 3.914
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "Farmers stored their surplus there in barrels to keep the price steady in bad years.",
+   "start": 3.99,
+   "end": 8.172,
+   "words": [
+    {
+     "w": "Farmers",
+     "t": 3.99,
+     "end": 4.518
+    },
+    {
+     "w": "stored",
+     "t": 4.518,
+     "end": 4.783
+    },
+    {
+     "w": "their",
+     "t": 4.783,
+     "end": 5.009
+    },
+    {
+     "w": "surplus",
+     "t": 5.009,
+     "end": 5.425
+    },
+    {
+     "w": "there",
+     "t": 5.425,
+     "end": 5.576
+    },
+    {
+     "w": "in",
+     "t": 5.576,
+     "end": 5.765
+    },
+    {
+     "w": "barrels",
+     "t": 5.765,
+     "end": 6.322
+    },
+    {
+     "w": "to",
+     "t": 6.322,
+     "end": 6.473
+    },
+    {
+     "w": "keep",
+     "t": 6.473,
+     "end": 6.624
+    },
+    {
+     "w": "the",
+     "t": 6.624,
+     "end": 6.812
+    },
+    {
+     "w": "price",
+     "t": 6.812,
+     "end": 7.001
+    },
+    {
+     "w": "steady",
+     "t": 7.001,
+     "end": 7.341
+    },
+    {
+     "w": "in",
+     "t": 7.341,
+     "end": 7.454
+    },
+    {
+     "w": "bad",
+     "t": 7.454,
+     "end": 7.87
+    },
+    {
+     "w": "years.",
+     "t": 7.87,
+     "end": 8.172
+    }
+   ]
+  },
+  {
+   "id": "scheme",
+   "text": "The thieves never touched any cash. They drained the barrels, refilled many with water and put them back.",
+   "start": 8.247,
+   "end": 13.912,
+   "words": [
+    {
+     "w": "The",
+     "t": 8.247,
+     "end": 8.399
+    },
+    {
+     "w": "thieves",
+     "t": 8.399,
+     "end": 9.003
+    },
+    {
+     "w": "never",
+     "t": 9.003,
+     "end": 9.267
+    },
+    {
+     "w": "touched",
+     "t": 9.267,
+     "end": 9.645
+    },
+    {
+     "w": "any",
+     "t": 9.645,
+     "end": 9.884
+    },
+    {
+     "w": "cash.",
+     "t": 9.884,
+     "end": 10.447
+    },
+    {
+     "w": "They",
+     "t": 10.447,
+     "end": 10.598
+    },
+    {
+     "w": "drained",
+     "t": 10.598,
+     "end": 10.9
+    },
+    {
+     "w": "the",
+     "t": 10.9,
+     "end": 11.051
+    },
+    {
+     "w": "barrels,",
+     "t": 11.051,
+     "end": 11.58
+    },
+    {
+     "w": "refilled",
+     "t": 11.58,
+     "end": 12.109
+    },
+    {
+     "w": "many",
+     "t": 12.109,
+     "end": 12.26
+    },
+    {
+     "w": "with",
+     "t": 12.26,
+     "end": 12.587
+    },
+    {
+     "w": "water",
+     "t": 12.587,
+     "end": 12.974
+    },
+    {
+     "w": "and",
+     "t": 12.974,
+     "end": 13.1
+    },
+    {
+     "w": "put",
+     "t": 13.1,
+     "end": 13.251
+    },
+    {
+     "w": "them",
+     "t": 13.251,
+     "end": 13.478
+    },
+    {
+     "w": "back.",
+     "t": 13.478,
+     "end": 13.912
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "text": "Between 2011 and 2012 about 9,500 barrels were drained this way.",
+   "start": 13.987,
+   "end": 19.029,
+   "words": [
+    {
+     "w": "Between",
+     "t": 13.987,
+     "end": 14.516
+    },
+    {
+     "w": "2011",
+     "t": 14.516,
+     "end": 15.045
+    },
+    {
+     "w": "and",
+     "t": 15.045,
+     "end": 15.588
+    },
+    {
+     "w": "2012",
+     "t": 15.588,
+     "end": 16.131
+    },
+    {
+     "w": "about",
+     "t": 16.131,
+     "end": 16.905
+    },
+    {
+     "w": "9,500",
+     "t": 16.905,
+     "end": 17.679
+    },
+    {
+     "w": "barrels",
+     "t": 17.679,
+     "end": 18.056
+    },
+    {
+     "w": "were",
+     "t": 18.056,
+     "end": 18.208
+    },
+    {
+     "w": "drained",
+     "t": 18.208,
+     "end": 18.51
+    },
+    {
+     "w": "this",
+     "t": 18.51,
+     "end": 18.661
+    },
+    {
+     "w": "way.",
+     "t": 18.661,
+     "end": 19.029
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "text": "Each one was worth almost $2,000, about 20 times a barrel of oil.",
+   "start": 19.142,
+   "end": 23.287,
+   "words": [
+    {
+     "w": "Each",
+     "t": 19.142,
+     "end": 19.331
+    },
+    {
+     "w": "one",
+     "t": 19.331,
+     "end": 19.558
+    },
+    {
+     "w": "was",
+     "t": 19.558,
+     "end": 19.822
+    },
+    {
+     "w": "worth",
+     "t": 19.822,
+     "end": 20.124
+    },
+    {
+     "w": "almost",
+     "t": 20.124,
+     "end": 20.79
+    },
+    {
+     "w": "$2,000,",
+     "t": 20.79,
+     "end": 21.455
+    },
+    {
+     "w": "about",
+     "t": 21.455,
+     "end": 21.795
+    },
+    {
+     "w": "20",
+     "t": 21.795,
+     "end": 22.135
+    },
+    {
+     "w": "times",
+     "t": 22.135,
+     "end": 22.437
+    },
+    {
+     "w": "a",
+     "t": 22.437,
+     "end": 22.513
+    },
+    {
+     "w": "barrel",
+     "t": 22.513,
+     "end": 22.739
+    },
+    {
+     "w": "of",
+     "t": 22.739,
+     "end": 22.89
+    },
+    {
+     "w": "oil.",
+     "t": 22.89,
+     "end": 23.287
+    }
+   ]
+  },
+  {
+   "id": "caught",
+   "text": "Nobody noticed until an inventory check in 2012.",
+   "start": 23.362,
+   "end": 26.478,
+   "words": [
+    {
+     "w": "Nobody",
+     "t": 23.362,
+     "end": 23.815
+    },
+    {
+     "w": "noticed",
+     "t": 23.815,
+     "end": 24.42
+    },
+    {
+     "w": "until",
+     "t": 24.42,
+     "end": 24.646
+    },
+    {
+     "w": "an",
+     "t": 24.646,
+     "end": 24.797
+    },
+    {
+     "w": "inventory",
+     "t": 24.797,
+     "end": 25.401
+    },
+    {
+     "w": "check",
+     "t": 25.401,
+     "end": 25.628
+    },
+    {
+     "w": "in",
+     "t": 25.628,
+     "end": 26.053
+    },
+    {
+     "w": "2012.",
+     "t": 26.053,
+     "end": 26.478
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "text": "The ringleader got eight years in prison.",
+   "start": 26.553,
+   "end": 28.602,
+   "words": [
+    {
+     "w": "The",
+     "t": 26.553,
+     "end": 26.704
+    },
+    {
+     "w": "ringleader",
+     "t": 26.704,
+     "end": 27.233
+    },
+    {
+     "w": "got",
+     "t": 27.233,
+     "end": 27.535
+    },
+    {
+     "w": "eight",
+     "t": 27.535,
+     "end": 27.799
+    },
+    {
+     "w": "years",
+     "t": 27.799,
+     "end": 27.988
+    },
+    {
+     "w": "in",
+     "t": 27.988,
+     "end": 28.102
+    },
+    {
+     "w": "prison.",
+     "t": 28.102,
+     "end": 28.602
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "That warehouse was the world's strategic reserve of maple syrup.",
+   "start": 28.677,
+   "end": 32.709,
+   "words": [
+    {
+     "w": "That",
+     "t": 28.677,
+     "end": 29.168
+    },
+    {
+     "w": "warehouse",
+     "t": 29.168,
+     "end": 29.508
+    },
+    {
+     "w": "was",
+     "t": 29.508,
+     "end": 29.735
+    },
+    {
+     "w": "the",
+     "t": 29.735,
+     "end": 29.924
+    },
+    {
+     "w": "world's",
+     "t": 29.924,
+     "end": 30.188
+    },
+    {
+     "w": "strategic",
+     "t": 30.188,
+     "end": 30.717
+    },
+    {
+     "w": "reserve",
+     "t": 30.717,
+     "end": 31.444
+    },
+    {
+     "w": "of",
+     "t": 31.444,
+     "end": 31.746
+    },
+    {
+     "w": "maple",
+     "t": 31.746,
+     "end": 32.199
+    },
+    {
+     "w": "syrup.",
+     "t": 32.199,
+     "end": 32.709
+    }
+   ]
+  }
+ ]
+}
