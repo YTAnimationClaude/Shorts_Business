@@ -26,3 +26,11 @@ The IMF expects this money to settle at about 15% of Anguilla's government reven
 ## Sources (full detail in script.json)
 - IMF country focus (May 2024): about US$32 million in 2023, just over 20% of revenue; expected to settle near 15%.
 - Jamaica Gleaner (October 9, 2026) and Anguilla Focus, on Government of Anguilla figures: 2025 about US$85-93 million (47% of the budget, press); 2026 US$80 million January-July, about US$5 million more than taxes on the productive sector.
+
+## Voice
+- ElevenLabs, Brian (eleven_v4), one take on 2026-12-07 (the owner's Keep is the consent): history id 2bD9u7zmH7iqMW86rrpG. 694 characters, estimate about 312 credits (0.45 per character). Natural pace 148 wpm; pauses trimmed at the defaults and one x1.09 tempo step to 184 wpm (the take read slowly; the pauses were already at the minimum, so the one step had to carry the rest); text match 1.00. The account's credit counter read 150,725 before the take and had not moved yet when read right after it.
+
+## Final checks (2026-12-07)
+- 37.41 s; first word at 0.10 s; 184 wpm; the last sound ends at 37.23 s, the video 0.17 s later; -14.3 LUFS.
+- Frames: the headline and the pie with its green "AI" slice from frame 0; the sign shows "?" until "two letters"; ".AI" lands on the last word.
+- Scheduled for 2026-12-14 19:00 CET (18:00 UTC), the next free slot.
