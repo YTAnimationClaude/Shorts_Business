@@ -1,0 +1,81 @@
+{
+  "title": "One channel costs every cable home about $11 a month",
+  "series": "Where Your Money Goes",
+  "idea": "espn-cable-bill-channel",
+  "headline": [
+    "ONE CHANNEL COSTS",
+    "$11 A MONTH"
+  ],
+  "reveal": "The channel is ESPN. Its name is the last word said and the video ends on it; the title, headline, description and thumbnail never name it.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "One channel costs every cable home about $11 a month.",
+      "say": "ONE channel costs every cable home about eleven dollars a month."
+    },
+    {
+      "id": "how",
+      "text": "Your cable company pays each channel's owner a fee for every home that gets it, and puts that fee in your bill.",
+      "say": "Your cable company pays each channel's owner a FEE for every home that gets it, and puts that fee in YOUR bill."
+    },
+    {
+      "id": "most",
+      "text": "Most channels get less than a dollar a month.",
+      "say": "Most channels get less than a DOLLAR a month."
+    },
+    {
+      "id": "small",
+      "text": "The cooking channel, the cartoon channel, the movie channel: small change.",
+      "say": "The cooking channel, the cartoon channel, the movie channel... small change."
+    },
+    {
+      "id": "one",
+      "text": "But one channel gets an estimated $10.79 from every home, every month.",
+      "say": "But ONE channel gets an estimated ten dollars seventy-nine from every home, every month."
+    },
+    {
+      "id": "year",
+      "text": "That's about $130 a year, even in homes where nobody ever watches it.",
+      "say": "That's about a hundred and thirty dollars a year, even in homes where NOBODY ever watches it."
+    },
+    {
+      "id": "top",
+      "text": "No channel on basic cable costs more.",
+      "say": "No channel on basic cable costs MORE."
+    },
+    {
+      "id": "reveal",
+      "text": "And that channel, paid for in every home, sports fan or not? ESPN.",
+      "say": "And that channel, paid for in every home, sports fan or not? E S P N.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "monthly": "an estimated $10.79 per subscriber per month (S&P Global Market Intelligence Kagan, November 2025); spoken as 'about $11' in the hook",
+    "yearly": "10.79 x 12 = $129.48 -> 'about $130 a year'",
+    "bills_on_screen": "10 one-dollar bills + 79 cents in coins (3 quarters + 4 pennies) = $10.79, drawn to that count"
+  },
+  "careful": "Kagan's figures are estimates (Disney does not disclose per-subscriber fees): the narration says 'an estimated'. No share of an average cable bill is claimed. ESPN is kept out of the title, headline, description and thumbnail and named only in the last word. No news: nothing about the streaming app or carriage fights. 'Every cable home' means every home whose package carries it (the fee is paid per subscriber of the network); 'No channel on basic cable costs more' is Kagan's 'most expensive basic cable network'. 'Most channels get less than a dollar' is a general statement from Kagan's fee tables as known to this session; no other channel's fee is given as a number.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: Kagan $10.79 per subscriber per month, the most expensive basic cable network; older figures agree: Sportico $9.42 in 2023, Front Office Sports about $10 in 2025), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. Channels are drawn as generic TV tiles with simple pictures (chef hat, cartoon face, film reel); no logos. ESPN is written as plain text in the channel type, never in its logo style. On screen: no source line, no small print; the channel's name appears only in the last beat.",
+  "sources": [
+    {
+      "claim": "ESPN: an estimated $10.79 per subscriber per month, the most expensive basic cable network; Disney's 17 basic cable networks together an estimated $20.20.",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/11/disney-spat-with-youtube-tv-highlights-issues-with-status-quo",
+      "checked": "From the idea card (search excerpts of the Kagan note, November 6, 2025); the page itself could not be opened from the build environment."
+    },
+    {
+      "claim": "Earlier estimates of the same fee: $9.42 in 2023 (Sportico); about $10 in 2025 (Front Office Sports).",
+      "url": "https://www.sportico.com/",
+      "checked": "From the idea card."
+    },
+    {
+      "claim": "How carriage fees work: pay-TV providers pay networks a monthly fee per subscriber and pass it on in package prices; most cable networks get well under $1 per subscriber per month.",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/11/disney-spat-with-youtube-tv-highlights-issues-with-status-quo",
+      "checked": "General knowledge of Kagan's affiliate-fee tables as known to this session (fast flow, no web check)."
+    }
+  ]
+}
