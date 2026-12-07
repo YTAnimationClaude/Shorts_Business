@@ -1,0 +1,551 @@
+{
+ "duration": 34.92,
+ "wpm": 185,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "gs5QRseO7nlM1bq0hoYy",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "America made 1.4 billion dollar coins nobody wanted.",
+   "start": 0.1,
+   "end": 4.31,
+   "words": [
+    {
+     "w": "America",
+     "t": 0.1,
+     "end": 0.66
+    },
+    {
+     "w": "made",
+     "t": 0.66,
+     "end": 1.34
+    },
+    {
+     "w": "1.4",
+     "t": 1.34,
+     "end": 2.02
+    },
+    {
+     "w": "billion",
+     "t": 2.02,
+     "end": 2.42
+    },
+    {
+     "w": "dollar",
+     "t": 2.42,
+     "end": 2.74
+    },
+    {
+     "w": "coins",
+     "t": 2.74,
+     "end": 3.46
+    },
+    {
+     "w": "nobody",
+     "t": 3.46,
+     "end": 3.86
+    },
+    {
+     "w": "wanted.",
+     "t": 3.86,
+     "end": 4.31
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "text": "Starting in 2007, a law put every president on a dollar coin, four new ones a year.",
+   "start": 4.44,
+   "end": 9.95,
+   "words": [
+    {
+     "w": "Starting",
+     "t": 4.44,
+     "end": 4.84
+    },
+    {
+     "w": "in",
+     "t": 4.84,
+     "end": 5.48
+    },
+    {
+     "w": "2007,",
+     "t": 5.48,
+     "end": 6.12
+    },
+    {
+     "w": "a",
+     "t": 6.12,
+     "end": 6.24
+    },
+    {
+     "w": "law",
+     "t": 6.24,
+     "end": 6.56
+    },
+    {
+     "w": "put",
+     "t": 6.56,
+     "end": 6.88
+    },
+    {
+     "w": "every",
+     "t": 6.88,
+     "end": 7.2
+    },
+    {
+     "w": "president",
+     "t": 7.2,
+     "end": 7.76
+    },
+    {
+     "w": "on",
+     "t": 7.76,
+     "end": 7.84
+    },
+    {
+     "w": "a",
+     "t": 7.84,
+     "end": 7.96
+    },
+    {
+     "w": "dollar",
+     "t": 7.96,
+     "end": 8.24
+    },
+    {
+     "w": "coin,",
+     "t": 8.24,
+     "end": 8.74
+    },
+    {
+     "w": "four",
+     "t": 8.74,
+     "end": 9.06
+    },
+    {
+     "w": "new",
+     "t": 9.06,
+     "end": 9.22
+    },
+    {
+     "w": "ones",
+     "t": 9.22,
+     "end": 9.42
+    },
+    {
+     "w": "a",
+     "t": 9.42,
+     "end": 9.54
+    },
+    {
+     "w": "year.",
+     "t": 9.54,
+     "end": 9.95
+    }
+   ]
+  },
+  {
+   "id": "bills",
+   "text": "But Americans kept paying with dollar bills, and about 40% of the new coins went straight back to the Federal Reserve.",
+   "start": 10.02,
+   "end": 16.2,
+   "words": [
+    {
+     "w": "But",
+     "t": 10.02,
+     "end": 10.38
+    },
+    {
+     "w": "Americans",
+     "t": 10.38,
+     "end": 10.74
+    },
+    {
+     "w": "kept",
+     "t": 10.74,
+     "end": 10.98
+    },
+    {
+     "w": "paying",
+     "t": 10.98,
+     "end": 11.26
+    },
+    {
+     "w": "with",
+     "t": 11.26,
+     "end": 11.38
+    },
+    {
+     "w": "dollar",
+     "t": 11.38,
+     "end": 11.7
+    },
+    {
+     "w": "bills,",
+     "t": 11.7,
+     "end": 12.19
+    },
+    {
+     "w": "and",
+     "t": 12.19,
+     "end": 12.39
+    },
+    {
+     "w": "about",
+     "t": 12.39,
+     "end": 12.87
+    },
+    {
+     "w": "40%",
+     "t": 12.87,
+     "end": 13.35
+    },
+    {
+     "w": "of",
+     "t": 13.35,
+     "end": 13.43
+    },
+    {
+     "w": "the",
+     "t": 13.43,
+     "end": 13.55
+    },
+    {
+     "w": "new",
+     "t": 13.55,
+     "end": 13.79
+    },
+    {
+     "w": "coins",
+     "t": 13.79,
+     "end": 14.23
+    },
+    {
+     "w": "went",
+     "t": 14.23,
+     "end": 14.43
+    },
+    {
+     "w": "straight",
+     "t": 14.43,
+     "end": 14.95
+    },
+    {
+     "w": "back",
+     "t": 14.95,
+     "end": 15.11
+    },
+    {
+     "w": "to",
+     "t": 15.11,
+     "end": 15.23
+    },
+    {
+     "w": "the",
+     "t": 15.23,
+     "end": 15.31
+    },
+    {
+     "w": "Federal",
+     "t": 15.31,
+     "end": 15.63
+    },
+    {
+     "w": "Reserve.",
+     "t": 15.63,
+     "end": 16.2
+    }
+   ]
+  },
+  {
+   "id": "pile",
+   "text": "By 2011, nearly 1.4 billion of them were piled up in Fed vaults.",
+   "start": 16.24,
+   "end": 21.06,
+   "words": [
+    {
+     "w": "By",
+     "t": 16.24,
+     "end": 16.85
+    },
+    {
+     "w": "2011,",
+     "t": 16.85,
+     "end": 17.46
+    },
+    {
+     "w": "nearly",
+     "t": 17.46,
+     "end": 18.14
+    },
+    {
+     "w": "1.4",
+     "t": 18.14,
+     "end": 18.82
+    },
+    {
+     "w": "billion",
+     "t": 18.82,
+     "end": 19.18
+    },
+    {
+     "w": "of",
+     "t": 19.18,
+     "end": 19.3
+    },
+    {
+     "w": "them",
+     "t": 19.3,
+     "end": 19.54
+    },
+    {
+     "w": "were",
+     "t": 19.54,
+     "end": 19.7
+    },
+    {
+     "w": "piled",
+     "t": 19.7,
+     "end": 20.1
+    },
+    {
+     "w": "up",
+     "t": 20.1,
+     "end": 20.22
+    },
+    {
+     "w": "in",
+     "t": 20.22,
+     "end": 20.42
+    },
+    {
+     "w": "Fed",
+     "t": 20.42,
+     "end": 20.66
+    },
+    {
+     "w": "vaults.",
+     "t": 20.66,
+     "end": 21.06
+    }
+   ]
+  },
+  {
+   "id": "scale",
+   "text": "Stacked, they'd tower almost seven times higher than the Space Station flies.",
+   "start": 21.35,
+   "end": 25.41,
+   "words": [
+    {
+     "w": "Stacked,",
+     "t": 21.35,
+     "end": 21.97
+    },
+    {
+     "w": "they'd",
+     "t": 21.97,
+     "end": 22.29
+    },
+    {
+     "w": "tower",
+     "t": 22.29,
+     "end": 22.53
+    },
+    {
+     "w": "almost",
+     "t": 22.53,
+     "end": 23.01
+    },
+    {
+     "w": "seven",
+     "t": 23.01,
+     "end": 23.33
+    },
+    {
+     "w": "times",
+     "t": 23.33,
+     "end": 23.73
+    },
+    {
+     "w": "higher",
+     "t": 23.73,
+     "end": 24.05
+    },
+    {
+     "w": "than",
+     "t": 24.05,
+     "end": 24.17
+    },
+    {
+     "w": "the",
+     "t": 24.17,
+     "end": 24.33
+    },
+    {
+     "w": "Space",
+     "t": 24.33,
+     "end": 24.53
+    },
+    {
+     "w": "Station",
+     "t": 24.53,
+     "end": 24.93
+    },
+    {
+     "w": "flies.",
+     "t": 24.93,
+     "end": 25.41
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "text": "So the Mint stopped making them for circulation, and the Fed waited for the pile to shrink.",
+   "start": 25.8,
+   "end": 30.08,
+   "words": [
+    {
+     "w": "So",
+     "t": 25.8,
+     "end": 25.96
+    },
+    {
+     "w": "the",
+     "t": 25.96,
+     "end": 26.04
+    },
+    {
+     "w": "Mint",
+     "t": 26.04,
+     "end": 26.36
+    },
+    {
+     "w": "stopped",
+     "t": 26.36,
+     "end": 26.76
+    },
+    {
+     "w": "making",
+     "t": 26.76,
+     "end": 27.08
+    },
+    {
+     "w": "them",
+     "t": 27.08,
+     "end": 27.24
+    },
+    {
+     "w": "for",
+     "t": 27.24,
+     "end": 27.44
+    },
+    {
+     "w": "circulation,",
+     "t": 27.44,
+     "end": 28.14
+    },
+    {
+     "w": "and",
+     "t": 28.14,
+     "end": 28.26
+    },
+    {
+     "w": "the",
+     "t": 28.26,
+     "end": 28.46
+    },
+    {
+     "w": "Fed",
+     "t": 28.46,
+     "end": 28.7
+    },
+    {
+     "w": "waited",
+     "t": 28.7,
+     "end": 29.02
+    },
+    {
+     "w": "for",
+     "t": 29.02,
+     "end": 29.1
+    },
+    {
+     "w": "the",
+     "t": 29.1,
+     "end": 29.18
+    },
+    {
+     "w": "pile",
+     "t": 29.18,
+     "end": 29.46
+    },
+    {
+     "w": "to",
+     "t": 29.46,
+     "end": 29.58
+    },
+    {
+     "w": "shrink.",
+     "t": 29.58,
+     "end": 30.08
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Fourteen years later, 754 million are still sitting there.",
+   "start": 30.24,
+   "end": 34.78,
+   "words": [
+    {
+     "w": "Fourteen",
+     "t": 30.24,
+     "end": 30.88
+    },
+    {
+     "w": "years",
+     "t": 30.88,
+     "end": 31.28
+    },
+    {
+     "w": "later,",
+     "t": 31.28,
+     "end": 32.24
+    },
+    {
+     "w": "754",
+     "t": 32.24,
+     "end": 33.2
+    },
+    {
+     "w": "million",
+     "t": 33.2,
+     "end": 33.68
+    },
+    {
+     "w": "are",
+     "t": 33.68,
+     "end": 33.96
+    },
+    {
+     "w": "still",
+     "t": 33.96,
+     "end": 34.24
+    },
+    {
+     "w": "sitting",
+     "t": 34.24,
+     "end": 34.6
+    },
+    {
+     "w": "there.",
+     "t": 34.6,
+     "end": 34.78
+    }
+   ]
+  }
+ ]
+}

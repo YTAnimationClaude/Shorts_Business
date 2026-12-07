@@ -2,6 +2,10 @@
   "title": "America made 1.4 billion dollar coins nobody wanted",
   "series": "To Scale",
   "idea": "one-dollar-coins-nobody-wants",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "history_id": "gs5QRseO7nlM1bq0hoYy",
   "headline": [
     "AMERICA MADE 1.4 BILLION",
     "DOLLAR COINS NOBODY WANTED"
@@ -9,6 +13,7 @@
   "reveal": "Fourteen years after production for circulation stopped, the Federal Reserve still held about $754 million of dollar coins (754 million coins) on June 30, 2025.",
   "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
   "target_wpm": 184,
+  "takes": 1,
   "lead_in": 0.1,
   "tail": 0.08,
   "beats": [
