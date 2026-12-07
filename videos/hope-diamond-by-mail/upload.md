@@ -27,3 +27,6 @@ The letter carrier who walked it into the Smithsonian on November 10, 1958 was J
 - Smithsonian National Postal Museum, "Delivering the Hope Diamond" and the wrapper in its collection.
 - USPS Historian, "Hope Diamond" (about.usps.com).
 - Smithsonian National Museum of Natural History: the Hope Diamond, 45.52 carats.
+
+## Voice
+- ElevenLabs, Brian (eleven_v4), one take on 2026-12-07 on the owner's Keep: history id OptAjUA8Et6K0oDg8Wx2. 619 characters, estimate about 280 credits (0.45 per character). Natural pace 164 wpm; pauses trimmed to 186 wpm, no tempo change.
