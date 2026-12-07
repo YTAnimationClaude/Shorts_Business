@@ -1,0 +1,81 @@
+{
+  "title": "Nestlé could pump 400 gallons of Michigan water a minute",
+  "series": "Where Your Money Goes",
+  "idea": "nestle-michigan-water-200",
+  "headline": [
+    "NESTLÉ'S MICHIGAN WATER",
+    "400 GALLONS A MINUTE"
+  ],
+  "reveal": "Nestlé's yearly bill to the state for all that water was $200 (Michigan's annual water-use reporting fee). It is the last thing said and the video ends on it.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Nestlé could pump 400 gallons of Michigan water a minute.",
+      "say": "Nestlé could pump FOUR HUNDRED gallons of Michigan water a minute."
+    },
+    {
+      "id": "rule",
+      "text": "Michigan doesn't sell its water to anyone, not even to farms. Big users just pay the state fees.",
+      "say": "Michigan doesn't SELL its water to anyone, not even to farms. Big users just pay the state FEES."
+    },
+    {
+      "id": "well",
+      "text": "In 2018 the state let Nestlé, which then owned Ice Mountain, raise one well near Evart from 250 to 400 gallons a minute.",
+      "say": "In twenty eighteen the state let Nestlé, which then owned Ice Mountain, raise ONE well near Evart from two hundred fifty to four hundred gallons a minute."
+    },
+    {
+      "id": "scale",
+      "text": "That's up to 210 million gallons a year. Nearly 1.6 billion bottles.",
+      "say": "That's up to two hundred ten MILLION gallons a year. Nearly one point six BILLION bottles."
+    },
+    {
+      "id": "comments",
+      "text": "Over 80,000 people wrote in against it. Michigan said yes anyway.",
+      "say": "Over eighty THOUSAND people wrote in against it. Michigan said YES anyway."
+    },
+    {
+      "id": "apply",
+      "text": "Nestlé paid a one-time $5,000 to apply.",
+      "say": "Nestlé paid a one-time five thousand dollars to apply."
+    },
+    {
+      "id": "reveal",
+      "text": "And for all that water, its yearly bill to the state was $200.",
+      "say": "And for all that water, its YEARLY bill to the state was two HUNDRED dollars.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "per_year": "400 gallons/minute x 60 x 24 x 365 = 210,240,000 gallons a year -> 'up to 210 million'",
+    "bottles": "210,240,000 gallons x 128 fl oz = 26,910,720,000 fl oz / 16.9 fl oz (a standard half-liter bottle) = 1,592,350,000 -> 'nearly 1.6 billion bottles'",
+    "on_screen": "No quantity is drawn to scale (counters only); the $200 appears only on the last word."
+  },
+  "careful": "The $200 is Michigan's annual water-use reporting fee (Part 327), not a water price: Michigan charges no price for water to any large user, farms included; said in the 'rule' beat so it does not become a myth. Nestlé sold its North American water brands in 2021 (Ice Mountain is now Primo Brands): said as 'Nestlé, which then owned Ice Mountain'. 'Could pump' / 'up to': the permit allowed up to 400 gallons a minute; how much was actually pumped is not claimed. The $200 must not appear in the title, headline, description, thumbnail, pinned comment or on screen before the last word.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: MDEQ approved up to 400 gpm at the White Pine Springs well near Evart, up from 250 gpm, April 2018; $5,000 application fee; annual water use reporting fee of $200; over 80,000 public comments against, NPR), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. Bottles drawn as generic shapes; no logos. On screen: no source line, no small print; '$200' appears only in the last beat.",
+  "sources": [
+    {
+      "claim": "MDEQ approved Nestlé Waters North America's permit to withdraw up to 400 gallons a minute from the White Pine Springs well near Evart (up from 250), April 2018; $5,000 application fee; annual water use reporting fee of $200 per withdrawal site.",
+      "url": "https://www.michigan.gov/documents/deq/Nestle_Permit_Overview_557536_7.pdf",
+      "checked": "From the idea card (Michigan Department of Environmental Quality, 'Nestlé Permit Overview', April 2018); fast flow, no new web check."
+    },
+    {
+      "claim": "More than 80,000 public comments opposed the permit; the state approved it anyway.",
+      "url": "https://www.npr.org/sections/thetwo-way/2018/04/03/599207550/fierce-opposition-aside-nestle-gets-ok-to-pump-more-water-in-michigan-for-free",
+      "checked": "NPR, April 2018 (from the idea card; fast flow, no new web check)."
+    },
+    {
+      "claim": "Michigan sets no price for groundwater withdrawals by any large user (agriculture included); large users register, report and pay the reporting fee.",
+      "url": "https://www.michigan.gov/egle/about/organization/water-resources/water-use",
+      "checked": "From the idea card's 'careful' note and what this session knows (fast flow)."
+    },
+    {
+      "claim": "Nestlé sold its North American water brands, including Ice Mountain, in 2021 (to One Rock Capital Partners and Metropoulos & Co., later BlueTriton, now Primo Brands).",
+      "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nestle-completes-sale-north-american-water-brands",
+      "checked": "What this session knows (fast flow, no web check)."
+    }
+  ]
+}
