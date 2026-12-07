@@ -28,3 +28,10 @@ The payment was entered on Citi's loan software and approved under its "six-eye"
 - In re Citibank August 11, 2020 Wire Transfers, S.D.N.Y. (Judge Jesse Furman), February 16, 2021.
 - Citibank, N.A. v. Brigade Capital Management, Second Circuit, September 8, 2022.
 - CNBC, September 8, 2022: https://www.cnbc.com/2022/09/08/citigroup-wins-appeal-over-mistaken-revlon-wire-transfer.html
+
+## Voice
+- ElevenLabs, Brian (eleven_v4), one take on 2026-12-07 (the owner's Keep is the consent): history id LHwkhIaHPWiqE3PTLAEA. 681 characters, estimate about 306 credits (0.45 per character). Natural pace 169 wpm; pauses trimmed at the defaults and one x0.95 tempo step to 184 wpm; text match 1.00. The account's character counter read 155,886 before the take and had not moved yet when read right after it.
+
+## Final checks (2026-12-07)
+- 39.37 s; first word at 0.10 s; 184 wpm; the last sound ends at about 39.2 s, the video about 0.15 s later; -14.4 LUFS.
+- Frames: headline and the bank pouring out money from frame 0; the verdict sign shows "?" until "keep"; "GIVE IT BACK" lands on "appeal"; the video ends on "later".
