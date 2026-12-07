@@ -1,0 +1,88 @@
+{
+  "title": "AriZona iced tea has cost 99 cents for 30 years",
+  "series": "The Real Business",
+  "idea": "arizona-tea-99-cents",
+  "headline": [
+    "ARIZONA ICED TEA",
+    "99¢ FOR 30 YEARS"
+  ],
+  "reveal": "How it keeps the price: AriZona barely pays for advertising; the 99 cents printed on the can is the ad. It is the last thing said and the video ends on 'ad'.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "AriZona iced tea has cost 99 cents for 30 years.",
+      "say": "AriZona iced tea has cost NINETY-NINE cents for THIRTY years."
+    },
+    {
+      "id": "printed",
+      "text": "Since 1996, that price has been printed right on the big can.",
+      "say": "Since nineteen ninety-six, that price has been PRINTED right on the big can."
+    },
+    {
+      "id": "doubled",
+      "text": "Since then, prices across America have roughly doubled.",
+      "say": "Since then, prices across America have roughly DOUBLED."
+    },
+    {
+      "id": "tariff",
+      "text": "Then tariffs hit aluminum, and the founder says his cans now cost about 40% more.",
+      "say": "Then tariffs hit aluminum, and the founder says his cans now cost about forty percent MORE."
+    },
+    {
+      "id": "million",
+      "text": "That's around $40 million extra a year, on over 100 million pounds of metal.",
+      "say": "That's around FORTY MILLION dollars extra a year, on over a hundred million pounds of metal."
+    },
+    {
+      "id": "absorb",
+      "text": "AriZona swallowed it. It shrank the can from 23 ounces to 22, made the metal thinner, and kept the price.",
+      "say": "AriZona swallowed it. It shrank the can from twenty-three ounces to twenty-two, made the metal thinner, and KEPT the price."
+    },
+    {
+      "id": "how",
+      "text": "So how does it keep that price?",
+      "say": "So how does it keep that price?"
+    },
+    {
+      "id": "reveal",
+      "text": "It barely pays for ads: the 99 cents printed on the can is the ad.",
+      "say": "It barely pays for ADS: the ninety-nine cents printed on the can IS the ad.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "years": "printed price since 1996 (brand launched 1992); 2026 - 1996 = 30 years",
+    "prices_doubled": "US consumer prices (CPI-U, annual average): 1996 = 156.9; 2025 = about 322 -> 322 / 156.9 = 2.05, 'roughly doubled'. The bars on screen: $1.00 of 1996 shopping costs about $2.05 now (true scale).",
+    "cans_40_percent": "founder Don Vultaggio (TODAY, 2025): cans cost about 40% more since the aluminum tariffs; the bar grows from 100 to 140 (true scale)",
+    "extra_40_million": "about $40 million extra a year on more than 100 million pounds of aluminum a year (Vultaggio, TODAY, 2025): $40,000,000 / 100,000,000 lb = about 40 cents a pound extra, not said on screen",
+    "can_size": "23 fl oz -> 22 fl oz (2023): the can is drawn 22/23 = 95.7% as tall"
+  },
+  "careful": "99 cents is the price printed on the can (the suggested price): many stores charge $1.29 or more, so the video says the price printed on the can and never claims every store charges 99 cents. 'Barely pays for ads' as the company itself says (it does little advertising), not 'never advertised'. The founder's cost figures are told as his ('the founder says'). The ads reveal must not appear in the title, headline, description, thumbnail or on screen before the last beat.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: 99 cents printed on cans since 1996; company post of March 17, 2026 says still 99 cents; Vultaggio on TODAY, 2025: cans about 40% more, about $40 million extra on 100+ million pounds of aluminum a year, absorbed; can from 23 to 22 oz in 2023), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. The CPI ratio is from the BLS index as known to this session. The can is drawn as a generic tall can (no logo, no AriZona artwork); AriZona is named as plain text. On screen: no source line, no small print; 'ADS' appears only in the last beat.",
+  "sources": [
+    {
+      "claim": "AriZona's big cans have carried a printed 99-cent price since 1996 (the brand launched in 1992); the founder explains why the price has not changed and that the company does little advertising.",
+      "url": "https://fortune.com/2024/06/27/arizona-iced-tea-price-founder-explains/",
+      "checked": "From the idea card (Fortune interview with founder Don Vultaggio, June 27, 2024); not reopened in the fast flow."
+    },
+    {
+      "claim": "Still 99 cents in 2026.",
+      "url": "https://drinkarizona.com/",
+      "checked": "From the idea card: AriZona company post 'Why is AriZona Iced Tea still 99 cents', March 17, 2026; an AP feature of October 2026 still describes the 99-cent can."
+    },
+    {
+      "claim": "Aluminum tariffs: cans cost about 40% more, about $40 million extra a year on more than 100 million pounds of aluminum, absorbed by the company; the can went from 23 to 22 ounces (2023) and was made thinner.",
+      "url": "https://www.today.com/",
+      "checked": "From the idea card (Don Vultaggio interview on TODAY, 2025); the exact article URL was not reopened in the fast flow."
+    },
+    {
+      "claim": "US consumer prices roughly doubled from 1996 to 2025 (CPI-U annual average 156.9 to about 322).",
+      "url": "https://www.bls.gov/cpi/",
+      "checked": "Bureau of Labor Statistics CPI-U index as known to this session (fast flow, no web check)."
+    }
+  ]
+}
