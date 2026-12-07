@@ -1,0 +1,76 @@
+{
+  "title": "Thieves stole $18 million from one warehouse",
+  "series": "The Scheme",
+  "idea": "maple-syrup-heist",
+  "headline": [
+    "ONE WAREHOUSE",
+    "$18 MILLION STOLEN"
+  ],
+  "reveal": "The warehouse held the world's strategic reserve of maple syrup: the barrels were maple syrup.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Thieves stole $18 million from one warehouse in Quebec.",
+      "say": "Thieves stole EIGHTEEN million dollars from ONE warehouse in Quebec."
+    },
+    {
+      "id": "how",
+      "text": "Farmers stored their surplus there in barrels to keep the price steady in bad years.",
+      "say": "Farmers stored their surplus there in barrels, to keep the price STEADY in bad years."
+    },
+    {
+      "id": "scheme",
+      "text": "The thieves never touched any cash. They drained the barrels, refilled many with water and put them back.",
+      "say": "The thieves never touched any CASH. They DRAINED the barrels, refilled many with WATER, and put them back."
+    },
+    {
+      "id": "count",
+      "text": "Between 2011 and 2012 about 9,500 barrels were drained this way.",
+      "say": "Between twenty eleven and twenty twelve, about NINE THOUSAND FIVE HUNDRED barrels were drained this way."
+    },
+    {
+      "id": "value",
+      "text": "Each one was worth almost $2,000, about 20 times a barrel of oil.",
+      "say": "Each one was worth almost two THOUSAND dollars, about TWENTY times a barrel of oil."
+    },
+    {
+      "id": "caught",
+      "text": "Nobody noticed until an inventory check in 2012.",
+      "say": "Nobody noticed, until an inventory check in twenty twelve."
+    },
+    {
+      "id": "court",
+      "text": "The ringleader got eight years in prison.",
+      "say": "The ringleader got EIGHT years in prison."
+    },
+    {
+      "id": "reveal",
+      "text": "That warehouse was the world's strategic reserve of maple syrup.",
+      "say": "That warehouse was the world's STRATEGIC reserve... of MAPLE SYRUP.",
+      "gap": 0
+    }
+  ],
+  "careful": "The reserve belongs to the Federation of Quebec Maple Syrup Producers (now Producteurs et productrices acéricoles du Québec), not the government: the script says 'Farmers stored their surplus there', which is what the reserve is (a producers' pool that evens out supply and price between good and bad harvests). The C$18.7 million is in Canadian dollars; in 2012 the Canadian dollar was close to parity with the US dollar (about US$1.00), so '$18 million' is right in US dollars too. The fine (C$9.4 million) is left out to avoid a currency conversion. 'Maple syrup' is kept out of the title, headline, description, thumbnail and every frame before the last beat; the liquid is drawn gold (the channel's money colour), never amber with a leaf, until the last line.",
+  "sources": [
+    {
+      "claim": "Between 2011 and 2012 about 9,500 barrels (9,571 in other reports) of maple syrup were stolen from the Federation of Quebec Maple Syrup Producers' strategic reserve in a warehouse in Saint-Louis-de-Blandford, Quebec; many barrels were refilled with water; the ringleader Richard Vallières was sentenced to eight years and a C$9.4 million fine, which the Supreme Court of Canada restored in 2022.",
+      "url": "https://scc-csc.ca/judgments-jugements/cb/2022/39162/",
+      "checked": "From the idea card (checked 2026-11-26 via web search summaries of the Supreme Court of Canada Case in Brief 39162 and CBC); not re-verified in the fast flow (ideas/AUTOMATION.md, build step 2)."
+    },
+    {
+      "claim": "The stolen syrup was worth C$18.7 million; the theft was found during an inventory check of the reserve in the summer of 2012.",
+      "url": "https://www.cbc.ca/news/canada/montreal/maple-syrup-heist-trial-verdict-1.4061453",
+      "checked": "Value from the idea card (CBC, April 2017). The inventory check is from what the session knows of the reporting (CBC, Bloomberg Businessweek 2016); not re-verified in the fast flow."
+    },
+    {
+      "claim": "US crude oil (West Texas Intermediate) averaged about $94 a barrel in 2012.",
+      "url": "https://www.eia.gov/dnav/pet/hist/RWTCA.htm",
+      "checked": "From what the session knows (EIA annual average 2012: $94.05); not re-verified in the fast flow."
+    }
+  ],
+  "notes": "Arithmetic: C$18.7 million / 9,500 barrels = C$1,968 a barrel (9,571 barrels: C$1,954), said 'almost $2,000'. 1,968 / 94.05 (WTI, 2012 average) = 20.9, said 'about 20 times'. In 2012 C$1 was about US$1.00 (Bank of Canada annual average 2012 about 0.9996 CAD per USD), so the amounts read the same in US dollars. Hook says '$18 million' for C$18.7 million. On screen: no source line, no small print; 'maple syrup', the leaf and the pancakes appear only in the last beat."
+}
