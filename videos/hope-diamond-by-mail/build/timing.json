@@ -1,0 +1,526 @@
+{
+ "duration": 34.03,
+ "wpm": 186,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "OptAjUA8Et6K0oDg8Wx2",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "The Hope Diamond was mailed to the Smithsonian.",
+   "start": 0.1,
+   "end": 2.51,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.1,
+     "end": 0.34
+    },
+    {
+     "w": "Hope",
+     "t": 0.34,
+     "end": 0.58
+    },
+    {
+     "w": "Diamond",
+     "t": 0.58,
+     "end": 0.98
+    },
+    {
+     "w": "was",
+     "t": 0.98,
+     "end": 1.22
+    },
+    {
+     "w": "mailed",
+     "t": 1.22,
+     "end": 1.5
+    },
+    {
+     "w": "to",
+     "t": 1.5,
+     "end": 1.62
+    },
+    {
+     "w": "the",
+     "t": 1.62,
+     "end": 1.7
+    },
+    {
+     "w": "Smithsonian.",
+     "t": 1.7,
+     "end": 2.51
+    }
+   ]
+  },
+  {
+   "id": "gift",
+   "text": "In 1958, New York jeweler Harry Winston donated the 45-carat blue diamond to the museum in Washington.",
+   "start": 2.61,
+   "end": 9.56,
+   "words": [
+    {
+     "w": "In",
+     "t": 2.61,
+     "end": 3.365
+    },
+    {
+     "w": "1958,",
+     "t": 3.365,
+     "end": 4.12
+    },
+    {
+     "w": "New",
+     "t": 4.12,
+     "end": 4.28
+    },
+    {
+     "w": "York",
+     "t": 4.28,
+     "end": 4.52
+    },
+    {
+     "w": "jeweler",
+     "t": 4.52,
+     "end": 5.0
+    },
+    {
+     "w": "Harry",
+     "t": 5.0,
+     "end": 5.32
+    },
+    {
+     "w": "Winston",
+     "t": 5.32,
+     "end": 5.88
+    },
+    {
+     "w": "donated",
+     "t": 5.88,
+     "end": 6.44
+    },
+    {
+     "w": "the",
+     "t": 6.44,
+     "end": 7.0
+    },
+    {
+     "w": "45-carat",
+     "t": 7.0,
+     "end": 7.56
+    },
+    {
+     "w": "blue",
+     "t": 7.56,
+     "end": 7.8
+    },
+    {
+     "w": "diamond",
+     "t": 7.8,
+     "end": 8.28
+    },
+    {
+     "w": "to",
+     "t": 8.28,
+     "end": 8.4
+    },
+    {
+     "w": "the",
+     "t": 8.4,
+     "end": 8.52
+    },
+    {
+     "w": "museum",
+     "t": 8.52,
+     "end": 8.88
+    },
+    {
+     "w": "in",
+     "t": 8.88,
+     "end": 9.0
+    },
+    {
+     "w": "Washington.",
+     "t": 9.0,
+     "end": 9.56
+    }
+   ]
+  },
+  {
+   "id": "wrap",
+   "text": "No armored truck. His staff wrapped it in plain brown paper and took it to the post office.",
+   "start": 9.75,
+   "end": 14.59,
+   "words": [
+    {
+     "w": "No",
+     "t": 9.75,
+     "end": 10.07
+    },
+    {
+     "w": "armored",
+     "t": 10.07,
+     "end": 10.39
+    },
+    {
+     "w": "truck.",
+     "t": 10.39,
+     "end": 10.91
+    },
+    {
+     "w": "His",
+     "t": 10.91,
+     "end": 11.15
+    },
+    {
+     "w": "staff",
+     "t": 11.15,
+     "end": 11.63
+    },
+    {
+     "w": "wrapped",
+     "t": 11.63,
+     "end": 11.83
+    },
+    {
+     "w": "it",
+     "t": 11.83,
+     "end": 11.95
+    },
+    {
+     "w": "in",
+     "t": 11.95,
+     "end": 12.11
+    },
+    {
+     "w": "plain",
+     "t": 12.11,
+     "end": 12.43
+    },
+    {
+     "w": "brown",
+     "t": 12.43,
+     "end": 12.75
+    },
+    {
+     "w": "paper",
+     "t": 12.75,
+     "end": 13.23
+    },
+    {
+     "w": "and",
+     "t": 13.23,
+     "end": 13.47
+    },
+    {
+     "w": "took",
+     "t": 13.47,
+     "end": 13.59
+    },
+    {
+     "w": "it",
+     "t": 13.59,
+     "end": 13.67
+    },
+    {
+     "w": "to",
+     "t": 13.67,
+     "end": 13.79
+    },
+    {
+     "w": "the",
+     "t": 13.79,
+     "end": 13.87
+    },
+    {
+     "w": "post",
+     "t": 13.87,
+     "end": 14.19
+    },
+    {
+     "w": "office.",
+     "t": 14.19,
+     "end": 14.59
+    }
+   ]
+  },
+  {
+   "id": "registered",
+   "text": "It went first class, like a letter, but registered: locked up and signed for by every clerk who handled it.",
+   "start": 14.72,
+   "end": 20.92,
+   "words": [
+    {
+     "w": "It",
+     "t": 14.72,
+     "end": 14.96
+    },
+    {
+     "w": "went",
+     "t": 14.96,
+     "end": 15.2
+    },
+    {
+     "w": "first",
+     "t": 15.2,
+     "end": 15.52
+    },
+    {
+     "w": "class,",
+     "t": 15.52,
+     "end": 16.16
+    },
+    {
+     "w": "like",
+     "t": 16.16,
+     "end": 16.32
+    },
+    {
+     "w": "a",
+     "t": 16.32,
+     "end": 16.4
+    },
+    {
+     "w": "letter,",
+     "t": 16.4,
+     "end": 16.87
+    },
+    {
+     "w": "but",
+     "t": 16.87,
+     "end": 17.11
+    },
+    {
+     "w": "registered:",
+     "t": 17.11,
+     "end": 17.91
+    },
+    {
+     "w": "locked",
+     "t": 17.91,
+     "end": 18.23
+    },
+    {
+     "w": "up",
+     "t": 18.23,
+     "end": 18.47
+    },
+    {
+     "w": "and",
+     "t": 18.47,
+     "end": 18.71
+    },
+    {
+     "w": "signed",
+     "t": 18.71,
+     "end": 19.11
+    },
+    {
+     "w": "for",
+     "t": 19.11,
+     "end": 19.35
+    },
+    {
+     "w": "by",
+     "t": 19.35,
+     "end": 19.67
+    },
+    {
+     "w": "every",
+     "t": 19.67,
+     "end": 19.99
+    },
+    {
+     "w": "clerk",
+     "t": 19.99,
+     "end": 20.31
+    },
+    {
+     "w": "who",
+     "t": 20.31,
+     "end": 20.55
+    },
+    {
+     "w": "handled",
+     "t": 20.55,
+     "end": 20.79
+    },
+    {
+     "w": "it.",
+     "t": 20.79,
+     "end": 20.92
+    }
+   ]
+  },
+  {
+   "id": "insure",
+   "text": "Winston insured the package for $1 million. That cost $142.85.",
+   "start": 21.0,
+   "end": 27.06,
+   "words": [
+    {
+     "w": "Winston",
+     "t": 21.0,
+     "end": 21.48
+    },
+    {
+     "w": "insured",
+     "t": 21.48,
+     "end": 21.92
+    },
+    {
+     "w": "the",
+     "t": 21.92,
+     "end": 22.04
+    },
+    {
+     "w": "package",
+     "t": 22.04,
+     "end": 22.44
+    },
+    {
+     "w": "for",
+     "t": 22.44,
+     "end": 22.72
+    },
+    {
+     "w": "$1",
+     "t": 22.72,
+     "end": 23.0
+    },
+    {
+     "w": "million.",
+     "t": 23.0,
+     "end": 23.98
+    },
+    {
+     "w": "That",
+     "t": 23.98,
+     "end": 24.22
+    },
+    {
+     "w": "cost",
+     "t": 24.22,
+     "end": 25.64
+    },
+    {
+     "w": "$142.85.",
+     "t": 25.64,
+     "end": 27.06
+    }
+   ]
+  },
+  {
+   "id": "deliver",
+   "text": "Two days later, a letter carrier handed it over at the museum.",
+   "start": 27.14,
+   "end": 30.52,
+   "words": [
+    {
+     "w": "Two",
+     "t": 27.14,
+     "end": 27.3
+    },
+    {
+     "w": "days",
+     "t": 27.3,
+     "end": 27.62
+    },
+    {
+     "w": "later,",
+     "t": 27.62,
+     "end": 28.18
+    },
+    {
+     "w": "a",
+     "t": 28.18,
+     "end": 28.26
+    },
+    {
+     "w": "letter",
+     "t": 28.26,
+     "end": 28.58
+    },
+    {
+     "w": "carrier",
+     "t": 28.58,
+     "end": 29.06
+    },
+    {
+     "w": "handed",
+     "t": 29.06,
+     "end": 29.38
+    },
+    {
+     "w": "it",
+     "t": 29.38,
+     "end": 29.54
+    },
+    {
+     "w": "over",
+     "t": 29.54,
+     "end": 29.74
+    },
+    {
+     "w": "at",
+     "t": 29.74,
+     "end": 29.86
+    },
+    {
+     "w": "the",
+     "t": 29.86,
+     "end": 29.94
+    },
+    {
+     "w": "museum.",
+     "t": 29.94,
+     "end": 30.52
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "The postage for the Hope Diamond: $2.44.",
+   "start": 30.6,
+   "end": 33.89,
+   "words": [
+    {
+     "w": "The",
+     "t": 30.6,
+     "end": 30.76
+    },
+    {
+     "w": "postage",
+     "t": 30.76,
+     "end": 31.2
+    },
+    {
+     "w": "for",
+     "t": 31.2,
+     "end": 31.32
+    },
+    {
+     "w": "the",
+     "t": 31.32,
+     "end": 31.4
+    },
+    {
+     "w": "Hope",
+     "t": 31.4,
+     "end": 31.76
+    },
+    {
+     "w": "Diamond:",
+     "t": 31.76,
+     "end": 32.825
+    },
+    {
+     "w": "$2.44.",
+     "t": 32.825,
+     "end": 33.89
+    }
+   ]
+  }
+ ]
+}
