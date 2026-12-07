@@ -1,0 +1,79 @@
+{
+  "title": "A single $20 coin sold for $18.9 million at auction",
+  "series": "To Scale",
+  "idea": "twenty-dollar-coin-19-million",
+  "headline": [
+    "A SINGLE $20 COIN",
+    "SOLD FOR $18.9 MILLION"
+  ],
+  "reveal": "A deal with the government made it the only one you're legally allowed to own.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "A single $20 coin sold for $18.9 million.",
+      "say": "A single TWENTY-dollar coin sold for eighteen point nine MILLION dollars."
+    },
+    {
+      "id": "what",
+      "text": "It's a 1933 Double Eagle, a gold coin the US Mint made to spend just like a $20 bill.",
+      "say": "It's a nineteen thirty-three DOUBLE EAGLE, a GOLD coin the US Mint made to spend just like a twenty-dollar BILL."
+    },
+    {
+      "id": "times",
+      "text": "That price is about 940,000 times its face value.",
+      "say": "That price is about nine hundred forty THOUSAND times its face value."
+    },
+    {
+      "id": "struck",
+      "text": "That year, the Mint struck about 445,000 of them.",
+      "say": "That year, the Mint struck about four hundred forty-five THOUSAND of them."
+    },
+    {
+      "id": "stopped",
+      "text": "Then the government stopped paying out gold coins, and not one was officially released.",
+      "say": "Then the government STOPPED paying out gold coins, and not ONE was officially released."
+    },
+    {
+      "id": "melted",
+      "text": "The Mint melted almost all of them down.",
+      "say": "The Mint MELTED almost all of them down."
+    },
+    {
+      "id": "seized",
+      "text": "A few slipped out anyway, and the Secret Service seized every one it could find.",
+      "say": "A FEW slipped out anyway, and the Secret Service SEIZED every one it could find."
+    },
+    {
+      "id": "this",
+      "text": "This one was seized too.",
+      "say": "THIS one was seized too."
+    },
+    {
+      "id": "reveal",
+      "text": "But a deal with the government made it the only one you're legally allowed to own.",
+      "say": "But a DEAL with the government made it the ONLY one you're legally allowed to OWN.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Sotheby's New York sold the 1933 Double Eagle on June 8, 2021 (lot 1) for $18,872,250 including fees, the most ever paid for a coin; estimate $10-15 million; seller Stuart Weitzman, buyer anonymous. 'About $18.9 million'.",
+      "url": "https://www.smithsonianmag.com/smart-news/1933-double-eagle-sells-189-million-sets-world-record-most-valuable-coin-180977965/",
+      "checked": "From the idea card (checked 2026-11-26 from search snippets: Smithsonian Magazine, Al Jazeera, Sotheby's). Not re-verified in this automatic build (fast flow, ideas/AUTOMATION.md build step 2)."
+    },
+    {
+      "claim": "Face value $20 ('double eagle' = two $10 eagles). $18,872,250 / $20 = 943,612.5, 'about 940,000 times its face value'.",
+      "url": "https://en.wikipedia.org/wiki/1933_double_eagle",
+      "checked": "Arithmetic recomputed 2026-12-07."
+    },
+    {
+      "claim": "The Philadelphia Mint struck 445,500 double eagles dated 1933 in March-May 1933; after the 1933 gold orders (President Roosevelt's Executive Order 6102 and the end of gold coin payments) none were officially issued, and nearly all were melted in 1937. Two went to the Smithsonian. A few left the Mint unofficially; the Secret Service seized those it traced from 1944 on. This coin (once King Farouk of Egypt's) was seized in a 1996 Secret Service sting in New York; a 2001 settlement let it be 'monetized' and sold at auction (July 30, 2002, $7,590,020 including the $20 face value paid to the Treasury), the government taking half the proceeds. It is the only 1933 double eagle a private person may legally own; ten more found by the Langbord family in 2004 were ruled government property (Third Circuit 2016, Supreme Court declined review 2017).",
+      "url": "https://en.wikipedia.org/wiki/1933_double_eagle",
+      "checked": "From the idea card ('careful' and 'checked' lines) and what this session knows; not re-verified on the web (fast flow)."
+    }
+  ],
+  "notes": "Series To Scale. The hook states the surprise ($18.9 million for a $20 coin); the reason, that it is the only one anyone may legally own, waits for the last line (CLAUDE.md, Hooks point 6). The 'how it works' line (a gold coin made to spend like a $20 bill) comes right after the hook. Careful line followed: the script says the Mint melted 'almost all' of them, and the reveal says 'the only one you're legally allowed to own' (the Smithsonian's two and the Langbord ten are government property). The 2002 monetization fee ($20) is kept off screen and out of the script, since it would give the reveal away early; it is the pinned comment. On screen: no source line, no small print; the plaque under the coin shows '?' until the last line."
+}
