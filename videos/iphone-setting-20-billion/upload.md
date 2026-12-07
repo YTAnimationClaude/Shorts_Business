@@ -2,6 +2,8 @@
 
 Series: The Real Business. Made in the fast flow on 2026-12-07 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4), scheduled at the next free slot.
 
+Voice: one take, history id 7TyWicTdoLK3qBzlYAZ6, 672 characters (estimate about 300 credits at about 0.45 credits per character).
+
 ## Title
 - **One line in your iPhone's settings is worth $20 billion** (55 characters; the first spoken line)
 - Alternative: One iPhone setting is worth $20 billion

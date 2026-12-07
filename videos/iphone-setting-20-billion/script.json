@@ -81,5 +81,12 @@
       "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
       "checked": "As known to this session (fast flow, no web check)."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "7TyWicTdoLK3qBzlYAZ6",
+  "voice_note": "Channel voice: Brian (ElevenLabs, eleven_v4). One take, generated 2026-12-07 in the fast flow (owner's Keep), 672 characters (estimate about 300 credits at 0.45 per character). Saved in narration/ and in the account history as 7TyWicTdoLK3qBzlYAZ6: rebuild with `pipeline/build.sh videos/iphone-setting-20-billion --no-tts`, or for free from history with `HISTORY_ID=7TyWicTdoLK3qBzlYAZ6 .venv/bin/python pipeline/tts_eleven.py videos/iphone-setting-20-billion`. Do not generate it again."
 }

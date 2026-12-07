@@ -1,0 +1,649 @@
+{
+ "duration": 38.41,
+ "wpm": 187,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "7TyWicTdoLK3qBzlYAZ6",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "One line in your iPhone's settings is worth $20 billion.",
+   "start": 0.1,
+   "end": 4.34,
+   "words": [
+    {
+     "w": "One",
+     "t": 0.1,
+     "end": 0.42
+    },
+    {
+     "w": "line",
+     "t": 0.42,
+     "end": 0.66
+    },
+    {
+     "w": "in",
+     "t": 0.66,
+     "end": 0.82
+    },
+    {
+     "w": "your",
+     "t": 0.82,
+     "end": 0.98
+    },
+    {
+     "w": "iPhone's",
+     "t": 0.98,
+     "end": 1.54
+    },
+    {
+     "w": "settings",
+     "t": 1.54,
+     "end": 2.1
+    },
+    {
+     "w": "is",
+     "t": 2.1,
+     "end": 2.26
+    },
+    {
+     "w": "worth",
+     "t": 2.26,
+     "end": 2.74
+    },
+    {
+     "w": "$20",
+     "t": 2.74,
+     "end": 3.22
+    },
+    {
+     "w": "billion.",
+     "t": 3.22,
+     "end": 4.34
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "When you search in Safari, your phone sends it to one search engine, already chosen in Settings.",
+   "start": 4.42,
+   "end": 9.72,
+   "words": [
+    {
+     "w": "When",
+     "t": 4.42,
+     "end": 4.66
+    },
+    {
+     "w": "you",
+     "t": 4.66,
+     "end": 4.86
+    },
+    {
+     "w": "search",
+     "t": 4.86,
+     "end": 5.06
+    },
+    {
+     "w": "in",
+     "t": 5.06,
+     "end": 5.18
+    },
+    {
+     "w": "Safari,",
+     "t": 5.18,
+     "end": 6.02
+    },
+    {
+     "w": "your",
+     "t": 6.02,
+     "end": 6.34
+    },
+    {
+     "w": "phone",
+     "t": 6.34,
+     "end": 6.54
+    },
+    {
+     "w": "sends",
+     "t": 6.54,
+     "end": 6.78
+    },
+    {
+     "w": "it",
+     "t": 6.78,
+     "end": 6.9
+    },
+    {
+     "w": "to",
+     "t": 6.9,
+     "end": 7.14
+    },
+    {
+     "w": "one",
+     "t": 7.14,
+     "end": 7.5
+    },
+    {
+     "w": "search",
+     "t": 7.5,
+     "end": 7.7
+    },
+    {
+     "w": "engine,",
+     "t": 7.7,
+     "end": 8.17
+    },
+    {
+     "w": "already",
+     "t": 8.17,
+     "end": 8.73
+    },
+    {
+     "w": "chosen",
+     "t": 8.73,
+     "end": 8.97
+    },
+    {
+     "w": "in",
+     "t": 8.97,
+     "end": 9.13
+    },
+    {
+     "w": "Settings.",
+     "t": 9.13,
+     "end": 9.72
+    }
+   ]
+  },
+  {
+   "id": "ads",
+   "text": "That engine shows ads beside your results, and gets paid each time someone taps one.",
+   "start": 9.76,
+   "end": 14.87,
+   "words": [
+    {
+     "w": "That",
+     "t": 9.76,
+     "end": 10.0
+    },
+    {
+     "w": "engine",
+     "t": 10.0,
+     "end": 10.4
+    },
+    {
+     "w": "shows",
+     "t": 10.4,
+     "end": 10.8
+    },
+    {
+     "w": "ads",
+     "t": 10.8,
+     "end": 11.24
+    },
+    {
+     "w": "beside",
+     "t": 11.24,
+     "end": 11.56
+    },
+    {
+     "w": "your",
+     "t": 11.56,
+     "end": 11.96
+    },
+    {
+     "w": "results,",
+     "t": 11.96,
+     "end": 12.373
+    },
+    {
+     "w": "and",
+     "t": 12.373,
+     "end": 12.48
+    },
+    {
+     "w": "gets",
+     "t": 12.48,
+     "end": 12.84
+    },
+    {
+     "w": "paid",
+     "t": 12.84,
+     "end": 13.28
+    },
+    {
+     "w": "each",
+     "t": 13.28,
+     "end": 13.52
+    },
+    {
+     "w": "time",
+     "t": 13.52,
+     "end": 13.92
+    },
+    {
+     "w": "someone",
+     "t": 13.92,
+     "end": 14.16
+    },
+    {
+     "w": "taps",
+     "t": 14.16,
+     "end": 14.48
+    },
+    {
+     "w": "one.",
+     "t": 14.48,
+     "end": 14.87
+    }
+   ]
+  },
+  {
+   "id": "pays",
+   "text": "Most people never change that line, so one company pays Apple to stay in it.",
+   "start": 14.95,
+   "end": 19.38,
+   "words": [
+    {
+     "w": "Most",
+     "t": 14.95,
+     "end": 15.19
+    },
+    {
+     "w": "people",
+     "t": 15.19,
+     "end": 15.59
+    },
+    {
+     "w": "never",
+     "t": 15.59,
+     "end": 16.03
+    },
+    {
+     "w": "change",
+     "t": 16.03,
+     "end": 16.23
+    },
+    {
+     "w": "that",
+     "t": 16.23,
+     "end": 16.71
+    },
+    {
+     "w": "line,",
+     "t": 16.71,
+     "end": 16.96
+    },
+    {
+     "w": "so",
+     "t": 16.96,
+     "end": 17.2
+    },
+    {
+     "w": "one",
+     "t": 17.2,
+     "end": 17.44
+    },
+    {
+     "w": "company",
+     "t": 17.44,
+     "end": 17.88
+    },
+    {
+     "w": "pays",
+     "t": 17.88,
+     "end": 18.24
+    },
+    {
+     "w": "Apple",
+     "t": 18.24,
+     "end": 18.56
+    },
+    {
+     "w": "to",
+     "t": 18.56,
+     "end": 18.72
+    },
+    {
+     "w": "stay",
+     "t": 18.72,
+     "end": 18.92
+    },
+    {
+     "w": "in",
+     "t": 18.92,
+     "end": 19.04
+    },
+    {
+     "w": "it.",
+     "t": 19.04,
+     "end": 19.38
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "text": "A US government lawsuit made the price public: $20 billion, in 2022 alone.",
+   "start": 19.42,
+   "end": 25.16,
+   "words": [
+    {
+     "w": "A",
+     "t": 19.42,
+     "end": 19.58
+    },
+    {
+     "w": "US",
+     "t": 19.58,
+     "end": 20.1
+    },
+    {
+     "w": "government",
+     "t": 20.1,
+     "end": 20.46
+    },
+    {
+     "w": "lawsuit",
+     "t": 20.46,
+     "end": 20.94
+    },
+    {
+     "w": "made",
+     "t": 20.94,
+     "end": 21.06
+    },
+    {
+     "w": "the",
+     "t": 21.06,
+     "end": 21.18
+    },
+    {
+     "w": "price",
+     "t": 21.18,
+     "end": 21.5
+    },
+    {
+     "w": "public:",
+     "t": 21.5,
+     "end": 21.985
+    },
+    {
+     "w": "$20",
+     "t": 21.985,
+     "end": 22.47
+    },
+    {
+     "w": "billion,",
+     "t": 22.47,
+     "end": 23.48
+    },
+    {
+     "w": "in",
+     "t": 23.48,
+     "end": 24.02
+    },
+    {
+     "w": "2022",
+     "t": 24.02,
+     "end": 24.56
+    },
+    {
+     "w": "alone.",
+     "t": 24.56,
+     "end": 25.16
+    }
+   ]
+  },
+  {
+   "id": "nothing",
+   "text": "Apple doesn't build the engine or sell the ads. It just leaves one word in place.",
+   "start": 25.24,
+   "end": 29.8,
+   "words": [
+    {
+     "w": "Apple",
+     "t": 25.24,
+     "end": 25.56
+    },
+    {
+     "w": "doesn't",
+     "t": 25.56,
+     "end": 25.88
+    },
+    {
+     "w": "build",
+     "t": 25.88,
+     "end": 26.12
+    },
+    {
+     "w": "the",
+     "t": 26.12,
+     "end": 26.28
+    },
+    {
+     "w": "engine",
+     "t": 26.28,
+     "end": 26.76
+    },
+    {
+     "w": "or",
+     "t": 26.76,
+     "end": 27.0
+    },
+    {
+     "w": "sell",
+     "t": 27.0,
+     "end": 27.16
+    },
+    {
+     "w": "the",
+     "t": 27.16,
+     "end": 27.32
+    },
+    {
+     "w": "ads.",
+     "t": 27.32,
+     "end": 27.92
+    },
+    {
+     "w": "It",
+     "t": 27.92,
+     "end": 28.08
+    },
+    {
+     "w": "just",
+     "t": 28.08,
+     "end": 28.32
+    },
+    {
+     "w": "leaves",
+     "t": 28.32,
+     "end": 28.72
+    },
+    {
+     "w": "one",
+     "t": 28.72,
+     "end": 28.96
+    },
+    {
+     "w": "word",
+     "t": 28.96,
+     "end": 29.2
+    },
+    {
+     "w": "in",
+     "t": 29.2,
+     "end": 29.76
+    },
+    {
+     "w": "place.",
+     "t": 29.76,
+     "end": 29.8
+    }
+   ]
+  },
+  {
+   "id": "ruling",
+   "text": "In 2025 a judge banned deals that shut other engines out, but let the payments go on.",
+   "start": 29.84,
+   "end": 35.42,
+   "words": [
+    {
+     "w": "In",
+     "t": 29.84,
+     "end": 30.56
+    },
+    {
+     "w": "2025",
+     "t": 30.56,
+     "end": 31.28
+    },
+    {
+     "w": "a",
+     "t": 31.28,
+     "end": 31.52
+    },
+    {
+     "w": "judge",
+     "t": 31.52,
+     "end": 31.72
+    },
+    {
+     "w": "banned",
+     "t": 31.72,
+     "end": 32.04
+    },
+    {
+     "w": "deals",
+     "t": 32.04,
+     "end": 32.4
+    },
+    {
+     "w": "that",
+     "t": 32.4,
+     "end": 32.64
+    },
+    {
+     "w": "shut",
+     "t": 32.64,
+     "end": 32.96
+    },
+    {
+     "w": "other",
+     "t": 32.96,
+     "end": 33.2
+    },
+    {
+     "w": "engines",
+     "t": 33.2,
+     "end": 33.6
+    },
+    {
+     "w": "out,",
+     "t": 33.6,
+     "end": 33.9
+    },
+    {
+     "w": "but",
+     "t": 33.9,
+     "end": 34.06
+    },
+    {
+     "w": "let",
+     "t": 34.06,
+     "end": 34.22
+    },
+    {
+     "w": "the",
+     "t": 34.22,
+     "end": 34.5
+    },
+    {
+     "w": "payments",
+     "t": 34.5,
+     "end": 34.78
+    },
+    {
+     "w": "go",
+     "t": 34.78,
+     "end": 34.94
+    },
+    {
+     "w": "on.",
+     "t": 34.94,
+     "end": 35.42
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "The word in that line, and the company paying for it? Google.",
+   "start": 35.46,
+   "end": 38.27,
+   "words": [
+    {
+     "w": "The",
+     "t": 35.46,
+     "end": 35.58
+    },
+    {
+     "w": "word",
+     "t": 35.58,
+     "end": 35.78
+    },
+    {
+     "w": "in",
+     "t": 35.78,
+     "end": 35.9
+    },
+    {
+     "w": "that",
+     "t": 35.9,
+     "end": 36.06
+    },
+    {
+     "w": "line,",
+     "t": 36.06,
+     "end": 36.52
+    },
+    {
+     "w": "and",
+     "t": 36.52,
+     "end": 36.64
+    },
+    {
+     "w": "the",
+     "t": 36.64,
+     "end": 36.88
+    },
+    {
+     "w": "company",
+     "t": 36.88,
+     "end": 37.16
+    },
+    {
+     "w": "paying",
+     "t": 37.16,
+     "end": 37.4
+    },
+    {
+     "w": "for",
+     "t": 37.4,
+     "end": 37.56
+    },
+    {
+     "w": "it?",
+     "t": 37.56,
+     "end": 37.87
+    },
+    {
+     "w": "Google.",
+     "t": 37.87,
+     "end": 38.27
+    }
+   ]
+  }
+ ]
+}
