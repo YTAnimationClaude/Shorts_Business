@@ -11,6 +11,8 @@
   "voice_id": "nPczCjzI2devNBz1zQrb",
   "model": "eleven_v4",
   "takes": 1,
+  "history_id": "2bD9u7zmH7iqMW86rrpG",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-12-07 by the automatic build after the owner's Keep on the Idea Board (fast flow). Saved in narration/ and in the account history as 2bD9u7zmH7iqMW86rrpG: rebuild with `pipeline/build.sh videos/anguilla-ai-domain --no-tts`, or for free from the history with `HISTORY_ID=2bD9u7zmH7iqMW86rrpG .venv/bin/python pipeline/tts_eleven.py videos/anguilla-ai-domain` then `--no-tts`. Do not generate it again.",
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
