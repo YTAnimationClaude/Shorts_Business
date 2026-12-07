@@ -1,0 +1,79 @@
+{
+  "title": "Citibank once wired $900 million by accident",
+  "series": "The Scheme",
+  "idea": "citibank-900-million-wire",
+  "headline": [
+    "CITIBANK ONCE WIRED",
+    "$900M BY ACCIDENT"
+  ],
+  "reveal": "A federal judge ruled the lenders could keep it, and Citi only won it back on appeal, two years later.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.15,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Citibank once wired $900 million by accident.",
+      "say": "Citibank once wired NINE HUNDRED million dollars by ACCIDENT."
+    },
+    {
+      "id": "how",
+      "text": "Citi was the middleman on a loan to Revlon, the makeup company, passing its interest payments on to the lenders.",
+      "say": "Citi was the MIDDLEMAN on a loan to Revlon, the makeup company, passing its INTEREST payments on to the lenders."
+    },
+    {
+      "id": "due",
+      "text": "In August 2020, about $7.8 million was due.",
+      "say": "In August twenty twenty, about seven point eight MILLION dollars was due."
+    },
+    {
+      "id": "screen",
+      "text": "One employee filled in the payment screen, two more approved it,",
+      "say": "ONE employee filled in the payment screen, TWO more approved it,"
+    },
+    {
+      "id": "sent",
+      "text": "and Citi sent almost $900 million of its own money: the whole loan.",
+      "say": "and Citi sent almost NINE HUNDRED million dollars of its OWN money: the WHOLE loan."
+    },
+    {
+      "id": "back",
+      "text": "Citi asked for it back the next day. About $400 million came back.",
+      "say": "Citi asked for it back the NEXT day. About FOUR hundred million came back."
+    },
+    {
+      "id": "kept",
+      "text": "But some lenders kept about $500 million, saying Revlon owed it to them anyway.",
+      "say": "But some lenders KEPT about FIVE hundred million, saying Revlon OWED it to them anyway."
+    },
+    {
+      "id": "court",
+      "text": "Citi took them to court.",
+      "say": "Citi took them to COURT."
+    },
+    {
+      "id": "reveal",
+      "text": "A federal judge ruled they could keep it, and Citi only won it back on appeal, two years later.",
+      "say": "A federal JUDGE ruled they could KEEP it, and Citi only won it back on APPEAL, two YEARS later.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "On August 11, 2020, Citibank, as administrative agent on Revlon's 2016 term loan, meant to pass on an interest payment of about $7.8 million to the lenders and instead wired about $893.9 million of its own money, the full outstanding principal (the loan was not due until 2023). The payment was entered by a subcontractor on Citi's Flexcube screen and approved by two more people (the 'six-eye' check).",
+      "url": "https://www.cnbc.com/2022/09/08/citigroup-wins-appeal-over-mistaken-revlon-wire-transfer.html",
+      "checked": "From the idea card (checked from law-firm summaries and Reuters/Irish Times excerpts; IDEAS.md #42) and what this session knows of the district court opinion (In re Citibank August 11, 2020 Wire Transfers, S.D.N.Y., February 16, 2021); not re-verified on the web in this automatic build (fast flow, ideas/AUTOMATION.md build step 2)."
+    },
+    {
+      "claim": "Citi asked for the money back the next day (August 12, 2020). Lenders returned about $390 million ('about $400 million', the card's careful line); about $504 million was withheld by a group of lenders (Brigade Capital, HPS and others), who argued Revlon owed them that debt (the 'discharge for value' defense). 893.9 - 504 = 389.9.",
+      "url": "https://www.cnbc.com/2022/09/08/citigroup-wins-appeal-over-mistaken-revlon-wire-transfer.html",
+      "checked": "From the idea card; not re-verified in this automatic build."
+    },
+    {
+      "claim": "Citi sued; on February 16, 2021, U.S. District Judge Jesse Furman (S.D.N.Y.) ruled the lenders could keep the money. On September 8, 2022 the U.S. Court of Appeals for the Second Circuit vacated that ruling and remanded (Citibank, N.A. v. Brigade Capital Management), so Citi won it back on appeal about two years after the wire.",
+      "url": "https://www.cnbc.com/2022/09/08/citigroup-wins-appeal-over-mistaken-revlon-wire-transfer.html",
+      "checked": "From the idea card; not re-verified in this automatic build. Not to be confused with Citi's separate 2022 near-miss ($81 trillion credited and reversed)."
+    }
+  ],
+  "notes": "Series The Scheme. Hook: the title said aloud ('Citibank once wired $900 million by accident'). How it works, right after the hook (owner's lesson 2026-11-26): Citi was the middleman passing Revlon's interest payments on to the lenders. Reveal held for the last line: a federal judge first ruled the lenders could keep about $500 million, and Citi only won it back on appeal two years later; the judge, the ruling and the appeal are named nowhere earlier (title, headline, description, thumbnail, screen); the verdict card above the court shows '?' until 'keep'. Careful line followed: 'almost $900 million', 'about $400 million' returned, 'won it back on appeal'. True scale: the bars are 1 px per $1 million (due $7.8M = 7.8 px; sent $894M = 894 px, split 390 returned + 504 kept)."
+}
