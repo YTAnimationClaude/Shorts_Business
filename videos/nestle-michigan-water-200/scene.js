@@ -270,7 +270,7 @@ module.exports = ({ timing, bare = false }) => {
     const z = 1 + 0.014 * Math.sin(t * 0.7) + 0.035 * (1 - tw(t, 0, 1.4, ease.easeCubicOut)) + 0.025 * beatBumps + 0.07 * bump(t, T.n200, 0.5) + 0.05 * win(t, T.reveal, D + 1, 0.8, 0.3);
     // camera: down to the well on "one well near Evart", toward the receipt at the end
     const fx = 16 * Math.sin(t * 0.35);
-    const fy = -140 * win(t, T.raise - 0.1, T.n250 - 0.05, 0.5, 0.5) + 40 * win(t, T.reveal, D + 1, 0.6, 0.3);
+    const fy = -55 * win(t, T.raise - 0.1, T.n250 - 0.05, 0.5, 0.5) + 40 * win(t, T.reveal, D + 1, 0.6, 0.3);
     const flow = 1 + 1.5 * bump(t, T.pump, 1.2) + 1.2 * bump(t, T.w400, 1.0);
     background(ctx, t);
     ctx.save(); ctx.translate(540 + sx, 960 + sy); ctx.scale(z, z); ctx.translate(-540 + fx, -960 + fy);
@@ -308,7 +308,7 @@ module.exports = ({ timing, bare = false }) => {
       chip(ctx, "EVART, MICHIGAN", WX, GY - 255, clamp(pinA) * tw(t, T.evart - 0.15, T.evart + 0.1) * 1.1, { size: 54, bg: C.paper, fg: C.ink, edge: "rgba(0,0,0,0)" });
     }
     const gA = appear(t, T.n250 - 0.1, T.scale - 0.05);
-    gauge(ctx, SX, SY - 10, gA * 1.1, lerp(250, 400, tw(t, T.w400 - 0.35, T.w400 + 0.15, ease.easeBackOut.overshoot(1.4))), t);
+    gauge(ctx, SX, SY - 10, gA * 1.1, lerp(250, 400, tw(t, T.w400 - 0.35, T.w400 + 0.15, ease.easeCubicOut)), t);
     // ----- scale: the yearly counter, then the wall of bottles -----
     const cA = appear(t, T.n210 - 0.1, T.nearly - 0.05);
     if (cA > 0) {
