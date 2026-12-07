@@ -1,0 +1,81 @@
+{
+  "title": "Costco's hot dog has cost $1.50 since 1985",
+  "series": "The Real Business",
+  "idea": "costco-hot-dog-membership",
+  "headline": [
+    "COSTCO'S HOT DOG",
+    "$1.50 SINCE 1985"
+  ],
+  "reveal": "It's the card in your wallet: $5.9 billion in membership fees, equal to about two-thirds of Costco's profit.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Costco's hot dog has cost $1.50 since 1985.",
+      "say": "Costco's hot dog has cost a DOLLAR fifty since nineteen eighty-FIVE."
+    },
+    {
+      "id": "combo",
+      "text": "A hot dog and a soda, the same price your parents paid.",
+      "say": "A hot dog AND a soda, the SAME price your parents paid."
+    },
+    {
+      "id": "boss",
+      "text": "A Costco CEO recalls asking to raise it.",
+      "say": "A Costco CEO recalls asking to RAISE it."
+    },
+    {
+      "id": "kill",
+      "text": "Co-founder Jim Sinegal told him: if you raise the hot dog, I'll kill you.",
+      "say": "Co-founder Jim Sinegal told him: if you raise the hot dog, I'll KILL you."
+    },
+    {
+      "id": "sales",
+      "text": "In its latest year, Costco rang up $297 billion in sales.",
+      "say": "In its latest year, Costco rang up two hundred ninety-seven BILLION dollars in sales."
+    },
+    {
+      "id": "profit",
+      "text": "After paying for everything, it kept $9.2 billion.",
+      "say": "After paying for everything, it KEPT nine point two billion."
+    },
+    {
+      "id": "cents",
+      "text": "About 3 cents of every dollar.",
+      "say": "About THREE cents of every dollar."
+    },
+    {
+      "id": "cart",
+      "text": "And the money that lets Costco sell this cheap isn't in your cart.",
+      "say": "And the money that lets Costco sell this CHEAP isn't in your CART."
+    },
+    {
+      "id": "reveal",
+      "text": "It's the card in your wallet: $5.9 billion in membership fees, equal to about two-thirds of Costco's profit.",
+      "say": "It's the CARD in your wallet: five point nine BILLION dollars in membership fees, equal to about TWO-THIRDS of Costco's profit.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Costco's hot dog and soda combo has cost $1.50 since 1985 (introduced at $1.50 in 1985; the price has not changed).",
+      "url": null,
+      "checked": "From the idea card (NPR, June 3, 2024). Not re-verified in this automatic build (fast flow, ideas/AUTOMATION.md build step 2).",
+      "source": "NPR, June 3, 2024 (the hot dog price and the Sinegal quote); the quote is Craig Jelinek's 2018 recollection"
+    },
+    {
+      "claim": "Craig Jelinek (Costco CEO 2012-2023) recalled in 2018 that he once asked co-founder Jim Sinegal to raise the hot dog's price, and Sinegal answered: 'If you raise the [effing] hot dog, I will kill you. Figure it out.' Told as his recollection ('recalls').",
+      "url": null,
+      "checked": "From the idea card ('careful': the line is Jelinek's 2018 recollection) and what this session knows.",
+      "source": "NPR, June 3, 2024 (the hot dog price and the Sinegal quote); the quote is Craig Jelinek's 2018 recollection"
+    },
+    {
+      "claim": "Costco fiscal 2026 (52 weeks to August 30, 2026): net sales $297.2 billion, membership fees $5.91 billion, net income $9.226 billion. 'In its latest year' = fiscal 2026. Net income / net sales = 9.226 / 297.2 = 3.1% ('about 3 cents of every dollar'). Membership fees / net income = 5.91 / 9.226 = 0.641 ('about two-thirds').",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+      "checked": "From the idea card (Costco fiscal 2026 results release as reproduced by Pulse 2.0 and Finviz, read through search excerpts on 2026-11-26). Not re-verified in this automatic build (fast flow). Arithmetic recomputed 2026-12-07."
+    }
+  ],
+  "notes": "Series The Real Business. Careful line followed: fees are revenue and profit is after all costs, so the script says the fees are 'equal to about two-thirds of Costco's profit' and the picture puts the fee bar BESIDE the profit bar (not as a slice of it); nothing says Costco loses money on the hot dog; the Sinegal line is told as Jelinek's recollection ('recalls'); no mention of tariffs (fiscal 2026 net income includes a one-time tariff-refund benefit, fine for the ratio). The hook is the idea's hook (the title said aloud). The 'how it works' line (a hot dog and a soda for $1.50) follows the hook. The membership card and the $5.9 billion are named only in the last line; the box beside the profit bar shows '?' until then. On screen: no source line, no small print."
+}
