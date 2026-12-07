@@ -26,5 +26,8 @@ America made 1.4 billion dollar coins nobody wanted #money #coins #economics
 - To scale: 1.4 billion coins x 2.00 mm = 2,800 km (1,740 miles), about 6.7 times the space station's ~420 km altitude ("almost seven times"); the stack and the seven altitude lines are drawn in that proportion.
 - Fast flow: numbers from the idea card (checked 2026-11-26 from search snippets) and the Mint's coin specifications; no web fact-check round. The Fed's 2026 report may come out in December with a newer inventory figure.
 
+- Final voice: one ElevenLabs take (Brian, `eleven_v4`), history id `gs5QRseO7nlM1bq0hoYy`; 107 spoken words, natural 167 wpm, pauses trimmed, no tempo change, 185 wpm; 34.93 s; -14.2 LUFS; first word at 0.10 s; the last sound ends at 34.73 s, the video at 34.93 s (0.19 s).
+- ElevenLabs credits: estimate 625 characters, about 280 credits at 0.45 per character; real cost 275 credits (150,164 -> 150,439), 2026-12-07.
+
 ## Sources
 See `script.json` ("sources", "arithmetic", "notes"): Federal Reserve, Annual Report to the Congress on the Presidential $1 Coin Program (2025); White House, December 13, 2011; NPR, 2011; U.S. Mint coin specifications; NASA (station altitude).
