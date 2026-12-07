@@ -26,3 +26,10 @@ The seller in 2021 was shoe designer Stuart Weitzman, who had bought the same co
 ## Sources (full detail in script.json)
 - Sotheby's New York, June 8, 2021: $18,872,250 (Smithsonian Magazine, Al Jazeera).
 - 1933 double eagle: 445,500 struck, none issued, nearly all melted in 1937; Secret Service seizures; 1996 seizure and 2001 settlement; the 2002 sale; the Langbord coins ruled government property.
+
+## Voice
+- ElevenLabs, Brian (eleven_v4), one take on 2026-12-07 (the owner's Keep is the consent): history id 42yBpf0M9HbgueDtKRpP. 651 characters, estimate about 293 credits (0.45 per character). Natural pace 171 wpm; pauses trimmed and one x0.97 tempo step to 184 wpm; text match 1.00.
+
+## Final checks (2026-12-07)
+- 37.07 s; first word at 0.10 s; 184 wpm; last word ends 36.95 s, video ends 0.12 s later; -14.3 LUFS.
+- Scheduled for 2026-12-14 03:00 CET (02:00 UTC), the next free slot.
