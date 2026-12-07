@@ -1,0 +1,69 @@
+{
+  "title": "The Hope Diamond was mailed to the Smithsonian",
+  "series": "To Scale",
+  "idea": "hope-diamond-by-mail",
+  "headline": [
+    "THE HOPE DIAMOND",
+    "SENT BY MAIL"
+  ],
+  "reveal": "The postage for the Hope Diamond: $2.44.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "The Hope Diamond was mailed to the Smithsonian.",
+      "say": "The HOPE Diamond was MAILED to the Smithsonian."
+    },
+    {
+      "id": "gift",
+      "text": "In 1958, New York jeweler Harry Winston donated the 45-carat blue diamond to the museum in Washington.",
+      "say": "In nineteen fifty-eight, New York jeweler Harry Winston DONATED the forty-five carat BLUE diamond to the museum in Washington."
+    },
+    {
+      "id": "wrap",
+      "text": "No armored truck. His staff wrapped it in plain brown paper and took it to the post office.",
+      "say": "No ARMORED truck. His staff wrapped it in plain BROWN paper and took it to the POST office."
+    },
+    {
+      "id": "registered",
+      "text": "It went first class, like a letter, but registered: locked up and signed for by every clerk who handled it.",
+      "say": "It went FIRST class, like a letter, but REGISTERED: locked up and signed for by EVERY clerk who handled it."
+    },
+    {
+      "id": "insure",
+      "text": "Winston insured the package for $1 million. That cost $142.85.",
+      "say": "Winston insured the package for one MILLION dollars. That cost a hundred forty-two dollars and eighty-five cents."
+    },
+    {
+      "id": "deliver",
+      "text": "Two days later, a letter carrier handed it over at the museum.",
+      "say": "Two days later, a letter CARRIER handed it over at the museum."
+    },
+    {
+      "id": "reveal",
+      "text": "The postage for the Hope Diamond: $2.44.",
+      "say": "The POSTAGE for the Hope Diamond: two dollars and forty-four CENTS.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Harry Winston donated the Hope Diamond to the Smithsonian in 1958; it was mailed from New York on November 8, 1958 by registered first-class mail in a plain brown paper package, and delivered by letter carrier James Todd on November 10, 1958. Postage $2.44; insurance $142.85 for $1 million of coverage; total $145.29 (recomputed: 2.44 + 142.85 = 145.29). The wrapper is in the National Postal Museum's collection.",
+      "url": "https://postalmuseum.si.edu/delivering-the-hope-diamond",
+      "checked": "From the idea card (2026-11-26): search excerpts of postalmuseum.si.edu and the USPS historian's PDF 'Hope Diamond' (about.usps.com). Not re-verified on the web in this automatic build (fast flow, ideas/AUTOMATION.md build step 2)."
+    },
+    {
+      "claim": "The Hope Diamond weighs 45.52 carats ('45-carat' on screen and in the voice).",
+      "url": "https://naturalhistory.si.edu/explore/collections/geogallery/10002759",
+      "checked": "From the idea card (Smithsonian, 45.52 carats)."
+    },
+    {
+      "claim": "Registered mail: kept under lock and signed for at every hand-off from acceptance to delivery (USPS description of Registered Mail).",
+      "url": "https://about.usps.com/who/profile/history/pdf/hope-diamond.pdf",
+      "checked": "General description of the service; from the USPS historian's account of the mailing."
+    }
+  ],
+  "notes": "Series To Scale. Careful line of the idea, followed: no price or value of the diamond on screen or in the voice (the Smithsonian does not value it); postage $2.44 and insurance $142.85 named separately; the $145.29 total is not said, so the postage cannot be worked out early. The hook states the surprise (it was mailed), following the owner's lesson of 2026-11-27 ('say the surprise in the hook, hold only the number'); only the $2.44 waits for the last word. 'His staff wrapped it': the idea card says an employee mailed it. On screen (owner, 2026-11-22): no source line, no small print, no '?' label under the headline; the '?' stands only inside the postage stamp until the last word."
+}
