@@ -29,3 +29,5 @@ A Super Bowl ad costs $8 million for 30 seconds #superbowl #advertising #money
 
 ## Sources
 See `script.json` ("sources"): NBCUniversal's statements on Super Bowl LX ad pricing (Bloomberg, eMarketer, TVLine), NAR existing-home sales for October 2026, Kelley Blue Book average new-car price, Nielsen Super Bowl audiences.
+- Final voice (2026-12-07): one ElevenLabs take, Brian, `eleven_v4`, history id `3I4NTF1RBDW0eW6cLMLg`; 567 characters, estimate about 255 credits at 0.45 credits per character (the account showed 149,123 credits used this month after the take; the count before it was not read). Natural pace 169 wpm; pauses trimmed and one light tempo step (x0.97) to 184 wpm; 32.8 s, -14.5 LUFS, first word at 0.08 s, last sound ends 0.17 s before the end of the video.
+- Word times: the service's word times for this take ran 0.1 to 0.9 s behind the voice, so the caption and picture times in `narration/timing.json` were taken from Whisper (small.en) on the same take; all 91 words matched. The audio is untouched. A free rebuild from history (`HISTORY_ID=3I4NTF1RBDW0eW6cLMLg`) brings back the service's times: keep `narration/timing.json` instead.
