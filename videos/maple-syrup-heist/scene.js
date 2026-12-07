@@ -343,7 +343,7 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
       if (gh > 200) {
         const lk = pop(t, T.n2000 - 0.05, 0.3);
         ctx.save(); ctx.translate(BAR_X, BASE - BAR_H / 2 + dy); ctx.scale(lk, lk);
-        text(ctx, "$2,000", 0, 0, { font: FONT, size: Math.min(80, 80 * (BW - 30) / measure(ctx, "$2,000", FONT, 80)), fill: C.ink });
+        text(ctx, "$2,000", 0, 0, { font: FONT, size: Math.min(80, 80 * (BW - 80) / measure(ctx, "$2,000", FONT, 80)), fill: C.ink });
         ctx.restore();
       }
       // a barrel of oil: one black block, then twenty stacked on "twenty"
@@ -392,7 +392,7 @@ module.exports = ({ timing, bare = false }) => { // bare: no headline and no cap
         rrect(ctx, 270, top - 10, 540, 34, 10); ctx.fill(); ctx.stroke();
         rrect(ctx, 270, top + 590, 540, 34, 10); ctx.fill(); ctx.stroke();
       }
-      bigBox(ctx, "8 YEARS", 540, 560 + dy, pop(t, T.eight - 0.06, 0.3) * (1 + 0.06 * bump(t, T.years, 0.4)), { size: 140 });
+      bigBox(ctx, "8 YEARS", 540, 610 + dy, pop(t, T.eight - 0.06, 0.3) * (1 + 0.06 * bump(t, T.years, 0.4)), { size: 120 });
       ctx.restore();
     }
     // ===== beat 8: the reserve, and what was in it =====
