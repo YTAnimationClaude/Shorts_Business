@@ -7,6 +7,10 @@
     "$1.50 SINCE 1985"
   ],
   "reveal": "It's the card in your wallet: $5.9 billion in membership fees, equal to about two-thirds of Costco's profit.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
