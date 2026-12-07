@@ -1,6 +1,6 @@
 # Nestlé could pump 400 gallons of Michigan water a minute
 
-Series: Where Your Money Goes. Made in the fast flow on 2026-12-07 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4), scheduled at the next free slot.
+Series: Where Your Money Goes. Made in the fast flow on 2026-12-07 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4), scheduled at the next free slot; history id WaNksA7PCqc0cOtEntNZ. ElevenLabs cost: 617 characters of `say` text (estimate about 278 credits at 0.45 per character); the account showed 149,123 credits used this month after the take.
 
 ## Title
 - **Nestlé could pump 400 gallons of Michigan water a minute** (56 characters; the first spoken line)

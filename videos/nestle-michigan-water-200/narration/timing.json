@@ -1,0 +1,536 @@
+{
+ "duration": 35.92,
+ "wpm": 182,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "WaNksA7PCqc0cOtEntNZ",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Nestl\u00e9 could pump 400 gallons of Michigan water a minute.",
+   "start": 0.1,
+   "end": 3.86,
+   "words": [
+    {
+     "w": "Nestl\u00e9",
+     "t": 0.1,
+     "end": 0.58
+    },
+    {
+     "w": "could",
+     "t": 0.58,
+     "end": 0.82
+    },
+    {
+     "w": "pump",
+     "t": 0.82,
+     "end": 1.34
+    },
+    {
+     "w": "400",
+     "t": 1.34,
+     "end": 1.86
+    },
+    {
+     "w": "gallons",
+     "t": 1.86,
+     "end": 2.26
+    },
+    {
+     "w": "of",
+     "t": 2.26,
+     "end": 2.42
+    },
+    {
+     "w": "Michigan",
+     "t": 2.42,
+     "end": 2.9
+    },
+    {
+     "w": "water",
+     "t": 2.9,
+     "end": 3.22
+    },
+    {
+     "w": "a",
+     "t": 3.22,
+     "end": 3.46
+    },
+    {
+     "w": "minute.",
+     "t": 3.46,
+     "end": 3.86
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "text": "Michigan doesn't sell its water to anyone, not even to farms. Big users just pay the state fees.",
+   "start": 3.99,
+   "end": 9.4,
+   "words": [
+    {
+     "w": "Michigan",
+     "t": 3.99,
+     "end": 4.59
+    },
+    {
+     "w": "doesn't",
+     "t": 4.59,
+     "end": 4.87
+    },
+    {
+     "w": "sell",
+     "t": 4.87,
+     "end": 5.11
+    },
+    {
+     "w": "its",
+     "t": 5.11,
+     "end": 5.31
+    },
+    {
+     "w": "water",
+     "t": 5.31,
+     "end": 5.51
+    },
+    {
+     "w": "to",
+     "t": 5.51,
+     "end": 5.67
+    },
+    {
+     "w": "anyone,",
+     "t": 5.67,
+     "end": 6.25
+    },
+    {
+     "w": "not",
+     "t": 6.25,
+     "end": 6.49
+    },
+    {
+     "w": "even",
+     "t": 6.49,
+     "end": 6.65
+    },
+    {
+     "w": "to",
+     "t": 6.65,
+     "end": 6.77
+    },
+    {
+     "w": "farms.",
+     "t": 6.77,
+     "end": 7.47
+    },
+    {
+     "w": "Big",
+     "t": 7.47,
+     "end": 7.79
+    },
+    {
+     "w": "users",
+     "t": 7.79,
+     "end": 8.19
+    },
+    {
+     "w": "just",
+     "t": 8.19,
+     "end": 8.43
+    },
+    {
+     "w": "pay",
+     "t": 8.43,
+     "end": 8.55
+    },
+    {
+     "w": "the",
+     "t": 8.55,
+     "end": 8.67
+    },
+    {
+     "w": "state",
+     "t": 8.67,
+     "end": 8.99
+    },
+    {
+     "w": "fees.",
+     "t": 8.99,
+     "end": 9.4
+    }
+   ]
+  },
+  {
+   "id": "well",
+   "text": "In 2018 the state let Nestl\u00e9, which then owned Ice Mountain, raise one well near Evart from 250 to 400 gallons a minute.",
+   "start": 9.45,
+   "end": 18.1,
+   "words": [
+    {
+     "w": "In",
+     "t": 9.45,
+     "end": 10.09
+    },
+    {
+     "w": "2018",
+     "t": 10.09,
+     "end": 10.73
+    },
+    {
+     "w": "the",
+     "t": 10.73,
+     "end": 10.89
+    },
+    {
+     "w": "state",
+     "t": 10.89,
+     "end": 11.25
+    },
+    {
+     "w": "let",
+     "t": 11.25,
+     "end": 11.45
+    },
+    {
+     "w": "Nestl\u00e9,",
+     "t": 11.45,
+     "end": 12.16
+    },
+    {
+     "w": "which",
+     "t": 12.16,
+     "end": 12.32
+    },
+    {
+     "w": "then",
+     "t": 12.32,
+     "end": 12.56
+    },
+    {
+     "w": "owned",
+     "t": 12.56,
+     "end": 12.8
+    },
+    {
+     "w": "Ice",
+     "t": 12.8,
+     "end": 13.12
+    },
+    {
+     "w": "Mountain,",
+     "t": 13.12,
+     "end": 13.73
+    },
+    {
+     "w": "raise",
+     "t": 13.73,
+     "end": 14.13
+    },
+    {
+     "w": "one",
+     "t": 14.13,
+     "end": 14.37
+    },
+    {
+     "w": "well",
+     "t": 14.37,
+     "end": 14.69
+    },
+    {
+     "w": "near",
+     "t": 14.69,
+     "end": 14.93
+    },
+    {
+     "w": "Evart",
+     "t": 14.93,
+     "end": 15.45
+    },
+    {
+     "w": "from",
+     "t": 15.45,
+     "end": 16.035
+    },
+    {
+     "w": "250",
+     "t": 16.035,
+     "end": 16.62
+    },
+    {
+     "w": "to",
+     "t": 16.62,
+     "end": 16.98
+    },
+    {
+     "w": "400",
+     "t": 16.98,
+     "end": 17.34
+    },
+    {
+     "w": "gallons",
+     "t": 17.34,
+     "end": 17.66
+    },
+    {
+     "w": "a",
+     "t": 17.66,
+     "end": 17.74
+    },
+    {
+     "w": "minute.",
+     "t": 17.74,
+     "end": 18.1
+    }
+   ]
+  },
+  {
+   "id": "scale",
+   "text": "That's up to 210 million gallons a year. Nearly 1.6 billion bottles.",
+   "start": 18.22,
+   "end": 23.9,
+   "words": [
+    {
+     "w": "That's",
+     "t": 18.22,
+     "end": 18.46
+    },
+    {
+     "w": "up",
+     "t": 18.46,
+     "end": 18.66
+    },
+    {
+     "w": "to",
+     "t": 18.66,
+     "end": 19.28
+    },
+    {
+     "w": "210",
+     "t": 19.28,
+     "end": 19.9
+    },
+    {
+     "w": "million",
+     "t": 19.9,
+     "end": 20.3
+    },
+    {
+     "w": "gallons",
+     "t": 20.3,
+     "end": 20.66
+    },
+    {
+     "w": "a",
+     "t": 20.66,
+     "end": 20.78
+    },
+    {
+     "w": "year.",
+     "t": 20.78,
+     "end": 21.37
+    },
+    {
+     "w": "Nearly",
+     "t": 21.37,
+     "end": 22.13
+    },
+    {
+     "w": "1.6",
+     "t": 22.13,
+     "end": 22.89
+    },
+    {
+     "w": "billion",
+     "t": 22.89,
+     "end": 23.29
+    },
+    {
+     "w": "bottles.",
+     "t": 23.29,
+     "end": 23.9
+    }
+   ]
+  },
+  {
+   "id": "comments",
+   "text": "Over 80,000 people wrote in against it. Michigan said yes anyway.",
+   "start": 24.0,
+   "end": 28.37,
+   "words": [
+    {
+     "w": "Over",
+     "t": 24.0,
+     "end": 24.6
+    },
+    {
+     "w": "80,000",
+     "t": 24.6,
+     "end": 25.2
+    },
+    {
+     "w": "people",
+     "t": 25.2,
+     "end": 25.52
+    },
+    {
+     "w": "wrote",
+     "t": 25.52,
+     "end": 25.72
+    },
+    {
+     "w": "in",
+     "t": 25.72,
+     "end": 25.84
+    },
+    {
+     "w": "against",
+     "t": 25.84,
+     "end": 26.24
+    },
+    {
+     "w": "it.",
+     "t": 26.24,
+     "end": 26.52
+    },
+    {
+     "w": "Michigan",
+     "t": 26.52,
+     "end": 27.08
+    },
+    {
+     "w": "said",
+     "t": 27.08,
+     "end": 27.4
+    },
+    {
+     "w": "yes",
+     "t": 27.4,
+     "end": 27.8
+    },
+    {
+     "w": "anyway.",
+     "t": 27.8,
+     "end": 28.37
+    }
+   ]
+  },
+  {
+   "id": "apply",
+   "text": "Nestl\u00e9 paid a one-time $5,000 to apply.",
+   "start": 28.49,
+   "end": 31.64,
+   "words": [
+    {
+     "w": "Nestl\u00e9",
+     "t": 28.49,
+     "end": 28.97
+    },
+    {
+     "w": "paid",
+     "t": 28.97,
+     "end": 29.21
+    },
+    {
+     "w": "a",
+     "t": 29.21,
+     "end": 29.37
+    },
+    {
+     "w": "one-time",
+     "t": 29.37,
+     "end": 30.17
+    },
+    {
+     "w": "$5,000",
+     "t": 30.17,
+     "end": 30.97
+    },
+    {
+     "w": "to",
+     "t": 30.97,
+     "end": 31.29
+    },
+    {
+     "w": "apply.",
+     "t": 31.29,
+     "end": 31.64
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "And for all that water, its yearly bill to the state was $200.",
+   "start": 31.73,
+   "end": 35.78,
+   "words": [
+    {
+     "w": "And",
+     "t": 31.73,
+     "end": 31.89
+    },
+    {
+     "w": "for",
+     "t": 31.89,
+     "end": 32.13
+    },
+    {
+     "w": "all",
+     "t": 32.13,
+     "end": 32.29
+    },
+    {
+     "w": "that",
+     "t": 32.29,
+     "end": 32.53
+    },
+    {
+     "w": "water,",
+     "t": 32.53,
+     "end": 33.07
+    },
+    {
+     "w": "its",
+     "t": 33.07,
+     "end": 33.31
+    },
+    {
+     "w": "yearly",
+     "t": 33.31,
+     "end": 33.63
+    },
+    {
+     "w": "bill",
+     "t": 33.63,
+     "end": 33.87
+    },
+    {
+     "w": "to",
+     "t": 33.87,
+     "end": 33.99
+    },
+    {
+     "w": "the",
+     "t": 33.99,
+     "end": 34.11
+    },
+    {
+     "w": "state",
+     "t": 34.11,
+     "end": 34.59
+    },
+    {
+     "w": "was",
+     "t": 34.59,
+     "end": 35.185
+    },
+    {
+     "w": "$200.",
+     "t": 35.185,
+     "end": 35.78
+    }
+   ]
+  }
+ ]
+}
