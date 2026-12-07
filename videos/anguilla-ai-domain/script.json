@@ -1,0 +1,94 @@
+{
+  "title": "This island earns almost half its budget from AI",
+  "series": "To Scale",
+  "idea": "anguilla-ai-domain",
+  "headline": [
+    "THIS ISLAND EARNS ALMOST",
+    "HALF ITS BUDGET FROM AI"
+  ],
+  "reveal": "In the 1990s, the island was given two letters for its web addresses: dot AI.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "A Caribbean island gets nearly half its budget from AI.",
+      "say": "A Caribbean ISLAND gets nearly HALF its budget from A-I."
+    },
+    {
+      "id": "island",
+      "text": "Anguilla is a British territory of about 16,000 people, half the size of Washington DC.",
+      "say": "Anguilla is a British territory of about SIXTEEN THOUSAND people, HALF the size of Washington D-C."
+    },
+    {
+      "id": "tourism",
+      "text": "Its biggest business is tourism. No AI labs, no chip factories.",
+      "say": "Its biggest business is TOURISM. No A-I labs, no CHIP factories."
+    },
+    {
+      "id": "y2023",
+      "text": "In 2023, AI brought in about $32 million, a fifth of the government's income.",
+      "say": "In twenty twenty-three, A-I brought in about thirty-two MILLION dollars, a FIFTH of the government's income."
+    },
+    {
+      "id": "boom",
+      "text": "Then the AI boom hit.",
+      "say": "Then the A-I BOOM hit."
+    },
+    {
+      "id": "y2025",
+      "text": "Last year, reportedly around $90 million, close to half of everything the government took in.",
+      "say": "Last year, reportedly around NINETY million dollars, close to HALF of everything the government took in."
+    },
+    {
+      "id": "y2026",
+      "text": "This year, $80 million by July, more than it collects in taxes from businesses.",
+      "say": "This year, EIGHTY million dollars by JULY, MORE than it collects in taxes from businesses."
+    },
+    {
+      "id": "who",
+      "text": "The money comes from AI companies all over the world.",
+      "say": "The money comes from A-I companies ALL over the world."
+    },
+    {
+      "id": "reveal",
+      "text": "In the 1990s, the island was given two letters for its web addresses: dot AI.",
+      "say": "In the nineteen-nineties, the island was given TWO letters for its web addresses: dot A-I.",
+      "gap": 0
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Anguilla, a British Overseas Territory in the eastern Caribbean, about 16,000 people (2011 census 13,452; recent estimates about 15,000-16,000); land area about 35 square miles (91 km2), about half of Washington, D.C. (68 square miles).",
+      "url": "https://en.wikipedia.org/wiki/Anguilla",
+      "checked": "From the idea card ('careful': about 16,000) and what this session knows; not re-verified on the web in this automatic build (fast flow, ideas/AUTOMATION.md build step 2). 35 / 68 = 0.51, 'half the size'."
+    },
+    {
+      "claim": "Tourism is Anguilla's main industry; it has no AI industry of its own.",
+      "url": "https://www.imf.org/en/News/Articles/2024/05/15/cf-anguillas-ai-revenue-boom",
+      "checked": "From the idea card (summary) and what this session knows."
+    },
+    {
+      "claim": "Domain registration (.ai) brought the Government of Anguilla about US$32 million in 2023, just over 20% of government revenue (IMF country focus, May 2024). 'About $32 million, a fifth of the government's income'.",
+      "url": "https://www.imf.org/en/News/Articles/2024/05/15/cf-anguillas-ai-revenue-boom",
+      "checked": "From the idea card (checked 2026-11-26 from search snippets); not re-verified in this automatic build."
+    },
+    {
+      "claim": "2025: a reported US$93 million, 47% of the budget (press reports of government statements), or EC$230 million = US$85.3 million (Anguilla Focus). Said as 'reportedly around $90 million, close to half of everything the government took in' (the idea's careful line: the totals differ, say 'close to half' and 'reportedly').",
+      "url": "https://jamaica-gleaner.com/article/business/20261009/anguillas-ai-domain-registration-earns-us80m-year-date-more-all-taxes",
+      "checked": "From the idea card; not re-verified in this automatic build."
+    },
+    {
+      "claim": "2026: US$80 million from January to July, about US$5 million more than taxes on the productive sector (businesses); about US$94 million expected for the year (Jamaica Gleaner, October 9, 2026, on Government of Anguilla figures).",
+      "url": "https://jamaica-gleaner.com/article/business/20261009/anguillas-ai-domain-registration-earns-us80m-year-date-more-all-taxes",
+      "checked": "From the idea card; not re-verified in this automatic build."
+    },
+    {
+      "claim": "Anguilla's internet country code top-level domain .ai was delegated by IANA in the 1990s (1995); registrations are paid mostly by AI companies and startups worldwide since the AI boom (from late 2022). The IMF expects the share to settle near 15% of revenue in the long term.",
+      "url": "https://en.wikipedia.org/wiki/.ai",
+      "checked": "From the idea card and what this session knows."
+    }
+  ],
+  "notes": "Series To Scale. Hook: the card's hook, the title said aloud ('A Caribbean island gets nearly half its budget from AI'); the reason, the two letters .ai, waits for the last line and the video ends on 'AI'. The last word loops back into the first line ('... dot AI.' / 'A Caribbean island gets nearly half its budget from AI.'). Careful line followed: 'reportedly around $90 million', 'close to half'; the population is 'about 16,000'; '.ai', 'domain' and 'web address' are kept out of the title, headline, description and thumbnail. On screen: no source line, no small print; the sign on the island's hill shows '?' until the last line. True scale: each year's column is that year's government income (ghost outline) with the AI money filled in green, both at 3.4 px per $1 million."
+}
