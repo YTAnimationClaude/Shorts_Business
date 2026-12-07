@@ -1,0 +1,77 @@
+{
+  "title": "How much of your $40 DoorDash order does DoorDash keep?",
+  "series": "Where Your Money Goes",
+  "idea": "doordash-keeps-of-order",
+  "headline": [
+    "YOUR $40 DOORDASH ORDER",
+    "DOORDASH KEEPS ?"
+  ],
+  "reveal": "DoorDash keeps just over $5 of the $40 (its 2025 net revenue margin, about 13.4% of the money spent in its marketplace; 13.1% to 13.8% by quarter). It is the last thing said and the video ends on it.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "How much of your $40 DoorDash order does DoorDash keep?",
+      "say": "How much of your forty-dollar DoorDash order does DoorDash KEEP?"
+    },
+    {
+      "id": "checkout",
+      "text": "That's everything you paid at checkout: the food, the fees, the tax and the tip.",
+      "say": "That's EVERYTHING you paid at checkout: the food, the fees, the tax and the tip."
+    },
+    {
+      "id": "report",
+      "text": "DoorDash reports how much of every dollar spent in its app it keeps, so let's follow yours.",
+      "say": "DoorDash reports how much of EVERY dollar spent in its app it keeps, so let's follow YOURS."
+    },
+    {
+      "id": "restaurant",
+      "text": "The biggest part goes to the restaurant for the food, minus DoorDash's commission.",
+      "say": "The BIGGEST part goes to the restaurant for the food, minus DoorDash's commission."
+    },
+    {
+      "id": "dasher",
+      "text": "The Dasher gets paid for the drive, plus every cent of your tip.",
+      "say": "The Dasher gets paid for the drive, plus EVERY cent of your tip."
+    },
+    {
+      "id": "tax",
+      "text": "The sales tax goes to the government.",
+      "say": "The sales tax goes to the government."
+    },
+    {
+      "id": "left",
+      "text": "And what DoorDash keeps still has to pay for the app, the ads and its staff.",
+      "say": "And what DoorDash keeps STILL has to pay for the app, the ads and its staff."
+    },
+    {
+      "id": "reveal",
+      "text": "Out of your $40, DoorDash keeps just over $5.",
+      "say": "Out of your forty dollars, DoorDash keeps just over FIVE dollars.",
+      "gap": 0
+    }
+  ],
+  "share_of_40": {
+    "basis": "DoorDash's net revenue margin for 2025 (revenue as a share of Marketplace gross order value, GOV), as on the idea card: quarterly 13.1%, 13.5%, 13.8%, 13.3%; full year about 13.4% (about $13.7 billion of revenue on about $102 billion of GOV). GOV is the total a customer pays: food, fees, taxes and tips.",
+    "full_year": "40 x 0.134 = $5.36 -> 'just over $5'",
+    "range_by_quarter": "40 x 0.131 = $5.24 to 40 x 0.138 = $5.52: 'just over $5' holds for every quarter of 2025",
+    "picture": "the $40 is drawn as 40 one-dollar bills; DoorDash's part lights up 5 whole bills and 0.36 of the sixth (5.36 / 40 = 13.4%, true scale)"
+  },
+  "careful": "Revenue is not profit: the video says DoorDash 'keeps' it (as DoorDash's own net revenue margin describes it: what is left after paying restaurants and Dashers) and says right before the reveal that this money still pays for the app, the ads and the staff; it never says 'profit'. The whole tip goes to the Dasher (said). The restaurant, Dasher and tax amounts are not known for one order, so they are shown as who gets paid, never as amounts. GOV includes Deliveroo from late 2025 (not US); the margin is DoorDash's company-wide figure. The $5 must not appear in the title, headline, description, thumbnail or on screen before the last beat.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: Q4 2025 Marketplace GOV $29.7 billion, revenue $4.0 billion, net revenue margin 13.3%; 2025 quarterly margins 13.1%, 13.5%, 13.8%, 13.3%; full year about 13.4%, computed by summing quarters), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. 'The biggest part goes to the restaurant' is from how DoorDash's marketplace works (the restaurant is paid the food subtotal minus its commission, typically 15% to 30%), as known to this session; no amount is claimed. DoorDash is named as plain text; the app, phone, scooter and buildings are generic shapes (no logo, no brand red). On screen: no source line, no small print; the $5 appears only in the last beat.",
+  "sources": [
+    {
+      "claim": "DoorDash 2025: Q4 Marketplace GOV $29.7 billion, revenue $4.0 billion, net revenue margin 13.3%; net revenue margin by quarter 13.1%, 13.5%, 13.8%, 13.3%; full-year GOV up 27% (Deliveroo included from late 2025).",
+      "url": "https://s22.q4cdn.com/280253921/files/doc_financials/2025/q4/Q4-2025-Earnings-Press-Release.pdf",
+      "checked": "Figures from the idea card, which read them from search excerpts of DoorDash's Q4 and full-year 2025 earnings release (February 18, 2026) and Form 10-K for 2025; not opened again in the fast flow. The share of a $40 order was recomputed here (share_of_40)."
+    },
+    {
+      "claim": "How the money in a DoorDash order is split: Marketplace GOV is the total dollar value of orders including taxes, tips and fees; revenue is what DoorDash keeps after paying merchants (the food subtotal minus commission) and Dashers (pay plus 100% of tips); sales tax is passed on to the government.",
+      "url": "https://ir.doordash.com/financials/sec-filings/default.aspx",
+      "checked": "From the definitions in DoorDash's filings and its published Dasher-pay policy as known to this session (fast flow, no web check)."
+    }
+  ]
+}
