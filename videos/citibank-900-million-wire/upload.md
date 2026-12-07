@@ -35,3 +35,4 @@ The payment was entered on Citi's loan software and approved under its "six-eye"
 ## Final checks (2026-12-07)
 - 39.37 s; first word at 0.10 s; 184 wpm; the last sound ends at about 39.2 s, the video about 0.15 s later; -14.4 LUFS.
 - Frames: headline and the bank pouring out money from frame 0; the verdict sign shows "?" until "keep"; "GIVE IT BACK" lands on "appeal"; the video ends on "later".
+- Scheduled for 2026-12-15 03:00 CET (02:00 UTC), the next free slot.
