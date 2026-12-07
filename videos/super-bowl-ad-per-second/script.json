@@ -1,0 +1,82 @@
+{
+  "title": "A Super Bowl ad costs $8 million for 30 seconds",
+  "series": "To Scale",
+  "idea": "super-bowl-ad-per-second",
+  "headline": [
+    "A SUPER BOWL AD COSTS",
+    "$8 MILLION FOR 30 SECONDS"
+  ],
+  "reveal": "The ad burns through the price of a typical American home every second and a half.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "A Super Bowl ad costs $8 million for 30 seconds.",
+      "say": "A Super Bowl ad costs EIGHT million dollars, for THIRTY seconds."
+    },
+    {
+      "id": "airtime",
+      "text": "That's just the airtime, for the February 2026 game on NBC. Some brands paid more than $10 million.",
+      "say": "That's just the AIRTIME, for the February twenty twenty-six game on NBC. Some brands paid more than TEN million."
+    },
+    {
+      "id": "why",
+      "text": "They pay it because over 100 million Americans are watching at the same moment.",
+      "say": "They pay it because over a HUNDRED million Americans are watching at the SAME moment."
+    },
+    {
+      "id": "second",
+      "text": "Split it up, and every second on screen costs about $267,000.",
+      "say": "Split it up, and EVERY second on screen costs about two hundred sixty-seven THOUSAND dollars."
+    },
+    {
+      "id": "car",
+      "text": "The average new car, about $50,000, is gone in less than a fifth of a second: about one blink.",
+      "say": "The average new CAR, about fifty thousand dollars, is gone in less than a FIFTH of a second: about one BLINK."
+    },
+    {
+      "id": "home",
+      "text": "Now picture a typical American home.",
+      "say": "Now picture a TYPICAL American home."
+    },
+    {
+      "id": "reveal",
+      "text": "The ad burns through the price of one every second and a half.",
+      "say": "The ad burns through the price of one every second and a HALF.",
+      "gap": 0
+    }
+  ],
+  "careful": "The reveal is how long the ad takes to cost a typical home: a second and a half. The median home price ($416,700) is never said or shown before the last line, because with $267,000 a second it would let the viewer work the answer out. Ad prices are reported by the network and the press, not filed: 'about $8 million' (average), 'more than $10 million' (some advertisers, per NBCUniversal). Airtime only, not the cost of making the ad. Super Bowl LX is named by its date (February 2026) and network (NBC).",
+  "arithmetic": {
+    "per_second": "$8,000,000 / 30 s = $266,667 a second, said 'about $267,000'.",
+    "car": "Average new-vehicle transaction price about $50,000 (Kelley Blue Book, late 2025, first time over $50,000). $50,000 / $266,667 = 0.1875 s: 'less than a fifth of a second'. A blink lasts about 0.1 to 0.4 s, so 'about one blink'.",
+    "home": "NAR median existing-home price, October 2026: $416,700. $416,700 / $266,667 = 1.563 s: 'every second and a half'.",
+    "scale": "On the one-second track (900 px = 1 s = $266,667) the car is 0.1875 x 900 = 169 px. On the seconds ruler (500 px a second) the home is 1.563 x 500 = 781 px."
+  },
+  "notes": "Fast-flow build (2026-12-07): numbers come from the idea card (checked 2026-11-26 from search snippets) and what the session knows; not re-verified on the web (ideas/AUTOMATION.md, build step 2). The Super Bowl LXI (February 2027, Fox) price was not looked up: the video uses the last game played, named by date and network. Viewers: every Super Bowl since 2010 has drawn more than 100 million US viewers (Nielsen); said 'over 100 million'. On screen: no source line, no small print; NBC, the car and the house are generic drawings in plain type, no logos.",
+  "sources": [
+    {
+      "claim": "Super Bowl LX (February 8, 2026, NBC): a 30-second ad cost about $8 million on average; NBCUniversal's head of global advertising said some advertisers paid $10 million or more. Super Bowl LIX (2025) was about $7 to $7.3 million.",
+      "url": "https://www.emarketer.com/",
+      "checked": "From the idea card (checked 2026-11-26 from search snippets: Bloomberg, eMarketer, TVLine reporting NBCUniversal's statements). Not re-verified in this automatic build."
+    },
+    {
+      "claim": "Median existing-home price in the US, October 2026: $416,700 (National Association of Realtors, released November 2026).",
+      "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report",
+      "checked": "From the idea card (checked 2026-11-26). Not re-verified in this automatic build."
+    },
+    {
+      "claim": "Average transaction price of a new vehicle in the US passed $50,000 in late 2025 (Kelley Blue Book / Cox Automotive).",
+      "url": "https://www.kbb.com/car-news/",
+      "checked": "General knowledge of the session; not re-verified (fast flow)."
+    },
+    {
+      "claim": "Every Super Bowl since 2010 has drawn more than 100 million US viewers (Nielsen); Super Bowl LIX in 2025 set the record at about 127.7 million.",
+      "url": "https://www.nielsen.com/news-center/",
+      "checked": "General knowledge of the session; not re-verified (fast flow)."
+    }
+  ]
+}
