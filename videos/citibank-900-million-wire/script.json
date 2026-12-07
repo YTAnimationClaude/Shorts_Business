@@ -7,9 +7,13 @@
     "$900M BY ACCIDENT"
   ],
   "reveal": "A federal judge ruled the lenders could keep it, and Citi only won it back on appeal, two years later.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
-  "tail": 0.15,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
@@ -19,42 +23,42 @@
     {
       "id": "how",
       "text": "Citi was the middleman on a loan to Revlon, the makeup company, passing its interest payments on to the lenders.",
-      "say": "Citi was the MIDDLEMAN on a loan to Revlon, the makeup company, passing its INTEREST payments on to the lenders."
+      "say": "Citi was the MIDDLEMAN on a loan to Revlon, the makeup company, passing its interest payments on to the lenders."
     },
     {
       "id": "due",
       "text": "In August 2020, about $7.8 million was due.",
-      "say": "In August twenty twenty, about seven point eight MILLION dollars was due."
+      "say": "In August twenty twenty, about seven point eight million dollars was due."
     },
     {
       "id": "screen",
       "text": "One employee filled in the payment screen, two more approved it,",
-      "say": "ONE employee filled in the payment screen, TWO more approved it,"
+      "say": "One employee filled in the payment screen, two more approved it,"
     },
     {
       "id": "sent",
       "text": "and Citi sent almost $900 million of its own money: the whole loan.",
-      "say": "and Citi sent almost NINE HUNDRED million dollars of its OWN money: the WHOLE loan."
+      "say": "and Citi sent almost nine hundred million dollars of its OWN money: the WHOLE loan."
     },
     {
       "id": "back",
       "text": "Citi asked for it back the next day. About $400 million came back.",
-      "say": "Citi asked for it back the NEXT day. About FOUR hundred million came back."
+      "say": "Citi asked for it back the next day. About four hundred million came back."
     },
     {
       "id": "kept",
       "text": "But some lenders kept about $500 million, saying Revlon owed it to them anyway.",
-      "say": "But some lenders KEPT about FIVE hundred million, saying Revlon OWED it to them anyway."
+      "say": "But some lenders KEPT about five hundred million, saying Revlon owed it to them anyway."
     },
     {
       "id": "court",
       "text": "Citi took them to court.",
-      "say": "Citi took them to COURT."
+      "say": "Citi took them to court."
     },
     {
       "id": "reveal",
       "text": "A federal judge ruled they could keep it, and Citi only won it back on appeal, two years later.",
-      "say": "A federal JUDGE ruled they could KEEP it, and Citi only won it back on APPEAL, two YEARS later.",
+      "say": "A federal judge ruled they could KEEP it, and Citi only won it back on APPEAL, two years later.",
       "gap": 0
     }
   ],
