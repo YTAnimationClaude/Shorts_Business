@@ -1,0 +1,96 @@
+{
+  "title": "America made 1.4 billion dollar coins nobody wanted",
+  "series": "To Scale",
+  "idea": "one-dollar-coins-nobody-wants",
+  "headline": [
+    "AMERICA MADE 1.4 BILLION",
+    "DOLLAR COINS NOBODY WANTED"
+  ],
+  "reveal": "Fourteen years after production for circulation stopped, the Federal Reserve still held about $754 million of dollar coins (754 million coins) on June 30, 2025.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "America made 1.4 billion dollar coins nobody wanted.",
+      "say": "America made one point four BILLION dollar coins NOBODY wanted."
+    },
+    {
+      "id": "law",
+      "text": "Starting in 2007, a law put every president on a dollar coin, four new ones a year.",
+      "say": "Starting in two thousand seven, a law put EVERY president on a dollar coin, four new ones a year."
+    },
+    {
+      "id": "bills",
+      "text": "But Americans kept paying with dollar bills, and about 40% of the new coins went straight back to the Federal Reserve.",
+      "say": "But Americans kept paying with dollar BILLS, and about FORTY percent of the new coins went straight BACK to the Federal Reserve."
+    },
+    {
+      "id": "pile",
+      "text": "By 2011, nearly 1.4 billion of them were piled up in Fed vaults.",
+      "say": "By twenty eleven, nearly one point four billion of them were piled up in Fed VAULTS."
+    },
+    {
+      "id": "scale",
+      "text": "Stacked, they'd tower almost seven times higher than the Space Station flies.",
+      "say": "Stacked, they'd tower almost SEVEN times higher than the Space Station flies."
+    },
+    {
+      "id": "stop",
+      "text": "So the Mint stopped making them for circulation, and the Fed waited for the pile to shrink.",
+      "say": "So the Mint STOPPED making them for circulation, and the Fed waited for the pile to shrink."
+    },
+    {
+      "id": "reveal",
+      "text": "Fourteen years later, 754 million are still sitting there.",
+      "say": "Fourteen years later, seven hundred fifty-four MILLION are still sitting there.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "pile": "White House, December 13, 2011: 'nearly 1.4 billion' surplus dollar coins in Federal Reserve vaults. Fed report to Congress: Reserve Bank $1 coin inventory slightly above $1.4 billion at June 30, 2013, about $754 million at June 30, 2025. Every dollar coin is worth $1, so $754 million = 754 million coins.",
+    "share_left": "754 / 1,400 = 0.54: just over half the 2011 pile is still in the vaults. Drawn to scale: the vault's fill falls from 1.4 billion (full mark) to 54% of that height.",
+    "returned": "NPR (2011): about 40% of new dollar coins were returned to the Fed. Drawn as 4 of 10 coins sliding back.",
+    "stack": "Presidential and Native American $1 coins are 2.00 mm thick (U.S. Mint specifications). 1.4 billion x 2.00 mm = 2,800 km = 1,740 miles. The International Space Station orbits about 250 to 260 miles (400 to 420 km) up: 2,800 / 420 = 6.7, 2,800 / 400 = 7.0, so 'almost seven times'. Drawn to scale: the station at 140 px above the ground, the stack 6.7 x 140 = 938 px.",
+    "years": "Production for circulation suspended in December 2011; Fed inventory figure for June 30, 2025: 2011 -> 2025 = 14 years."
+  },
+  "notes": [
+    "The 2011 and 2025 figures cover all $1 coins (Presidential, Native American/Sacagawea, Susan B. Anthony), not only presidential ones: the script says 'dollar coins' and 'them' (the idea card's 'careful' line).",
+    "No politics: the 2011 announcement is not attributed to a person.",
+    "Fast flow (2026-12-06): no web research or fact-checking round; the figures come from the idea card ('checked' 2026-11-26 from search snippets) and the Mint's coin specifications as known to the session. The 2025 report is the latest the card names; a 2026 report may come out in December.",
+    "'Stopped making them for circulation': the Presidential coins went on being struck for collectors (sold at a premium) until the series ended; the narration says 'for circulation'."
+  ],
+  "sources": [
+    {
+      "claim": "Reserve Bank $1 coin inventories slightly above $1.4 billion at June 30, 2013, down to about $754 million at June 30, 2025",
+      "url": "https://www.federalreserve.gov/publications/files/dollarcoin2025.pdf",
+      "checked": "2026-11-26 from search snippets (idea card); Federal Reserve, Annual Report to the Congress on the Presidential $1 Coin Program (2025)"
+    },
+    {
+      "claim": "Nearly 1.4 billion surplus dollar coins sitting in Federal Reserve vaults; production for circulation suspended",
+      "url": "",
+      "checked": "2026-11-26 from search snippets (idea card); White House, December 13, 2011",
+      "where": "White House blog, 'By the numbers: 1.4 billion', December 13, 2011 (National Archives copy of the Obama White House site)"
+    },
+    {
+      "claim": "About 40% of new dollar coins came back to the Fed",
+      "url": "",
+      "checked": "2026-11-26 from search snippets (idea card); NPR Planet Money, 2011",
+      "where": "NPR Planet Money, 2011 report on the surplus dollar coins"
+    },
+    {
+      "claim": "Presidential $1 Coin Act of 2005: four presidents a year from 2007",
+      "url": "",
+      "checked": "known to the session (fast flow, no web check)",
+      "where": "U.S. Mint (Presidential $1 Coin Act of 2005; coin specifications); NASA for the station's altitude"
+    },
+    {
+      "claim": "Dollar coin thickness 2.00 mm; International Space Station altitude about 250-260 miles",
+      "url": "",
+      "checked": "known to the session (fast flow, no web check); ISS altitude per NASA",
+      "where": "U.S. Mint (Presidential $1 Coin Act of 2005; coin specifications); NASA for the station's altitude"
+    }
+  ]
+}
