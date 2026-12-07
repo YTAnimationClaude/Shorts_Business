@@ -50,7 +50,7 @@
     {
       "id": "reveal",
       "text": "And that channel, paid for in every home, sports fan or not? ESPN.",
-      "say": "And that channel, paid for in every home, sports fan or not? E S P N.",
+      "say": "And that channel, paid for in every home, sports fan or not? ESPN.",
       "gap": 0
     }
   ],
@@ -77,5 +77,10 @@
       "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/11/disney-spat-with-youtube-tv-highlights-issues-with-status-quo",
       "checked": "General knowledge of Kagan's affiliate-fee tables as known to this session (fast flow, no web check)."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1
 }
