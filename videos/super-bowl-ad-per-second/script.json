@@ -7,6 +7,12 @@
     "$8 MILLION FOR 30 SECONDS"
   ],
   "reveal": "The ad burns through the price of a typical American home every second and a half.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "3I4NTF1RBDW0eW6cLMLg",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-12-07 by the automatic build after the owner's Keep on the Idea Board (fast flow). Saved in narration/ and in the account history as 3I4NTF1RBDW0eW6cLMLg: rebuild with `pipeline/build.sh videos/super-bowl-ad-per-second --no-tts`, or for free from the history with `HISTORY_ID=3I4NTF1RBDW0eW6cLMLg .venv/bin/python pipeline/tts_eleven.py videos/super-bowl-ad-per-second` then `--no-tts`. Do not generate it again.",
   "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
   "target_wpm": 184,
   "lead_in": 0.1,
