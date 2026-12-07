@@ -7,6 +7,10 @@
     "HALF ITS BUDGET FROM AI"
   ],
   "reveal": "In the 1990s, the island was given two letters for its web addresses: dot AI.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
