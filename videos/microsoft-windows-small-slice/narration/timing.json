@@ -1,0 +1,544 @@
+{
+ "duration": 31.873,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "3Z5fbJol0gs5a0TpJxQD",
+ "tempo_factor": 1.102,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Windows isn't where Microsoft makes its money.",
+   "start": 0.1,
+   "end": 2.486,
+   "words": [
+    {
+     "w": "Windows",
+     "t": 0.1,
+     "end": 0.681
+    },
+    {
+     "w": "isn't",
+     "t": 0.681,
+     "end": 1.044
+    },
+    {
+     "w": "where",
+     "t": 1.044,
+     "end": 1.189
+    },
+    {
+     "w": "Microsoft",
+     "t": 1.189,
+     "end": 1.697
+    },
+    {
+     "w": "makes",
+     "t": 1.697,
+     "end": 1.915
+    },
+    {
+     "w": "its",
+     "t": 1.915,
+     "end": 2.06
+    },
+    {
+     "w": "money.",
+     "t": 2.06,
+     "end": 2.486
+    }
+   ]
+  },
+  {
+   "id": "known",
+   "text": "Windows runs on more than a billion PCs. Add Xbox and Surface, and that's the Microsoft most people know.",
+   "start": 2.559,
+   "end": 8.484,
+   "words": [
+    {
+     "w": "Windows",
+     "t": 2.559,
+     "end": 2.922
+    },
+    {
+     "w": "runs",
+     "t": 2.922,
+     "end": 3.212
+    },
+    {
+     "w": "on",
+     "t": 3.212,
+     "end": 3.357
+    },
+    {
+     "w": "more",
+     "t": 3.357,
+     "end": 3.503
+    },
+    {
+     "w": "than",
+     "t": 3.503,
+     "end": 3.684
+    },
+    {
+     "w": "a",
+     "t": 3.684,
+     "end": 3.902
+    },
+    {
+     "w": "billion",
+     "t": 3.902,
+     "end": 4.228
+    },
+    {
+     "w": "PCs.",
+     "t": 4.228,
+     "end": 5.118
+    },
+    {
+     "w": "Add",
+     "t": 5.118,
+     "end": 5.372
+    },
+    {
+     "w": "Xbox",
+     "t": 5.372,
+     "end": 5.88
+    },
+    {
+     "w": "and",
+     "t": 5.88,
+     "end": 6.025
+    },
+    {
+     "w": "Surface,",
+     "t": 6.025,
+     "end": 6.542
+    },
+    {
+     "w": "and",
+     "t": 6.542,
+     "end": 6.76
+    },
+    {
+     "w": "that's",
+     "t": 6.76,
+     "end": 6.978
+    },
+    {
+     "w": "the",
+     "t": 6.978,
+     "end": 7.304
+    },
+    {
+     "w": "Microsoft",
+     "t": 7.304,
+     "end": 7.631
+    },
+    {
+     "w": "most",
+     "t": 7.631,
+     "end": 7.885
+    },
+    {
+     "w": "people",
+     "t": 7.885,
+     "end": 8.067
+    },
+    {
+     "w": "know.",
+     "t": 8.067,
+     "end": 8.484
+    }
+   ]
+  },
+  {
+   "id": "parts",
+   "text": "Microsoft splits its profit into three businesses, and reports each one.",
+   "start": 8.52,
+   "end": 12.313,
+   "words": [
+    {
+     "w": "Microsoft",
+     "t": 8.52,
+     "end": 9.101
+    },
+    {
+     "w": "splits",
+     "t": 9.101,
+     "end": 9.391
+    },
+    {
+     "w": "its",
+     "t": 9.391,
+     "end": 9.537
+    },
+    {
+     "w": "profit",
+     "t": 9.537,
+     "end": 9.899
+    },
+    {
+     "w": "into",
+     "t": 9.899,
+     "end": 10.154
+    },
+    {
+     "w": "three",
+     "t": 10.154,
+     "end": 10.408
+    },
+    {
+     "w": "businesses,",
+     "t": 10.408,
+     "end": 11.045
+    },
+    {
+     "w": "and",
+     "t": 11.045,
+     "end": 11.288
+    },
+    {
+     "w": "reports",
+     "t": 11.288,
+     "end": 11.578
+    },
+    {
+     "w": "each",
+     "t": 11.578,
+     "end": 11.796
+    },
+    {
+     "w": "one.",
+     "t": 11.796,
+     "end": 12.313
+    }
+   ]
+  },
+  {
+   "id": "office",
+   "text": "From July to December 2025, Office, LinkedIn and its business software made $41 billion in profit.",
+   "start": 12.422,
+   "end": 18.837,
+   "words": [
+    {
+     "w": "From",
+     "t": 12.422,
+     "end": 12.712
+    },
+    {
+     "w": "July",
+     "t": 12.712,
+     "end": 12.966
+    },
+    {
+     "w": "to",
+     "t": 12.966,
+     "end": 13.257
+    },
+    {
+     "w": "December",
+     "t": 13.257,
+     "end": 13.846
+    },
+    {
+     "w": "2025,",
+     "t": 13.846,
+     "end": 14.436
+    },
+    {
+     "w": "Office,",
+     "t": 14.436,
+     "end": 15.271
+    },
+    {
+     "w": "LinkedIn",
+     "t": 15.271,
+     "end": 15.598
+    },
+    {
+     "w": "and",
+     "t": 15.598,
+     "end": 15.743
+    },
+    {
+     "w": "its",
+     "t": 15.743,
+     "end": 16.033
+    },
+    {
+     "w": "business",
+     "t": 16.033,
+     "end": 16.251
+    },
+    {
+     "w": "software",
+     "t": 16.251,
+     "end": 16.768
+    },
+    {
+     "w": "made",
+     "t": 16.768,
+     "end": 17.24
+    },
+    {
+     "w": "$41",
+     "t": 17.24,
+     "end": 17.712
+    },
+    {
+     "w": "billion",
+     "t": 17.712,
+     "end": 18.365
+    },
+    {
+     "w": "in",
+     "t": 18.365,
+     "end": 18.81
+    },
+    {
+     "w": "profit.",
+     "t": 18.81,
+     "end": 18.837
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "text": "The Azure cloud and its servers made $27 billion.",
+   "start": 18.873,
+   "end": 21.722,
+   "words": [
+    {
+     "w": "The",
+     "t": 18.873,
+     "end": 19.091
+    },
+    {
+     "w": "Azure",
+     "t": 19.091,
+     "end": 19.526
+    },
+    {
+     "w": "cloud",
+     "t": 19.526,
+     "end": 19.708
+    },
+    {
+     "w": "and",
+     "t": 19.708,
+     "end": 19.817
+    },
+    {
+     "w": "its",
+     "t": 19.817,
+     "end": 20.143
+    },
+    {
+     "w": "servers",
+     "t": 20.143,
+     "end": 20.398
+    },
+    {
+     "w": "made",
+     "t": 20.398,
+     "end": 20.833
+    },
+    {
+     "w": "$27",
+     "t": 20.833,
+     "end": 21.269
+    },
+    {
+     "w": "billion.",
+     "t": 21.269,
+     "end": 21.722
+    }
+   ]
+  },
+  {
+   "id": "unseen",
+   "text": "Both are things most people never see.",
+   "start": 21.831,
+   "end": 23.764,
+   "words": [
+    {
+     "w": "Both",
+     "t": 21.831,
+     "end": 22.013
+    },
+    {
+     "w": "are",
+     "t": 22.013,
+     "end": 22.23
+    },
+    {
+     "w": "things",
+     "t": 22.23,
+     "end": 22.448
+    },
+    {
+     "w": "most",
+     "t": 22.448,
+     "end": 22.666
+    },
+    {
+     "w": "people",
+     "t": 22.666,
+     "end": 23.101
+    },
+    {
+     "w": "never",
+     "t": 23.101,
+     "end": 23.392
+    },
+    {
+     "w": "see.",
+     "t": 23.392,
+     "end": 23.764
+    }
+   ]
+  },
+  {
+   "id": "third",
+   "text": "And the part that sells Windows, Xbox and Surface, the one on almost every desk?",
+   "start": 23.8,
+   "end": 28.337,
+   "words": [
+    {
+     "w": "And",
+     "t": 23.8,
+     "end": 23.945
+    },
+    {
+     "w": "the",
+     "t": 23.945,
+     "end": 24.09
+    },
+    {
+     "w": "part",
+     "t": 24.09,
+     "end": 24.236
+    },
+    {
+     "w": "that",
+     "t": 24.236,
+     "end": 24.417
+    },
+    {
+     "w": "sells",
+     "t": 24.417,
+     "end": 24.744
+    },
+    {
+     "w": "Windows,",
+     "t": 24.744,
+     "end": 25.47
+    },
+    {
+     "w": "Xbox",
+     "t": 25.47,
+     "end": 25.905
+    },
+    {
+     "w": "and",
+     "t": 25.905,
+     "end": 26.05
+    },
+    {
+     "w": "Surface,",
+     "t": 26.05,
+     "end": 26.568
+    },
+    {
+     "w": "the",
+     "t": 26.568,
+     "end": 26.713
+    },
+    {
+     "w": "one",
+     "t": 26.713,
+     "end": 26.858
+    },
+    {
+     "w": "on",
+     "t": 26.858,
+     "end": 27.076
+    },
+    {
+     "w": "almost",
+     "t": 27.076,
+     "end": 27.511
+    },
+    {
+     "w": "every",
+     "t": 27.511,
+     "end": 27.802
+    },
+    {
+     "w": "desk?",
+     "t": 27.802,
+     "end": 28.337
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Just $8 billion: about 10 cents of every profit dollar.",
+   "start": 28.373,
+   "end": 31.73,
+   "words": [
+    {
+     "w": "Just",
+     "t": 28.373,
+     "end": 28.609
+    },
+    {
+     "w": "$8",
+     "t": 28.609,
+     "end": 28.845
+    },
+    {
+     "w": "billion:",
+     "t": 28.845,
+     "end": 29.849
+    },
+    {
+     "w": "about",
+     "t": 29.849,
+     "end": 30.091
+    },
+    {
+     "w": "10",
+     "t": 30.091,
+     "end": 30.333
+    },
+    {
+     "w": "cents",
+     "t": 30.333,
+     "end": 30.623
+    },
+    {
+     "w": "of",
+     "t": 30.623,
+     "end": 30.841
+    },
+    {
+     "w": "every",
+     "t": 30.841,
+     "end": 31.204
+    },
+    {
+     "w": "profit",
+     "t": 31.204,
+     "end": 31.422
+    },
+    {
+     "w": "dollar.",
+     "t": 31.422,
+     "end": 31.73
+    }
+   ]
+  }
+ ]
+}

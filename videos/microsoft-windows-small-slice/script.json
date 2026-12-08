@@ -7,8 +7,13 @@
     "ISN'T IN WINDOWS"
   ],
   "reveal": "The part of Microsoft that sells Windows, Xbox and Surface made just $8 billion of operating profit from July to December 2025: about 10 cents of every profit dollar ($7.97 billion of $76.2 billion).",
-  "status": "Free-voice build (Kokoro) for timing; the one ElevenLabs take follows (owner's Keep on the Idea Board).",
+  "status": "Final voice: ElevenLabs Brian (eleven_v4), one take after the owner's Keep on the Idea Board (fast flow).",
   "target_wpm": 184,
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "3Z5fbJol0gs5a0TpJxQD",
   "lead_in": 0.1,
   "tail": 0.08,
   "beats": [
