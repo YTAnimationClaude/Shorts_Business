@@ -1,0 +1,614 @@
+{
+ "duration": 36.779,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "d0ozvUkGHAwJ0D8zrvfs",
+ "tempo_factor": 1.038,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Sega once saved Nvidia with just $5 million.",
+   "start": 0.1,
+   "end": 3.49,
+   "words": [
+    {
+     "w": "Sega",
+     "t": 0.1,
+     "end": 0.639
+    },
+    {
+     "w": "once",
+     "t": 0.639,
+     "end": 0.948
+    },
+    {
+     "w": "saved",
+     "t": 0.948,
+     "end": 1.179
+    },
+    {
+     "w": "Nvidia",
+     "t": 1.179,
+     "end": 1.795
+    },
+    {
+     "w": "with",
+     "t": 1.795,
+     "end": 1.949
+    },
+    {
+     "w": "just",
+     "t": 1.949,
+     "end": 2.257
+    },
+    {
+     "w": "$5",
+     "t": 2.257,
+     "end": 2.566
+    },
+    {
+     "w": "million.",
+     "t": 2.566,
+     "end": 3.49
+    }
+   ]
+  },
+  {
+   "id": "deal",
+   "text": "In 1996, Nvidia was a three-year-old startup, and Sega hired it to make the graphics chip for its next console.",
+   "start": 3.567,
+   "end": 10.444,
+   "words": [
+    {
+     "w": "In",
+     "t": 3.567,
+     "end": 4.299
+    },
+    {
+     "w": "1996,",
+     "t": 4.299,
+     "end": 5.031
+    },
+    {
+     "w": "Nvidia",
+     "t": 5.031,
+     "end": 5.494
+    },
+    {
+     "w": "was",
+     "t": 5.494,
+     "end": 5.648
+    },
+    {
+     "w": "a",
+     "t": 5.648,
+     "end": 5.802
+    },
+    {
+     "w": "three-year-old",
+     "t": 5.802,
+     "end": 6.572
+    },
+    {
+     "w": "startup,",
+     "t": 6.572,
+     "end": 6.948
+    },
+    {
+     "w": "and",
+     "t": 6.948,
+     "end": 7.179
+    },
+    {
+     "w": "Sega",
+     "t": 7.179,
+     "end": 7.526
+    },
+    {
+     "w": "hired",
+     "t": 7.526,
+     "end": 7.872
+    },
+    {
+     "w": "it",
+     "t": 7.872,
+     "end": 7.988
+    },
+    {
+     "w": "to",
+     "t": 7.988,
+     "end": 8.104
+    },
+    {
+     "w": "make",
+     "t": 8.104,
+     "end": 8.258
+    },
+    {
+     "w": "the",
+     "t": 8.258,
+     "end": 8.566
+    },
+    {
+     "w": "graphics",
+     "t": 8.566,
+     "end": 8.874
+    },
+    {
+     "w": "chip",
+     "t": 8.874,
+     "end": 9.105
+    },
+    {
+     "w": "for",
+     "t": 9.105,
+     "end": 9.259
+    },
+    {
+     "w": "its",
+     "t": 9.259,
+     "end": 9.413
+    },
+    {
+     "w": "next",
+     "t": 9.413,
+     "end": 9.645
+    },
+    {
+     "w": "console.",
+     "t": 9.645,
+     "end": 10.444
+    }
+   ]
+  },
+  {
+   "id": "wrong",
+   "text": "But Nvidia had bet on the wrong technology, and the chip was a dead end.",
+   "start": 10.482,
+   "end": 14.258,
+   "words": [
+    {
+     "w": "But",
+     "t": 10.482,
+     "end": 10.598
+    },
+    {
+     "w": "Nvidia",
+     "t": 10.598,
+     "end": 11.137
+    },
+    {
+     "w": "had",
+     "t": 11.137,
+     "end": 11.369
+    },
+    {
+     "w": "bet",
+     "t": 11.369,
+     "end": 11.484
+    },
+    {
+     "w": "on",
+     "t": 11.484,
+     "end": 11.6
+    },
+    {
+     "w": "the",
+     "t": 11.6,
+     "end": 11.792
+    },
+    {
+     "w": "wrong",
+     "t": 11.792,
+     "end": 12.409
+    },
+    {
+     "w": "technology,",
+     "t": 12.409,
+     "end": 12.852
+    },
+    {
+     "w": "and",
+     "t": 12.852,
+     "end": 12.967
+    },
+    {
+     "w": "the",
+     "t": 12.967,
+     "end": 13.083
+    },
+    {
+     "w": "chip",
+     "t": 13.083,
+     "end": 13.391
+    },
+    {
+     "w": "was",
+     "t": 13.391,
+     "end": 13.545
+    },
+    {
+     "w": "a",
+     "t": 13.545,
+     "end": 13.699
+    },
+    {
+     "w": "dead",
+     "t": 13.699,
+     "end": 13.853
+    },
+    {
+     "w": "end.",
+     "t": 13.853,
+     "end": 14.258
+    }
+   ]
+  },
+  {
+   "id": "tell",
+   "text": "Its boss, Jensen Huang, told Sega to find another partner, knowing Nvidia could run out of money.",
+   "start": 14.374,
+   "end": 19.883,
+   "words": [
+    {
+     "w": "Its",
+     "t": 14.374,
+     "end": 14.566
+    },
+    {
+     "w": "boss,",
+     "t": 14.566,
+     "end": 15.221
+    },
+    {
+     "w": "Jensen",
+     "t": 15.221,
+     "end": 15.645
+    },
+    {
+     "w": "Huang,",
+     "t": 15.645,
+     "end": 16.146
+    },
+    {
+     "w": "told",
+     "t": 16.146,
+     "end": 16.454
+    },
+    {
+     "w": "Sega",
+     "t": 16.454,
+     "end": 16.762
+    },
+    {
+     "w": "to",
+     "t": 16.762,
+     "end": 16.955
+    },
+    {
+     "w": "find",
+     "t": 16.955,
+     "end": 17.186
+    },
+    {
+     "w": "another",
+     "t": 17.186,
+     "end": 17.725
+    },
+    {
+     "w": "partner,",
+     "t": 17.725,
+     "end": 18.053
+    },
+    {
+     "w": "knowing",
+     "t": 18.053,
+     "end": 18.361
+    },
+    {
+     "w": "Nvidia",
+     "t": 18.361,
+     "end": 18.9
+    },
+    {
+     "w": "could",
+     "t": 18.9,
+     "end": 19.054
+    },
+    {
+     "w": "run",
+     "t": 19.054,
+     "end": 19.17
+    },
+    {
+     "w": "out",
+     "t": 19.17,
+     "end": 19.285
+    },
+    {
+     "w": "of",
+     "t": 19.285,
+     "end": 19.517
+    },
+    {
+     "w": "money.",
+     "t": 19.517,
+     "end": 19.883
+    }
+   ]
+  },
+  {
+   "id": "invest",
+   "text": "Sega's American president invested $5 million anyway.",
+   "start": 19.96,
+   "end": 23.677,
+   "words": [
+    {
+     "w": "Sega's",
+     "t": 19.96,
+     "end": 20.538
+    },
+    {
+     "w": "American",
+     "t": 20.538,
+     "end": 20.923
+    },
+    {
+     "w": "president",
+     "t": 20.923,
+     "end": 21.539
+    },
+    {
+     "w": "invested",
+     "t": 21.539,
+     "end": 21.944
+    },
+    {
+     "w": "$5",
+     "t": 21.944,
+     "end": 22.348
+    },
+    {
+     "w": "million",
+     "t": 22.348,
+     "end": 23.119
+    },
+    {
+     "w": "anyway.",
+     "t": 23.119,
+     "end": 23.677
+    }
+   ]
+  },
+  {
+   "id": "alive",
+   "text": "By Huang's account, that money kept Nvidia alive until its next chip became a hit.",
+   "start": 23.754,
+   "end": 28.339,
+   "words": [
+    {
+     "w": "By",
+     "t": 23.754,
+     "end": 23.908
+    },
+    {
+     "w": "Huang's",
+     "t": 23.908,
+     "end": 24.409
+    },
+    {
+     "w": "account,",
+     "t": 24.409,
+     "end": 24.862
+    },
+    {
+     "w": "that",
+     "t": 24.862,
+     "end": 25.055
+    },
+    {
+     "w": "money",
+     "t": 25.055,
+     "end": 25.401
+    },
+    {
+     "w": "kept",
+     "t": 25.401,
+     "end": 25.594
+    },
+    {
+     "w": "Nvidia",
+     "t": 25.594,
+     "end": 26.095
+    },
+    {
+     "w": "alive",
+     "t": 26.095,
+     "end": 26.711
+    },
+    {
+     "w": "until",
+     "t": 26.711,
+     "end": 26.942
+    },
+    {
+     "w": "its",
+     "t": 26.942,
+     "end": 27.135
+    },
+    {
+     "w": "next",
+     "t": 27.135,
+     "end": 27.482
+    },
+    {
+     "w": "chip",
+     "t": 27.482,
+     "end": 27.674
+    },
+    {
+     "w": "became",
+     "t": 27.674,
+     "end": 27.905
+    },
+    {
+     "w": "a",
+     "t": 27.905,
+     "end": 28.098
+    },
+    {
+     "w": "hit.",
+     "t": 28.098,
+     "end": 28.339
+    }
+   ]
+  },
+  {
+   "id": "sold",
+   "text": "Later, Sega sold its stake for about $15 million, three times what it paid.",
+   "start": 28.416,
+   "end": 33.154,
+   "words": [
+    {
+     "w": "Later,",
+     "t": 28.416,
+     "end": 29.032
+    },
+    {
+     "w": "Sega",
+     "t": 29.032,
+     "end": 29.418
+    },
+    {
+     "w": "sold",
+     "t": 29.418,
+     "end": 29.572
+    },
+    {
+     "w": "its",
+     "t": 29.572,
+     "end": 29.726
+    },
+    {
+     "w": "stake",
+     "t": 29.726,
+     "end": 30.034
+    },
+    {
+     "w": "for",
+     "t": 30.034,
+     "end": 30.265
+    },
+    {
+     "w": "about",
+     "t": 30.265,
+     "end": 30.612
+    },
+    {
+     "w": "$15",
+     "t": 30.612,
+     "end": 30.959
+    },
+    {
+     "w": "million,",
+     "t": 30.959,
+     "end": 31.796
+    },
+    {
+     "w": "three",
+     "t": 31.796,
+     "end": 32.066
+    },
+    {
+     "w": "times",
+     "t": 32.066,
+     "end": 32.451
+    },
+    {
+     "w": "what",
+     "t": 32.451,
+     "end": 32.567
+    },
+    {
+     "w": "it",
+     "t": 32.567,
+     "end": 32.683
+    },
+    {
+     "w": "paid.",
+     "t": 32.683,
+     "end": 33.154
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Huang says that stake would be worth about a trillion dollars today.",
+   "start": 33.193,
+   "end": 36.622,
+   "words": [
+    {
+     "w": "Huang",
+     "t": 33.193,
+     "end": 33.655
+    },
+    {
+     "w": "says",
+     "t": 33.655,
+     "end": 33.848
+    },
+    {
+     "w": "that",
+     "t": 33.848,
+     "end": 34.079
+    },
+    {
+     "w": "stake",
+     "t": 34.079,
+     "end": 34.464
+    },
+    {
+     "w": "would",
+     "t": 34.464,
+     "end": 34.58
+    },
+    {
+     "w": "be",
+     "t": 34.58,
+     "end": 34.695
+    },
+    {
+     "w": "worth",
+     "t": 34.695,
+     "end": 34.927
+    },
+    {
+     "w": "about",
+     "t": 34.927,
+     "end": 35.235
+    },
+    {
+     "w": "a",
+     "t": 35.235,
+     "end": 35.389
+    },
+    {
+     "w": "trillion",
+     "t": 35.389,
+     "end": 35.851
+    },
+    {
+     "w": "dollars",
+     "t": 35.851,
+     "end": 36.352
+    },
+    {
+     "w": "today.",
+     "t": 36.352,
+     "end": 36.622
+    }
+   ]
+  }
+ ]
+}

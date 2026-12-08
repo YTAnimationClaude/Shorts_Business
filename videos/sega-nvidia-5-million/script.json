@@ -81,5 +81,11 @@
     }
   ],
   "changes": [],
-  "notes": "Series: The Deal. Storyboard: a generic console (SEGA) hands a $5 million bundle to a small chip startup (NVIDIA) under the headline; the chip goes into the console's empty socket; it sparks and turns red; the chip is pulled out and the startup's lights go out one by one (no amount drawn); the $5 million bundle flies in and the lights come back; the next chip glows and boxes fly off a shelf; Sega trades its share certificate for three bundles the size of the first; on 'trillion' the camera pulls back from the three bundles across a gold square drawn to true area scale. On screen: no source line, no small print; names in plain text, no logos."
+  "notes": "Series: The Deal. Storyboard: a generic console (SEGA) hands a $5 million bundle to a small chip startup (NVIDIA) under the headline; the chip goes into the console's empty socket; it sparks and turns red; the chip is pulled out and the startup's lights go out one by one (no amount drawn); the $5 million bundle flies in and the lights come back; the next chip glows and boxes fly off a shelf; Sega trades its share certificate for three bundles the size of the first; on 'trillion' the camera pulls back from the three bundles across a gold square drawn to true area scale. On screen: no source line, no small print; names in plain text, no logos.",
+  "status": "Final voice: ElevenLabs Brian (eleven_v4), one take, paid for by the owner's Keep on the Idea Board (fast flow).",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "d0ozvUkGHAwJ0D8zrvfs"
 }
