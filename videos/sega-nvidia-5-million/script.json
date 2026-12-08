@@ -1,5 +1,5 @@
 {
-  "title": "Sega once saved Nvidia with $5 million in 1996",
+  "title": "Sega once saved Nvidia with just $5 million",
   "series": "The Deal",
   "idea": "sega-nvidia-5-million (Idea Board)",
   "headline": [
@@ -13,8 +13,8 @@
   "beats": [
     {
       "id": "hook",
-      "text": "Sega once saved Nvidia with $5 million.",
-      "say": "Sega once SAVED Nvidia with five million dollars."
+      "text": "Sega once saved Nvidia with just $5 million.",
+      "say": "Sega once SAVED Nvidia with just five million dollars."
     },
     {
       "id": "deal",
