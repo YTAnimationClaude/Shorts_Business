@@ -1,0 +1,86 @@
+{
+  "title": "The Super Bowl halftime star gets no appearance fee",
+  "series": "To Scale",
+  "idea": "super-bowl-halftime-union-scale",
+  "headline": [
+    "THE SUPER BOWL HALFTIME STAR",
+    "GETS NO APPEARANCE FEE"
+  ],
+  "reveal": "And for the show itself, Usher got $671.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-08): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "The Super Bowl halftime star gets no appearance fee.",
+      "say": "The Super Bowl halftime star gets NO appearance fee."
+    },
+    {
+      "id": "how",
+      "text": "The NFL pays for the production, and the star gets union scale: the minimum set by the performers' union.",
+      "say": "The NFL pays for the PRODUCTION, and the star gets union SCALE: the MINIMUM set by the performers' union."
+    },
+    {
+      "id": "stage",
+      "text": "That production is huge. In 2020, the show reportedly cost about $13 million.",
+      "say": "That production is HUGE. In twenty twenty, the show reportedly cost about THIRTEEN million dollars."
+    },
+    {
+      "id": "own",
+      "text": "Some stars even add their own money: The Weeknd said he put in $7 million in 2021.",
+      "say": "Some stars even add their OWN money: The Weeknd said he put in SEVEN million, in twenty twenty-one."
+    },
+    {
+      "id": "why",
+      "text": "The payoff is the audience. Usher's 2024 show drew about 129 million viewers, a record at the time.",
+      "say": "The payoff is the AUDIENCE. Usher's twenty twenty-four show drew about a hundred twenty-nine MILLION viewers, a record at the time."
+    },
+    {
+      "id": "rehearse",
+      "text": "Sports Illustrated reported his rehearsal pay: about $1,800.",
+      "say": "Sports Illustrated reported his rehearsal pay: about eighteen HUNDRED dollars."
+    },
+    {
+      "id": "reveal",
+      "text": "And for the show itself, Usher got $671.",
+      "say": "And for the show ITSELF, Usher got six hundred seventy-one DOLLARS.",
+      "gap": 0
+    }
+  ],
+  "careful": "The reveal is Usher's pay for the show itself, $671, as Sports Illustrated reported; it is named only in the last line. The title, headline, description and thumbnail say only that there is no appearance fee (the surprising direction, allowed in the hook), never the figure. The $1,800 rehearsal pay comes before it and does not let the viewer work out the $671. The $13 million (2020) is a reported production cost; The Weeknd's $7 million (2021) is his own statement. No performer politics; no likeness of any performer (generic silhouettes, names in plain type).",
+  "arithmetic": {
+    "bars": "Production bar (2020): $13 million = 900 px tall. The Weeknd's own money (2021): $7 million = 7 / 13 x 900 = 485 px.",
+    "reveal_scale": "$671 on the same scale: 671 / 13,000,000 x 900 = 0.046 px, thinner than a hair; drawn as a hairline at the reveal. $671 / $13,000,000 = 0.005% of the production.",
+    "viewers": "Usher's halftime show, February 11, 2024: about 129.3 million viewers (NFL, Apple Music, Nielsen), said 'about 129 million'; drawn as 129 small screens, one per million."
+  },
+  "notes": "Fast-flow build (2026-12-08): numbers come from the idea card (checked from search summaries; the SI article was not opened) and what the session knows; not re-verified on the web (ideas/AUTOMATION.md, build step 2). The 129 million was a record when it aired; the February 2025 show passed it. On screen: no source line, no small print; NFL, The Weeknd and Usher appear only in plain type; performers are generic silhouettes, no logos.",
+  "sources": [
+    {
+      "claim": "The NFL pays no appearance fee to halftime performers; they are paid union scale, and the league covers production costs (NFL spokesman Brian McCarthy).",
+      "url": "https://www.cbsnews.com/news/do-super-bowl-halftime-performers-get-paid",
+      "checked": "From the idea card (search summaries). Not re-verified in this automatic build."
+    },
+    {
+      "claim": "Usher received $671 for his February 2024 halftime performance, plus about $1,800 in rehearsal pay (Sports Illustrated).",
+      "url": "https://www.si.com/",
+      "checked": "From the idea card (search summaries; the SI article was not opened). Not re-verified in this automatic build."
+    },
+    {
+      "claim": "The 2020 halftime show's production cost was reported at about $13 million.",
+      "url": "https://www.cbsnews.com/news/do-super-bowl-halftime-performers-get-paid",
+      "checked": "From the idea card. Not re-verified in this automatic build."
+    },
+    {
+      "claim": "The Weeknd said he put $7 million of his own money into his February 2021 halftime show (Billboard interview, 2021).",
+      "url": "https://www.billboard.com/",
+      "checked": "General knowledge of the session; not re-verified (fast flow)."
+    },
+    {
+      "claim": "Usher's February 11, 2024 halftime show drew about 129.3 million viewers, the most-watched halftime show to that date (NFL / Nielsen).",
+      "url": "https://www.nfl.com/",
+      "checked": "General knowledge of the session; not re-verified (fast flow)."
+    }
+  ]
+}
