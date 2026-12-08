@@ -26,3 +26,4 @@ Sega once saved Nvidia with just $5 million #nvidia #sega #business
 - "Its next console": Nvidia's NV2 was for a Sega console before the Dreamcast; the script does not name the console.
 - "Later, Sega sold its stake for about $15 million": accounts differ on the year (around 2000), so no year is said. 15 / 5 = 3 ("three times what it paid").
 - Numbers come from the Idea Board card and the session's own knowledge (fast flow: no web fact-checking round); sources in `script.json`.
+- Final voice (2026-12-08): one ElevenLabs take, Brian, `eleven_v4`, history id `d0ozvUkGHAwJ0D8zrvfs`; 656 characters, estimate about 295 credits at 0.45 per character. Natural pace 158 wpm; pauses trimmed and one light tempo step (x1.04) to 184 wpm; 36.77 s, first word at 0.1 s, the video ends about 0.12 s after the last sound, -14.4 LUFS. The service's word times were checked against the sound (they match it; Whisper drifted) and are used as they are.
