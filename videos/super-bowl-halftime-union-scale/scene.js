@@ -305,7 +305,7 @@ module.exports = ({ timing }) => {
     } else { // sits on the top edge of the first paycheck, then hops down to the second
       const top1 = C1Y - CH / 2, top2 = C2Y - CH / 2;
       const k1 = tw(t, T.rB + 0.1, T.rB + 0.6, ease.easeCubicOut);
-      x = lerp(940, 880, k1); y = lerp(stand(FLOOR), stand(top1), k1) - 160 * Math.sin(k1 * Math.PI);
+      x = lerp(940, 880, k1); y = lerp(stand(FLOOR), stand(top1), k1) - 50 * Math.sin(k1 * Math.PI);
       run = k1 > 0 && k1 < 1; flip = true; look = [-0.8, 0.5];
       y -= 40 * bump(t, T.d1800, 0.45);
       if (t > T.fin) {
