@@ -600,7 +600,9 @@ def run(http=None, now=None, fetch=fetch_video):
     now = now or dt.datetime.now(dt.timezone.utc)
     clients, failures = {}, 0
     yt_quota_hit = False
-    for slug, post, state, state_file in load_posts():
+    # Earliest publish_at first (2026-12-08): when YouTube's daily upload limit stops a run part way, the video
+    # due soonest is the one already uploaded.
+    for slug, post, state, state_file in sorted(load_posts(), key=lambda x: str(x[1].get("publish_at") or "~")):
         errs = validate(slug, post)
         if errs:
             print(f"{slug}: post.json has problems, skipping: {'; '.join(errs)}")
