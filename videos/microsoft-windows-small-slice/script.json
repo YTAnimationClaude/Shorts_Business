@@ -1,0 +1,82 @@
+{
+  "title": "Windows isn't where Microsoft makes its money",
+  "series": "The Real Business",
+  "idea": "microsoft-windows-small-slice",
+  "headline": [
+    "MICROSOFT'S MONEY",
+    "ISN'T IN WINDOWS"
+  ],
+  "reveal": "The part of Microsoft that sells Windows, Xbox and Surface made just $8 billion of operating profit from July to December 2025: about 10 cents of every profit dollar ($7.97 billion of $76.2 billion).",
+  "status": "Free-voice build (Kokoro) for timing; the one ElevenLabs take follows (owner's Keep on the Idea Board).",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Windows isn't where Microsoft makes its money.",
+      "say": "Windows ISN'T where Microsoft makes its money."
+    },
+    {
+      "id": "known",
+      "text": "Windows runs on more than a billion PCs. Add Xbox and Surface, and that's the Microsoft most people know.",
+      "say": "Windows runs on more than a BILLION PCs. Add Xbox and Surface, and that's the Microsoft most people know."
+    },
+    {
+      "id": "parts",
+      "text": "Microsoft splits its profit into three businesses, and reports each one.",
+      "say": "Microsoft splits its profit into THREE businesses, and reports each one."
+    },
+    {
+      "id": "office",
+      "text": "From July to December 2025, Office, LinkedIn and its business software made $41 billion in profit.",
+      "say": "From July to December twenty twenty-five, Office, LinkedIn and its business software made forty-one BILLION dollars in profit."
+    },
+    {
+      "id": "cloud",
+      "text": "The Azure cloud and its servers made $27 billion.",
+      "say": "The Azure cloud and its servers made twenty-seven BILLION."
+    },
+    {
+      "id": "unseen",
+      "text": "Both are things most people never see.",
+      "say": "Both are things most people NEVER see."
+    },
+    {
+      "id": "third",
+      "text": "And the part that sells Windows, Xbox and Surface, the one on almost every desk?",
+      "say": "And the part that sells Windows, Xbox and Surface, the one on almost EVERY desk?"
+    },
+    {
+      "id": "reveal",
+      "text": "Just $8 billion: about 10 cents of every profit dollar.",
+      "say": "Just eight billion dollars: about TEN cents of every profit dollar.",
+      "gap": 0
+    }
+  ],
+  "notes": [
+    "Period: Microsoft's fiscal 2026 first half, the quarters ended September 30, 2025 (Q1) and December 31, 2025 (Q2), spoken as 'From July to December 2025'. 'Profit' = segment operating income, the measure Microsoft reports per segment.",
+    "Segments: Productivity and Business Processes ('Office, LinkedIn and its business software': Microsoft 365 commercial and consumer, LinkedIn, Dynamics) $20,407M + $20,599M = $41,006M (spoken $41 billion). Intelligent Cloud ('the Azure cloud and its servers': Azure, server products such as SQL Server and Windows Server, GitHub, Nuance, enterprise services) $13,391M + $13,873M = $27,264M (spoken $27 billion). More Personal Computing ('the part that sells Windows, Xbox and Surface') $4,163M + $3,803M = $7,966M (spoken $8 billion).",
+    "Total of the three segments: 41,006 + 27,264 + 7,966 = $76,236M. Share of More Personal Computing: 7,966 / 76,236 = 10.45% ('about 10 cents of every profit dollar'). Office 53.8%, cloud 35.8%. The dollar in the last scene is cut to these shares.",
+    "Careful wording (idea card): More Personal Computing also holds Bing search and news advertising, not only Windows, Xbox and Surface, so the script calls it 'the part that sells Windows, Xbox and Surface' and never says Windows alone earned $8 billion. Windows licences that businesses buy inside Microsoft 365 bundles are reported with Office, not in this segment. The hook ('Windows isn't where Microsoft makes its money') is the segment comparison above. Office is larger than Azure, so the script never calls the cloud the biggest business.",
+    "'More than a billion PCs': Microsoft has said Windows 10 and Windows 11 run on more than 1.4 billion monthly active devices (2022); the script says 'more than a billion'.",
+    "Fast flow (ideas/AUTOMATION.md, 2026-12-06): no web fact-checking round. The segment figures are those on the idea card (read from web-search summaries of Microsoft's FY26 Q1 and Q2 segment tables); every sum and ratio was recomputed here."
+  ],
+  "sources": [
+    {
+      "claim": "Microsoft FY26 Q1 and Q2 segment operating income: Productivity and Business Processes $20,407M and $20,599M; Intelligent Cloud $13,391M and $13,873M; More Personal Computing $4,163M and $3,803M.",
+      "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2026-Q2/segment-revenues",
+      "checked": "From the idea card (web-search summaries of Microsoft's FY26 Q1 and Q2 earnings releases, segment tables); not reopened in this fast-flow build."
+    },
+    {
+      "claim": "Microsoft fiscal 2026 (year ended June 30, 2026) operating income $155.2 billion (used in the pinned comment).",
+      "url": "https://www.microsoft.com/en-us/investor/annual-reports",
+      "checked": "From the idea card (Microsoft 2026 annual report)."
+    },
+    {
+      "claim": "Windows 10 and Windows 11 run on more than 1.4 billion monthly active devices.",
+      "url": "https://news.microsoft.com/",
+      "checked": "Microsoft statement (FY22 Q2 earnings, January 2022), from memory; spoken conservatively as 'more than a billion'."
+    }
+  ]
+}
