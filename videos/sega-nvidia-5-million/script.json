@@ -1,0 +1,85 @@
+{
+  "title": "Sega once saved Nvidia with $5 million in 1996",
+  "series": "The Deal",
+  "idea": "sega-nvidia-5-million (Idea Board)",
+  "headline": [
+    "SEGA SAVED NVIDIA",
+    "WITH $5 MILLION"
+  ],
+  "reveal": "Huang says the stake Sega sold for about $15 million would be worth about a trillion dollars today (his own estimate, not a calculation; it ignores dilution).",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Sega once saved Nvidia with $5 million.",
+      "say": "Sega once SAVED Nvidia with five million dollars."
+    },
+    {
+      "id": "deal",
+      "text": "In 1996, Nvidia was a three-year-old startup, and Sega hired it to make the graphics chip for its next console.",
+      "say": "In nineteen ninety-six, Nvidia was a THREE-year-old startup, and Sega hired it to make the graphics chip for its next CONSOLE."
+    },
+    {
+      "id": "wrong",
+      "text": "But Nvidia had bet on the wrong technology, and the chip was a dead end.",
+      "say": "But Nvidia had bet on the WRONG technology, and the chip was a dead end."
+    },
+    {
+      "id": "tell",
+      "text": "Its boss, Jensen Huang, told Sega to find another partner, knowing Nvidia could run out of money.",
+      "say": "Its boss, Jensen Huang, told Sega to find ANOTHER partner, knowing Nvidia could run out of money."
+    },
+    {
+      "id": "invest",
+      "text": "Sega's American president invested $5 million anyway.",
+      "say": "Sega's American president invested five million dollars ANYWAY."
+    },
+    {
+      "id": "alive",
+      "text": "By Huang's account, that money kept Nvidia alive until its next chip became a hit.",
+      "say": "By Huang's account, that money kept Nvidia ALIVE until its next chip became a hit."
+    },
+    {
+      "id": "sold",
+      "text": "Later, Sega sold its stake for about $15 million, three times what it paid.",
+      "say": "Later, Sega sold its stake for about fifteen million dollars, THREE times what it paid."
+    },
+    {
+      "id": "reveal",
+      "text": "Huang says that stake would be worth about a trillion dollars today.",
+      "say": "Huang says that stake would be worth about a TRILLION dollars today.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Nvidia was founded in April 1993, so in 1996 it was three years old",
+    "1995-96: Sega contracted Nvidia to build the graphics chip (NV2) for its next console; Nvidia's first chip (NV1) used quadratic surfaces and forward texture mapping while the industry (and Direct3D) went with triangles, so the design was a dead end (Huang's account)",
+    "Huang told Sega to find another partner; Sega of America's president Shoichiro Irimajiri agreed to invest $5 million anyway; Huang says it kept Nvidia alive (Tom's Hardware, Huang's account)",
+    "Nvidia's next chip, the RIVA 128 (1997), was its first hit",
+    "Sega later sold the stake for about $15 million (the year varies by account, around 2000); 15 / 5 = 3 ('three times what it paid')",
+    "'About a trillion dollars today' is Huang's own estimate, said as his ('Huang says'); not recomputed, it ignores dilution",
+    "On screen, to scale: the $15 million is three bundles, each the size of the $5 million bundle; the zoom-out on the reveal draws $1 trillion as a square of 66,667 times the area of the $15 million square (1e12 / 15e6 = 66,667; side ratio sqrt(66,667) = 258)"
+  ],
+  "careful": "Attribute the trillion to Huang ('Huang says'); it ignores dilution. No Nvidia share price or market value (market commentary). Not the Dreamcast chip itself: Nvidia's NV2 was for a Sega console before the Dreamcast; said as 'its next console'. Names in plain text; consoles and chips drawn as generic shapes, no logos; no drawing of a real person.",
+  "sources": [
+    {
+      "claim": "Nvidia nearly went out of business in 1996 trying to make Sega's GPU; Sega of America's CEO offered the company a $5 million lifeline (Jensen Huang's account).",
+      "url": "https://www.tomshardware.com/tech-industry/nvidia-nearly-went-out-of-business-in-1996-trying-to-make-segas-dreamcast-gpu-instead-sega-americas-ceo-offered-the-company-a-dollar5-million-lifeline",
+      "checked": "From the Idea Board card (fast flow: no web verification); article not opened"
+    },
+    {
+      "claim": "Sega later sold its Nvidia stake for about $15 million; Huang has said it would be worth about $1 trillion today.",
+      "url": "https://thenextweb.com/",
+      "checked": "From the Idea Board card: The Next Web (2026); search results agree on $5 million (1996) and about $15 million; the sale year varies"
+    },
+    {
+      "claim": "Nvidia was founded in 1993; NV1 and the canceled NV2 for Sega; RIVA 128 (1997) was its first commercial success.",
+      "url": "https://en.wikipedia.org/wiki/Nvidia",
+      "checked": "From the session's own knowledge (fast flow)"
+    }
+  ],
+  "changes": [],
+  "notes": "Series: The Deal. Storyboard: a generic console (SEGA) hands a $5 million bundle to a small chip startup (NVIDIA) under the headline; the chip goes into the console's empty socket; it sparks and turns red; the chip is pulled out and the startup's lights go out one by one (no amount drawn); the $5 million bundle flies in and the lights come back; the next chip glows and boxes fly off a shelf; Sega trades its share certificate for three bundles the size of the first; on 'trillion' the camera pulls back from the three bundles across a gold square drawn to true area scale. On screen: no source line, no small print; names in plain text, no logos."
+}
