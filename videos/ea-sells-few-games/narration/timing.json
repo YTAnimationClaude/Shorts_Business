@@ -1,0 +1,526 @@
+{
+ "duration": 33.63,
+ "wpm": 187,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "NiY02CuNO8obk2I0B1es",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "EA doesn't make most of its money selling games.",
+   "start": 0.1,
+   "end": 3.0,
+   "words": [
+    {
+     "w": "EA",
+     "t": 0.34,
+     "end": 0.58
+    },
+    {
+     "w": "doesn't",
+     "t": 0.58,
+     "end": 1.02
+    },
+    {
+     "w": "make",
+     "t": 1.02,
+     "end": 1.22
+    },
+    {
+     "w": "most",
+     "t": 1.22,
+     "end": 1.46
+    },
+    {
+     "w": "of",
+     "t": 1.46,
+     "end": 1.54
+    },
+    {
+     "w": "its",
+     "t": 1.54,
+     "end": 1.86
+    },
+    {
+     "w": "money",
+     "t": 1.86,
+     "end": 2.18
+    },
+    {
+     "w": "selling",
+     "t": 2.18,
+     "end": 2.5
+    },
+    {
+     "w": "games.",
+     "t": 2.5,
+     "end": 3.0
+    }
+   ]
+  },
+  {
+   "id": "brands",
+   "text": "It makes Madden, EA Sports FC, Apex Legends and The Sims.",
+   "start": 3.08,
+   "end": 7.42,
+   "words": [
+    {
+     "w": "It",
+     "t": 3.08,
+     "end": 3.28
+    },
+    {
+     "w": "makes",
+     "t": 3.28,
+     "end": 3.48
+    },
+    {
+     "w": "Madden,",
+     "t": 3.48,
+     "end": 3.95
+    },
+    {
+     "w": "EA",
+     "t": 3.95,
+     "end": 4.42
+    },
+    {
+     "w": "Sports",
+     "t": 4.42,
+     "end": 4.915
+    },
+    {
+     "w": "FC,",
+     "t": 4.915,
+     "end": 5.41
+    },
+    {
+     "w": "Apex",
+     "t": 5.41,
+     "end": 5.89
+    },
+    {
+     "w": "Legends",
+     "t": 5.89,
+     "end": 6.53
+    },
+    {
+     "w": "and",
+     "t": 6.53,
+     "end": 6.65
+    },
+    {
+     "w": "The",
+     "t": 6.65,
+     "end": 6.77
+    },
+    {
+     "w": "Sims.",
+     "t": 6.77,
+     "end": 7.42
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "A new Madden costs about $70, and you pay for it once.",
+   "start": 7.46,
+   "end": 11.28,
+   "words": [
+    {
+     "w": "A",
+     "t": 7.46,
+     "end": 7.58
+    },
+    {
+     "w": "new",
+     "t": 7.58,
+     "end": 7.78
+    },
+    {
+     "w": "Madden",
+     "t": 7.78,
+     "end": 8.26
+    },
+    {
+     "w": "costs",
+     "t": 8.26,
+     "end": 8.46
+    },
+    {
+     "w": "about",
+     "t": 8.46,
+     "end": 9.14
+    },
+    {
+     "w": "$70,",
+     "t": 9.14,
+     "end": 9.82
+    },
+    {
+     "w": "and",
+     "t": 9.82,
+     "end": 9.98
+    },
+    {
+     "w": "you",
+     "t": 9.98,
+     "end": 10.18
+    },
+    {
+     "w": "pay",
+     "t": 10.18,
+     "end": 10.34
+    },
+    {
+     "w": "for",
+     "t": 10.34,
+     "end": 10.46
+    },
+    {
+     "w": "it",
+     "t": 10.46,
+     "end": 10.7
+    },
+    {
+     "w": "once.",
+     "t": 10.7,
+     "end": 11.28
+    }
+   ]
+  },
+  {
+   "id": "total",
+   "text": "In the year to March 2026, EA took in $7.5 billion.",
+   "start": 11.36,
+   "end": 16.44,
+   "words": [
+    {
+     "w": "In",
+     "t": 11.36,
+     "end": 11.48
+    },
+    {
+     "w": "the",
+     "t": 11.48,
+     "end": 11.6
+    },
+    {
+     "w": "year",
+     "t": 11.6,
+     "end": 11.84
+    },
+    {
+     "w": "to",
+     "t": 11.84,
+     "end": 12.04
+    },
+    {
+     "w": "March",
+     "t": 12.04,
+     "end": 12.6
+    },
+    {
+     "w": "2026,",
+     "t": 12.6,
+     "end": 13.16
+    },
+    {
+     "w": "EA",
+     "t": 13.16,
+     "end": 13.72
+    },
+    {
+     "w": "took",
+     "t": 13.72,
+     "end": 13.96
+    },
+    {
+     "w": "in",
+     "t": 13.96,
+     "end": 14.68
+    },
+    {
+     "w": "$7.5",
+     "t": 14.68,
+     "end": 15.4
+    },
+    {
+     "w": "billion.",
+     "t": 15.4,
+     "end": 16.44
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "text": "Selling the games themselves, on discs and as downloads, brought in just $2.1 billion of it.",
+   "start": 16.52,
+   "end": 22.03,
+   "words": [
+    {
+     "w": "Selling",
+     "t": 16.52,
+     "end": 16.88
+    },
+    {
+     "w": "the",
+     "t": 16.88,
+     "end": 17.08
+    },
+    {
+     "w": "games",
+     "t": 17.08,
+     "end": 17.32
+    },
+    {
+     "w": "themselves,",
+     "t": 17.32,
+     "end": 18.19
+    },
+    {
+     "w": "on",
+     "t": 18.19,
+     "end": 18.35
+    },
+    {
+     "w": "discs",
+     "t": 18.35,
+     "end": 18.91
+    },
+    {
+     "w": "and",
+     "t": 18.91,
+     "end": 19.07
+    },
+    {
+     "w": "as",
+     "t": 19.07,
+     "end": 19.63
+    },
+    {
+     "w": "downloads,",
+     "t": 19.63,
+     "end": 19.95
+    },
+    {
+     "w": "brought",
+     "t": 19.95,
+     "end": 20.19
+    },
+    {
+     "w": "in",
+     "t": 20.19,
+     "end": 20.35
+    },
+    {
+     "w": "just",
+     "t": 20.35,
+     "end": 20.91
+    },
+    {
+     "w": "$2.1",
+     "t": 20.91,
+     "end": 21.47
+    },
+    {
+     "w": "billion",
+     "t": 21.47,
+     "end": 21.79
+    },
+    {
+     "w": "of",
+     "t": 21.79,
+     "end": 22.02
+    },
+    {
+     "w": "it.",
+     "t": 22.02,
+     "end": 22.03
+    }
+   ]
+  },
+  {
+   "id": "rest",
+   "text": "The rest came from people who were already playing, and kept on paying.",
+   "start": 22.07,
+   "end": 26.04,
+   "words": [
+    {
+     "w": "The",
+     "t": 22.07,
+     "end": 22.35
+    },
+    {
+     "w": "rest",
+     "t": 22.35,
+     "end": 22.55
+    },
+    {
+     "w": "came",
+     "t": 22.55,
+     "end": 22.79
+    },
+    {
+     "w": "from",
+     "t": 22.79,
+     "end": 23.11
+    },
+    {
+     "w": "people",
+     "t": 23.11,
+     "end": 23.35
+    },
+    {
+     "w": "who",
+     "t": 23.35,
+     "end": 23.55
+    },
+    {
+     "w": "were",
+     "t": 23.55,
+     "end": 23.75
+    },
+    {
+     "w": "already",
+     "t": 23.75,
+     "end": 24.51
+    },
+    {
+     "w": "playing,",
+     "t": 24.51,
+     "end": 24.867
+    },
+    {
+     "w": "and",
+     "t": 24.867,
+     "end": 25.0
+    },
+    {
+     "w": "kept",
+     "t": 25.0,
+     "end": 25.24
+    },
+    {
+     "w": "on",
+     "t": 25.24,
+     "end": 25.52
+    },
+    {
+     "w": "paying.",
+     "t": 25.52,
+     "end": 26.04
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "71 cents of every EA dollar came mostly from things players buy inside the games, like Ultimate Team card packs.",
+   "start": 26.12,
+   "end": 33.49,
+   "words": [
+    {
+     "w": "71",
+     "t": 26.48,
+     "end": 26.84
+    },
+    {
+     "w": "cents",
+     "t": 26.84,
+     "end": 27.16
+    },
+    {
+     "w": "of",
+     "t": 27.16,
+     "end": 27.56
+    },
+    {
+     "w": "every",
+     "t": 27.56,
+     "end": 27.84
+    },
+    {
+     "w": "EA",
+     "t": 27.84,
+     "end": 28.12
+    },
+    {
+     "w": "dollar",
+     "t": 28.12,
+     "end": 28.64
+    },
+    {
+     "w": "came",
+     "t": 28.64,
+     "end": 28.84
+    },
+    {
+     "w": "mostly",
+     "t": 28.84,
+     "end": 29.24
+    },
+    {
+     "w": "from",
+     "t": 29.24,
+     "end": 29.56
+    },
+    {
+     "w": "things",
+     "t": 29.56,
+     "end": 29.92
+    },
+    {
+     "w": "players",
+     "t": 29.92,
+     "end": 30.32
+    },
+    {
+     "w": "buy",
+     "t": 30.32,
+     "end": 30.6
+    },
+    {
+     "w": "inside",
+     "t": 30.6,
+     "end": 31.16
+    },
+    {
+     "w": "the",
+     "t": 31.16,
+     "end": 31.6
+    },
+    {
+     "w": "games,",
+     "t": 31.6,
+     "end": 31.75
+    },
+    {
+     "w": "like",
+     "t": 31.75,
+     "end": 32.07
+    },
+    {
+     "w": "Ultimate",
+     "t": 32.07,
+     "end": 32.59
+    },
+    {
+     "w": "Team",
+     "t": 32.59,
+     "end": 32.79
+    },
+    {
+     "w": "card",
+     "t": 32.79,
+     "end": 33.15
+    },
+    {
+     "w": "packs.",
+     "t": 33.15,
+     "end": 33.49
+    }
+   ]
+  }
+ ]
+}

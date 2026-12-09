@@ -1,6 +1,6 @@
 # EA doesn't make most of its money selling games
 
-**Series:** The Real Business · **Length:** about 33 s · **Voice:** Brian (ElevenLabs, eleven_v4), one take, paid by the owner's Keep (fast flow, 2026-12-06).
+**Series:** The Real Business · **Length:** about 33 s · **Voice:** Brian (ElevenLabs, eleven_v4), one take (history NiY02CuNO8obk2I0B1es), 559 characters, estimate about 250 credits (0.45 per character); paid by the owner's Keep (fast flow, 2026-12-06). Natural pace 167 wpm, pauses trimmed, no tempo change, 187 wpm.
 
 ## Title
 - **EA doesn't make most of its money selling games** (chosen; it is the first spoken line and the headline)
