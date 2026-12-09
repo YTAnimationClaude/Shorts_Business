@@ -72,5 +72,12 @@
       "url": "https://www.bizjournals.com/portland/",
       "checked": "From the idea card (Portland Business Journal interview, 2014, as quoted in the summaries); the article itself was not opened."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "gpPOvoIDzYgba1UDqlWq",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). One take, generated 2026-12-09 in the fast flow (the owner's Keep). Saved in narration/ and in the account history as gpPOvoIDzYgba1UDqlWq: rebuild with `pipeline/build.sh videos/nike-sneaker-100-split --no-tts`. Do not generate it again."
 }
