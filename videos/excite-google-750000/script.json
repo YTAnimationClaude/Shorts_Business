@@ -8,6 +8,10 @@
   ],
   "reveal": "Five years later, Google's stock market debut valued it at about $23 billion, roughly 30,000 times the price Excite turned down.",
   "status": "Fast flow (2026-12-06): built automatically from the owner's Keep on the Idea Board, 2026-12-09.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (history_id): rebuild from it for free.",
   "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
@@ -78,5 +82,6 @@
       "checked": "From the idea card ('from memory, not opened') and the session's knowledge; fast flow: not researched further."
     }
   ],
-  "notes": "Arithmetic: $23,000,000,000 / $750,000 = 30,667, said as 'roughly 30,000 times'. True scale on screen: the reveal grid has 30,667 cells (175 columns, 176 rows, the last row 42 cells: 175 x 175 + 42 = 30,667), and the single gold cell is the $750,000; the whole grid is the $23 billion. $1,000,000 to $750,000 is a 25% cut (not said). 1999 to August 2004 is five and a half years ('five years later'). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands inside the picture (the value box) until the reveal."
+  "notes": "Arithmetic: $23,000,000,000 / $750,000 = 30,667, said as 'roughly 30,000 times'. True scale on screen: the reveal grid has 30,667 cells (175 columns, 176 rows, the last row 42 cells: 175 x 175 + 42 = 30,667), and the single gold cell is the $750,000; the whole grid is the $23 billion. $1,000,000 to $750,000 is a 25% cut (not said). 1999 to August 2004 is five and a half years ('five years later'). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands inside the picture (the value box) until the reveal.",
+  "history_id": "2Q9ko3n1xvMu5ZA8sV97"
 }
