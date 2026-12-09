@@ -1,0 +1,82 @@
+{
+  "title": "Excite could have bought Google for $750,000",
+  "series": "The Deal",
+  "idea": "excite-google-750000",
+  "headline": [
+    "EXCITE COULD HAVE BOUGHT",
+    "GOOGLE FOR $750,000"
+  ],
+  "reveal": "Five years later, Google's stock market debut valued it at about $23 billion, roughly 30,000 times the price Excite turned down.",
+  "status": "Fast flow (2026-12-06): built automatically from the owner's Keep on the Idea Board, 2026-12-09.",
+  "takes": 1,
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Excite could have bought Google for $750,000.",
+      "say": "Excite could have BOUGHT Google for seven hundred fifty THOUSAND dollars."
+    },
+    {
+      "id": "portal",
+      "text": "In 1999, Excite was one of the web's biggest front doors: search, news and email.",
+      "say": "In nineteen ninety-nine, Excite was one of the web's BIGGEST front doors: search, news and email."
+    },
+    {
+      "id": "students",
+      "text": "Google was two Stanford students, Larry Page and Sergey Brin, who wanted to get back to school.",
+      "say": "Google was two Stanford STUDENTS, Larry Page and Sergey Brin, who wanted to get back to school."
+    },
+    {
+      "id": "offer",
+      "text": "So they offered Excite their search engine for $1 million.",
+      "say": "So they offered Excite their search engine for ONE MILLION dollars."
+    },
+    {
+      "id": "down",
+      "text": "An Excite investor says he talked them down to $750,000.",
+      "say": "An Excite investor says he talked them DOWN, to seven hundred fifty thousand."
+    },
+    {
+      "id": "no",
+      "text": "Excite's boss still said no.",
+      "say": "Excite's boss still said NO."
+    },
+    {
+      "id": "excite",
+      "text": "That year, Excite sold itself for $6.7 billion. Two years later, it was bankrupt.",
+      "say": "That year, Excite sold ITSELF for six point seven billion dollars. Two years later, it was BANKRUPT."
+    },
+    {
+      "id": "reveal",
+      "text": "Five years later, Google's stock market debut valued it at about $23 billion, roughly 30,000 times the price Excite turned down.",
+      "say": "Five years later, Google's stock market debut valued it at about twenty-three BILLION dollars, roughly THIRTY THOUSAND times the price Excite turned down.",
+      "gap": 0
+    }
+  ],
+  "careful": "George Bell (Excite's CEO) remembers the price differently (CNBC, 2015: $250,000 to $500,000 plus 1% of Excite) and says the deal broke over replacing Excite's search technology, not over the price. The $1 million asking price and the $750,000 are Vinod Khosla's account (Fortune, 2010), so the voice says 'An Excite investor says he talked them down' and 'still said no' (true in both accounts); the price in the hook is the offer, never 'Excite paid'. The 'threw Khosla out of his office' anecdote is not used. Today's Alphabet market value is not used (market commentary); only the dated IPO value (August 19, 2004). The reveal ($23 billion, 30,000 times) is in no title, headline, description, thumbnail or on-screen text before the last beat: a '?' stands in the value box until then. Google and Excite are plain text in the channel type; no logos, no Google colours.",
+  "sources": [
+    {
+      "claim": "In early 1999 Larry Page and Sergey Brin, wanting to return to their Stanford studies, offered their search engine to Excite for about $1 million; Excite investor and board member Vinod Khosla says he talked them down to $750,000; Excite's CEO George Bell turned it down.",
+      "url": "https://fortune.com/2010/09/29/excite-passed-up-buying-google-for-750000-in-1999/",
+      "checked": "From the idea card (search results from Fortune, TechCrunch and CNBC agree on the 1999 offer and Khosla's $750,000; articles not opened). Fast flow: not researched further."
+    },
+    {
+      "claim": "George Bell's own account (CNBC interview, March 2, 2015): a lower price plus a stake in Excite, and the deal broke over replacing Excite's search technology.",
+      "url": "https://www.cnbc.com/2015/03/02/excite-ceo-passed-on-buying-google.html",
+      "checked": "From the idea card ('careful'); URL written from the card's source line, not opened."
+    },
+    {
+      "claim": "Excite was one of the largest web portals of the late 1990s (search, news, free email). In January 1999 At Home Corp. agreed to buy Excite for about $6.7 billion in stock (Excite@Home); Excite@Home filed for bankruptcy in September 2001.",
+      "url": "https://en.wikipedia.org/wiki/Excite@Home",
+      "checked": "From the session's knowledge (announced January 19, 1999; Chapter 11 on September 28, 2001); fast flow: not opened."
+    },
+    {
+      "claim": "Google's IPO priced at $85 a share on August 19, 2004, valuing the company at about $23 billion.",
+      "url": "https://en.wikipedia.org/wiki/Initial_public_offering_of_Google",
+      "checked": "From the idea card ('from memory, not opened') and the session's knowledge; fast flow: not researched further."
+    }
+  ],
+  "notes": "Arithmetic: $23,000,000,000 / $750,000 = 30,667, said as 'roughly 30,000 times'. True scale on screen: the reveal grid has 30,667 cells (175 columns, 176 rows, the last row 42 cells: 175 x 175 + 42 = 30,667), and the single gold cell is the $750,000; the whole grid is the $23 billion. $1,000,000 to $750,000 is a 25% cut (not said). 1999 to August 2004 is five and a half years ('five years later'). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands inside the picture (the value box) until the reveal."
+}
