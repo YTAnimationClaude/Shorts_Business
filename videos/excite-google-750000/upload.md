@@ -1,6 +1,10 @@
 # Excite could have bought Google for $750,000
 
-Series: The Deal. Fast flow (2026-12-06): made automatically from the owner's Keep on the Idea Board; one ElevenLabs take (Brian, `eleven_v4`) paid by that Keep. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later).
+Series: The Deal. Fast flow (2026-12-06): made automatically from the owner's Keep on the Idea Board; one ElevenLabs take (Brian, `eleven_v4`, history id `2Q9ko3n1xvMu5ZA8sV97`) paid by that Keep. Final: 37.1 s, 113 spoken words at 184 words per minute (natural 151; pauses trimmed and one x1.10 tempo step), -14.2 LUFS, first word at 0.1 s, the video ends 0.18 s after the last sound ("down").
+
+ElevenLabs estimate: 698 characters, about 315 credits at the measured 0.45 credits per character (one take). Rebuild for free with `pipeline/build.sh videos/excite-google-750000 --no-tts`, or from the history with `HISTORY_ID=2Q9ko3n1xvMu5ZA8sV97`. Do not generate it again.
+
+Scheduled: 2026-12-17 11:00 CET (05:00 New York), the next free slot. YouTube only (Instagram and TikTok are not connected; their captions are kept here for later).
 
 ## Title
 - **Excite could have bought Google for $750,000** (the first spoken line; the headline on screen says "EXCITE COULD HAVE BOUGHT / GOOGLE FOR $750,000")

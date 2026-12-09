@@ -128,7 +128,7 @@ module.exports = ({ timing }) => {
       ctx.save(); ctx.globalAlpha *= clamp(k); ctx.strokeStyle = C.paper; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(tip[0], tip[1]);
       ctx.bezierCurveTo(tip[0] + 30, tip[1] + 90, x - w / 2 + 10, y - 140, x - w / 2 + 48, y - hgt / 2 + 32); ctx.stroke(); ctx.restore();
     }
-    ctx.save(); ctx.translate(x, y + fall * 900); ctx.rotate(0.03 * Math.sin(t * 2) + fall * 1.2); ctx.scale(k, Math.abs(k));
+    ctx.save(); ctx.globalAlpha *= 1 - clamp(fall * 2.2); ctx.translate(x, y + fall * 900); ctx.rotate(0.03 * Math.sin(t * 2) + fall * 1.2); ctx.scale(k, Math.abs(k));
     ctx.shadowColor = "rgba(0,0,0,.55)"; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12;
     rrect(ctx, -w / 2, -hgt / 2, w, hgt, 26); ctx.fillStyle = C.ink; ctx.fill(); ctx.shadowColor = "transparent"; ctx.lineWidth = 8; ctx.strokeStyle = col; ctx.stroke();
     ctx.beginPath(); ctx.arc(-w / 2 + 48, -hgt / 2 + 32, 12, 0, 7); ctx.fillStyle = C.bgB; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = col; ctx.stroke();
