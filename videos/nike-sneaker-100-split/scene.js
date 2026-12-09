@@ -181,7 +181,7 @@ module.exports = ({ timing, bare = false }) => {
     });
     // the hidden slice: a gold "?" over the toe tip from the cut until the last word
     const ks = SLICE.keep, qx = ks.mid + 4, qy = topY(ks.mid) - 92;
-    const qA = clamp((t - T.estimate) / 0.25) * (1 - fly(t));
+    const qA = clamp((t - T.estimate) / 0.25) * (1 - clamp(fly(t) * 5));
     if (qA > 0) { const qs = (0.7 + 0.3 * pop(t, T.estimate, 0.3)) * (1 + 0.06 * Math.sin(t * 5)) * (1 + 0.3 * bump(t, T.leavesN, 0.5)); text(ctx, "?", qx, qy, { font: FONT, size: 120 * qs, fill: C.gold, alpha: qA, stroke: C.ink, sw: 14 }); }
     ctx.restore(); // shoe
 
