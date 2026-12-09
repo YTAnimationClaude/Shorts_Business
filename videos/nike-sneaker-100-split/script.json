@@ -1,0 +1,76 @@
+{
+  "title": "Nike keeps surprisingly little of a $100 sneaker",
+  "series": "Where Your Money Goes",
+  "idea": "nike-sneaker-100-split",
+  "headline": [
+    "A $100 NIKE SNEAKER",
+    "NIKE KEEPS ?"
+  ],
+  "reveal": "Nike's own profit on the $100 pair, by one industry estimate: about $4.50. It is the last thing said and the video ends on it.",
+  "status": "Fast flow (owner's Keep on the Idea Board): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Nike keeps surprisingly little of a $100 sneaker.",
+      "say": "Nike keeps surprisingly LITTLE of a hundred-dollar sneaker."
+    },
+    {
+      "id": "store",
+      "text": "By one industry estimate, the store buys the pair from Nike for about $50, so half your money never leaves the store.",
+      "say": "By one industry estimate, the store buys the pair from Nike for about fifty dollars, so HALF your money never leaves the store."
+    },
+    {
+      "id": "factory",
+      "text": "Of Nike's $50, about $25 goes to the factory that makes it: the materials, the workers and the factory's own profit.",
+      "say": "Of Nike's fifty dollars, about twenty-five goes to the FACTORY that makes it: the materials, the workers and the factory's own profit."
+    },
+    {
+      "id": "ship",
+      "text": "Another $3.50 ships it across the ocean and pays the import duty.",
+      "say": "Another three dollars fifty ships it across the ocean and pays the import duty."
+    },
+    {
+      "id": "left",
+      "text": "That leaves Nike $21.50.",
+      "say": "That leaves Nike twenty-one fifty."
+    },
+    {
+      "id": "costs",
+      "text": "Then the ads, the star athletes, the designers, the offices and the taxes all take their share.",
+      "say": "Then the ads, the star athletes, the designers, the offices and the TAXES all take their share."
+    },
+    {
+      "id": "reveal",
+      "text": "And what Nike finally keeps from your $100? About $4.50.",
+      "say": "And what Nike finally KEEPS from your hundred dollars? About four dollars fifty.",
+      "gap": 0
+    }
+  ],
+  "shares_of_100": {
+    "basis": "One industry model of a typical $100 Nike running shoe (Sole Review's 2016 cost breakdown as summarised by WearTesters and others; factory price per Steve Bence, 2014), as on the idea card",
+    "store": "retail $100 - wholesale $50 = $50 (50%)",
+    "factory": "about $25 (25%): materials, labor, factory overhead and the factory's margin (Bence: a $100 shoe costs about $25 to make)",
+    "shipping_and_duty": "total landed cost to Nike $28.50 - factory $25 = $3.50 (3.5%): ocean freight and US import duty",
+    "left_for_nike": "wholesale $50 - $28.50 = $21.50 gross profit (21.5%)",
+    "nike_costs": "$21.50 - $4.50 = $17.00 (17%): marketing, endorsements, research and design, overhead and income tax; never spoken or shown as a number (it would give the reveal away)",
+    "nike_profit": "about $4.50 (4.5%) net",
+    "sum": "50 + 25 + 3.50 + 17 + 4.50 = 100.00"
+  },
+  "careful": "An industry model of a typical $100 shoe, not the books of one real Nike model: the second line says 'by one industry estimate'. Numbers are from 2014-2016. No sweatshop claims: the factory slice is 'the materials, the workers and the factory's own profit', nothing about wages. Nike's $35 swoosh video is already on the channel (a different story). The $4.50 must not appear in the title, headline, description, thumbnail or on screen before the last beat, and the $17 of Nike's own costs is never given (it would let the viewer work out the answer).",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: total cost to Nike $28.50, gross profit about $21.50, net about $4.50, one summary says $5; Bence's ~$25 factory cost), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. The split of the $28.50 into the factory's $25 and $3.50 of shipping and duty combines Bence's figure with the Sole Review total. The sneaker is drawn as a generic running shoe with no logo; Nike is named as plain text. On screen the shoe is cut heel to toe into true-scale slices (width = share of the $100).",
+  "sources": [
+    {
+      "claim": "A typical $100 Nike shoe: the retailer pays about $50 wholesale; Nike's total cost to make and land the shoe about $28.50; Nike's gross profit about $21.50; after marketing, research and development, overhead and taxes, Nike's net profit about $4.50 (one summary says $5).",
+      "url": "https://weartesters.com/cost-breakdown-100-nike-sneaker",
+      "checked": "From the idea card: web search snippets of the WearTesters, Highsnobiety, Complex and Sole Retriever summaries of Sole Review's 2016 cost breakdown. The original Sole Review page was not opened. No further web check (fast flow)."
+    },
+    {
+      "claim": "Former Nike footwear sourcing director Steve Bence: a $100 shoe costs about $25 to make (2014).",
+      "url": "https://www.bizjournals.com/portland/",
+      "checked": "From the idea card (Portland Business Journal interview, 2014, as quoted in the summaries); the article itself was not opened."
+    }
+  ]
+}
