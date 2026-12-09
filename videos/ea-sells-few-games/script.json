@@ -1,0 +1,67 @@
+{
+  "title": "EA doesn't make most of its money selling games",
+  "series": "The Real Business",
+  "idea": "ea-sells-few-games (Idea Board)",
+  "headline": [
+    "MOST EA MONEY ISN'T",
+    "FROM SELLING GAMES"
+  ],
+  "reveal": "71 cents of every EA dollar in fiscal 2026 ($5.38 billion of $7.53 billion, 'live services and other') came mostly from things players buy inside its games, like Ultimate Team card packs.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-08): one ElevenLabs take, then scheduled.",
+  "takes": 1,
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "EA doesn't make most of its money selling games.",
+      "say": "E A DOESN'T make most of its money selling GAMES."
+    },
+    {
+      "id": "brands",
+      "text": "It makes Madden, EA Sports FC, Apex Legends and The Sims.",
+      "say": "It makes Madden, E A Sports F C, Apex Legends and The Sims."
+    },
+    {
+      "id": "how",
+      "text": "A new Madden costs about $70, and you pay for it once.",
+      "say": "A new Madden costs about seventy dollars, and you pay for it ONCE."
+    },
+    {
+      "id": "total",
+      "text": "In the year to March 2026, EA took in $7.5 billion.",
+      "say": "In the year to March twenty twenty-six, E A took in seven point five BILLION dollars."
+    },
+    {
+      "id": "games",
+      "text": "Selling the games themselves, on discs and as downloads, brought in just $2.1 billion of it.",
+      "say": "Selling the games themselves, on discs and as downloads, brought in just two point one billion of it."
+    },
+    {
+      "id": "rest",
+      "text": "The rest came from people who were already playing, and kept on paying.",
+      "say": "The REST came from people who were ALREADY playing, and kept on paying."
+    },
+    {
+      "id": "reveal",
+      "text": "71 cents of every EA dollar came mostly from things players buy inside the games, like Ultimate Team card packs.",
+      "say": "Seventy-one cents of every E A dollar came mostly from things players buy INSIDE the games, like Ultimate Team CARD PACKS.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Electronic Arts fiscal 2026 (year ended March 31, 2026), Form 10-K: total net revenue $7,531 million; live services and other $5,383 million; full game $2,148 million (7,531 - 5,383)",
+    "Arithmetic: 5,383 / 7,531 = 71.48% -> '71 cents of every EA dollar'; 2,148 / 7,531 = 28.52%; $7.531B -> '$7.5 billion'; $2.148B -> '$2.1 billion'; $5.383B -> '$5.4 billion' (2.1 + 5.4 = 7.5)",
+    "A new Madden NFL standard edition is $69.99 at launch -> 'about $70'"
+  ],
+  "careful": "'Live services and other' includes subscriptions (EA Play) and some other items, not only in-game purchases: the reveal says 'mostly from things players buy inside the games', and 'like Ultimate Team card packs' names an example, never a share. No specific Ultimate Team dollar figure. EA agreed in 2025 to be taken private (Saudi PIF, Silver Lake, Affinity Partners): not mentioned. 'Card packs', 'Ultimate Team' and 'inside the games' appear only in the last line and the pinned comment: not in the title, headline, description, tags or thumbnail. No logos or game art: generic game cases with picture-only icons (a football, a soccer ball, a shield, a house), a generic foil card pack.",
+  "sources": [
+    {
+      "claim": "Electronic Arts Inc. Form 10-K for the fiscal year ended March 31, 2026: net revenue $7,531 million, of which live services and other $5,383 million and full game the rest; live services and other includes extra content and in-game currency (such as Ultimate Team), subscriptions and advertising.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000712515/000162828026033617/ea-20260331.htm",
+      "checked": "From the idea card (search summary of the 10-K, 2026-12-06); fast flow, no further web check (ideas/AUTOMATION.md, build step 2). The percentage is computed here."
+    }
+  ],
+  "notes": "Fiscal 2026 = EA's year to March 31, 2026. On screen (owner's instruction, 2026-11-22): no source line, no small print; sources only here. The cash column and the dollar are drawn to scale (scene.js comments)."
+}
