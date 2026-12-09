@@ -1,6 +1,6 @@
 # Nike keeps surprisingly little of a $100 sneaker
 
-Series: Where Your Money Goes. Made in the fast flow (owner's Keep on the Idea Board, 2026-12-08): free-voice build for timing, then one ElevenLabs take (Brian, eleven_v4, history id `gpPOvoIDzYgba1UDqlWq`). Estimate about 276 credits (614 characters at 0.45 per character). The take reads at 161 words per minute on its own; pauses trimmed and one x1.03 time-domain tempo step bring it to 184. Final: 33.50 s, 184 words per minute, -14.2 LUFS, ends 0.14 s after the last word.
+Series: Where Your Money Goes. Made in the fast flow (owner's Keep on the Idea Board, 2026-12-08): free-voice build for timing, then one ElevenLabs take (Brian, eleven_v4, history id `gpPOvoIDzYgba1UDqlWq`). Estimate about 276 credits (614 characters at 0.45 per character); real cost 270 credits (161,924 -> 162,194 used this month). The take reads at 161 words per minute on its own; pauses trimmed and one x1.03 time-domain tempo step bring it to 184. Final: 33.50 s, 184 words per minute, -14.2 LUFS, ends 0.14 s after the last word.
 
 ## Title
 - **Nike keeps surprisingly little of a $100 sneaker** (48 characters; the first spoken line, the headline says "A $100 NIKE SNEAKER / NIKE KEEPS ?")
