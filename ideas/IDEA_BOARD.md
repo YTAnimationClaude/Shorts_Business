@@ -37,7 +37,7 @@ One collection, `ideas`, one document per idea. The document id is the idea's **
 | `claimed_by`, `claimed_at`, `draft_url` | legacy | The earlier manual flow; the pipeline uses `worker`, `worker_started` and `preview_url` (`ideas/AUTOMATION.md`) |
 
 **Status flow:** `new` → owner: Keep (the consent for the video's one ElevenLabs take and the yes to publish it) or Drop → `kept` → automatic: `in_production` (made, voiced, handed to the hub) → `published` (shown as Scheduled until `publish_at_utc`) (details: `ideas/AUTOMATION.md`).
-- Only the owner moves an idea out of `new`, and only the owner drops or restores ideas, except the automatic keep from 2026-12-12 (the `check` job until 2026-12-17, the daily round since) (owner, 2026-12-06, as on Glass Gearbox and Lobe & Behold). Claude never stars or drops an idea itself.
+- Only the owner moves an idea out of `new`, and only the owner drops or restores ideas, except the automatic keep from 2026-12-12 (the `check` job until 2026-12-17, the daily round since) (owner, 2026-12-06, as on Glass Gearbox and Lobe & Behold), and the learner (job `learn`; owner, 2026-12-17: "whatever they want full power"), which may keep, drop with a written reason (`dropped_by: "learn"`, `drop_reason`), restore, rewrite, re-rank or add ideas. No other session stars or drops an idea.
 - Claude sets `new` (when adding); the pipeline statuses are set by the board and the worker sessions as `ideas/AUTOMATION.md` says. If a video cannot be made, write the reason in `error` (the owner sees it on the card); do not delete the idea.
 - Never delete documents: the board is the record of what was considered.
 
