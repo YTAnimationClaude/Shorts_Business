@@ -1,0 +1,81 @@
+{
+  "title": "Someone bought Google.com for $12 from Google",
+  "series": "The Scheme",
+  "idea": "google-com-bought-for-12",
+  "headline": [
+    "SOMEONE BOUGHT",
+    "GOOGLE.COM FOR $12"
+  ],
+  "reveal": "Google's security reward was $6,006.13: read the digits as letters (6-0-0-6-1-3) and they spell GOOGLE.",
+  "status": "Fast flow (2026-12-06): built automatically from the Idea Board keep (check job's automatic keep), 2026-12-17.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Someone bought Google.com for $12, from Google itself.",
+      "say": "Someone BOUGHT Google dot com for twelve dollars, from Google ITSELF."
+    },
+    {
+      "id": "shop",
+      "text": "Google ran its own shop for web addresses: search a name, and if it's free, pay and it's yours.",
+      "say": "Google ran its own shop for web addresses: search a name, and if it's FREE, pay, and it's YOURS."
+    },
+    {
+      "id": "search",
+      "text": "In September 2015, a former Google employee searched it for google.com.",
+      "say": "In September twenty fifteen, a former Google employee searched it for Google dot com."
+    },
+    {
+      "id": "available",
+      "text": "It came up available, for $12. He paid.",
+      "say": "It came up AVAILABLE, for twelve dollars. He PAID."
+    },
+    {
+      "id": "his",
+      "text": "For about a minute, the most visited address on Earth was his.",
+      "say": "For about a MINUTE, the most visited address on Earth was HIS."
+    },
+    {
+      "id": "inbox",
+      "text": "Messages for Google's own web team landed in his inbox.",
+      "say": "Messages for Google's own web team landed in HIS inbox."
+    },
+    {
+      "id": "cancel",
+      "text": "Then Google cancelled the order and refunded his $12.",
+      "say": "Then Google CANCELLED the order, and refunded his twelve dollars."
+    },
+    {
+      "id": "reward",
+      "text": "Google's security team paid him a reward. He gave it to charity, so Google doubled it.",
+      "say": "Google's security team paid him a REWARD. He gave it to charity, so Google DOUBLED it."
+    },
+    {
+      "id": "reveal",
+      "text": "The reward: $6,006.13. Read the digits as letters: it spells Google.",
+      "say": "The reward: six thousand six dollars and thirteen cents. Read the digits as LETTERS: it spells GOOGLE.",
+      "gap": 0
+    }
+  ],
+  "careful": "The buyer (Sanmay Ved, a former Google employee then doing an MBA) is not named on screen or in the voice; 'someone' in the hook, 'a former Google employee' after. He held the domain for about one minute; Google Domains cancelled the order and refunded the $12. Google Domains no longer exists (sold to Squarespace in 2023): the voice says 'Google ran its own shop', in the past tense. The doubling for charity is said before the reveal, so nothing follows the reveal. The reveal ($6,006.13 and that it spells GOOGLE) is in no title, headline, description, thumbnail or on-screen text before the last beat: the reward cheque shows '$?' until then. Google is plain text in the channel type; no logos, no Google colours.",
+  "sources": [
+    {
+      "claim": "Google's security rewards program paid the person who bought google.com through Google Domains $6,006.13 ('Google', numerically, more or less) and doubled it when he donated it to charity.",
+      "url": "https://security.googleblog.com/2016/01/google-security-rewards-2015-year-in.html",
+      "checked": "From the idea card: search summaries of CNN Money, NBC, Fortune and ABC (January 29, 2016) all quote Google's blog post 'Google Security Rewards - 2015 Year in Review' (January 28, 2016). Blog URL from memory, not opened. Fast flow: not researched further."
+    },
+    {
+      "claim": "On September 29, 2015, Sanmay Ved, a former Google employee doing an MBA, searched Google Domains for google.com, found it available for $12, bought it, got Search Console (webmaster) messages for google.com, and about a minute later the order was cancelled and the $12 refunded.",
+      "url": "https://money.cnn.com/2016/01/29/technology/google-domain-purchase/",
+      "checked": "From the idea card (summary) and the session's knowledge (Ved's own LinkedIn post, October 2015); URL written from memory, not opened. Fast flow: not researched further."
+    },
+    {
+      "claim": "Google Domains was sold to Squarespace in 2023.",
+      "url": "https://en.wikipedia.org/wiki/Google_Domains",
+      "checked": "From the idea card ('careful') and the session's knowledge; not opened."
+    }
+  ],
+  "notes": "Arithmetic and reading of the reveal: $6,006.13 read digit by digit, 6-0-0-6-1-3 -> G-O-O-G-L-E (6 looks like G, 0 like O, 1 like L, 3 like a reversed E), as Google's blog put it ('Google, numerically'). The doubled donation ($12,012.26) is not said or shown, so the reward figure stays the only reveal. On screen (owner, 2026-11-22): no source line, no small print; the '?' stands inside the picture (the cheque's amount field) until the reveal. Buck is the $12: he goes from the buyer into Google's shop on 'paid' and back to the buyer on 'refunded'."
+}
