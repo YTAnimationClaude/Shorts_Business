@@ -26,3 +26,6 @@ Costco's total revenue in fiscal 2026 was about $303 billion: $297.2 billion of 
 ## Sources (full detail in script.json)
 - NPR, June 3, 2024: the $1.50 hot dog and soda since 1985, and Jim Sinegal's line as recalled by Craig Jelinek (2018).
 - Costco fiscal 2026 results release (September 2026) and Form 10-K for the year ended August 30, 2026: net sales $297.2 billion, membership fees $5.91 billion, net income $9.226 billion.
+
+## Voice
+One ElevenLabs take (Brian, eleven_v4), history id ciUsnZO1z2vAozcSXsv7, 2026-12-18. Estimate: 616 characters, about 0.45 credits per character on this channel (about 280 credits).
