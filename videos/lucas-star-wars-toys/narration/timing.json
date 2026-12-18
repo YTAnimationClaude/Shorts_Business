@@ -1,0 +1,534 @@
+{
+ "duration": 33.8,
+ "wpm": 181,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "m58hPjfTpFcw628PKNZx",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "George Lucas turned down a raise to make Star Wars.",
+   "start": 0.1,
+   "end": 3.27,
+   "words": [
+    {
+     "w": "George",
+     "t": 0.1,
+     "end": 0.5
+    },
+    {
+     "w": "Lucas",
+     "t": 0.5,
+     "end": 0.98
+    },
+    {
+     "w": "turned",
+     "t": 0.98,
+     "end": 1.38
+    },
+    {
+     "w": "down",
+     "t": 1.38,
+     "end": 1.5
+    },
+    {
+     "w": "a",
+     "t": 1.5,
+     "end": 1.62
+    },
+    {
+     "w": "raise",
+     "t": 1.62,
+     "end": 2.18
+    },
+    {
+     "w": "to",
+     "t": 2.18,
+     "end": 2.26
+    },
+    {
+     "w": "make",
+     "t": 2.26,
+     "end": 2.5
+    },
+    {
+     "w": "Star",
+     "t": 2.5,
+     "end": 2.82
+    },
+    {
+     "w": "Wars.",
+     "t": 2.82,
+     "end": 3.27
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "In Hollywood a director gets a fee. What the movie earns goes to the studio.",
+   "start": 3.3,
+   "end": 7.92,
+   "words": [
+    {
+     "w": "In",
+     "t": 3.3,
+     "end": 3.54
+    },
+    {
+     "w": "Hollywood",
+     "t": 3.54,
+     "end": 4.3
+    },
+    {
+     "w": "a",
+     "t": 4.3,
+     "end": 4.54
+    },
+    {
+     "w": "director",
+     "t": 4.54,
+     "end": 4.82
+    },
+    {
+     "w": "gets",
+     "t": 4.82,
+     "end": 5.02
+    },
+    {
+     "w": "a",
+     "t": 5.02,
+     "end": 5.14
+    },
+    {
+     "w": "fee.",
+     "t": 5.14,
+     "end": 5.68
+    },
+    {
+     "w": "What",
+     "t": 5.68,
+     "end": 5.88
+    },
+    {
+     "w": "the",
+     "t": 5.88,
+     "end": 6.0
+    },
+    {
+     "w": "movie",
+     "t": 6.0,
+     "end": 6.4
+    },
+    {
+     "w": "earns",
+     "t": 6.4,
+     "end": 6.88
+    },
+    {
+     "w": "goes",
+     "t": 6.88,
+     "end": 7.2
+    },
+    {
+     "w": "to",
+     "t": 7.2,
+     "end": 7.32
+    },
+    {
+     "w": "the",
+     "t": 7.32,
+     "end": 7.6
+    },
+    {
+     "w": "studio.",
+     "t": 7.6,
+     "end": 7.92
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "text": "Fox agreed to pay Lucas $150,000 to write and direct it.",
+   "start": 8.12,
+   "end": 12.68,
+   "words": [
+    {
+     "w": "Fox",
+     "t": 8.12,
+     "end": 8.52
+    },
+    {
+     "w": "agreed",
+     "t": 8.52,
+     "end": 8.8
+    },
+    {
+     "w": "to",
+     "t": 8.8,
+     "end": 8.92
+    },
+    {
+     "w": "pay",
+     "t": 8.92,
+     "end": 9.16
+    },
+    {
+     "w": "Lucas",
+     "t": 9.16,
+     "end": 10.44
+    },
+    {
+     "w": "$150,000",
+     "t": 10.44,
+     "end": 11.72
+    },
+    {
+     "w": "to",
+     "t": 11.72,
+     "end": 11.88
+    },
+    {
+     "w": "write",
+     "t": 11.88,
+     "end": 12.08
+    },
+    {
+     "w": "and",
+     "t": 12.08,
+     "end": 12.28
+    },
+    {
+     "w": "direct",
+     "t": 12.28,
+     "end": 12.52
+    },
+    {
+     "w": "it.",
+     "t": 12.52,
+     "end": 12.68
+    }
+   ]
+  },
+  {
+   "id": "hit",
+   "text": "Then his last movie American Graffiti became a surprise hit.",
+   "start": 12.84,
+   "end": 16.66,
+   "words": [
+    {
+     "w": "Then",
+     "t": 12.84,
+     "end": 13.0
+    },
+    {
+     "w": "his",
+     "t": 13.0,
+     "end": 13.24
+    },
+    {
+     "w": "last",
+     "t": 13.24,
+     "end": 13.56
+    },
+    {
+     "w": "movie",
+     "t": 13.56,
+     "end": 14.28
+    },
+    {
+     "w": "American",
+     "t": 14.28,
+     "end": 14.6
+    },
+    {
+     "w": "Graffiti",
+     "t": 14.6,
+     "end": 15.32
+    },
+    {
+     "w": "became",
+     "t": 15.32,
+     "end": 15.6
+    },
+    {
+     "w": "a",
+     "t": 15.6,
+     "end": 15.72
+    },
+    {
+     "w": "surprise",
+     "t": 15.72,
+     "end": 16.28
+    },
+    {
+     "w": "hit.",
+     "t": 16.28,
+     "end": 16.66
+    }
+   ]
+  },
+  {
+   "id": "more",
+   "text": "He could have asked Fox for about $500,000 more.",
+   "start": 16.74,
+   "end": 19.98,
+   "words": [
+    {
+     "w": "He",
+     "t": 16.74,
+     "end": 16.98
+    },
+    {
+     "w": "could",
+     "t": 16.98,
+     "end": 17.1
+    },
+    {
+     "w": "have",
+     "t": 17.1,
+     "end": 17.22
+    },
+    {
+     "w": "asked",
+     "t": 17.22,
+     "end": 17.46
+    },
+    {
+     "w": "Fox",
+     "t": 17.46,
+     "end": 17.82
+    },
+    {
+     "w": "for",
+     "t": 17.82,
+     "end": 17.94
+    },
+    {
+     "w": "about",
+     "t": 17.94,
+     "end": 18.78
+    },
+    {
+     "w": "$500,000",
+     "t": 18.78,
+     "end": 19.62
+    },
+    {
+     "w": "more.",
+     "t": 19.62,
+     "end": 19.98
+    }
+   ]
+  },
+  {
+   "id": "instead",
+   "text": "Instead he kept his fee and asked for two things Fox thought were worth almost nothing.",
+   "start": 20.06,
+   "end": 25.49,
+   "words": [
+    {
+     "w": "Instead",
+     "t": 20.06,
+     "end": 20.94
+    },
+    {
+     "w": "he",
+     "t": 20.94,
+     "end": 21.1
+    },
+    {
+     "w": "kept",
+     "t": 21.1,
+     "end": 21.34
+    },
+    {
+     "w": "his",
+     "t": 21.34,
+     "end": 21.58
+    },
+    {
+     "w": "fee",
+     "t": 21.58,
+     "end": 22.08
+    },
+    {
+     "w": "and",
+     "t": 22.08,
+     "end": 22.24
+    },
+    {
+     "w": "asked",
+     "t": 22.24,
+     "end": 22.52
+    },
+    {
+     "w": "for",
+     "t": 22.52,
+     "end": 22.76
+    },
+    {
+     "w": "two",
+     "t": 22.76,
+     "end": 22.96
+    },
+    {
+     "w": "things",
+     "t": 22.96,
+     "end": 23.36
+    },
+    {
+     "w": "Fox",
+     "t": 23.36,
+     "end": 23.68
+    },
+    {
+     "w": "thought",
+     "t": 23.68,
+     "end": 23.92
+    },
+    {
+     "w": "were",
+     "t": 23.92,
+     "end": 24.08
+    },
+    {
+     "w": "worth",
+     "t": 24.08,
+     "end": 24.4
+    },
+    {
+     "w": "almost",
+     "t": 24.4,
+     "end": 24.96
+    },
+    {
+     "w": "nothing.",
+     "t": 24.96,
+     "end": 25.49
+    }
+   ]
+  },
+  {
+   "id": "sequels",
+   "text": "The rights to the sequels.",
+   "start": 25.53,
+   "end": 26.99,
+   "words": [
+    {
+     "w": "The",
+     "t": 25.53,
+     "end": 25.73
+    },
+    {
+     "w": "rights",
+     "t": 25.73,
+     "end": 26.05
+    },
+    {
+     "w": "to",
+     "t": 26.05,
+     "end": 26.17
+    },
+    {
+     "w": "the",
+     "t": 26.17,
+     "end": 26.29
+    },
+    {
+     "w": "sequels.",
+     "t": 26.29,
+     "end": 26.99
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "And the rights to the toys. Star Wars merchandise has since sold an estimated $20 billion.",
+   "start": 27.07,
+   "end": 33.66,
+   "words": [
+    {
+     "w": "And",
+     "t": 27.07,
+     "end": 27.63
+    },
+    {
+     "w": "the",
+     "t": 27.63,
+     "end": 27.79
+    },
+    {
+     "w": "rights",
+     "t": 27.79,
+     "end": 28.11
+    },
+    {
+     "w": "to",
+     "t": 28.11,
+     "end": 28.23
+    },
+    {
+     "w": "the",
+     "t": 28.23,
+     "end": 28.35
+    },
+    {
+     "w": "toys.",
+     "t": 28.35,
+     "end": 29.12
+    },
+    {
+     "w": "Star",
+     "t": 29.12,
+     "end": 29.44
+    },
+    {
+     "w": "Wars",
+     "t": 29.44,
+     "end": 29.76
+    },
+    {
+     "w": "merchandise",
+     "t": 29.76,
+     "end": 30.48
+    },
+    {
+     "w": "has",
+     "t": 30.48,
+     "end": 30.72
+    },
+    {
+     "w": "since",
+     "t": 30.72,
+     "end": 31.08
+    },
+    {
+     "w": "sold",
+     "t": 31.08,
+     "end": 31.28
+    },
+    {
+     "w": "an",
+     "t": 31.28,
+     "end": 31.68
+    },
+    {
+     "w": "estimated",
+     "t": 31.68,
+     "end": 32.2
+    },
+    {
+     "w": "$20",
+     "t": 32.2,
+     "end": 32.72
+    },
+    {
+     "w": "billion.",
+     "t": 32.72,
+     "end": 33.66
+    }
+   ]
+  }
+ ]
+}

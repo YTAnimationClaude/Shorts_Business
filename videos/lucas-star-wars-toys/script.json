@@ -71,5 +71,11 @@
     }
   ],
   "notes": "Arithmetic: $150,000 + about $500,000 = about $650,000, the fee he could have had (not said on screen). The reveal figure ($20 billion) is shown as a number only; no bar or stack is drawn, so nothing is out of proportion. No source line or small print on screen.",
-  "tail": 0.08
+  "tail": 0.08,
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "m58hPjfTpFcw628PKNZx",
+  "voice_note": "Channel voice: Brian (ElevenLabs, eleven_v4). One take, generated 2026-12-18 by the automatic build (owner's Keep on the Idea Board), saved in narration/ and in the account history as m58hPjfTpFcw628PKNZx: rebuild with `pipeline/build.sh videos/lucas-star-wars-toys --no-tts`, or for free from the history with HISTORY_ID=m58hPjfTpFcw628PKNZx. Do not generate it again."
 }
