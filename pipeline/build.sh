@@ -13,6 +13,9 @@ TTS_SCRIPT=pipeline/tts.py; [ "$ENGINE" = elevenlabs ] && TTS_SCRIPT=pipeline/tt
 # an approved narration saved next to the script is reused when --no-tts is given and build/ is empty
 if [ "$TTS" = 0 ] && [ ! -f "$V/build/timing.json" ] && [ -f "$V/narration/timing.json" ]; then mkdir -p "$V/build"; cp "$V/narration/narration.wav" "$V/narration/timing.json" "$V/build/"; fi
 if [ "$TTS" = 1 ] || [ ! -f "$V/build/timing.json" ]; then .venv/bin/python "$TTS_SCRIPT" "$V" 2>&1 | grep -v -i warning; fi
+# Stutter check (owner, 2026-12-08): no short piece of a word left alone before a pause. It stops the build;
+# fix by re-cutting the same take (HISTORY_ID=<id>, free), never a new take. STUTTER_OK=1 only to rebuild a video already published.
+.venv/bin/python pipeline/stray_check.py "$V/build/narration.wav" "$V/build/timing.json" || [ "${STUTTER_OK:-}" = 1 ] || { echo "STOP: the narration stutters (see above): re-cut the same take so no word is split by a pause; never a new take" >&2; exit 1; }
 node engine/render.js "$V" $DRAFT --jobs "$(nproc)"
 .venv/bin/python pipeline/sfx.py "$V"
 OUT="$V/build/$(basename "$V")${DRAFT:+.draft}.mp4"
