@@ -27,3 +27,6 @@ If YouTube refuses the custom thumbnail: the frame at 1.0 s (the ESPN TV under t
 
 ## Sources (summary)
 S&P Global Market Intelligence (Kagan), "Disney spat with YouTube TV highlights issues with status quo", November 6, 2025; Sportico (2023); Front Office Sports (September 2025). Full list in `script.json`.
+
+## Voice
+One ElevenLabs take (Brian, eleven_v4), 2026-12-18: history id `Cr19Ua9AAxVap7AbIVnR`, 544 characters (estimate about 245 credits at 0.45 per character on this channel).
