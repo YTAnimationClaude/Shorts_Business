@@ -8,6 +8,10 @@
   ],
   "reveal": "In 2016, Sony bought his estate's half for $750 million, almost 16 times what he paid.",
   "status": "Fast flow (2026-12-06): built automatically from the Keep on the Idea Board (automatic keep by the daily round), 2026-12-18.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (history_id): rebuild from it for free.",
   "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
@@ -26,7 +30,7 @@
     {
       "id": "tip",
       "text": "Paul McCartney says he gave Jackson that tip.",
-      "say": "Paul McCARTNEY says he gave Jackson that tip."
+      "say": "Paul McCartney says he gave Jackson that TIP."
     },
     {
       "id": "sale",
@@ -83,5 +87,6 @@
       "checked": "General knowledge of how publishing royalties work. Fast flow: not opened."
     }
   ],
-  "notes": "Arithmetic: $750,000,000 / $47,500,000 = 15.79, said as 'almost 16 times'. 1985 + 10 = 1995 ('ten years later'). True scale on screen: the 1985 catalog is drawn as 4,000 song sheets (80 x 50 cells), about 250 of them gold for the Beatles' Lennon-McCartney songs (by most counts about 250; an estimate, no number on screen); the reveal bars are $47.5 million and $750 million in proportion (1 : 15.79). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands on the price tag until the reveal."
+  "notes": "Arithmetic: $750,000,000 / $47,500,000 = 15.79, said as 'almost 16 times'. 1985 + 10 = 1995 ('ten years later'). True scale on screen: the 1985 catalog is drawn as 4,000 song sheets (80 x 50 cells), about 250 of them gold for the Beatles' Lennon-McCartney songs (by most counts about 250; an estimate, no number on screen); the reveal bars are $47.5 million and $750 million in proportion (1 : 15.79). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands on the price tag until the reveal.",
+  "history_id": "UA4IaKje7eZjzWHFtTTm"
 }
