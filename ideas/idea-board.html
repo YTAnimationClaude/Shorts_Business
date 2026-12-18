@@ -209,7 +209,7 @@ async function fireJob(i, job) {
   if (!BOARD.auto) return;
   try {
     await launch(`${BOARD.channel} · ${job} ${i.id}`, `job=${job} slug=${i.id}`);
-    showToast("Queued: Claude starts on " + (i.title || i.id) + " within 30 minutes (within an hour between 2:00 and 12:00)", false);
+    showToast("Queued: Claude starts on " + (i.title || i.id) + " at the next daily round", false);
   } catch (e) {
     // Mark it so the next auto-start (or the 4-hourly check) queues it again at once.
     try { await db.doc("ideas/" + i.id).update({ queue_failed: nowIso() }); } catch (_) {}
@@ -459,7 +459,7 @@ function card(i, big) {
     a.href = "https://studio.youtube.com/video/" + i.youtube_id + "/edit"; a.target = "_blank"; a.rel = "noopener"; w.append(a); c.append(w);
   }
   if (BOARD.auto && PIPE.includes(i.status)) {
-    c.append(el("div", "meta", (STATUS_TEXT[i.status] || i.status) + (i.progress ? " · " + i.progress : "") + (i.worker_started ? " · Claude started " + ago(i.worker_started) : i.queue_failed ? " · not queued yet: the board queues it again while it is open, or tap Retry" : i.job_requested ? " · queued " + ago(i.job_requested) + ", Claude picks it up at the next check (every 30 min, hourly 2:00-12:00)" : "")));
+    c.append(el("div", "meta", (STATUS_TEXT[i.status] || i.status) + (i.progress ? " · " + i.progress : "") + (i.worker_started ? " · Claude started " + ago(i.worker_started) : i.queue_failed ? " · not queued yet: the board queues it again while it is open, or tap Retry" : i.job_requested ? " · queued " + ago(i.job_requested) + ", Claude starts it at the next daily round" : "")));
   }
   if (i.preview_url && (i.status === "voice_review" || i.status === "final_review" || i.status === "published")) {
     const v = document.createElement("video"); v.src = i.preview_url; v.controls = true; v.playsInline = true; v.preload = "metadata"; v.className = "player";
