@@ -1,6 +1,6 @@
 # AriZona iced tea has cost 99 cents for 30 years
 
-Series: The Real Business. Made in the fast flow on 2026-12-07 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4).
+Series: The Real Business. Made in the fast flow on 2026-12-07, voiced 2026-12-18 (owner's Keep on the Idea Board): one ElevenLabs take (Brian, eleven_v4).
 
 ## Title
 - **AriZona iced tea has cost 99 cents for 30 years** (47 characters; the first spoken line, the idea's hook)
@@ -28,3 +28,6 @@ If YouTube refuses the custom thumbnail: the frame at 1.0 s (the can with its 99
 
 ## Sources (summary)
 Fortune interview with founder Don Vultaggio (June 27, 2024); AriZona company post "Why is AriZona Iced Tea still 99 cents" (March 17, 2026); TODAY interview with Vultaggio on tariffs (2025); BLS CPI-U. Full list in `script.json`.
+
+## Voice
+One ElevenLabs take (Brian, eleven_v4), 2026-12-18, history id do6pBTpLZFGgP5ftUBdX: 611 characters, estimate about 0.45 credits per character (about 275 credits).
