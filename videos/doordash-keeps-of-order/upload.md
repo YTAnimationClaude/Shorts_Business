@@ -26,5 +26,8 @@ If YouTube refuses the custom thumbnail: the frame at 1.0 s (the phone with the 
 - The margin is DoorDash's company-wide figure, which includes Deliveroo (outside the US) from late 2025.
 - Numbers are from the idea card (fast flow: no new web check).
 
+## Voice
+One ElevenLabs take (Brian, eleven_v4), history id GKIXQmrgujD7S4fh0h45, made 2026-12-18: 553 characters, estimate about 250 credits at 0.45 credits per character (the dry run counts 553 at 1 per character).
+
 ## Sources (summary)
 DoorDash Q4 and full-year 2025 earnings release (February 18, 2026) and Form 10-K for 2025. Full list in `script.json`.

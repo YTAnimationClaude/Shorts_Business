@@ -73,5 +73,11 @@
       "url": "https://ir.doordash.com/financials/sec-filings/default.aspx",
       "checked": "From the definitions in DoorDash's filings and its published Dasher-pay policy as known to this session (fast flow, no web check)."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "GKIXQmrgujD7S4fh0h45"
 }
