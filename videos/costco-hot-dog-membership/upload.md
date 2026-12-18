@@ -8,7 +8,7 @@
 - Alternative: How Costco keeps its hot dog at $1.50
 
 ## Pinned comment (paste in YouTube Studio)
-Costco's total revenue in fiscal 2026 was about $303 billion: $297.2 billion of net sales plus $5.9 billion of membership fees (Costco fiscal 2026 results, September 2026).
+Costco's operating income in fiscal 2026 was $11.69 billion on $297.2 billion of net sales (Costco fiscal 2026 results, September 2026).
 
 ## Captions for later (Instagram and TikTok are not connected; do not add them to post.json)
 - Instagram: Costco's hot dog and soda have cost $1.50 since 1985. Costco sold $297 billion of goods last year and kept about 3 cents of every dollar. Here's what lets it sell that cheap. #costco #business #money
