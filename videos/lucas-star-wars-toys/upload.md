@@ -19,6 +19,9 @@ George Lucas turned down a raise to make Star Wars. #starwars #georgelucas #busi
 ## Cover frame
 If YouTube refuses the custom thumbnail: the frame at 1.3 s (the director's chair under the stars, the gold "+$" envelope crossed out, headline on screen). The reveal is not visible.
 
+## Voice
+One ElevenLabs take, 2026-12-18 (history id m58hPjfTpFcw628PKNZx): 568 characters, estimate about 256 credits at 0.45 per character.
+
 ## Notes
 - The reveal is the last line: he asked for the rights to the sequels and to the toys; Star Wars merchandise has since sold an estimated $20 billion. "Toys", "merchandise" and "$20 billion" are not in the title, headline, description, thumbnail, tags or on screen before the last line; the two things are shown as sealed "?" envelopes until they open.
 - "Say how it works" (owner, 2026-11-26): the line after the hook says a director gets a fee and what the movie earns goes to the studio.
