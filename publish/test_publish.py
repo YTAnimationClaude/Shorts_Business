@@ -319,5 +319,20 @@ class ThumbnailTests(Base):
         self.assertEqual(http2.calls, [])
 
 
+class SlotTests(Base):
+    def test_one_video_per_slot(self):
+        """Owner, 2026-12-08: "always 1 slot per video": a second video on a taken slot is never uploaded."""
+        self.add_post("aaa", instagram=None, tiktok=None)
+        self.add_post("bbb", instagram=None, tiktok=None)
+        http, fails = self.run_at(BEFORE, YT_ROUTES)
+        self.assertEqual(len(http.bodies("upload/youtube/v3/videos")), 1)
+        self.assertTrue(self.state("aaa")["youtube"]["done"])
+        self.assertEqual(self.state("bbb")["youtube"], {"slot_conflict": "aaa"})
+        self.add_post("bbb", instagram=None, tiktok=None, publish_at="2026-11-21 03:00")   # given a free slot
+        http, fails = self.run_at(BEFORE, YT_ROUTES)
+        self.assertEqual(len(http.bodies("upload/youtube/v3/videos")), 1)
+        self.assertTrue(self.state("bbb")["youtube"]["done"])
+
+
 if __name__ == "__main__":
     unittest.main()
