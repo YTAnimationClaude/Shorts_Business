@@ -1,0 +1,549 @@
+{
+ "duration": 32.84,
+ "wpm": 186,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "Cr19Ua9AAxVap7AbIVnR",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "ESPN gets paid by every cable home, sports fan or not.",
+   "start": 0.1,
+   "end": 4.28,
+   "words": [
+    {
+     "w": "ESPN",
+     "t": 0.1,
+     "end": 0.98
+    },
+    {
+     "w": "gets",
+     "t": 0.98,
+     "end": 1.22
+    },
+    {
+     "w": "paid",
+     "t": 1.22,
+     "end": 1.62
+    },
+    {
+     "w": "by",
+     "t": 1.62,
+     "end": 1.94
+    },
+    {
+     "w": "every",
+     "t": 1.94,
+     "end": 2.18
+    },
+    {
+     "w": "cable",
+     "t": 2.18,
+     "end": 2.5
+    },
+    {
+     "w": "home,",
+     "t": 2.5,
+     "end": 3.07
+    },
+    {
+     "w": "sports",
+     "t": 3.07,
+     "end": 3.35
+    },
+    {
+     "w": "fan",
+     "t": 3.35,
+     "end": 3.75
+    },
+    {
+     "w": "or",
+     "t": 3.75,
+     "end": 3.91
+    },
+    {
+     "w": "not.",
+     "t": 3.91,
+     "end": 4.28
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "Your cable company pays each channel's owner a fee for every home that gets it, and puts that fee in your bill.",
+   "start": 4.39,
+   "end": 10.79,
+   "words": [
+    {
+     "w": "Your",
+     "t": 4.39,
+     "end": 4.63
+    },
+    {
+     "w": "cable",
+     "t": 4.63,
+     "end": 4.95
+    },
+    {
+     "w": "company",
+     "t": 4.95,
+     "end": 5.35
+    },
+    {
+     "w": "pays",
+     "t": 5.35,
+     "end": 5.75
+    },
+    {
+     "w": "each",
+     "t": 5.75,
+     "end": 5.99
+    },
+    {
+     "w": "channel's",
+     "t": 5.99,
+     "end": 6.55
+    },
+    {
+     "w": "owner",
+     "t": 6.55,
+     "end": 6.91
+    },
+    {
+     "w": "a",
+     "t": 6.91,
+     "end": 7.07
+    },
+    {
+     "w": "fee",
+     "t": 7.07,
+     "end": 7.43
+    },
+    {
+     "w": "for",
+     "t": 7.43,
+     "end": 7.75
+    },
+    {
+     "w": "every",
+     "t": 7.75,
+     "end": 8.07
+    },
+    {
+     "w": "home",
+     "t": 8.07,
+     "end": 8.23
+    },
+    {
+     "w": "that",
+     "t": 8.23,
+     "end": 8.51
+    },
+    {
+     "w": "gets",
+     "t": 8.51,
+     "end": 8.71
+    },
+    {
+     "w": "it,",
+     "t": 8.71,
+     "end": 8.9
+    },
+    {
+     "w": "and",
+     "t": 8.9,
+     "end": 9.14
+    },
+    {
+     "w": "puts",
+     "t": 9.14,
+     "end": 9.38
+    },
+    {
+     "w": "that",
+     "t": 9.38,
+     "end": 9.58
+    },
+    {
+     "w": "fee",
+     "t": 9.58,
+     "end": 9.94
+    },
+    {
+     "w": "in",
+     "t": 9.94,
+     "end": 10.18
+    },
+    {
+     "w": "your",
+     "t": 10.18,
+     "end": 10.38
+    },
+    {
+     "w": "bill.",
+     "t": 10.38,
+     "end": 10.79
+    }
+   ]
+  },
+  {
+   "id": "most",
+   "text": "Most channels get less than a dollar a month.",
+   "start": 10.87,
+   "end": 13.17,
+   "words": [
+    {
+     "w": "Most",
+     "t": 10.87,
+     "end": 11.31
+    },
+    {
+     "w": "channels",
+     "t": 11.31,
+     "end": 11.59
+    },
+    {
+     "w": "get",
+     "t": 11.59,
+     "end": 11.75
+    },
+    {
+     "w": "less",
+     "t": 11.75,
+     "end": 11.95
+    },
+    {
+     "w": "than",
+     "t": 11.95,
+     "end": 12.07
+    },
+    {
+     "w": "a",
+     "t": 12.07,
+     "end": 12.27
+    },
+    {
+     "w": "dollar",
+     "t": 12.27,
+     "end": 12.55
+    },
+    {
+     "w": "a",
+     "t": 12.55,
+     "end": 12.71
+    },
+    {
+     "w": "month.",
+     "t": 12.71,
+     "end": 13.17
+    }
+   ]
+  },
+  {
+   "id": "small",
+   "text": "The cooking channel, the cartoon channel, the movie channel: small change.",
+   "start": 13.25,
+   "end": 17.68,
+   "words": [
+    {
+     "w": "The",
+     "t": 13.25,
+     "end": 13.41
+    },
+    {
+     "w": "cooking",
+     "t": 13.41,
+     "end": 13.73
+    },
+    {
+     "w": "channel,",
+     "t": 13.73,
+     "end": 14.35
+    },
+    {
+     "w": "the",
+     "t": 14.35,
+     "end": 14.47
+    },
+    {
+     "w": "cartoon",
+     "t": 14.47,
+     "end": 15.03
+    },
+    {
+     "w": "channel,",
+     "t": 15.03,
+     "end": 15.5
+    },
+    {
+     "w": "the",
+     "t": 15.5,
+     "end": 15.7
+    },
+    {
+     "w": "movie",
+     "t": 15.7,
+     "end": 16.02
+    },
+    {
+     "w": "channel:",
+     "t": 16.02,
+     "end": 16.93
+    },
+    {
+     "w": "small",
+     "t": 16.93,
+     "end": 17.17
+    },
+    {
+     "w": "change.",
+     "t": 17.17,
+     "end": 17.68
+    }
+   ]
+  },
+  {
+   "id": "top",
+   "text": "ESPN costs more than any other channel on basic cable.",
+   "start": 17.8,
+   "end": 21.53,
+   "words": [
+    {
+     "w": "ESPN",
+     "t": 17.8,
+     "end": 18.6
+    },
+    {
+     "w": "costs",
+     "t": 18.6,
+     "end": 19.08
+    },
+    {
+     "w": "more",
+     "t": 19.08,
+     "end": 19.32
+    },
+    {
+     "w": "than",
+     "t": 19.32,
+     "end": 19.68
+    },
+    {
+     "w": "any",
+     "t": 19.68,
+     "end": 19.88
+    },
+    {
+     "w": "other",
+     "t": 19.88,
+     "end": 20.12
+    },
+    {
+     "w": "channel",
+     "t": 20.12,
+     "end": 20.44
+    },
+    {
+     "w": "on",
+     "t": 20.44,
+     "end": 20.68
+    },
+    {
+     "w": "basic",
+     "t": 20.68,
+     "end": 20.88
+    },
+    {
+     "w": "cable.",
+     "t": 20.88,
+     "end": 21.53
+    }
+   ]
+  },
+  {
+   "id": "nobody",
+   "text": "And the home that never turns it on pays the same as the biggest fan.",
+   "start": 21.57,
+   "end": 25.47,
+   "words": [
+    {
+     "w": "And",
+     "t": 21.57,
+     "end": 21.69
+    },
+    {
+     "w": "the",
+     "t": 21.69,
+     "end": 21.89
+    },
+    {
+     "w": "home",
+     "t": 21.89,
+     "end": 22.09
+    },
+    {
+     "w": "that",
+     "t": 22.09,
+     "end": 22.33
+    },
+    {
+     "w": "never",
+     "t": 22.33,
+     "end": 22.65
+    },
+    {
+     "w": "turns",
+     "t": 22.65,
+     "end": 22.93
+    },
+    {
+     "w": "it",
+     "t": 22.93,
+     "end": 23.05
+    },
+    {
+     "w": "on",
+     "t": 23.05,
+     "end": 23.37
+    },
+    {
+     "w": "pays",
+     "t": 23.37,
+     "end": 23.68
+    },
+    {
+     "w": "the",
+     "t": 23.68,
+     "end": 23.92
+    },
+    {
+     "w": "same",
+     "t": 23.92,
+     "end": 24.24
+    },
+    {
+     "w": "as",
+     "t": 24.24,
+     "end": 24.44
+    },
+    {
+     "w": "the",
+     "t": 24.44,
+     "end": 24.64
+    },
+    {
+     "w": "biggest",
+     "t": 24.64,
+     "end": 25.08
+    },
+    {
+     "w": "fan.",
+     "t": 25.08,
+     "end": 25.47
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "text": "So what does ESPN take from every home?",
+   "start": 25.55,
+   "end": 27.98,
+   "words": [
+    {
+     "w": "So",
+     "t": 25.55,
+     "end": 25.79
+    },
+    {
+     "w": "what",
+     "t": 25.79,
+     "end": 25.95
+    },
+    {
+     "w": "does",
+     "t": 25.95,
+     "end": 26.19
+    },
+    {
+     "w": "ESPN",
+     "t": 26.19,
+     "end": 27.03
+    },
+    {
+     "w": "take",
+     "t": 27.03,
+     "end": 27.23
+    },
+    {
+     "w": "from",
+     "t": 27.23,
+     "end": 27.39
+    },
+    {
+     "w": "every",
+     "t": 27.39,
+     "end": 27.67
+    },
+    {
+     "w": "home?",
+     "t": 27.67,
+     "end": 27.98
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "An estimated $10.79 a month. About $130 a year.",
+   "start": 28.06,
+   "end": 32.7,
+   "words": [
+    {
+     "w": "An",
+     "t": 28.06,
+     "end": 28.22
+    },
+    {
+     "w": "estimated",
+     "t": 28.22,
+     "end": 29.22
+    },
+    {
+     "w": "$10.79",
+     "t": 29.22,
+     "end": 30.22
+    },
+    {
+     "w": "a",
+     "t": 30.22,
+     "end": 30.38
+    },
+    {
+     "w": "month.",
+     "t": 30.38,
+     "end": 30.97
+    },
+    {
+     "w": "About",
+     "t": 30.97,
+     "end": 31.59
+    },
+    {
+     "w": "$130",
+     "t": 31.59,
+     "end": 32.21
+    },
+    {
+     "w": "a",
+     "t": 32.21,
+     "end": 32.37
+    },
+    {
+     "w": "year.",
+     "t": 32.37,
+     "end": 32.7
+    }
+   ]
+  }
+ ]
+}
