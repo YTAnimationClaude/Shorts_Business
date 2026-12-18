@@ -1,0 +1,87 @@
+{
+  "title": "Michael Jackson bought the Beatles' songs for $47.5 million",
+  "series": "The Deal",
+  "idea": "michael-jackson-beatles-songs",
+  "headline": [
+    "MICHAEL JACKSON BOUGHT",
+    "THE BEATLES' SONGS"
+  ],
+  "reveal": "In 2016, Sony bought his estate's half for $750 million, almost 16 times what he paid.",
+  "status": "Fast flow (2026-12-06): built automatically from the Keep on the Idea Board (automatic keep by the daily round), 2026-12-18.",
+  "takes": 1,
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Michael Jackson bought the Beatles' songs for $47.5 million.",
+      "say": "Michael Jackson BOUGHT the Beatles' songs for forty-seven and a half MILLION dollars."
+    },
+    {
+      "id": "how",
+      "text": "Whoever owns a song's rights gets paid every time it's played, sold or used in an ad.",
+      "say": "Whoever OWNS a song's rights gets PAID every time it's played, sold or used in an ad."
+    },
+    {
+      "id": "tip",
+      "text": "Paul McCartney says he gave Jackson that tip.",
+      "say": "Paul McCARTNEY says he gave Jackson that tip."
+    },
+    {
+      "id": "sale",
+      "text": "In 1985, a catalog of about 4,000 songs went up for sale, with most of the Beatles' songs inside.",
+      "say": "In nineteen eighty-five, a catalog of about four THOUSAND songs went up for sale, with most of the BEATLES' songs inside."
+    },
+    {
+      "id": "won",
+      "text": "Jackson outbid everyone and won it.",
+      "say": "Jackson OUTBID everyone and won it."
+    },
+    {
+      "id": "sony",
+      "text": "Ten years later, he merged it with Sony's music publishing, half each.",
+      "say": "Ten years later, he merged it with SONY'S music publishing, HALF each."
+    },
+    {
+      "id": "estate",
+      "text": "Jackson died in 2009, and his half went to his estate.",
+      "say": "Jackson died in two thousand nine, and his half went to his ESTATE."
+    },
+    {
+      "id": "reveal",
+      "text": "In 2016, Sony bought his estate's half for $750 million, almost 16 times what he paid.",
+      "say": "In twenty sixteen, Sony bought his estate's half for seven hundred fifty MILLION dollars, almost SIXTEEN times what he paid.",
+      "gap": 0
+    }
+  ],
+  "careful": "The 2016 $750 million was for the estate's half of Sony/ATV, by then a company of far more than the Beatles songs (it had kept buying catalogs), so the voice never says the Beatles songs alone were worth it: 'Sony bought his estate's half' of the 50-50 company named in the beat before. The 1985 price is $47.5 million (Billboard, Mental Floss; some outlets give Sony's net $41.5 million). McCartney's tip is told as his own account ('Paul McCartney says'). McCartney is not said to have bid in 1985 (sources differ); 'outbid everyone' only. The $750 million and the 16 times are in no title, headline, description, thumbnail or on-screen text before the last beat: a '?' stands on the price tag until then. Names are plain text in the channel type; no logos, no likeness of Jackson or the Beatles, records and sheets are generic shapes.",
+  "sources": [
+    {
+      "claim": "In August 1985 Michael Jackson bought ATV Music, a catalog of about 4,000 songs including most of the Lennon-McCartney Beatles songs (through Northern Songs), for $47.5 million, outbidding other buyers.",
+      "url": "https://www.billboard.com/music/music-news/michael-jackson-beatles-catalog-timeline-7279313/",
+      "checked": "From the idea card (search results: Billboard and Mental Floss give $47.5 million; some outlets $41.5 million, Sony's net figure). Fast flow: not researched further."
+    },
+    {
+      "claim": "Paul McCartney has said he told Michael Jackson, while they worked together in the early 1980s, that music publishing was where the money was.",
+      "url": "https://en.wikipedia.org/wiki/Sony/ATV_Music_Publishing",
+      "checked": "From the session's knowledge (McCartney's own account in interviews); told as his account. Fast flow: not opened."
+    },
+    {
+      "claim": "In 1995 Jackson merged ATV with Sony's music publishing business to form Sony/ATV Music Publishing, a 50-50 joint venture.",
+      "url": "https://en.wikipedia.org/wiki/Sony/ATV_Music_Publishing",
+      "checked": "From the idea card's summary and the session's knowledge. Fast flow: not opened."
+    },
+    {
+      "claim": "Michael Jackson died on June 25, 2009; his half of Sony/ATV passed to his estate. In March 2016 Sony agreed to buy the estate's 50% stake for $750 million ($733 million plus distributions).",
+      "url": "https://www.npr.org/sections/thetwo-way/2016/03/15/470537451/sony-buys-michael-jacksons-stake-in-lucrative-music-catalog",
+      "checked": "From the idea card (NPR, March 15, 2016; 'checked': $733 million plus distributions, total $750 million). Fast flow: not researched further."
+    },
+    {
+      "claim": "A song's owner (its publisher) is paid royalties when the song is played (performance), sold or streamed (mechanical) and licensed for ads and films (sync).",
+      "url": "https://en.wikipedia.org/wiki/Music_publisher",
+      "checked": "General knowledge of how publishing royalties work. Fast flow: not opened."
+    }
+  ],
+  "notes": "Arithmetic: $750,000,000 / $47,500,000 = 15.79, said as 'almost 16 times'. 1985 + 10 = 1995 ('ten years later'). True scale on screen: the 1985 catalog is drawn as 4,000 song sheets (80 x 50 cells), about 250 of them gold for the Beatles' Lennon-McCartney songs (by most counts about 250; an estimate, no number on screen); the reveal bars are $47.5 million and $750 million in proportion (1 : 15.79). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands on the price tag until the reveal."
+}
