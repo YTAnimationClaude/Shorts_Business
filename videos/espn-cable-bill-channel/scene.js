@@ -1,11 +1,12 @@
-// One channel costs every cable home about $11 a month (Where Your Money Goes, idea espn-cable-bill-channel)
+// ESPN gets paid by every cable home, sports fan or not (Where Your Money Goes, idea espn-cable-bill-channel)
 // Every time comes from timing.json; nothing is hard-coded in seconds.
 //
-// The picture: one TV with a gold "?" on its screen is the mystery channel. A house is wired to it; the cable company
-// sits on the wire and Buck carries the fee from the house to the company to the channel. Then the TV joins a wall of
-// channels that each get a coin (under a dollar), steps out alone while ten $1 bills and 79 cents pile up under it,
-// the pile becomes twelve piles (a year), the TV switches off (nobody watching), comes back crowned, and on the last
-// word its screen reads the answer.
+// The picture: one TV with "ESPN" on its screen (plain text in the channel type, no logo). A house is wired to it; the
+// cable company sits on the wire and Buck carries the fee from the house to the company to the channel. Then the TV joins
+// a wall of channels that each get a coin (under a dollar), steps out alone and is crowned (no basic cable channel costs
+// more), switches off (the home that never watches) and on again (the biggest fan), a gold "$?" stands under it on the
+// question, and on the last line ten $1 bills and 79 cents pile up, then become twelve piles (a year). The amount is
+// never on screen before the last line.
 // Arithmetic (S&P Global Market Intelligence Kagan estimate, November 2025):
 //   $10.79 per home per month = 10 x $1 bills + 3 quarters + 4 pennies (drawn to that count)
 //   10.79 x 12 = $129.48 -> "about $130 a year" (12 piles of the same pile)
@@ -33,22 +34,22 @@ module.exports = ({ timing, bare = false }) => {
   const we = (id, re, nth = 0) => { const ws = B[id].words.filter((w) => re.test(w.w)); const w = ws[nth] || ws[ws.length - 1]; return w ? w.end : B[id].end; };
   const chunks = chunkWords(timing), D = timing.duration;
   const T = {
-    one0: wt("hook", /^One/i), costs: wt("hook", /costs/), home0: wt("hook", /home/), n11: wt("hook", /\$11/), month0: wt("hook", /month/),
+    one0: wt("hook", /ESPN/), paid: wt("hook", /paid/), home0: wt("hook", /home/), fan0: wt("hook", /fan/), not0: wt("hook", /not/),
     how: B.how.start, cable: wt("how", /cable/), pays: wt("how", /pays/), owner: wt("how", /owner/), fee: wt("how", /fee/), every: wt("how", /every/), puts: wt("how", /puts/), bill: wt("how", /bill/),
     most: B.most.start, mostW: wt("most", /Most/), dollar: wt("most", /dollar/),
     small: B.small.start, cooking: wt("small", /cooking/), cartoon: wt("small", /cartoon/), movie: wt("small", /movie/), change: wt("small", /small/),
-    one: B.one.start, oneW: wt("one", /^one/), est: wt("one", /estimated/), n1079: wt("one", /\$10/), n1079e: we("one", /\$10/), everyM: wt("one", /month/),
-    year: B.year.start, n130: wt("year", /\$130/), yearW: wt("year", /year/), nobody: wt("year", /nobody/), watches: wt("year", /watches/),
-    top: B.top.start, more: wt("top", /more/),
-    reveal: B.reveal.start, sports: wt("reveal", /sports/), espn: wt("reveal", /ESPN/),
+    oneW: B.top.start, top: B.top.start, more: wt("top", /more/),
+    nobody: wt("nobody", /never/), biggest: wt("nobody", /biggest/),
+    ask: B.ask.start, take: wt("ask", /take/),
+    reveal: B.reveal.start, est: wt("reveal", /estimated/), n1079: wt("reveal", /\$10/), n1079e: we("reveal", /\$10/), n130: wt("reveal", /\$130/), yearW: wt("reveal", /year/),
   };
   const bump = (t, t0, d = 0.4) => (t < t0 ? 0 : (1 - clamp((t - t0) / d)) ** 2);
 
   // ---------- where the mystery TV is: [x, y, scale] by beat ----------
   const tvKeys = [
     [-1, 540, 770, 1], [T.how - 0.1, 540, 770, 1], [T.how + 0.5, 860, 890, 0.5], [T.most - 0.1, 860, 890, 0.5],
-    [T.most + 0.45, GX[1], GY[1], TILE_S], [T.oneW - 0.05, GX[1], GY[1], TILE_S], [T.oneW + 0.6, 540, 640, 0.82],
-    [T.top - 0.05, 540, 640, 0.82], [T.top + 0.55, 540, 785, 0.95], [T.reveal - 0.05, 540, 785, 0.95], [T.reveal + 0.8, 540, 880, 1.12], [D + 5, 540, 880, 1.12],
+    [T.most + 0.45, GX[1], GY[1], TILE_S], [T.top - 0.05, GX[1], GY[1], TILE_S], [T.top + 0.6, 540, 760, 0.95],
+    [T.ask - 0.05, 540, 760, 0.95], [T.ask + 0.5, 540, 660, 0.8], [D + 5, 540, 660, 0.8],
   ];
   function tvAt(t) {
     let i = 0; while (i < tvKeys.length - 2 && t >= tvKeys[i + 1][0]) i++;
@@ -150,25 +151,25 @@ module.exports = ({ timing, bare = false }) => {
     const hop = (t0, h = 40) => h * Math.sin(Math.PI * clamp((t - t0) / 0.45));
     const stops = [
       { t: -1, p: [930, 1240] }, { t: T.how - 0.1, p: [190, 1060] }, { t: T.pays - 0.1, p: [CO[0], 1060] }, { t: T.fee - 0.15, p: [870, 1060] },
-      { t: T.most + 0.1, p: [150, 1330] }, { t: T.oneW + 0.1, p: [165, 1150] }, { t: T.top, p: [540, 1335] }, { t: T.reveal + 0.2, p: [190, 1330] },
+      { t: T.most + 0.1, p: [150, 1330] }, { t: T.top + 0.1, p: [915, 930] }, { t: T.ask - 0.05, p: [880, 1290] }, { t: T.reveal + 0.05, p: [880, 800] },
     ];
     let i = 0; for (let j = 1; j < stops.length; j++) if (t >= stops[j].t) i = j;
     let x, y, run = false, flip = false;
     if (i === 0) { const k = tw(t, 0, 0.9, ease.easeCubicOut); x = lerp(1200, stops[0].p[0], k); y = stops[0].p[1]; run = k < 1; flip = true; }
     else { const a = stops[i - 1].p, b = stops[i].p, k = tw(t, stops[i].t, stops[i].t + 0.55); x = lerp(a[0], b[0], k); y = lerp(a[1], b[1], k) - 60 * Math.sin(Math.PI * k); run = k > 0 && k < 1; flip = b[0] < a[0]; }
-    y -= hop(T.one0, 40) + hop(T.n11, 34) + hop(T.dollar, 30) + hop(T.change, 30) + hop(T.n1079, 40) + hop(T.n130, 40) + hop(T.more, 40) + hop(T.espn, 60);
+    y -= hop(T.one0, 40) + hop(T.paid, 34) + hop(T.dollar, 30) + hop(T.change, 30) + hop(T.n1079, 40) + hop(T.n130, 40) + hop(T.more, 40) + hop(T.take, 50);
     let look = [tv[0] - x > 0 ? 0.8 : -0.8, tv[1] - y > 0 ? 0.4 : -0.6]; if (flip) look = [-look[0], look[1]];
     drawBuck(ctx, x, y, { s: 0.26, t, run, look, flip });
   }
 
   function draw(ctx, t) {
-    const shake = bump(t, T.espn, 0.45), sx = Math.sin(t * 90) * 12 * shake, sy = Math.cos(t * 70) * 9 * shake;
-    const beatsPunch = bump(t, T.one0, 0.45) + bump(t, T.n11, 0.4) + bump(t, T.dollar, 0.4) + bump(t, T.n1079, 0.45) + bump(t, T.n130, 0.45) + bump(t, T.more, 0.45);
-    const z = 1 + 0.016 * Math.sin(t * 0.7) + 0.035 * (1 - tw(t, 0, 1.4, ease.easeCubicOut)) + 0.025 * beatsPunch + 0.06 * bump(t, T.espn, 0.5) + 0.04 * win(t, T.reveal, D + 1, 0.7, 0.3);
+    const shake = bump(t, T.n1079, 0.45), sx = Math.sin(t * 90) * 12 * shake, sy = Math.cos(t * 70) * 9 * shake;
+    const beatsPunch = bump(t, T.one0, 0.45) + bump(t, T.paid, 0.4) + bump(t, T.dollar, 0.4) + bump(t, T.n1079, 0.45) + bump(t, T.n130, 0.45) + bump(t, T.more, 0.45);
+    const z = 1 + 0.016 * Math.sin(t * 0.7) + 0.035 * (1 - tw(t, 0, 1.4, ease.easeCubicOut)) + 0.025 * beatsPunch + 0.06 * bump(t, T.n1079, 0.5) + 0.04 * win(t, T.reveal, D + 1, 0.7, 0.3);
     background(ctx, t);
     ctx.save(); ctx.translate(540 + sx, 960 + sy); ctx.scale(z, z); ctx.translate(-540, -960);
 
-    if (!bare) headline(ctx, "ONE CHANNEL COSTS", "$11 A MONTH", 1, { k2: 1 + 0.08 * bump(t, T.n11) });
+    if (!bare) headline(ctx, "ESPN GETS PAID", "BY EVERY CABLE HOME", 1, { k2: 1 + 0.08 * bump(t, T.home0) });
 
     const tv = tvAt(t);
     const float = Math.sin(t * 1.4) * 5;
@@ -212,20 +213,16 @@ module.exports = ({ timing, bare = false }) => {
 
     // ----- the wall of channels -----
     const wallIn = (i) => pop(t, T.mostW - 0.1 + 0.05 * i, 0.35);
-    const wallOut = tw(t, T.oneW - 0.05, T.oneW + 0.45, ease.easeCubicIn);
-    const rowBack = tw(t, T.top - 0.05, T.top + 0.5); // the others come back small under the crowned TV
+    const rowBack = tw(t, T.top - 0.05, T.top + 0.55); // the others shrink into a small row under the crowned TV
     const named = { chef: T.cooking, cartoon: T.cartoon, film: T.movie };
     TILES.forEach((tl, i) => {
       if (tl.k === "mystery") return;
       const n = i > 4 ? i - 1 : i;
       let x = GX[tl.c], y = GY[tl.r], s = TILE_S * wallIn(i), a = 1;
       if (t < T.mostW - 0.1) return;
-      if (t >= T.oneW - 0.05 && t < T.top - 0.05) { // flung out to the sides
-        const dx = x - 540, dy = y - GY[1]; x += dx * 1.6 * wallOut; y += dy * 1.6 * wallOut + 300 * wallOut; a = 1 - clamp(wallOut * 1.8);
-      }
-      if (t >= T.top - 0.05) { // a small row under the TV
+      if (t >= T.top - 0.05) { // a small row under the TV, gone before the question
         const rx = 120 + n * 120, ry = 1190;
-        x = rx; y = lerp(1700, ry, rowBack); s = 0.2; a = 0.75 * rowBack * (1 - tw(t, T.reveal, T.reveal + 0.5));
+        x = lerp(x, rx, rowBack); y = lerp(y, ry, rowBack); s = lerp(TILE_S, 0.2, rowBack); a = (1 - 0.25 * rowBack) * (1 - tw(t, T.ask - 0.15, T.ask + 0.3));
       }
       if (a <= 0 || s <= 0) return;
       const hi = named[tl.k] ? bump(t, named[tl.k] - 0.05, 0.6) : 0;
@@ -233,14 +230,14 @@ module.exports = ({ timing, bare = false }) => {
       tvSet(ctx, { glow: hi > 0.05 ? tl.glow : null, screen: tileScreen(tl.k, tl.glow, t, hi) });
       ctx.restore();
       // under a dollar: each channel gets one coin, on "dollar"; they jingle on "small change"
-      if (t < T.oneW - 0.05) {
+      if (t < T.top - 0.05) {
         const ck = pop(t, T.dollar - 0.12 + 0.03 * n, 0.3), jig = bump(t, T.change - 0.05 + 0.03 * n, 0.4);
         coin(ctx, x + 112, y - 80 - 26 * jig, 30, C.gold, ck * a * (1 + 0.2 * jig));
       }
     });
 
     // ----- the month's money, then the year's -----
-    const pileA = win(t, T.est - 0.2, T.top + 0.3, 0.2, 0.3);
+    const pileA = win(t, T.est - 0.2, D + 1, 0.2, 0.3);
     const split = tw(t, T.n130 - 0.15, T.n130 + 0.5);
     if (pileA > 0) {
       const n = 17 * tw(t, T.est - 0.05, T.n1079e + 0.1, (x) => x);
@@ -253,32 +250,31 @@ module.exports = ({ timing, bare = false }) => {
       }
       ctx.restore();
       // the amount: counts up with the bills, then becomes the year
-      const mA = win(t, T.est - 0.1, T.n130 - 0.05, 0.2, 0.15), yA = win(t, T.n130 - 0.1, T.top + 0.1, 0.15, 0.3);
+      const mA = win(t, T.est - 0.1, T.n130 - 0.05, 0.2, 0.15), yA = win(t, T.n130 - 0.1, D + 1, 0.15, 0.3);
       if (mA > 0) { const v = 10.79 * tw(t, T.est - 0.05, T.n1079e + 0.1, ease.easeCubicOut); const kk = 0.8 + 0.2 * pop(t, T.est - 0.1, 0.3) + 0.1 * bump(t, T.n1079, 0.4);
         ctx.save(); ctx.translate(540, 1300); ctx.scale(kk, kk); text(ctx, `$${v.toFixed(2)}`, 0, 0, { font: FONT, size: 120, fill: C.white, alpha: mA, stroke: C.ink, sw: 18 }); ctx.restore(); }
       if (yA > 0) { const kk = 0.75 + 0.25 * pop(t, T.n130 - 0.1, 0.3);
         ctx.save(); ctx.translate(540, 1300); ctx.scale(kk, kk); text(ctx, "$130 A YEAR", 0, 0, { font: FONT, size: 110, fill: C.green, alpha: yA, stroke: C.ink, sw: 18 }); ctx.restore(); }
     }
 
-    // ----- the mystery TV: "?" on its screen until the last word -----
-    const off = tw(t, T.nobody - 0.05, T.nobody + 0.3) * (1 - tw(t, T.top - 0.1, T.top + 0.2));
+    // ----- "$?": where the amount will appear, from the question until the last line -----
+    const qA = win(t, T.take - 0.15, T.est - 0.05, 0.25, 0.12);
+    if (qA > 0) { const kk = (0.6 + 0.4 * pop(t, T.take - 0.15, 0.35)) * (1 + 0.05 * Math.sin(t * 5));
+      ctx.save(); ctx.translate(540, 1300); ctx.scale(kk, kk); text(ctx, "$?", 0, 0, { font: FONT, size: 170, fill: C.gold, alpha: qA, stroke: C.ink, sw: 18 }); ctx.restore(); }
+
+    // ----- the ESPN TV: off for the home that never watches, on again for the biggest fan -----
+    const off = tw(t, T.nobody - 0.05, T.nobody + 0.3) * (1 - tw(t, T.biggest - 0.1, T.biggest + 0.2));
     const on = 1 - off;
-    const revealed = t >= T.espn - 0.02;
-    const glowK = win(t, T.oneW - 0.1, T.nobody, 0.3, 0.2) + win(t, T.top, D + 1, 0.3, 0.2);
-    const tvS = tv[2] * (1 + 0.06 * bump(t, T.one0, 0.45) + 0.05 * bump(t, T.oneW, 0.45) + 0.06 * bump(t, T.espn, 0.5)) * (t < 0.05 ? 1 : 1 + 0.08 * (1 - tw(t, 0, 0.8, ease.easeCubicOut)));
+    const glowK = win(t, T.top - 0.1, T.nobody, 0.3, 0.2) + win(t, T.biggest, D + 1, 0.3, 0.2);
+    const tvS = tv[2] * (1 + 0.06 * bump(t, T.one0, 0.45) + 0.05 * bump(t, T.top, 0.45) + 0.06 * bump(t, T.take, 0.5)) * (t < 0.05 ? 1 : 1 + 0.08 * (1 - tw(t, 0, 0.8, ease.easeCubicOut)));
     ctx.save(); ctx.translate(tv[0], tv[1] + float); ctx.scale(tvS, tvS);
     tvSet(ctx, {
       glow: glowK > 0.05 ? `rgba(255,197,61,${(0.5 + 0.3 * Math.sin(t * 5)) * clamp(glowK)})` : null, on,
       screen: (c, sw, sh) => {
-        if (!revealed) {
-          const qs = (1 + 0.06 * Math.sin(t * 5)) * (1 + 0.25 * bump(t, T.one0, 0.45) + 0.2 * bump(t, T.sports, 0.5));
-          text(c, "?", 0, 8, { font: FONT, size: 250 * qs, fill: C.gold, stroke: C.ink, sw: 18 });
-        } else {
-          const fl = 1 - clamp((t - T.espn) / 0.25);
-          c.fillStyle = C.white; c.globalAlpha = fl; c.fillRect(-sw / 2, -sh / 2, sw, sh); c.globalAlpha = 1;
-          const k = 0.7 + 0.3 * pop(t, T.espn - 0.02, 0.3);
-          c.save(); c.scale(k, k); text(c, "ESPN", 0, 8, { font: FONT, size: 160, fill: C.gold, stroke: C.ink, sw: 18 }); c.restore();
-        }
+        const fl = 1 - clamp((t - T.biggest) / 0.25); // a flash as it comes back on
+        if (t >= T.biggest) { c.fillStyle = C.white; c.globalAlpha = fl; c.fillRect(-sw / 2, -sh / 2, sw, sh); c.globalAlpha = 1; }
+        const k = (1 + 0.04 * Math.sin(t * 3)) * (1 + 0.2 * bump(t, T.one0, 0.45) + 0.12 * bump(t, T.fan0, 0.45) + 0.15 * bump(t, T.take, 0.5));
+        c.save(); c.scale(k, k); text(c, "ESPN", 0, 8, { font: FONT, size: 150, fill: C.gold, stroke: C.ink, sw: 18 }); c.restore();
       },
     });
     // the crown: no channel on basic cable costs more
@@ -300,14 +296,15 @@ module.exports = ({ timing, bare = false }) => {
   }
 
   const sfx = [
-    { t: 0.02, type: "whoosh", dur: 0.6 }, { t: T.one0, type: "thud" }, { t: T.home0 - 0.1, type: "pop" }, { t: T.n11, type: "pop" },
+    { t: 0.02, type: "whoosh", dur: 0.6 }, { t: T.one0, type: "thud" }, { t: T.home0 - 0.1, type: "pop" }, { t: T.fan0, type: "pop" },
     { t: T.how - 0.1, type: "whoosh", dur: 0.5 }, { t: T.cable - 0.1, type: "pop" }, { t: T.pays - 0.05, type: "swish" }, { t: T.fee - 0.1, type: "swish" }, { t: T.bill - 0.15, type: "pop" },
     { t: T.most - 0.05, type: "whoosh", dur: 0.5 }, ...[0, 1, 2, 3, 4, 5, 6, 7].map((n) => ({ t: T.dollar - 0.12 + 0.03 * n, type: "pop" })).filter((e, i) => i % 2 === 0),
     { t: T.cooking - 0.05, type: "pop" }, { t: T.cartoon - 0.05, type: "pop" }, { t: T.movie - 0.05, type: "pop" }, { t: T.change - 0.05, type: "swish" },
-    { t: T.oneW - 0.05, type: "whoosh", dur: 0.5 }, { t: T.est - 0.05, type: "rise", dur: Math.max(0.4, T.n1079e - T.est) }, { t: T.n1079, type: "thud" },
-    { t: T.n130 - 0.15, type: "swish" }, { t: T.n130, type: "thud" }, { t: T.nobody - 0.05, type: "swish" },
-    { t: T.top - 0.1, type: "whoosh", dur: 0.4 }, { t: T.more + 0.05, type: "thud" },
-    { t: T.reveal, type: "rise", dur: Math.max(0.5, T.espn - T.reveal - 0.1) }, { t: T.espn - 0.02, type: "thud" },
+    { t: T.top - 0.1, type: "whoosh", dur: 0.5 }, { t: T.more + 0.05, type: "thud" },
+    { t: T.nobody - 0.05, type: "swish" }, { t: T.biggest - 0.05, type: "pop" },
+    { t: T.take - 0.15, type: "pop" },
+    { t: T.est - 0.05, type: "rise", dur: Math.max(0.4, T.n1079e - T.est) }, { t: T.n1079, type: "thud" },
+    { t: T.n130 - 0.15, type: "swish" }, { t: T.n130, type: "thud" },
   ];
   return { width: W, height: H, fps: 30, duration: D, draw, sfx };
 };
