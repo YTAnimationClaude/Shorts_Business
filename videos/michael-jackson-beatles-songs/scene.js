@@ -256,7 +256,7 @@ module.exports = ({ timing }) => {
       const punch = 1 + 0.06 * (bump(t, T.bought, 0.35) + bump(t, T.beatles, 0.4));
       crate(ctx, cx, cy, cs * punch, cr, { t });
       const k = pop(t, T.p475 - 0.3, 0.3) * (1 + 0.12 * bump(t, T.million0, 0.4)) * (1 - tw(t, T.how - 0.2, T.how + 0.1));
-      tag(ctx, 540, 1215, "$47.5 MILLION", k, [cx + 150 * cs, cy + 140 * cs], t, { size: 92 });
+      tag(ctx, 560, 1185, "$47.5 MILLION", k, [cx + 150 * cs, cy + 140 * cs], t, { size: 92 });
     }
 
     // ===== how: one record, owned; radio / bag / TV pay into it =====
@@ -289,8 +289,8 @@ module.exports = ({ timing }) => {
       const a = win(t, T.tip - 0.2, T.sale + 0.25, 0.25, 0.3);
       ctx.save(); ctx.globalAlpha = a;
       const kM = pop(t, T.paul - 0.1, 0.3), kJ = pop(t, T.jackson1 - 0.15, 0.3);
-      nameCard(ctx, "McCARTNEY", lerp(-300, 300, tw(t, T.tip - 0.2, T.tip + 0.2, out)), 1110, kM * (1 + 0.08 * bump(t, T.mcc, 0.4)), -0.04, 70);
-      nameCard(ctx, "JACKSON", 790, 1250, kJ * (1 + 0.1 * bump(t, T.tipw, 0.4)), 0.04, 70);
+      nameCard(ctx, "McCARTNEY", lerp(-300, 340, tw(t, T.tip - 0.2, T.tip + 0.2, out)), 1100, kM * (1 + 0.08 * bump(t, T.mcc, 0.4)), -0.04, 60);
+      nameCard(ctx, "JACKSON", 790, 1265, kJ * (1 + 0.1 * bump(t, T.tipw, 0.4)), 0.04, 60);
       // the bubble travels from McCartney toward Jackson
       const kb = pop(t, T.mcc + 0.05, 0.3), mv = tw(t, T.gave - 0.05, T.tipw + 0.05);
       bubble(ctx, lerp(420, 620, mv), lerp(820, 820, mv), kb * (1 + 0.08 * bump(t, T.tipw, 0.4)), [lerp(-60, 60, mv), lerp(250, 300, mv)]);

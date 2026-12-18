@@ -1,6 +1,8 @@
 # Michael Jackson bought the Beatles' songs for $47.5 million
 
-Series: The Deal. Fast flow (2026-12-06): made automatically from the Keep on the Idea Board (automatic keep by the daily round, 2026-12-18); one ElevenLabs take (Brian, `eleven_v4`) paid by that Keep.
+Series: The Deal. Fast flow (2026-12-06): made automatically from the Keep on the Idea Board (automatic keep by the daily round, 2026-12-18); one ElevenLabs take (Brian, `eleven_v4`, history id `UA4IaKje7eZjzWHFtTTm`) paid by that Keep. Final: 36.1 s, 110 spoken words at 184 words per minute (natural 161; pauses trimmed and one x1.04 tempo step), -14.0 LUFS, first word at 0.1 s, the video ends 0.16 s after the last sound ("paid").
+
+ElevenLabs estimate: 639 characters, about 290 credits at the measured 0.45 credits per character (one take). Rebuild for free with `pipeline/build.sh videos/michael-jackson-beatles-songs --no-tts`, or from the history with `HISTORY_ID=UA4IaKje7eZjzWHFtTTm`. Do not generate it again.
 
 ## Title
 - **Michael Jackson bought the Beatles' songs for $47.5 million** (the first spoken line; the headline on screen says "MICHAEL JACKSON BOUGHT / THE BEATLES' SONGS" and the price tag "$47.5 MILLION")
