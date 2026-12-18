@@ -22,8 +22,8 @@ g.save(); g.translate(540, 1240); g.scale(z, z); g.translate(-540, -930); g.draw
 g.fillStyle = "rgba(3,16,11,.94)"; g.fillRect(0, 150, W, 430);
 g.fillStyle = C.gold; g.fillRect(0, 150, W, 12); g.fillRect(0, 568, W, 12);
 const fit = (s, size) => Math.min(size, size * 990 / measure(g, s, FONT, size));
-text(g, "YOUR $40 ORDER", 540, 290, { font: FONT, size: fit("YOUR $40 ORDER", 150), fill: C.white, stroke: C.ink, sw: 14 });
-text(g, "DOORDASH KEEPS ?", 540, 450, { font: FONT, size: fit("DOORDASH KEEPS ?", 150), fill: C.gold, stroke: C.ink, sw: 16 });
+text(g, "DOORDASH KEEPS", 540, 290, { font: FONT, size: fit("DOORDASH KEEPS", 150), fill: C.white, stroke: C.ink, sw: 14 });
+text(g, "HOW MUCH OF $40?", 540, 450, { font: FONT, size: fit("HOW MUCH OF $40?", 150), fill: C.gold, stroke: C.ink, sw: 16 });
 const out = path.join(__dirname, "thumbnail.jpg");
 fs.writeFileSync(out, c.toBuffer("image/jpeg", 90));
 console.log(out, (fs.statSync(out).size / 1e6).toFixed(2) + " MB");

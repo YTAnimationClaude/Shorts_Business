@@ -1,4 +1,4 @@
-// How much of your $40 DoorDash order does DoorDash keep? (Where Your Money Goes, idea doordash-keeps-of-order)
+// DoorDash keeps how much of your $40 order? (Where Your Money Goes, idea doordash-keeps-of-order)
 // Every time comes from timing.json; nothing is hard-coded in seconds.
 //
 // The picture: one street, and the camera follows Buck (your money) along it, one stop at a time:
@@ -197,7 +197,7 @@ module.exports = ({ timing, bare = false }) => {
 
     // ----- headline: the "?" is answered only when the narrator says it -----
     const solved = t >= T.n5 - 0.02;
-    if (!bare) headline(ctx, "YOUR $40 DOORDASH ORDER", solved ? "KEEPS JUST OVER $5" : "DOORDASH KEEPS ?", 1, { k2: 1 + 0.08 * bump(t, T.keep0) + 0.08 * bump(t, T.n5, 0.5) });
+    if (!bare) headline(ctx, "DOORDASH KEEPS", solved ? "JUST OVER $5" : "HOW MUCH OF $40?", 1, { k2: 1 + 0.08 * bump(t, T.keep0) + 0.08 * bump(t, T.n5, 0.5) });
 
     if (sa > 0) {
       ctx.save(); ctx.globalAlpha = sa;

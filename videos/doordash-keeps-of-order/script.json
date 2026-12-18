@@ -1,10 +1,10 @@
 {
-  "title": "How much of your $40 DoorDash order does DoorDash keep?",
+  "title": "DoorDash keeps how much of your $40 order?",
   "series": "Where Your Money Goes",
   "idea": "doordash-keeps-of-order",
   "headline": [
-    "YOUR $40 DOORDASH ORDER",
-    "DOORDASH KEEPS ?"
+    "DOORDASH KEEPS",
+    "HOW MUCH OF $40?"
   ],
   "reveal": "DoorDash keeps just over $5 of the $40 (its 2025 net revenue margin, about 13.4% of the money spent in its marketplace; 13.1% to 13.8% by quarter). It is the last thing said and the video ends on it.",
   "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
@@ -14,8 +14,8 @@
   "beats": [
     {
       "id": "hook",
-      "text": "How much of your $40 DoorDash order does DoorDash keep?",
-      "say": "How much of your forty-dollar DoorDash order does DoorDash KEEP?"
+      "text": "DoorDash keeps how much of your $40 order?",
+      "say": "DoorDash KEEPS how much of your forty-dollar order?"
     },
     {
       "id": "checkout",
@@ -61,7 +61,7 @@
     "picture": "the $40 is drawn as 40 one-dollar bills; DoorDash's part lights up 5 whole bills and 0.36 of the sixth (5.36 / 40 = 13.4%, true scale)"
   },
   "careful": "Revenue is not profit: the video says DoorDash 'keeps' it (as DoorDash's own net revenue margin describes it: what is left after paying restaurants and Dashers) and says right before the reveal that this money still pays for the app, the ads and the staff; it never says 'profit'. The whole tip goes to the Dasher (said). The restaurant, Dasher and tax amounts are not known for one order, so they are shown as who gets paid, never as amounts. GOV includes Deliveroo from late 2025 (not US); the margin is DoorDash's company-wide figure. The $5 must not appear in the title, headline, description, thumbnail or on screen before the last beat.",
-  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: Q4 2025 Marketplace GOV $29.7 billion, revenue $4.0 billion, net revenue margin 13.3%; 2025 quarterly margins 13.1%, 13.5%, 13.8%, 13.3%; full year about 13.4%, computed by summing quarters), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. 'The biggest part goes to the restaurant' is from how DoorDash's marketplace works (the restaurant is paid the food subtotal minus its commission, typically 15% to 30%), as known to this session; no amount is claimed. DoorDash is named as plain text; the app, phone, scooter and buildings are generic shapes (no logo, no brand red). On screen: no source line, no small print; the $5 appears only in the last beat.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: Q4 2025 Marketplace GOV $29.7 billion, revenue $4.0 billion, net revenue margin 13.3%; 2025 quarterly margins 13.1%, 13.5%, 13.8%, 13.3%; full year about 13.4%, computed by summing quarters), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. 'The biggest part goes to the restaurant' is from how DoorDash's marketplace works (the restaurant is paid the food subtotal minus its commission, typically 15% to 30%), as known to this session; no amount is claimed. DoorDash is named as plain text; the app, phone, scooter and buildings are generic shapes (no logo, no brand red). On screen: no source line, no small print; the $5 appears only in the last beat. Title and hook rewritten on 2026-12-18 to open on the brand (learn, 2026-12-18: the household name in the first three words); the earlier hook was 'How much of your $40 DoorDash order does DoorDash keep?'.",
   "sources": [
     {
       "claim": "DoorDash 2025: Q4 Marketplace GOV $29.7 billion, revenue $4.0 billion, net revenue margin 13.3%; net revenue margin by quarter 13.1%, 13.5%, 13.8%, 13.3%; full-year GOV up 27% (Deliveroo included from late 2025).",
@@ -73,10 +73,5 @@
       "url": "https://ir.doordash.com/financials/sec-filings/default.aspx",
       "checked": "From the definitions in DoorDash's filings and its published Dasher-pay policy as known to this session (fast flow, no web check)."
     }
-  ],
-  "engine": "elevenlabs",
-  "voice": "Brian",
-  "voice_id": "nPczCjzI2devNBz1zQrb",
-  "model": "eleven_v4",
-  "takes": 1
+  ]
 }
