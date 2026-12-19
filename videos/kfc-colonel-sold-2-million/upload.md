@@ -1,6 +1,8 @@
 # Colonel Sanders sold Kentucky Fried Chicken for $2 million
 
-Series: The Deal. Fast flow (2026-12-06): made automatically from the Keep on the Idea Board (automatic keep by the daily round, 2026-12-19); one ElevenLabs take (Brian, `eleven_v4`) paid by that Keep. FINAL_LINE
+Series: The Deal. Fast flow (2026-12-06): made automatically from the Keep on the Idea Board (automatic keep by the daily round, 2026-12-19); one ElevenLabs take (Brian, `eleven_v4`) paid by that Keep. History id `7jia7RijQ77kbsuVS175`. Final: 37.2 s, 112 spoken words at 182 words per minute (natural 162; pauses trimmed, no tempo change), -14.2 LUFS, first word at 0.1 s, the video ends 0.16 s after the last sound ("paid").
+
+ElevenLabs: 663 characters, about 300 credits at the measured 0.45 credits per character (one take). Rebuild for free with `pipeline/build.sh videos/kfc-colonel-sold-2-million --no-tts`, or from the history with `HISTORY_ID=7jia7RijQ77kbsuVS175`. Do not generate it again.
 
 ## Title
 - **Colonel Sanders sold Kentucky Fried Chicken for $2 million** (the first spoken line; the headline on screen says "COLONEL SANDERS SOLD / KENTUCKY FRIED CHICKEN" and the price tag "$2 MILLION")
