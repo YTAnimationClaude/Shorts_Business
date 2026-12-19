@@ -8,8 +8,15 @@
   ],
   "reveal": "In 2025 Reality Labs, the metaverse business Meta is named after, lost $19.2 billion; the ad money from Meta's apps paid for it.",
   "status": "Fast flow (automatic Keep on the Idea Board, 2026-12-19): one ElevenLabs take, then scheduled.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice_note": "Channel voice: Brian (ElevenLabs, eleven_v4), one take paid by the Keep. After the take, build only with --no-tts; rebuild free from history_id.",
+  "takes": 1,
+  "history_id": "uVP9dqKx7Rq7e9210czS",
   "target_wpm": 184,
   "lead_in": 0.1,
+  "tail": 0.08,
   "beats": [
     {
       "id": "hook",
