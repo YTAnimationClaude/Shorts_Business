@@ -1,0 +1,76 @@
+{
+  "title": "Meta is named after a business that loses billions",
+  "series": "The Real Business",
+  "idea": "meta-metaverse-losses (Idea Board)",
+  "headline": [
+    "META IS NAMED AFTER",
+    "A MONEY PIT"
+  ],
+  "reveal": "In 2025 Reality Labs, the metaverse business Meta is named after, lost $19.2 billion; the ad money from Meta's apps paid for it.",
+  "status": "Fast flow (automatic Keep on the Idea Board, 2026-12-19): one ElevenLabs take, then scheduled.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Meta is named after a business that loses billions every year.",
+      "say": "META is named after a business that LOSES billions every year."
+    },
+    {
+      "id": "rename",
+      "text": "In 2021, Facebook changed its name to Meta, for the metaverse.",
+      "say": "In twenty twenty-one, Facebook changed its name to Meta, for the METAVERSE."
+    },
+    {
+      "id": "labs",
+      "text": "That business is Reality Labs: VR headsets, smart glasses and virtual worlds.",
+      "say": "That business is Reality Labs: V R headsets, smart glasses and virtual worlds."
+    },
+    {
+      "id": "apart",
+      "text": "Meta reports it apart from its apps: Facebook, Instagram and WhatsApp.",
+      "say": "Meta reports it APART from its apps: Facebook, Instagram and WhatsApp."
+    },
+    {
+      "id": "profit",
+      "text": "Those apps sell ads, and in 2025 Meta still made $83 billion in operating profit.",
+      "say": "Those apps sell ADS, and in twenty twenty-five Meta still made eighty-three BILLION dollars in operating profit."
+    },
+    {
+      "id": "after",
+      "text": "That's after the ad money paid all of the metaverse's bills.",
+      "say": "That's AFTER the ad money paid ALL of the metaverse's bills."
+    },
+    {
+      "id": "prior",
+      "text": "In 2024, Reality Labs lost $17.7 billion.",
+      "say": "In twenty twenty-four, Reality Labs lost seventeen point seven billion dollars."
+    },
+    {
+      "id": "reveal",
+      "text": "In 2025, the business Meta is named after lost $19.2 billion.",
+      "say": "In twenty twenty-five, the business Meta is named after lost NINETEEN point TWO BILLION dollars.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Meta Platforms, Fourth Quarter and Full Year 2025 Results: full-year revenue $200.97 billion, income from operations $83.3 billion -> 'Meta still made $83 billion in operating profit' (rounded down from $83.3B)",
+    "Reality Labs operating loss: 2025 $19.2 billion, 2024 $17.7 billion (segment results, as summarized on the idea card)",
+    "Arithmetic: Family of Apps operating income is about $83.3B + $19.2B = $102.5B; Reality Labs' loss is 19.2 / 102.5 = 18.7% of what the apps made. Loss growth 2024 -> 2025: 19.2 / 17.7 = +8.5%",
+    "Facebook Inc. renamed itself Meta Platforms on October 28, 2021, saying the name reflects its focus on building the metaverse"
+  ],
+  "careful": "Reality Labs makes the Quest VR headsets and the smart glasses; the Ray-Ban and Oakley ownership story is already a posted video, so no glasses brand is named. No predictions about the metaverse, no advice. 'Operating profit' is Meta's income from operations for all of 2025 (after Reality Labs' loss). The 2025 loss figure is said and shown only in the last line: never in the title, headline, description, tags or thumbnail. No logos: apps drawn as plain icons (a thumbs-up, a camera, a chat bubble), a plain VR headset and plain glasses.",
+  "sources": [
+    {
+      "claim": "Meta Reports Fourth Quarter and Full Year 2025 Results: full-year 2025 revenue $200.97 billion, income from operations $83.3 billion; Reality Labs segment operating loss $19.2 billion in 2025 and $17.7 billion in 2024; Family of Apps (Facebook, Instagram, Messenger, WhatsApp) earns its revenue almost entirely from advertising.",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+      "checked": "From the idea card (search summary of Meta's release and GamesBeat, 2026-12-06); fast flow, no further web check (ideas/AUTOMATION.md, build step 2). The arithmetic is computed here."
+    },
+    {
+      "claim": "Facebook changes its company name to Meta (October 28, 2021), named for the metaverse.",
+      "url": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/",
+      "checked": "Known public record; not re-checked on the web (fast flow)."
+    }
+  ],
+  "notes": "On screen (owner's instruction, 2026-11-22): no source line, no small print; sources only here. The profit column, the '?' block and the loss bars are drawn to scale (scene.js comments)."
+}
