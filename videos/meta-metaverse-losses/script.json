@@ -17,6 +17,9 @@
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
+  "max_pause": 0.12,
+  "keep_pause": 0.07,
+  "keep_sentence_pause": 0.14,
   "beats": [
     {
       "id": "hook",
