@@ -8,6 +8,10 @@
   ],
   "reveal": "In 1971, they sold it for $285 million, more than 140 times what they paid.",
   "status": "Fast flow (2026-12-06): built automatically from the Keep on the Idea Board (automatic keep by the daily round), 2026-12-19.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (history_id): rebuild from it for free.",
   "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
@@ -78,5 +82,6 @@
       "checked": "From the idea card (search results agree on $285 million; one outlier says $284 million). Fast flow: not researched further."
     }
   ],
-  "notes": "Arithmetic: $285,000,000 / $2,000,000 = 142.5, said as 'more than 140 times'. 1971 - 1964 = 7 years. Sanders born September 9, 1890; the sale closed in early 1964, so 73. True scale on screen: the 600 restaurants are drawn as 600 cells (30 x 20); the reveal bars are $2 million and $285 million in proportion (640 px and 4.5 px). The 'thousands more' restaurants are not counted on screen (no exact figure in the brief): they are shown as a spread of restaurant markers with no number. On screen (owner, 2026-11-22): no source line, no small print; the '?' stands on the price tag until the reveal."
+  "notes": "Arithmetic: $285,000,000 / $2,000,000 = 142.5, said as 'more than 140 times'. 1971 - 1964 = 7 years. Sanders born September 9, 1890; the sale closed in early 1964, so 73. True scale on screen: the 600 restaurants are drawn as 600 cells (30 x 20); the reveal bars are $2 million and $285 million in proportion (640 px and 4.5 px). The 'thousands more' restaurants are not counted on screen (no exact figure in the brief): they are shown as a spread of restaurant markers with no number. On screen (owner, 2026-11-22): no source line, no small print; the '?' stands on the price tag until the reveal.",
+  "history_id": "7jia7RijQ77kbsuVS175"
 }

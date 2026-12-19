@@ -1,0 +1,579 @@
+{
+ "duration": 37.18,
+ "wpm": 182,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "7jia7RijQ77kbsuVS175",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Colonel Sanders sold Kentucky Fried Chicken for $2 million.",
+   "start": 0.1,
+   "end": 4.13,
+   "words": [
+    {
+     "w": "Colonel",
+     "t": 0.1,
+     "end": 0.5
+    },
+    {
+     "w": "Sanders",
+     "t": 0.5,
+     "end": 1.02
+    },
+    {
+     "w": "sold",
+     "t": 1.02,
+     "end": 1.3
+    },
+    {
+     "w": "Kentucky",
+     "t": 1.3,
+     "end": 1.78
+    },
+    {
+     "w": "Fried",
+     "t": 1.78,
+     "end": 2.1
+    },
+    {
+     "w": "Chicken",
+     "t": 2.1,
+     "end": 2.5
+    },
+    {
+     "w": "for",
+     "t": 2.5,
+     "end": 2.82
+    },
+    {
+     "w": "$2",
+     "t": 2.82,
+     "end": 3.14
+    },
+    {
+     "w": "million.",
+     "t": 3.14,
+     "end": 4.13
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "Restaurants cooked his recipe and paid him a nickel for every chicken they sold.",
+   "start": 4.25,
+   "end": 8.57,
+   "words": [
+    {
+     "w": "Restaurants",
+     "t": 4.25,
+     "end": 4.89
+    },
+    {
+     "w": "cooked",
+     "t": 4.89,
+     "end": 5.13
+    },
+    {
+     "w": "his",
+     "t": 5.13,
+     "end": 5.29
+    },
+    {
+     "w": "recipe",
+     "t": 5.29,
+     "end": 5.93
+    },
+    {
+     "w": "and",
+     "t": 5.93,
+     "end": 6.17
+    },
+    {
+     "w": "paid",
+     "t": 6.17,
+     "end": 6.33
+    },
+    {
+     "w": "him",
+     "t": 6.33,
+     "end": 6.49
+    },
+    {
+     "w": "a",
+     "t": 6.49,
+     "end": 6.73
+    },
+    {
+     "w": "nickel",
+     "t": 6.73,
+     "end": 7.13
+    },
+    {
+     "w": "for",
+     "t": 7.13,
+     "end": 7.37
+    },
+    {
+     "w": "every",
+     "t": 7.37,
+     "end": 7.69
+    },
+    {
+     "w": "chicken",
+     "t": 7.69,
+     "end": 8.01
+    },
+    {
+     "w": "they",
+     "t": 8.01,
+     "end": 8.17
+    },
+    {
+     "w": "sold.",
+     "t": 8.17,
+     "end": 8.57
+    }
+   ]
+  },
+  {
+   "id": "drive",
+   "text": "In his sixties, he drove from town to town, frying chicken for owners to sign them up.",
+   "start": 8.64,
+   "end": 13.4,
+   "words": [
+    {
+     "w": "In",
+     "t": 8.64,
+     "end": 8.8
+    },
+    {
+     "w": "his",
+     "t": 8.8,
+     "end": 9.12
+    },
+    {
+     "w": "sixties,",
+     "t": 9.12,
+     "end": 9.79
+    },
+    {
+     "w": "he",
+     "t": 9.79,
+     "end": 9.95
+    },
+    {
+     "w": "drove",
+     "t": 9.95,
+     "end": 10.19
+    },
+    {
+     "w": "from",
+     "t": 10.19,
+     "end": 10.43
+    },
+    {
+     "w": "town",
+     "t": 10.43,
+     "end": 10.67
+    },
+    {
+     "w": "to",
+     "t": 10.67,
+     "end": 10.83
+    },
+    {
+     "w": "town,",
+     "t": 10.83,
+     "end": 11.38
+    },
+    {
+     "w": "frying",
+     "t": 11.38,
+     "end": 11.78
+    },
+    {
+     "w": "chicken",
+     "t": 11.78,
+     "end": 12.1
+    },
+    {
+     "w": "for",
+     "t": 12.1,
+     "end": 12.42
+    },
+    {
+     "w": "owners",
+     "t": 12.42,
+     "end": 12.66
+    },
+    {
+     "w": "to",
+     "t": 12.66,
+     "end": 12.82
+    },
+    {
+     "w": "sign",
+     "t": 12.82,
+     "end": 13.06
+    },
+    {
+     "w": "them",
+     "t": 13.06,
+     "end": 13.22
+    },
+    {
+     "w": "up.",
+     "t": 13.22,
+     "end": 13.4
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "text": "By 1964, more than 600 restaurants were selling his chicken.",
+   "start": 13.46,
+   "end": 17.83,
+   "words": [
+    {
+     "w": "By",
+     "t": 13.46,
+     "end": 14.285
+    },
+    {
+     "w": "1964,",
+     "t": 14.285,
+     "end": 15.11
+    },
+    {
+     "w": "more",
+     "t": 15.11,
+     "end": 15.27
+    },
+    {
+     "w": "than",
+     "t": 15.27,
+     "end": 15.75
+    },
+    {
+     "w": "600",
+     "t": 15.75,
+     "end": 16.23
+    },
+    {
+     "w": "restaurants",
+     "t": 16.23,
+     "end": 16.79
+    },
+    {
+     "w": "were",
+     "t": 16.79,
+     "end": 16.95
+    },
+    {
+     "w": "selling",
+     "t": 16.95,
+     "end": 17.27
+    },
+    {
+     "w": "his",
+     "t": 17.27,
+     "end": 17.43
+    },
+    {
+     "w": "chicken.",
+     "t": 17.43,
+     "end": 17.83
+    }
+   ]
+  },
+  {
+   "id": "sale",
+   "text": "That year, at 73, he sold the US company to two investors for $2 million and a salary.",
+   "start": 17.99,
+   "end": 24.43,
+   "words": [
+    {
+     "w": "That",
+     "t": 17.99,
+     "end": 18.31
+    },
+    {
+     "w": "year,",
+     "t": 18.31,
+     "end": 18.79
+    },
+    {
+     "w": "at",
+     "t": 18.79,
+     "end": 19.35
+    },
+    {
+     "w": "73,",
+     "t": 19.35,
+     "end": 19.91
+    },
+    {
+     "w": "he",
+     "t": 19.91,
+     "end": 20.19
+    },
+    {
+     "w": "sold",
+     "t": 20.19,
+     "end": 20.35
+    },
+    {
+     "w": "the",
+     "t": 20.35,
+     "end": 20.47
+    },
+    {
+     "w": "US",
+     "t": 20.47,
+     "end": 20.79
+    },
+    {
+     "w": "company",
+     "t": 20.79,
+     "end": 21.27
+    },
+    {
+     "w": "to",
+     "t": 21.27,
+     "end": 21.51
+    },
+    {
+     "w": "two",
+     "t": 21.51,
+     "end": 21.67
+    },
+    {
+     "w": "investors",
+     "t": 21.67,
+     "end": 22.33
+    },
+    {
+     "w": "for",
+     "t": 22.33,
+     "end": 22.57
+    },
+    {
+     "w": "$2",
+     "t": 22.57,
+     "end": 22.81
+    },
+    {
+     "w": "million",
+     "t": 22.81,
+     "end": 23.61
+    },
+    {
+     "w": "and",
+     "t": 23.61,
+     "end": 23.73
+    },
+    {
+     "w": "a",
+     "t": 23.73,
+     "end": 23.85
+    },
+    {
+     "w": "salary.",
+     "t": 23.85,
+     "end": 24.43
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "text": "His job was to stay its face.",
+   "start": 24.51,
+   "end": 26.31,
+   "words": [
+    {
+     "w": "His",
+     "t": 24.51,
+     "end": 24.75
+    },
+    {
+     "w": "job",
+     "t": 24.75,
+     "end": 25.07
+    },
+    {
+     "w": "was",
+     "t": 25.07,
+     "end": 25.23
+    },
+    {
+     "w": "to",
+     "t": 25.23,
+     "end": 25.39
+    },
+    {
+     "w": "stay",
+     "t": 25.39,
+     "end": 25.55
+    },
+    {
+     "w": "its",
+     "t": 25.55,
+     "end": 25.91
+    },
+    {
+     "w": "face.",
+     "t": 25.91,
+     "end": 26.31
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "text": "The new owners took it public and opened thousands more restaurants.",
+   "start": 26.35,
+   "end": 30.03,
+   "words": [
+    {
+     "w": "The",
+     "t": 26.35,
+     "end": 26.47
+    },
+    {
+     "w": "new",
+     "t": 26.47,
+     "end": 26.71
+    },
+    {
+     "w": "owners",
+     "t": 26.71,
+     "end": 27.07
+    },
+    {
+     "w": "took",
+     "t": 27.07,
+     "end": 27.19
+    },
+    {
+     "w": "it",
+     "t": 27.19,
+     "end": 27.59
+    },
+    {
+     "w": "public",
+     "t": 27.59,
+     "end": 27.91
+    },
+    {
+     "w": "and",
+     "t": 27.91,
+     "end": 28.07
+    },
+    {
+     "w": "opened",
+     "t": 28.07,
+     "end": 28.55
+    },
+    {
+     "w": "thousands",
+     "t": 28.55,
+     "end": 29.03
+    },
+    {
+     "w": "more",
+     "t": 29.03,
+     "end": 29.27
+    },
+    {
+     "w": "restaurants.",
+     "t": 29.27,
+     "end": 30.03
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "In 1971, they sold it for $285 million, more than 140 times what they paid.",
+   "start": 30.11,
+   "end": 37.04,
+   "words": [
+    {
+     "w": "In",
+     "t": 30.11,
+     "end": 30.84
+    },
+    {
+     "w": "1971,",
+     "t": 30.84,
+     "end": 31.57
+    },
+    {
+     "w": "they",
+     "t": 31.57,
+     "end": 31.81
+    },
+    {
+     "w": "sold",
+     "t": 31.81,
+     "end": 31.97
+    },
+    {
+     "w": "it",
+     "t": 31.97,
+     "end": 32.17
+    },
+    {
+     "w": "for",
+     "t": 32.17,
+     "end": 32.91
+    },
+    {
+     "w": "$285",
+     "t": 32.91,
+     "end": 33.65
+    },
+    {
+     "w": "million,",
+     "t": 33.65,
+     "end": 34.64
+    },
+    {
+     "w": "more",
+     "t": 34.64,
+     "end": 34.8
+    },
+    {
+     "w": "than",
+     "t": 34.8,
+     "end": 35.36
+    },
+    {
+     "w": "140",
+     "t": 35.36,
+     "end": 35.92
+    },
+    {
+     "w": "times",
+     "t": 35.92,
+     "end": 36.32
+    },
+    {
+     "w": "what",
+     "t": 36.32,
+     "end": 36.48
+    },
+    {
+     "w": "they",
+     "t": 36.48,
+     "end": 36.64
+    },
+    {
+     "w": "paid.",
+     "t": 36.64,
+     "end": 37.04
+    }
+   ]
+  }
+ ]
+}
