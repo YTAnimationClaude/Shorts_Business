@@ -1,8 +1,8 @@
 # Meta is named after a business that loses billions
 
-Series: The Real Business. Fast flow (2026-12-06): made automatically from the Keep on the Idea Board (automatic keep by the daily round, 2026-12-19); one ElevenLabs take (Brian, `eleven_v4`) paid by that Keep.
+Series: The Real Business. Fast flow (2026-12-06): made automatically from the Keep on the Idea Board (automatic keep by the daily round, 2026-12-19); one ElevenLabs take (Brian, `eleven_v4`, history id `uVP9dqKx7Rq7e9210czS`) paid by that Keep. Final: 33.2 s, 89 spoken words at 184 words per minute (natural 139; pauses trimmed with max 0.12 / keep 0.07 / sentence 0.14 and one x1.16 tempo step), -14.3 LUFS, first word at 0.1 s, the video ends 0.13 s after the last word ("billion"). Credits: the account's month count went to 51,574 after the take.
 
-ElevenLabs estimate: 639 characters, about 290 credits at the measured 0.45 credits per character (one take). After the take, rebuild only with `pipeline/build.sh videos/meta-metaverse-losses --no-tts`, or from the history with `HISTORY_ID=<id>`. Do not generate it again.
+ElevenLabs estimate: 639 characters, about 290 credits at the measured 0.45 credits per character (one take). After the take, rebuild only with `pipeline/build.sh videos/meta-metaverse-losses --no-tts`, or from the history with `HISTORY_ID=uVP9dqKx7Rq7e9210czS`. Do not generate it again.
 
 ## Title
 - **Meta is named after a business that loses billions** (the first spoken line; the headline on screen says "META IS NAMED AFTER / A MONEY PIT")
