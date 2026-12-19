@@ -1,0 +1,82 @@
+{
+  "title": "Colonel Sanders sold Kentucky Fried Chicken for $2 million",
+  "series": "The Deal",
+  "idea": "kfc-colonel-sold-2-million",
+  "headline": [
+    "COLONEL SANDERS SOLD",
+    "KENTUCKY FRIED CHICKEN"
+  ],
+  "reveal": "In 1971, they sold it for $285 million, more than 140 times what they paid.",
+  "status": "Fast flow (2026-12-06): built automatically from the Keep on the Idea Board (automatic keep by the daily round), 2026-12-19.",
+  "takes": 1,
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Colonel Sanders sold Kentucky Fried Chicken for $2 million.",
+      "say": "Colonel Sanders SOLD Kentucky Fried Chicken for two MILLION dollars."
+    },
+    {
+      "id": "how",
+      "text": "Restaurants cooked his recipe and paid him a nickel for every chicken they sold.",
+      "say": "Restaurants cooked his RECIPE and paid him a NICKEL for every chicken they sold."
+    },
+    {
+      "id": "drive",
+      "text": "In his sixties, he drove from town to town, frying chicken for owners to sign them up.",
+      "say": "In his SIXTIES, he drove from town to town, frying chicken for owners to sign them UP."
+    },
+    {
+      "id": "count",
+      "text": "By 1964, more than 600 restaurants were selling his chicken.",
+      "say": "By nineteen sixty-four, more than SIX HUNDRED restaurants were selling his chicken."
+    },
+    {
+      "id": "sale",
+      "text": "That year, at 73, he sold the US company to two investors for $2 million and a salary.",
+      "say": "That year, at seventy-three, he sold the U.S. company to two INVESTORS for two million dollars and a SALARY."
+    },
+    {
+      "id": "face",
+      "text": "His job was to stay its face.",
+      "say": "His job was to stay its FACE."
+    },
+    {
+      "id": "grow",
+      "text": "The new owners took it public and opened thousands more restaurants.",
+      "say": "The new owners took it PUBLIC and opened THOUSANDS more restaurants."
+    },
+    {
+      "id": "reveal",
+      "text": "In 1971, they sold it for $285 million, more than 140 times what they paid.",
+      "say": "In nineteen seventy-one, they sold it for two hundred eighty-five MILLION dollars, more than a hundred and FORTY times what they paid.",
+      "gap": 0
+    }
+  ],
+  "careful": "Sanders sold the US company in 1964 (he kept the Canadian business), so the voice says 'he sold the US company'; the title and hook say 'sold Kentucky Fried Chicken', which is how every source tells it. He got a lifetime salary as spokesman ($40,000 a year at first) on top of the $2 million: said as 'and a salary'. The buyers (John Y. Brown Jr. and Jack Massey) are not named: 'two investors'. The later Heublein lawsuit ($122 million claim, settled for $1 million) is left out. 1964 and 1971 are said explicitly. The nickel per chicken is the royalty most histories give (the first deal, with Pete Harman in 1952, is often given as 4 cents; later deals a nickel). The $285 million and the 140 times are in no title, headline, description, thumbnail or on-screen text before the last beat: a '?' stands on the price tag until then. No likeness of Sanders, no logo: the bucket is a generic striped bucket, his name is plain text, the 'face' is an empty oval frame with his name.",
+  "sources": [
+    {
+      "claim": "In 1964 Harland Sanders, then 73, sold the US Kentucky Fried Chicken business to a group led by John Y. Brown Jr. and Jack C. Massey for $2 million, keeping the Canadian franchises and receiving a lifetime salary ($40,000 a year at first) as the company's spokesman.",
+      "url": "https://www.britannica.com/money/Harland-Sanders",
+      "checked": "From the idea card (Britannica, Wikipedia History of KFC, Biography.com agree on $2 million in 1964). Fast flow: not researched further."
+    },
+    {
+      "claim": "By 1964 more than 600 franchised outlets sold Kentucky Fried Chicken.",
+      "url": "https://en.wikipedia.org/wiki/History_of_KFC",
+      "checked": "From the idea card's summary. Fast flow: not opened."
+    },
+    {
+      "claim": "Franchisees paid Sanders a royalty of about a nickel per chicken sold (the first franchise, Pete Harman's in Salt Lake City in 1952, is often given as 4 cents a chicken); in his sixties Sanders drove from restaurant to restaurant, cooking his chicken for owners and staff to sign up franchisees.",
+      "url": "https://en.wikipedia.org/wiki/Colonel_Sanders",
+      "checked": "From the session's knowledge of the standard histories. Fast flow: not opened."
+    },
+    {
+      "claim": "The new owners took Kentucky Fried Chicken Corporation public in 1966 and expanded to thousands of restaurants; in July 1971 they sold it to Heublein Inc. for $285 million.",
+      "url": "https://en.wikipedia.org/wiki/History_of_KFC",
+      "checked": "From the idea card (search results agree on $285 million; one outlier says $284 million). Fast flow: not researched further."
+    }
+  ],
+  "notes": "Arithmetic: $285,000,000 / $2,000,000 = 142.5, said as 'more than 140 times'. 1971 - 1964 = 7 years. Sanders born September 9, 1890; the sale closed in early 1964, so 73. True scale on screen: the 600 restaurants are drawn as 600 cells (30 x 20); the reveal bars are $2 million and $285 million in proportion (640 px and 4.5 px). The 'thousands more' restaurants are not counted on screen (no exact figure in the brief): they are shown as a spread of restaurant markers with no number. On screen (owner, 2026-11-22): no source line, no small print; the '?' stands on the price tag until the reveal."
+}
