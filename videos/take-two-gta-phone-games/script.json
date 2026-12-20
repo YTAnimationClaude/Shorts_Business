@@ -1,0 +1,78 @@
+{
+  "title": "Grand Theft Auto isn't where its owner makes its money",
+  "series": "The Real Business",
+  "idea": "take-two-gta-phone-games (Idea Board)",
+  "headline": [
+    "GRAND THEFT AUTO ISN'T",
+    "WHERE THE MONEY IS"
+  ],
+  "reveal": "Almost half of Take-Two's fiscal 2026 net bookings, $3.3 billion of $6.7 billion (49%), came from mobile: free games on people's phones such as Words With Friends.",
+  "status": "Fast flow (automatic keep on the Idea Board, 2026-12-20): one ElevenLabs take, then scheduled.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Grand Theft Auto isn't where its owner makes its money.",
+      "say": "Grand Theft Auto ISN'T where its owner makes its MONEY."
+    },
+    {
+      "id": "owner",
+      "text": "Its owner, Take-Two, also owns Rockstar, the studio that makes it.",
+      "say": "Its owner, Take-Two, also owns Rockstar, the studio that makes it."
+    },
+    {
+      "id": "copies",
+      "text": "GTA 5 has sold more than 200 million copies, one of the best-selling games ever.",
+      "say": "G T A Five has sold more than two hundred MILLION copies, one of the best-selling games ever."
+    },
+    {
+      "id": "total",
+      "text": "In the year to March 2026, Take-Two took in $6.7 billion.",
+      "say": "In the year to March twenty twenty-six, Take-Two took in six point seven BILLION dollars."
+    },
+    {
+      "id": "rockstar",
+      "text": "Yet Take-Two expected Rockstar to bring in only about 15 cents of every dollar.",
+      "say": "Yet Take-Two expected Rockstar to bring in only about FIFTEEN cents of every dollar."
+    },
+    {
+      "id": "twist",
+      "text": "The biggest slice didn't come from a console, a PC or a disc at all.",
+      "say": "The BIGGEST slice didn't come from a console, a P C, or a disc at all."
+    },
+    {
+      "id": "reveal",
+      "text": "Almost half, $3.3 billion, came from Words With Friends and other free games on people's phones.",
+      "say": "ALMOST HALF, three point three billion dollars, came from Words With Friends and other free games on people's PHONES.",
+      "gap": 0
+    }
+  ],
+  "verify": [
+    "Take-Two Interactive fiscal 2026 (year ended March 31, 2026), Q4 and fiscal year results of May 21, 2026: net bookings $6.7 billion; mobile $3.3 billion of net bookings (49%)",
+    "Arithmetic: 3.3 / 6.7 = 49.3% -> 'almost half'; the column is drawn to scale: $6.7B -> 804 px at 120 px per $1B, mobile $3.3B -> 396 px (scene.js)",
+    "Rockstar's share: Take-Two's fiscal 2026 net bookings mix guidance from the Q2 call (Zynga 46%, 2K 39%, Rockstar 15%); the final split was not found, so the script says 'expected ... about 15 cents'",
+    "GTA V: Take-Two has reported sell-in of more than 200 million units (passed 200 million in 2024; later quarterly reports give higher figures) -> 'more than 200 million copies'; second best-selling video game after Minecraft -> 'one of the best-selling games ever'",
+    "Take-Two owns Rockstar Games (since 1998) and Zynga (acquired May 2022), maker of Words With Friends"
+  ],
+  "careful": "Net bookings are not revenue: the script says 'took in', never 'revenue' or 'sales'. Rockstar's 15% is Take-Two's guidance, not an actual: spoken as 'expected ... about 15 cents'. GTA VI is not mentioned (no prediction of its date or sales). The mobile figure is the reveal: 'phone', 'mobile', 'Zynga', 'Words With Friends' and '$3.3 billion' appear only in the last line and the pinned comment, never in the title, headline, description, tags or thumbnail. 'Free games' = free to download (Words With Friends and Zynga's mobile games are free-to-play). No logos or game art: a plain game case with a car, a plain phone with letter tiles.",
+  "sources": [
+    {
+      "claim": "Take-Two Interactive, Fourth Quarter and Fiscal Year 2026 results (May 21, 2026): fiscal 2026 (year ended March 31, 2026) net bookings $6.7 billion, of which mobile $3.3 billion (49%).",
+      "url": "https://www.businesswire.com/news/home/20260521450562/en/Take-Two-Interactive-Software-Inc.-Reports-Results-for-Fourth-Quarter-and-Fiscal-Year-2026",
+      "checked": "From the idea card (search summaries of PocketGamer.biz, Outlook Respawn, Yahoo, 2026-12-06); fast flow, no further web check (ideas/AUTOMATION.md, build step 2). The percentage is computed here."
+    },
+    {
+      "claim": "Fiscal 2026 net bookings mix guidance: Zynga 46%, 2K 39%, Rockstar 15% (Take-Two's fiscal 2026 Q2 earnings call).",
+      "url": "https://www.take2games.com/ir",
+      "checked": "From the idea card; guidance, not an actual, and said as 'expected'."
+    },
+    {
+      "claim": "Grand Theft Auto V has sold in more than 200 million units (Take-Two quarterly results, 2024 onward).",
+      "url": "https://www.take2games.com/ir",
+      "checked": "Known figure from Take-Two's results; the script uses the conservative 'more than 200 million'."
+    }
+  ],
+  "notes": "Fiscal 2026 = Take-Two's year to March 31, 2026. On screen (owner's instruction, 2026-11-22): no source line, no small print; sources only here. The cash column is drawn to scale (scene.js comments)."
+}
