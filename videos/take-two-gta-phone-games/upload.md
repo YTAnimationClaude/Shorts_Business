@@ -1,6 +1,6 @@
 # Grand Theft Auto isn't where its owner makes its money
 
-**Series:** The Real Business · **Voice:** Brian (ElevenLabs, eleven_v4), one take, paid by the automatic Keep (fast flow). Details of the take are filled in after voicing.
+**Series:** The Real Business · **Length:** 33.9 s · **Voice:** Brian (ElevenLabs, eleven_v4), one take (history fpcBvavpzJ9jW91xHQYS), 580 characters, estimate about 260 credits (0.45 per character); paid by the automatic Keep (fast flow, 2026-12-20). Natural pace 162 wpm, pauses trimmed, no tempo change, 184 wpm.
 
 ## Title
 - **Grand Theft Auto isn't where its owner makes its money** (chosen; it is the first spoken line and the headline)
@@ -20,7 +20,8 @@ Grand Theft Auto isn't where its owner makes its money. Follow the money. #gta #
 0.5 s: the plain car game case, the snapped money line and the "?" money bag, under the headline (does not show the reveal). Use it if YouTube refuses the custom thumbnail.
 
 ## Notes for the owner
-- The reveal (almost half, $3.3 billion, from Words With Friends and other free games on people's phones) is only in the last line.
+- The reveal (almost half, $3.3 billion, from Words With Friends and other free games on people's phones) is only in the last line ("phones" at 33.34 to 33.74 s); the video ends about 0.13 s after the last word. Loudness -14.4 LUFS; no stray sounds (stray_check).
+- Posting slot: 2026-12-21 11:00 CET (10:00 UTC), the next free slot; chosen with the upload list.
 - Rockstar's "about 15 cents" is Take-Two's own guidance for fiscal 2026 (Q2 call), not an actual; it is spoken as "expected". GTA VI is not mentioned.
 - Net bookings are not revenue: the script says "took in".
 - The cash column and the dollar are drawn to scale: $6.7B at 120 px per $1B = 804 px; dollar 880 px, Rockstar 15% = 132 px, mobile 3.3 / 6.7 = 49.25% = 433 px gold.
