@@ -1,0 +1,82 @@
+{
+  "title": "The movie Titanic cost more than the real Titanic",
+  "series": "To Scale",
+  "idea": "titanic-movie-cost-more-than-ship",
+  "headline": [
+    "THE MOVIE TITANIC",
+    "COST MORE THAN THE SHIP"
+  ],
+  "reveal": "The figures: the real Titanic cost about $7.5 million (1912); the movie cost $200 million (1997). They are the last thing said and the video ends on 'million'. The direction (the movie cost more) is the hook, as the owner's Vegas note allows; only the figures wait.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06; kept automatically 2026-12-20): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "The movie Titanic cost more to make than the real Titanic.",
+      "say": "The MOVIE Titanic cost more to make than the REAL Titanic."
+    },
+    {
+      "id": "ship",
+      "text": "In 1909, a shipyard in Belfast started the real one: thousands of workers, three years, the biggest ship in the world.",
+      "say": "In nineteen oh-nine, a shipyard in Belfast started the real one: THOUSANDS of workers, three years, the BIGGEST ship in the world."
+    },
+    {
+      "id": "film",
+      "text": "In 1997, James Cameron built his own: a copy almost as long, in a giant tank in Mexico.",
+      "say": "In nineteen ninety-seven, James Cameron built his OWN: a copy almost as long, in a GIANT tank in Mexico."
+    },
+    {
+      "id": "bill",
+      "text": "The bill grew so big that Fox had to bring in Paramount to share it.",
+      "say": "The bill grew so BIG that Fox had to bring in Paramount to SHARE it."
+    },
+    {
+      "id": "sink",
+      "text": "Then he flooded it, on purpose, for the cameras.",
+      "say": "Then he FLOODED it, on purpose, for the cameras."
+    },
+    {
+      "id": "inflation",
+      "text": "And no, it's not just inflation: in today's dollars, the ship is still the cheaper one.",
+      "say": "And no, it's not just INFLATION: in today's dollars, the ship is STILL the cheaper one."
+    },
+    {
+      "id": "reveal",
+      "text": "The real Titanic cost about $7.5 million. The movie: $200 million.",
+      "say": "The real Titanic cost about SEVEN AND A HALF million dollars. The movie: TWO HUNDRED million.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "nominal": "ship about $7.5 million (about £1.5 million, 1912); film about $200 million (1997): 200 / 7.5 = 26.7, 'roughly 27 times'. The reveal bars: film 600 px, ship 600 x 7.5 / 200 = 22.5 px (true scale).",
+    "todays_dollars": "US CPI-U annual average: 1912 = 9.9, 1997 = 160.5, 2025 = about 322. Ship: 7.5 x 322 / 9.9 = about $244 million; film: 200 x 322 / 160.5 = about $401 million (the idea card: about $250 million and about $390 million). Ratio 244 / 401 = 0.61. The today's-dollars bars: film 600 px, ship 600 x 0.61 = 365 px (true scale); no figures on screen, only the direction.",
+    "length": "real ship 882 ft 9 in; the film's replica about 775 ft (about 90% scale): drawn 775 / 882.75 = 0.88 as long, with the real ship's length as a dashed ghost.",
+    "years": "keel laid March 31, 1909; launched May 31, 1911; completed spring 1912: about three years."
+  },
+  "careful": "The $200 million budget is the reported figure (not audited); the ship's $7.5 million is the usual figure for Harland & Wolff's build cost (about £1.5 million). The inflation beat answers the obvious objection with the direction only (in today's dollars the ship is still cheaper: about $244 million against about $401 million); the figures themselves wait for the last line. 'Flooded it for the cameras': the full-size set was lowered and tilted into the tank by hydraulics for the sinking scenes. 'Fox had to bring in Paramount to share it': Paramount came in as a partner as the costs rose (it took the domestic release). No ship, studio or film artwork: generic shapes, names as plain text.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: ship about $7.5 million in 1912, about $250 million today; film budget about $200 million, about $390 million today) and what this session knows (1909 keel, Belfast, Harland & Wolff, thousands of workers; Fox Baja Studios in Rosarito, Mexico, a near full-size replica in a tank of about 17 million gallons; Paramount joining Fox as the budget grew), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. The CPI ratios are from the BLS index as known to this session. On screen: no source line, no small print; the figures appear only in the last beat.",
+  "sources": [
+    {
+      "claim": "The RMS Titanic cost about $7.5 million (about £1.5 million) to build in 1912; James Cameron's Titanic (1997) cost about $200 million.",
+      "url": "https://nofilmschool.com/movie-myth-monday-titanic",
+      "checked": "From the idea card (No Film School, 'Did Titanic really cost more than the actual ship?'); not reopened in the fast flow."
+    },
+    {
+      "claim": "Titanic was built by Harland & Wolff in Belfast: keel laid March 31, 1909, launched May 31, 1911, completed 1912; thousands of shipyard workers; the largest ship afloat when she entered service.",
+      "url": "https://en.wikipedia.org/wiki/RMS_Titanic",
+      "checked": "As known to this session (fast flow, no web check)."
+    },
+    {
+      "claim": "The film built a near full-scale (about 775-foot) replica in a large seawater tank at the new Fox Baja Studios in Rosarito, Mexico, and flooded and tilted it for the sinking scenes; as the budget grew, Fox brought in Paramount as a partner (Paramount released the film in the US).",
+      "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+      "checked": "As known to this session (fast flow, no web check)."
+    },
+    {
+      "claim": "Today's dollars: US CPI-U 1912 = 9.9, 1997 = 160.5, 2025 = about 322 (ship about $244 million, film about $401 million).",
+      "url": "https://www.bls.gov/cpi/",
+      "checked": "Bureau of Labor Statistics CPI-U index as known to this session (fast flow, no web check)."
+    }
+  ]
+}
