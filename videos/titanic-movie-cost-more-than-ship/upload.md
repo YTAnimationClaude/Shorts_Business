@@ -8,7 +8,7 @@ Series: To Scale. Made in the fast flow on 2026-12-20 (kept automatically on the
 - Alternative: James Cameron's Titanic cost more than the ship
 
 ## Pinned comment
-Even in today's money the ship is the cheaper one: about $7.5 million in 1912 is roughly $244 million now, while the film's $200 million in 1997 is roughly $401 million (Bureau of Labor Statistics CPI, 2025).
+The film's copy was about 775 feet long, close to 90% of the real ship's 882 feet, and it was built in a seawater tank of about 17 million gallons at a studio made for the film in Rosarito, Mexico (Fox Baja Studios, 1996).
 
 ## Instagram caption (for later; Instagram is not connected)
 The movie Titanic cost more to make than the real Titanic. Even after inflation. #titanic #movies #business
