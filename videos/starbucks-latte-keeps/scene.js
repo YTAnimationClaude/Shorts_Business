@@ -169,7 +169,7 @@ module.exports = ({ timing, bare = false }) => {
       [T.left - 0.1, [bx, midRest + 60]], [T.left + 0.25, [bx, TOP - 90]], [T.left + 0.6, [onFoam, TOP - 50]]];
     const pos = (u) => keys(u, PATH);
     let [x, y] = pos(t);
-    if (t < 0.9) x = lerp(bx - 60, bx, tw(t, 0, 0.9, ease.easeCubicOut));
+    if (t < 0.9) x = lerp(bx + 40, bx, tw(t, 0, 0.9, ease.easeCubicOut));
     y -= hop(T.six0, 34) + hop(T.every, 40) + hop(T.six1, 40) + hop(T.two, 30) + hop(T.biggest, 36) + hop(T.costly, 30) + hop(T.profit, 40) + hop(T.n47, 22);
     const [px, py] = pos(t - 0.05), moving = t < 0.9 || Math.hypot(x - px, pos(t)[1] - py) > 1;
     drawBuck(ctx, x, y, { s: 0.34, t, run: moving, look: t > T.left ? [0.9, 0.3] : [0.9, -0.2] });
