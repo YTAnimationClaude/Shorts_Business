@@ -1,0 +1,74 @@
+{
+  "title": "Starbucks keeps surprisingly little of your $6 latte",
+  "series": "Where Your Money Goes",
+  "idea": "starbucks-latte-keeps",
+  "headline": [
+    "STARBUCKS KEEPS",
+    "LITTLE OF YOUR $6"
+  ],
+  "reveal": "On average, Starbucks keeps about 47 cents of a $6 latte (its fiscal 2025 GAAP operating margin, 7.9%, before tax). It is the last thing said and the video ends on it.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06; kept automatically 2026-12-20): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Starbucks keeps surprisingly little of your $6 latte.",
+      "say": "Starbucks keeps SURPRISINGLY little of your six-dollar latte."
+    },
+    {
+      "id": "report",
+      "text": "Starbucks' 2025 report shows where every dollar of its sales went, so let's follow your six.",
+      "say": "Starbucks' twenty twenty-five report shows where EVERY dollar of its sales went, so let's follow YOUR six."
+    },
+    {
+      "id": "product",
+      "text": "Less than $2 pays for the coffee, the milk, the cup and the trucks that bring them to the store.",
+      "say": "Less than TWO dollars pays for the coffee, the milk, the cup and the trucks that bring them to the store."
+    },
+    {
+      "id": "stores",
+      "text": "The biggest share runs the stores: the baristas' pay and benefits, the rent and the lights.",
+      "say": "The BIGGEST share runs the stores: the baristas' pay and benefits, the rent and the lights."
+    },
+    {
+      "id": "office",
+      "text": "Then the head office, worn-out machines, and a costly shake-up that closed stores.",
+      "say": "Then the head office, worn-out machines, and a COSTLY shake-up that closed stores."
+    },
+    {
+      "id": "left",
+      "text": "Whatever is left is profit, before any tax.",
+      "say": "Whatever is LEFT is profit, before any tax."
+    },
+    {
+      "id": "reveal",
+      "text": "On average, out of your $6 latte, Starbucks keeps about 47 cents.",
+      "say": "On average, out of your six-dollar latte, Starbucks keeps about FORTY-SEVEN cents.",
+      "gap": 0
+    }
+  ],
+  "split_of_6": {
+    "basis": "Starbucks fiscal 2025 (52 weeks to September 28, 2025), company-wide, as on the idea card: total net revenues $37.2 billion; GAAP operating margin 7.9% (non-GAAP 9.9%, before restructuring and other items); product and distribution costs about 31% of revenue (computed on the card from the Q3 and nine-month 10-Q, not the full year).",
+    "choice": "GAAP (7.9%) is used, as the card's 'careful' line asks to decide: it is the margin Starbucks reports, with the restructuring that the 'office' beat names. Non-GAAP would give 6 x 0.099 = $0.59.",
+    "profit": "6 x 0.079 = $0.474 -> 'about 47 cents', before tax",
+    "product": "6 x 0.31 = $1.86 -> 'less than $2'",
+    "everything_else": "100% - 31% - 7.9% = 61.1% -> 6 x 0.611 = $3.67: store operating costs (the largest single line), other operating costs, depreciation and amortization, general and administrative, restructuring and impairments. Only the total is drawn; the lines inside it are not known for the year here, so they are shown as who gets paid, never as amounts.",
+    "picture": "the latte cup is a true-scale stacked bar of the $6: bottom 31% (product), middle 61.1% (stores and the rest, one band with no inner boundary), top 7.9% (the foam, Starbucks' operating profit, a '?' until the last line)."
+  },
+  "careful": "Company-wide averages (company-operated and licensed stores, packaged coffee, China), not the cost of one drink: the reveal says 'on average'. Operating profit is before interest and tax: the 'left' beat says 'before any tax'. A $6 latte is an illustrative price (a grande latte costs about $5 to $6.50 in US stores). The 47 cents must not appear in the title, headline, description, thumbnail or on screen before the last beat; the hook says only the direction ('surprisingly little'), as ideas/IDEA_BOARD.md Hooks point 6 allows. starbucks-unspent-coffee (the card balances) is a different story already on the channel.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: release revenue $37.2B, GAAP operating margin 7.9%, non-GAAP 9.9%; product and distribution about 31% from the Q3 and nine-month 10-Q), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. 'The biggest share runs the stores' and the 'office' beat's list (general and administrative, depreciation, restructuring) are from how Starbucks reports its operating expenses, as known to this session; the September 2025 restructuring ('Back to Starbucks') closed underperforming coffeehouses and cut corporate jobs. Starbucks is named as plain text; the cup, beans, carton, truck and buildings are generic shapes (no logo, no siren, no brand green on the cup). On screen: no source line, no small print; the 47 cents appears only in the last beat.",
+  "sources": [
+    {
+      "claim": "Starbucks fiscal 2025: consolidated net revenues $37.2 billion; GAAP operating margin 7.9%; non-GAAP operating margin 9.9%.",
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+      "checked": "Figures from the idea card, which read them from search excerpts of Starbucks' Q4 and full fiscal year 2025 results (Form 8-K exhibit 99.1, October 29, 2025); not opened again in the fast flow. The share of a $6 latte was recomputed here (split_of_6)."
+    },
+    {
+      "claim": "Product and distribution costs about 31% of total net revenues; store operating expenses the largest operating cost; other operating, depreciation, general and administrative and restructuring costs make up the rest.",
+      "url": "https://investor.starbucks.com/financial-data/annual-reports/default.aspx",
+      "checked": "The 31% was computed on the idea card from search excerpts of the fiscal 2025 Q3 and nine-month Form 10-Q (not the full year); the order of the cost lines is from Starbucks' income statement layout as known to this session (fast flow, no web check)."
+    }
+  ]
+}
