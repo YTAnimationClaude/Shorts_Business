@@ -34,3 +34,7 @@ The entries for 2026-11-17 to 2026-11-25 were seeded on 2026-11-26 from the rule
 ## 2026-12-18 (3-day learner, first run)
 - No new owner notes, drop reasons or card feedback since 2026-11-27; the chat lessons of 2026-12-08 (stutter) and 2026-12-16/17 (round, learner) were already rules. Checked, nothing left unwritten.
 - From the channel's numbers (no owner words): titles and hooks open on a household name; no coins, bills, gold, gems or brandless splits. Written in `ideas/IDEA_BOARD.md` "Hooks" point 7, `CLAUDE.md` "Learned from the owner's feedback", `ideas/AUTOMATION.md` (build step 3, refill, check step 5). Agents: hub-down and upload-list fallbacks, safety-check retries (`ideas/AUTOMATION.md`, round and build; `ideas/hub_status.sh`). Details: `research/LEARN_LOG.md`.
+
+## 2026-12-20 (learner, every 2 days)
+- No new owner notes, drop reasons, card feedback or chat lessons since 2026-12-18 (the learner-every-2-days decision was already a rule). Checked, nothing left unwritten.
+- From the channel's numbers (no owner words): among brand videos, a product, price or event the viewer buys or watches (AriZona, Costco hot dog, Super Bowl, Pepsi, Nike sneaker: median about 1,040) beat corporate and tech deals (Microsoft, EA, Sega, Excite, Google.com, Lucas: about 270); a famous price that never changed is the strongest form so far. Written in `CLAUDE.md` "Learned from the owner's feedback", `ideas/IDEA_BOARD.md` "Hooks" point 7, `ideas/AUTOMATION.md` (refill steps 2 and 3, check step 5). Details: `research/LEARN_LOG.md`.
