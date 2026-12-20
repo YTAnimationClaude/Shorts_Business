@@ -1,0 +1,571 @@
+{
+ "duration": 35.2,
+ "wpm": 185,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "Mxhfp5IHiX6ITGJsc5DR",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "The movie Titanic cost more to make than the real Titanic.",
+   "start": 0.1,
+   "end": 3.9,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.1,
+     "end": 0.34
+    },
+    {
+     "w": "movie",
+     "t": 0.34,
+     "end": 0.66
+    },
+    {
+     "w": "Titanic",
+     "t": 0.66,
+     "end": 1.54
+    },
+    {
+     "w": "cost",
+     "t": 1.54,
+     "end": 1.94
+    },
+    {
+     "w": "more",
+     "t": 1.94,
+     "end": 2.18
+    },
+    {
+     "w": "to",
+     "t": 2.18,
+     "end": 2.34
+    },
+    {
+     "w": "make",
+     "t": 2.34,
+     "end": 2.66
+    },
+    {
+     "w": "than",
+     "t": 2.66,
+     "end": 2.82
+    },
+    {
+     "w": "the",
+     "t": 2.82,
+     "end": 3.02
+    },
+    {
+     "w": "real",
+     "t": 3.02,
+     "end": 3.22
+    },
+    {
+     "w": "Titanic.",
+     "t": 3.22,
+     "end": 3.9
+    }
+   ]
+  },
+  {
+   "id": "ship",
+   "text": "In 1909, a shipyard in Belfast started the real one: thousands of workers, three years, the biggest ship in the world.",
+   "start": 4.02,
+   "end": 11.43,
+   "words": [
+    {
+     "w": "In",
+     "t": 4.02,
+     "end": 4.7
+    },
+    {
+     "w": "1909,",
+     "t": 4.7,
+     "end": 5.38
+    },
+    {
+     "w": "a",
+     "t": 5.38,
+     "end": 5.58
+    },
+    {
+     "w": "shipyard",
+     "t": 5.58,
+     "end": 5.94
+    },
+    {
+     "w": "in",
+     "t": 5.94,
+     "end": 6.1
+    },
+    {
+     "w": "Belfast",
+     "t": 6.1,
+     "end": 6.82
+    },
+    {
+     "w": "started",
+     "t": 6.82,
+     "end": 7.02
+    },
+    {
+     "w": "the",
+     "t": 7.02,
+     "end": 7.14
+    },
+    {
+     "w": "real",
+     "t": 7.14,
+     "end": 7.38
+    },
+    {
+     "w": "one:",
+     "t": 7.38,
+     "end": 7.66
+    },
+    {
+     "w": "thousands",
+     "t": 7.66,
+     "end": 8.22
+    },
+    {
+     "w": "of",
+     "t": 8.22,
+     "end": 8.38
+    },
+    {
+     "w": "workers,",
+     "t": 8.38,
+     "end": 9.14
+    },
+    {
+     "w": "three",
+     "t": 9.14,
+     "end": 9.46
+    },
+    {
+     "w": "years,",
+     "t": 9.46,
+     "end": 9.99
+    },
+    {
+     "w": "the",
+     "t": 9.99,
+     "end": 10.23
+    },
+    {
+     "w": "biggest",
+     "t": 10.23,
+     "end": 10.67
+    },
+    {
+     "w": "ship",
+     "t": 10.67,
+     "end": 10.83
+    },
+    {
+     "w": "in",
+     "t": 10.83,
+     "end": 10.91
+    },
+    {
+     "w": "the",
+     "t": 10.91,
+     "end": 11.03
+    },
+    {
+     "w": "world.",
+     "t": 11.03,
+     "end": 11.43
+    }
+   ]
+  },
+  {
+   "id": "film",
+   "text": "In 1997, James Cameron built his own: a copy almost as long, in a giant tank in Mexico.",
+   "start": 11.6,
+   "end": 18.11,
+   "words": [
+    {
+     "w": "In",
+     "t": 11.6,
+     "end": 12.36
+    },
+    {
+     "w": "1997,",
+     "t": 12.36,
+     "end": 13.12
+    },
+    {
+     "w": "James",
+     "t": 13.12,
+     "end": 13.44
+    },
+    {
+     "w": "Cameron",
+     "t": 13.44,
+     "end": 13.96
+    },
+    {
+     "w": "built",
+     "t": 13.96,
+     "end": 14.16
+    },
+    {
+     "w": "his",
+     "t": 14.16,
+     "end": 14.32
+    },
+    {
+     "w": "own:",
+     "t": 14.32,
+     "end": 14.73
+    },
+    {
+     "w": "a",
+     "t": 14.73,
+     "end": 15.01
+    },
+    {
+     "w": "copy",
+     "t": 15.01,
+     "end": 15.29
+    },
+    {
+     "w": "almost",
+     "t": 15.29,
+     "end": 15.69
+    },
+    {
+     "w": "as",
+     "t": 15.69,
+     "end": 15.85
+    },
+    {
+     "w": "long,",
+     "t": 15.85,
+     "end": 16.32
+    },
+    {
+     "w": "in",
+     "t": 16.32,
+     "end": 16.48
+    },
+    {
+     "w": "a",
+     "t": 16.48,
+     "end": 16.64
+    },
+    {
+     "w": "giant",
+     "t": 16.64,
+     "end": 17.04
+    },
+    {
+     "w": "tank",
+     "t": 17.04,
+     "end": 17.36
+    },
+    {
+     "w": "in",
+     "t": 17.36,
+     "end": 17.72
+    },
+    {
+     "w": "Mexico.",
+     "t": 17.72,
+     "end": 18.11
+    }
+   ]
+  },
+  {
+   "id": "bill",
+   "text": "The bill grew so big that Fox had to bring in Paramount to share it.",
+   "start": 18.16,
+   "end": 21.89,
+   "words": [
+    {
+     "w": "The",
+     "t": 18.16,
+     "end": 18.32
+    },
+    {
+     "w": "bill",
+     "t": 18.32,
+     "end": 18.64
+    },
+    {
+     "w": "grew",
+     "t": 18.64,
+     "end": 18.88
+    },
+    {
+     "w": "so",
+     "t": 18.88,
+     "end": 19.28
+    },
+    {
+     "w": "big",
+     "t": 19.28,
+     "end": 19.68
+    },
+    {
+     "w": "that",
+     "t": 19.68,
+     "end": 19.84
+    },
+    {
+     "w": "Fox",
+     "t": 19.84,
+     "end": 20.16
+    },
+    {
+     "w": "had",
+     "t": 20.16,
+     "end": 20.28
+    },
+    {
+     "w": "to",
+     "t": 20.28,
+     "end": 20.4
+    },
+    {
+     "w": "bring",
+     "t": 20.4,
+     "end": 20.64
+    },
+    {
+     "w": "in",
+     "t": 20.64,
+     "end": 20.88
+    },
+    {
+     "w": "Paramount",
+     "t": 20.88,
+     "end": 21.28
+    },
+    {
+     "w": "to",
+     "t": 21.28,
+     "end": 21.44
+    },
+    {
+     "w": "share",
+     "t": 21.44,
+     "end": 21.68
+    },
+    {
+     "w": "it.",
+     "t": 21.68,
+     "end": 21.89
+    }
+   ]
+  },
+  {
+   "id": "sink",
+   "text": "Then he flooded it, on purpose, for the cameras.",
+   "start": 21.99,
+   "end": 24.69,
+   "words": [
+    {
+     "w": "Then",
+     "t": 21.99,
+     "end": 22.23
+    },
+    {
+     "w": "he",
+     "t": 22.23,
+     "end": 22.51
+    },
+    {
+     "w": "flooded",
+     "t": 22.51,
+     "end": 22.95
+    },
+    {
+     "w": "it,",
+     "t": 22.95,
+     "end": 23.15
+    },
+    {
+     "w": "on",
+     "t": 23.15,
+     "end": 23.31
+    },
+    {
+     "w": "purpose,",
+     "t": 23.31,
+     "end": 23.92
+    },
+    {
+     "w": "for",
+     "t": 23.92,
+     "end": 24.04
+    },
+    {
+     "w": "the",
+     "t": 24.04,
+     "end": 24.16
+    },
+    {
+     "w": "cameras.",
+     "t": 24.16,
+     "end": 24.69
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "text": "And no, it's not just inflation: in today's dollars, the ship is still the cheaper one.",
+   "start": 24.75,
+   "end": 29.86,
+   "words": [
+    {
+     "w": "And",
+     "t": 24.75,
+     "end": 24.99
+    },
+    {
+     "w": "no,",
+     "t": 24.99,
+     "end": 25.51
+    },
+    {
+     "w": "it's",
+     "t": 25.51,
+     "end": 25.83
+    },
+    {
+     "w": "not",
+     "t": 25.83,
+     "end": 26.03
+    },
+    {
+     "w": "just",
+     "t": 26.03,
+     "end": 26.19
+    },
+    {
+     "w": "inflation:",
+     "t": 26.19,
+     "end": 26.94
+    },
+    {
+     "w": "in",
+     "t": 26.94,
+     "end": 27.1
+    },
+    {
+     "w": "today's",
+     "t": 27.1,
+     "end": 27.5
+    },
+    {
+     "w": "dollars,",
+     "t": 27.5,
+     "end": 28.1
+    },
+    {
+     "w": "the",
+     "t": 28.1,
+     "end": 28.22
+    },
+    {
+     "w": "ship",
+     "t": 28.22,
+     "end": 28.54
+    },
+    {
+     "w": "is",
+     "t": 28.54,
+     "end": 28.78
+    },
+    {
+     "w": "still",
+     "t": 28.78,
+     "end": 29.06
+    },
+    {
+     "w": "the",
+     "t": 29.06,
+     "end": 29.18
+    },
+    {
+     "w": "cheaper",
+     "t": 29.18,
+     "end": 29.58
+    },
+    {
+     "w": "one.",
+     "t": 29.58,
+     "end": 29.86
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "The real Titanic cost about $7.5 million. The movie: $200 million.",
+   "start": 29.94,
+   "end": 35.06,
+   "words": [
+    {
+     "w": "The",
+     "t": 29.94,
+     "end": 30.1
+    },
+    {
+     "w": "real",
+     "t": 30.1,
+     "end": 30.34
+    },
+    {
+     "w": "Titanic",
+     "t": 30.34,
+     "end": 31.02
+    },
+    {
+     "w": "cost",
+     "t": 31.02,
+     "end": 31.22
+    },
+    {
+     "w": "about",
+     "t": 31.22,
+     "end": 31.78
+    },
+    {
+     "w": "$7.5",
+     "t": 31.78,
+     "end": 32.34
+    },
+    {
+     "w": "million.",
+     "t": 32.34,
+     "end": 33.3
+    },
+    {
+     "w": "The",
+     "t": 33.3,
+     "end": 33.46
+    },
+    {
+     "w": "movie:",
+     "t": 33.46,
+     "end": 34.06
+    },
+    {
+     "w": "$200",
+     "t": 34.06,
+     "end": 34.66
+    },
+    {
+     "w": "million.",
+     "t": 34.66,
+     "end": 35.06
+    }
+   ]
+  }
+ ]
+}
