@@ -1,0 +1,531 @@
+{
+ "duration": 31.225,
+ "wpm": 184,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "Lg4oa3SiQU0qAZ9pKrW7",
+ "tempo_factor": 1.038,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Starbucks keeps surprisingly little of your $6 latte.",
+   "start": 0.1,
+   "end": 3.605,
+   "words": [
+    {
+     "w": "Starbucks",
+     "t": 0.1,
+     "end": 0.716
+    },
+    {
+     "w": "keeps",
+     "t": 0.716,
+     "end": 0.947
+    },
+    {
+     "w": "surprisingly",
+     "t": 0.947,
+     "end": 2.026
+    },
+    {
+     "w": "little",
+     "t": 2.026,
+     "end": 2.219
+    },
+    {
+     "w": "of",
+     "t": 2.219,
+     "end": 2.334
+    },
+    {
+     "w": "your",
+     "t": 2.334,
+     "end": 2.681
+    },
+    {
+     "w": "$6",
+     "t": 2.681,
+     "end": 3.027
+    },
+    {
+     "w": "latte.",
+     "t": 3.027,
+     "end": 3.605
+    }
+   ]
+  },
+  {
+   "id": "report",
+   "text": "Starbucks' 2025 report shows where every dollar of its sales went, so let's follow your six.",
+   "start": 3.682,
+   "end": 9.171,
+   "words": [
+    {
+     "w": "Starbucks'",
+     "t": 3.682,
+     "end": 4.453
+    },
+    {
+     "w": "2025",
+     "t": 4.453,
+     "end": 5.223
+    },
+    {
+     "w": "report",
+     "t": 5.223,
+     "end": 5.608
+    },
+    {
+     "w": "shows",
+     "t": 5.608,
+     "end": 5.878
+    },
+    {
+     "w": "where",
+     "t": 5.878,
+     "end": 6.07
+    },
+    {
+     "w": "every",
+     "t": 6.07,
+     "end": 6.301
+    },
+    {
+     "w": "dollar",
+     "t": 6.301,
+     "end": 6.648
+    },
+    {
+     "w": "of",
+     "t": 6.648,
+     "end": 6.764
+    },
+    {
+     "w": "its",
+     "t": 6.764,
+     "end": 6.918
+    },
+    {
+     "w": "sales",
+     "t": 6.918,
+     "end": 7.226
+    },
+    {
+     "w": "went,",
+     "t": 7.226,
+     "end": 7.582
+    },
+    {
+     "w": "so",
+     "t": 7.582,
+     "end": 7.736
+    },
+    {
+     "w": "let's",
+     "t": 7.736,
+     "end": 7.967
+    },
+    {
+     "w": "follow",
+     "t": 7.967,
+     "end": 8.353
+    },
+    {
+     "w": "your",
+     "t": 8.353,
+     "end": 8.776
+    },
+    {
+     "w": "six.",
+     "t": 8.776,
+     "end": 9.171
+    }
+   ]
+  },
+  {
+   "id": "product",
+   "text": "Less than $2 pays for the coffee, the milk, the cup and the trucks that bring them to the store.",
+   "start": 9.287,
+   "end": 14.39,
+   "words": [
+    {
+     "w": "Less",
+     "t": 9.287,
+     "end": 9.518
+    },
+    {
+     "w": "than",
+     "t": 9.518,
+     "end": 9.941
+    },
+    {
+     "w": "$2",
+     "t": 9.941,
+     "end": 10.365
+    },
+    {
+     "w": "pays",
+     "t": 10.365,
+     "end": 10.596
+    },
+    {
+     "w": "for",
+     "t": 10.596,
+     "end": 10.712
+    },
+    {
+     "w": "the",
+     "t": 10.712,
+     "end": 10.981
+    },
+    {
+     "w": "coffee,",
+     "t": 10.981,
+     "end": 11.434
+    },
+    {
+     "w": "the",
+     "t": 11.434,
+     "end": 11.588
+    },
+    {
+     "w": "milk,",
+     "t": 11.588,
+     "end": 12.06
+    },
+    {
+     "w": "the",
+     "t": 12.06,
+     "end": 12.214
+    },
+    {
+     "w": "cup",
+     "t": 12.214,
+     "end": 12.551
+    },
+    {
+     "w": "and",
+     "t": 12.551,
+     "end": 12.753
+    },
+    {
+     "w": "the",
+     "t": 12.753,
+     "end": 12.907
+    },
+    {
+     "w": "trucks",
+     "t": 12.907,
+     "end": 13.292
+    },
+    {
+     "w": "that",
+     "t": 13.292,
+     "end": 13.447
+    },
+    {
+     "w": "bring",
+     "t": 13.447,
+     "end": 13.601
+    },
+    {
+     "w": "them",
+     "t": 13.601,
+     "end": 13.716
+    },
+    {
+     "w": "to",
+     "t": 13.716,
+     "end": 13.832
+    },
+    {
+     "w": "the",
+     "t": 13.832,
+     "end": 13.909
+    },
+    {
+     "w": "store.",
+     "t": 13.909,
+     "end": 14.39
+    }
+   ]
+  },
+  {
+   "id": "stores",
+   "text": "The biggest share runs the stores: the baristas' pay and benefits, the rent and the lights.",
+   "start": 14.467,
+   "end": 19.224,
+   "words": [
+    {
+     "w": "The",
+     "t": 14.467,
+     "end": 14.698
+    },
+    {
+     "w": "biggest",
+     "t": 14.698,
+     "end": 15.122
+    },
+    {
+     "w": "share",
+     "t": 15.122,
+     "end": 15.315
+    },
+    {
+     "w": "runs",
+     "t": 15.315,
+     "end": 15.584
+    },
+    {
+     "w": "the",
+     "t": 15.584,
+     "end": 15.7
+    },
+    {
+     "w": "stores:",
+     "t": 15.7,
+     "end": 16.278
+    },
+    {
+     "w": "the",
+     "t": 16.278,
+     "end": 16.393
+    },
+    {
+     "w": "baristas'",
+     "t": 16.393,
+     "end": 17.009
+    },
+    {
+     "w": "pay",
+     "t": 17.009,
+     "end": 17.125
+    },
+    {
+     "w": "and",
+     "t": 17.125,
+     "end": 17.241
+    },
+    {
+     "w": "benefits,",
+     "t": 17.241,
+     "end": 17.963
+    },
+    {
+     "w": "the",
+     "t": 17.963,
+     "end": 18.117
+    },
+    {
+     "w": "rent",
+     "t": 18.117,
+     "end": 18.464
+    },
+    {
+     "w": "and",
+     "t": 18.464,
+     "end": 18.579
+    },
+    {
+     "w": "the",
+     "t": 18.579,
+     "end": 18.656
+    },
+    {
+     "w": "lights.",
+     "t": 18.656,
+     "end": 19.224
+    }
+   ]
+  },
+  {
+   "id": "office",
+   "text": "Then the head office, worn-out machines, and a costly shake-up that closed stores.",
+   "start": 19.301,
+   "end": 23.76,
+   "words": [
+    {
+     "w": "Then",
+     "t": 19.301,
+     "end": 19.494
+    },
+    {
+     "w": "the",
+     "t": 19.494,
+     "end": 19.609
+    },
+    {
+     "w": "head",
+     "t": 19.609,
+     "end": 19.841
+    },
+    {
+     "w": "office,",
+     "t": 19.841,
+     "end": 20.428
+    },
+    {
+     "w": "worn-out",
+     "t": 20.428,
+     "end": 20.852
+    },
+    {
+     "w": "machines,",
+     "t": 20.852,
+     "end": 21.478
+    },
+    {
+     "w": "and",
+     "t": 21.478,
+     "end": 21.593
+    },
+    {
+     "w": "a",
+     "t": 21.593,
+     "end": 21.747
+    },
+    {
+     "w": "costly",
+     "t": 21.747,
+     "end": 22.286
+    },
+    {
+     "w": "shake-up",
+     "t": 22.286,
+     "end": 22.672
+    },
+    {
+     "w": "that",
+     "t": 22.672,
+     "end": 22.826
+    },
+    {
+     "w": "closed",
+     "t": 22.826,
+     "end": 23.134
+    },
+    {
+     "w": "stores.",
+     "t": 23.134,
+     "end": 23.76
+    }
+   ]
+  },
+  {
+   "id": "left",
+   "text": "Whatever is left is profit, before any tax.",
+   "start": 23.914,
+   "end": 26.369,
+   "words": [
+    {
+     "w": "Whatever",
+     "t": 23.914,
+     "end": 24.145
+    },
+    {
+     "w": "is",
+     "t": 24.145,
+     "end": 24.299
+    },
+    {
+     "w": "left",
+     "t": 24.299,
+     "end": 24.53
+    },
+    {
+     "w": "is",
+     "t": 24.53,
+     "end": 24.684
+    },
+    {
+     "w": "profit,",
+     "t": 24.684,
+     "end": 25.166
+    },
+    {
+     "w": "before",
+     "t": 25.166,
+     "end": 25.551
+    },
+    {
+     "w": "any",
+     "t": 25.551,
+     "end": 25.782
+    },
+    {
+     "w": "tax.",
+     "t": 25.782,
+     "end": 26.369
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "On average, out of your $6 latte, Starbucks keeps about 47 cents.",
+   "start": 26.446,
+   "end": 31.078,
+   "words": [
+    {
+     "w": "On",
+     "t": 26.446,
+     "end": 26.678
+    },
+    {
+     "w": "average,",
+     "t": 26.678,
+     "end": 27.255
+    },
+    {
+     "w": "out",
+     "t": 27.255,
+     "end": 27.371
+    },
+    {
+     "w": "of",
+     "t": 27.371,
+     "end": 27.563
+    },
+    {
+     "w": "your",
+     "t": 27.563,
+     "end": 27.891
+    },
+    {
+     "w": "$6",
+     "t": 27.891,
+     "end": 28.218
+    },
+    {
+     "w": "latte,",
+     "t": 28.218,
+     "end": 28.892
+    },
+    {
+     "w": "Starbucks",
+     "t": 28.892,
+     "end": 29.432
+    },
+    {
+     "w": "keeps",
+     "t": 29.432,
+     "end": 29.663
+    },
+    {
+     "w": "about",
+     "t": 29.663,
+     "end": 30.163
+    },
+    {
+     "w": "47",
+     "t": 30.163,
+     "end": 30.664
+    },
+    {
+     "w": "cents.",
+     "t": 30.664,
+     "end": 31.078
+    }
+   ]
+  }
+ ]
+}

@@ -70,5 +70,11 @@
       "url": "https://investor.starbucks.com/financial-data/annual-reports/default.aspx",
       "checked": "The 31% was computed on the idea card from search excerpts of the fiscal 2025 Q3 and nine-month Form 10-Q (not the full year); the order of the cost lines is from Starbucks' income statement layout as known to this session (fast flow, no web check)."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "Lg4oa3SiQU0qAZ9pKrW7"
 }
