@@ -28,3 +28,6 @@ If YouTube refuses the custom thumbnail: the frame at 2.0 s (the balance scale t
 
 ## Sources (summary)
 No Film School, "Did Titanic really cost more than the actual ship?"; RMS Titanic and Titanic (1997 film) as known to this session (Harland & Wolff, Belfast, 1909-1912; Fox Baja Studios tank in Rosarito, Mexico; Paramount joining Fox); BLS CPI-U. Full list in `script.json`.
+
+## Voice
+One ElevenLabs take (Brian, eleven_v4), 2026-12-20, history id Mxhfp5IHiX6ITGJsc5DR: 594 characters, estimate about 0.45 credits per character (about 270 credits).
