@@ -1,10 +1,11 @@
 {
   "youtube": {
     "done": true,
-    "at": "2026-12-20T06:27:16Z",
+    "at": "2026-12-20T06:28:22Z",
     "id": "VLs-hT_BKYs",
     "url": "https://youtube.com/shorts/VLs-hT_BKYs",
     "scheduled_for": "2026-12-21T18:00:00Z",
-    "thumbnail": "refused: POST https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=VLs-hT_BKYs&uploadType=media -> HTTP 403: b'{\\n  \"error\": {\\n    \"code\": 403,\\n    \"message\": \"The authenticated user doesn\\'t have permissions to upload and set custom video thumbnails.\",\\n    \"errors\": [\\n      {\\n        \"me"
+    "thumbnail": "refused: POST https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=VLs-hT_BKYs&uploadType=media -> HTTP 403: b'{\\n  \"error\": {\\n    \"code\": 403,\\n    \"message\": \"The authenticated user doesn\\'t have permissions to upload and set custom video thumbnails.\",\\n    \"errors\": [\\n      {\\n        \"me",
+    "note": "found existing"
   }
 }
