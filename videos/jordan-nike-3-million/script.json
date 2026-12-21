@@ -8,6 +8,11 @@
   ],
   "reveal": "In 2025 alone, Nike paid him an estimated $275 million, nearly three times his whole NBA career.",
   "status": "Fast flow (2026-12-06): built automatically from the Keep on the Idea Board (automatic keep by the daily round), 2026-12-21.",
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "voice_note": "Channel voice: Brian (ElevenLabs, voice id nPczCjzI2devNBz1zQrb, model eleven_v4). The take is in the account history (history_id): rebuild from it for free.",
+  "takes": 1,
   "target_wpm": 184,
   "lead_in": 0.1,
   "tail": 0.08,
@@ -87,5 +92,6 @@
       "checked": "From the idea card ('career salary given as $93-94 million', Spotrac). Fast flow: not researched further."
     }
   ],
-  "notes": "Arithmetic: $126 million / $3 million = 42 ('42 times the goal'); one year against the four years of the goal = a quarter of the time. $7,000 million / $126 million = 55.6. $275 million / $94 million = 2.93 ('nearly three times'). Fifteen seasons: 1984-93, 1995-98 with Chicago (13), 2001-03 with Washington (2). True scale on screen: the goal bar and the first-year bar are $3 million and $126 million in proportion (15 px and 640 px); on 'billion' the $126 million bar shrinks to 11.5 px next to the $7 billion bar (640 px); the reveal bars are $94 million and $275 million in proportion (219 px and 640 px). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands on the tag until the reveal."
+  "notes": "Arithmetic: $126 million / $3 million = 42 ('42 times the goal'); one year against the four years of the goal = a quarter of the time. $7,000 million / $126 million = 55.6. $275 million / $94 million = 2.93 ('nearly three times'). Fifteen seasons: 1984-93, 1995-98 with Chicago (13), 2001-03 with Washington (2). True scale on screen: the goal bar and the first-year bar are $3 million and $126 million in proportion (15 px and 640 px); on 'billion' the $126 million bar shrinks to 11.5 px next to the $7 billion bar (640 px); the reveal bars are $94 million and $275 million in proportion (219 px and 640 px). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands on the tag until the reveal.",
+  "history_id": "mGCALt8LzPHVgr9vqVLC"
 }
