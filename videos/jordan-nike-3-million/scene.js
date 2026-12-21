@@ -189,10 +189,10 @@ module.exports = ({ timing }) => {
   // the sneaker through the video: [x, y, s, rot]
   const shoeGeo = (t) => keys(t, [
     [0, [540, 860, 1.3, -0.06]], [T.deal - 0.15, [540, 860, 1.3, -0.06]], [T.deal + 0.3, [540, 2400, 1.0, 0.4]],
-    [T.reveal - 0.35, [540, 2400, 1.0, -0.4]], [T.reveal + 0.15, [540, 820, 1.05, -0.05]],
+    [T.reveal - 0.15, [540, 2400, 1.0, -0.4]], [T.reveal + 0.3, [540, 820, 1.05, -0.05]],
     [T.nearly - 0.1, [540, 820, 1.05, -0.05]], [T.nearly + 0.35, [540, 2400, 1.0, 0.4]],
   ], out);
-  const shoeOn = (t) => t < T.deal + 0.35 || (t >= T.reveal - 0.35 && t < T.nearly + 0.4);
+  const shoeOn = (t) => t < T.deal + 0.35 || (t >= T.reveal - 0.15 && t < T.nearly + 0.4);
 
   // small sneakers in the stream (deal beat)
   const N_STREAM = 8, GAP = Math.max(0.22, (T.soldD + 0.6 - T.cut) / N_STREAM);
@@ -219,7 +219,7 @@ module.exports = ({ timing }) => {
         const k = pop(t, T.p3 - 0.3, 0.3) * (1 + 0.12 * bump(t, T.million0, 0.4)) * (1 - tw(t, T.deal - 0.2, T.deal + 0.1));
         tag(ctx, 560, 1215, "$3 MILLION", k, tip, t, { size: 100 });
       }
-      if (t >= T.reveal - 0.35) {
+      if (t >= T.reveal - 0.15) {
         const k = pop(t, T.alone - 0.1, 0.3) * (1 + 0.12 * bump(t, T.million3, 0.4)) * (1 - tw(t, T.nearly - 0.15, T.nearly + 0.1));
         tag(ctx, 540, 1215, "?", k, tip, t, { size: 100, flipTo: "$275 MILLION", flip: tw(t, T.p275 - 0.35, T.p275 - 0.02) });
         chip(ctx, "2025", 540, 520, pop(t, T.y2025 - 0.1, 0.3) * (1 - tw(t, T.nearly - 0.2, T.nearly + 0.05)), { size: 66, fg: C.gold });
@@ -235,7 +235,7 @@ module.exports = ({ timing }) => {
       // the contract and its terms
       if (off < 1) {
         ctx.save(); ctx.globalAlpha *= 1 - off;
-        contract(ctx, 540, 920, pop(t, T.signed - 0.15, 0.3), tw(t, T.signed, T.rookie + 0.3));
+        contract(ctx, 540, 920, pop(t, T.y1984 - 0.1, 0.3) * (1 + 0.06 * bump(t, T.signed, 0.4)), tw(t, T.signed, T.rookie + 0.3));
         const k25 = pop(t, T.p25 - 0.2, 0.3) * (1 + 0.1 * bump(t, T.p25 + 0.2, 0.4));
         if (k25 > 0) { ctx.save(); ctx.translate(540, 1150); ctx.scale(k25, k25); text(ctx, "$2.5 MILLION", 0, 0, { font: FONT, size: 116, fill: C.gold, stroke: C.ink, sw: 18, shadow: {} }); ctx.restore(); }
         chip(ctx, "5 YEARS", 540, 1270, pop(t, T.five - 0.15, 0.3), { size: 56, fg: C.white });
@@ -324,14 +324,14 @@ module.exports = ({ timing }) => {
         const c0 = T.still - 0.1 + c * 0.16, p = clamp((t - c0) / 0.6);
         if (p <= 0 || p >= 1) continue;
         const e = ease.easeQuadInOut(p);
-        coin(ctx, lerp(750, 330, e), lerp(820, 975, e) - Math.sin(Math.PI * p) * 160, 38, 1 - clamp((p - 0.7) / 0.3));
+        coin(ctx, lerp(750, 330, e), lerp(840, 1010, e) - Math.sin(Math.PI * p) * 60, 38, 1 - clamp((p - 0.65) / 0.3));
       }
       ctx.restore();
     }
 
     // ===== career: a bouncing ball, 15 SEASONS, $94 MILLION =====
-    if (t >= T.career - 0.15 && t < T.reveal + 0.2) {
-      const a = win(t, T.career - 0.15, T.reveal + 0.15, 0.2, 0.3);
+    if (t >= T.career - 0.15 && t < T.reveal) {
+      const a = win(t, T.career - 0.15, T.reveal - 0.05, 0.2, 0.3);
       ctx.save(); ctx.globalAlpha = a;
       chip(ctx, "15 SEASONS", 540, 520, pop(t, T.fifteen - 0.15, 0.3) * (1 + 0.1 * bump(t, T.nba, 0.4)), { size: 62, fg: C.white });
       const floor = 1060, r = 120, up = tw(t, T.salary - 0.2, T.salary + 0.3, out);
