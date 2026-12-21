@@ -221,7 +221,7 @@ module.exports = ({ timing, bare = false, labels = true }) => {
   function coins(ctx, t) {
     const a = win(t, T.next - 0.05, T.boss + 0.05, 0.2, 0.3);
     if (a <= 0) return;
-    const R = 150, nx = PX - 150, dx = PX + 185, cy = PY - 20;
+    const R = 150, nx = PX - 190, dx = PX + 135, cy = PY - 20;
     const nk = pop(t, T.next - 0.05, 0.4), dk = pop(t, T.dimeW - 0.1, 0.4) * (1 + 0.1 * bump(t, T.double, 0.4));
     ctx.save(); ctx.globalAlpha = a;
     if (nk > 0) { ctx.save(); ctx.translate(nx, cy); ctx.scale(nk, nk); coinFace(ctx, R, "5¢", SILVER, SILVER_D); ctx.restore(); }
