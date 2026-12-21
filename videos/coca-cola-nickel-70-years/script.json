@@ -1,0 +1,81 @@
+{
+  "title": "Coca-Cola cost a nickel for over 70 years",
+  "series": "The Deal",
+  "idea": "coca-cola-nickel-70-years",
+  "headline": [
+    "COCA-COLA",
+    "5¢ FOR 70+ YEARS"
+  ],
+  "reveal": "How stuck the price was: Coca-Cola's president, through President Eisenhower, reportedly asked the US Treasury for a new coin worth seven and a half cents. It is the last thing said and the video ends on 'cents'.",
+  "status": "Fast flow (owner's Keep on the Idea Board, automatic keep 2026-12-21): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Coca-Cola cost a nickel for over 70 years.",
+      "say": "Coca-Cola cost a NICKEL for over SEVENTY years."
+    },
+    {
+      "id": "span",
+      "text": "From 1886 to 1959, through two world wars and the Great Depression, a Coke was five cents.",
+      "say": "From eighteen eighty-six to nineteen fifty-nine, through two world wars and the Great Depression, a Coke was FIVE cents."
+    },
+    {
+      "id": "rights",
+      "text": "In 1899, the company sold the rights to bottle it for one dollar, in a contract that locked the price of its syrup.",
+      "say": "In eighteen ninety-nine, the company sold the rights to bottle it for ONE dollar, in a contract that LOCKED the price of its syrup."
+    },
+    {
+      "id": "machines",
+      "text": "Its vending machines took just one coin: the nickel.",
+      "say": "Its vending machines took just ONE coin: the nickel."
+    },
+    {
+      "id": "dime",
+      "text": "And the next coin up was a dime: double the price.",
+      "say": "And the next coin up was a dime: DOUBLE the price."
+    },
+    {
+      "id": "boss",
+      "text": "So Coca-Cola's boss, Robert Woodruff, turned to his friend, President Eisenhower.",
+      "say": "So Coca-Cola's boss, Robert Woodruff, turned to his friend, President EISENHOWER."
+    },
+    {
+      "id": "reveal",
+      "text": "Through him, he reportedly asked the US Treasury for a new coin worth seven and a half cents.",
+      "say": "Through him, he reportedly asked the US TREASURY for a new coin worth SEVEN and a HALF cents.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "years": "five cents from 1886 to 1959: 1959 - 1886 = 73 years, 'over 70 years'",
+    "dime": "the next coin up from the nickel (5 cents) was the dime (10 cents): 10 / 5 = 2, 'double the price'",
+    "new_coin": "7.5 cents = halfway between the nickel and the dime: 1.5 times the old price"
+  },
+  "careful": "The nickel price was not perfectly uniform everywhere in the 1950s; the card's wording 'a Coke was five cents' is kept as the standard price. Woodruff's request went to the Treasury through Eisenhower and the original letters are reportedly not in Coca-Cola's archives, so the reveal says 'reportedly'. 'Never collected the $1' is left out (secondary source only). The 7.5-cent coin must not appear in the title, headline, description, thumbnail or on screen before the last beat. No logo, no contour-bottle trademark artwork: the bottle is a generic glass bottle, the name plain text. No portraits of Woodruff or Eisenhower: a generic building and names as labels.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked 2026-11-22 and 2026-11-26: price fixed at 5 cents 1886-1959; 1899 bottling contract for $1 with a fixed syrup price; nickel-only vending machines; Woodruff's 1953 request for a 7.5-cent coin via Eisenhower, passed to the Treasury, which did not take it up), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. 'The next coin up was a dime' is the standard economic explanation of the nickel Coke (Levy and Young, 2004), as known to this session. On screen: no source line, no small print; '7½¢' appears only in the last beat.",
+  "sources": [
+    {
+      "claim": "A Coca-Cola cost five cents from 1886 to 1959.",
+      "url": "https://en.wikipedia.org/wiki/Fixed_price_of_Coca-Cola",
+      "checked": "From the idea card (re-checked 2026-11-26); not reopened in the fast flow."
+    },
+    {
+      "claim": "In 1899 Asa Candler's company sold most US bottling rights for $1 in a contract that fixed the price of the syrup sold to bottlers.",
+      "url": "https://www.coca-colacompany.com/about-us/history",
+      "checked": "From the idea card (The Coca-Cola Company, 'The Asa Candler era', company history); not reopened in the fast flow."
+    },
+    {
+      "claim": "Coca-Cola's vending machines took only nickels; the next coin, the dime, would have doubled the price (the 'nickel Coke' explanation).",
+      "url": "https://en.wikipedia.org/wiki/Fixed_price_of_Coca-Cola",
+      "checked": "From the idea card and Daniel Levy and Andrew T. Young, 'The Real Thing: Nominal Price Rigidity of the Nickel Coke, 1886-1959', Journal of Money, Credit and Banking (2004), as known to this session."
+    },
+    {
+      "claim": "Around 1953 Robert Woodruff asked, through his friend President Eisenhower, for a 7.5-cent coin; the request was passed to the Treasury, which did not take it up.",
+      "url": "https://www.coinworld.com/voices/the_coke_coin.html",
+      "checked": "From the idea card (Coin World, Gerald Tebben, 'The Coke coin'); told as 'reportedly'."
+    }
+  ]
+}
