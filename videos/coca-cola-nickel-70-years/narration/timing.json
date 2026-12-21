@@ -1,0 +1,551 @@
+{
+ "duration": 33.02,
+ "wpm": 183,
+ "engine": "elevenlabs",
+ "take": 1,
+ "history_id": "yvGxSd7tswGRsIxKfyhI",
+ "tempo_factor": 1.0,
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Coca-Cola cost a nickel for over 70 years.",
+   "start": 0.1,
+   "end": 3.4,
+   "words": [
+    {
+     "w": "Coca-Cola",
+     "t": 0.1,
+     "end": 0.82
+    },
+    {
+     "w": "cost",
+     "t": 0.82,
+     "end": 1.14
+    },
+    {
+     "w": "a",
+     "t": 1.14,
+     "end": 1.38
+    },
+    {
+     "w": "nickel",
+     "t": 1.38,
+     "end": 1.78
+    },
+    {
+     "w": "for",
+     "t": 1.78,
+     "end": 1.94
+    },
+    {
+     "w": "over",
+     "t": 1.94,
+     "end": 2.34
+    },
+    {
+     "w": "70",
+     "t": 2.34,
+     "end": 2.74
+    },
+    {
+     "w": "years.",
+     "t": 2.74,
+     "end": 3.4
+    }
+   ]
+  },
+  {
+   "id": "span",
+   "text": "From 1886 to 1959, through two world wars and the Great Depression, a Coke was five cents.",
+   "start": 3.52,
+   "end": 10.26,
+   "words": [
+    {
+     "w": "From",
+     "t": 3.52,
+     "end": 4.14
+    },
+    {
+     "w": "1886",
+     "t": 4.14,
+     "end": 4.76
+    },
+    {
+     "w": "to",
+     "t": 4.76,
+     "end": 5.51
+    },
+    {
+     "w": "1959,",
+     "t": 5.51,
+     "end": 6.26
+    },
+    {
+     "w": "through",
+     "t": 6.26,
+     "end": 6.54
+    },
+    {
+     "w": "two",
+     "t": 6.54,
+     "end": 6.74
+    },
+    {
+     "w": "world",
+     "t": 6.74,
+     "end": 7.06
+    },
+    {
+     "w": "wars",
+     "t": 7.06,
+     "end": 7.5
+    },
+    {
+     "w": "and",
+     "t": 7.5,
+     "end": 7.62
+    },
+    {
+     "w": "the",
+     "t": 7.62,
+     "end": 7.7
+    },
+    {
+     "w": "Great",
+     "t": 7.7,
+     "end": 7.94
+    },
+    {
+     "w": "Depression,",
+     "t": 7.94,
+     "end": 8.68
+    },
+    {
+     "w": "a",
+     "t": 8.68,
+     "end": 8.84
+    },
+    {
+     "w": "Coke",
+     "t": 8.84,
+     "end": 9.2
+    },
+    {
+     "w": "was",
+     "t": 9.2,
+     "end": 9.36
+    },
+    {
+     "w": "five",
+     "t": 9.36,
+     "end": 9.72
+    },
+    {
+     "w": "cents.",
+     "t": 9.72,
+     "end": 10.26
+    }
+   ]
+  },
+  {
+   "id": "rights",
+   "text": "In 1899, the company sold the rights to bottle it for one dollar, in a contract that locked the price of its syrup.",
+   "start": 10.34,
+   "end": 16.88,
+   "words": [
+    {
+     "w": "In",
+     "t": 10.34,
+     "end": 11.05
+    },
+    {
+     "w": "1899,",
+     "t": 11.05,
+     "end": 11.76
+    },
+    {
+     "w": "the",
+     "t": 11.76,
+     "end": 11.88
+    },
+    {
+     "w": "company",
+     "t": 11.88,
+     "end": 12.28
+    },
+    {
+     "w": "sold",
+     "t": 12.28,
+     "end": 12.52
+    },
+    {
+     "w": "the",
+     "t": 12.52,
+     "end": 12.72
+    },
+    {
+     "w": "rights",
+     "t": 12.72,
+     "end": 12.92
+    },
+    {
+     "w": "to",
+     "t": 12.92,
+     "end": 13.08
+    },
+    {
+     "w": "bottle",
+     "t": 13.08,
+     "end": 13.4
+    },
+    {
+     "w": "it",
+     "t": 13.4,
+     "end": 13.56
+    },
+    {
+     "w": "for",
+     "t": 13.56,
+     "end": 13.8
+    },
+    {
+     "w": "one",
+     "t": 13.8,
+     "end": 14.04
+    },
+    {
+     "w": "dollar,",
+     "t": 14.04,
+     "end": 14.51
+    },
+    {
+     "w": "in",
+     "t": 14.51,
+     "end": 14.59
+    },
+    {
+     "w": "a",
+     "t": 14.59,
+     "end": 14.75
+    },
+    {
+     "w": "contract",
+     "t": 14.75,
+     "end": 15.35
+    },
+    {
+     "w": "that",
+     "t": 15.35,
+     "end": 15.55
+    },
+    {
+     "w": "locked",
+     "t": 15.55,
+     "end": 15.79
+    },
+    {
+     "w": "the",
+     "t": 15.79,
+     "end": 15.95
+    },
+    {
+     "w": "price",
+     "t": 15.95,
+     "end": 16.19
+    },
+    {
+     "w": "of",
+     "t": 16.19,
+     "end": 16.35
+    },
+    {
+     "w": "its",
+     "t": 16.35,
+     "end": 16.47
+    },
+    {
+     "w": "syrup.",
+     "t": 16.47,
+     "end": 16.88
+    }
+   ]
+  },
+  {
+   "id": "machines",
+   "text": "Its vending machines took just one coin: the nickel.",
+   "start": 17.0,
+   "end": 20.0,
+   "words": [
+    {
+     "w": "Its",
+     "t": 17.0,
+     "end": 17.2
+    },
+    {
+     "w": "vending",
+     "t": 17.2,
+     "end": 17.52
+    },
+    {
+     "w": "machines",
+     "t": 17.52,
+     "end": 18.08
+    },
+    {
+     "w": "took",
+     "t": 18.08,
+     "end": 18.24
+    },
+    {
+     "w": "just",
+     "t": 18.24,
+     "end": 18.68
+    },
+    {
+     "w": "one",
+     "t": 18.68,
+     "end": 19.16
+    },
+    {
+     "w": "coin:",
+     "t": 19.16,
+     "end": 19.36
+    },
+    {
+     "w": "the",
+     "t": 19.36,
+     "end": 19.48
+    },
+    {
+     "w": "nickel.",
+     "t": 19.48,
+     "end": 20.0
+    }
+   ]
+  },
+  {
+   "id": "dime",
+   "text": "And the next coin up was a dime: double the price.",
+   "start": 20.04,
+   "end": 22.66,
+   "words": [
+    {
+     "w": "And",
+     "t": 20.04,
+     "end": 20.16
+    },
+    {
+     "w": "the",
+     "t": 20.16,
+     "end": 20.36
+    },
+    {
+     "w": "next",
+     "t": 20.36,
+     "end": 20.6
+    },
+    {
+     "w": "coin",
+     "t": 20.6,
+     "end": 20.8
+    },
+    {
+     "w": "up",
+     "t": 20.8,
+     "end": 21.04
+    },
+    {
+     "w": "was",
+     "t": 21.04,
+     "end": 21.16
+    },
+    {
+     "w": "a",
+     "t": 21.16,
+     "end": 21.28
+    },
+    {
+     "w": "dime:",
+     "t": 21.28,
+     "end": 21.86
+    },
+    {
+     "w": "double",
+     "t": 21.86,
+     "end": 22.06
+    },
+    {
+     "w": "the",
+     "t": 22.06,
+     "end": 22.56
+    },
+    {
+     "w": "price.",
+     "t": 22.56,
+     "end": 22.66
+    }
+   ]
+  },
+  {
+   "id": "boss",
+   "text": "So Coca-Cola's boss, Robert Woodruff, turned to his friend, President Eisenhower.",
+   "start": 22.7,
+   "end": 27.44,
+   "words": [
+    {
+     "w": "So",
+     "t": 22.7,
+     "end": 22.9
+    },
+    {
+     "w": "Coca-Cola's",
+     "t": 22.9,
+     "end": 23.78
+    },
+    {
+     "w": "boss,",
+     "t": 23.78,
+     "end": 24.22
+    },
+    {
+     "w": "Robert",
+     "t": 24.22,
+     "end": 24.66
+    },
+    {
+     "w": "Woodruff,",
+     "t": 24.66,
+     "end": 25.16
+    },
+    {
+     "w": "turned",
+     "t": 25.16,
+     "end": 25.36
+    },
+    {
+     "w": "to",
+     "t": 25.36,
+     "end": 25.52
+    },
+    {
+     "w": "his",
+     "t": 25.52,
+     "end": 25.8
+    },
+    {
+     "w": "friend,",
+     "t": 25.8,
+     "end": 26.4
+    },
+    {
+     "w": "President",
+     "t": 26.4,
+     "end": 26.68
+    },
+    {
+     "w": "Eisenhower.",
+     "t": 26.68,
+     "end": 27.44
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "text": "Through him, he reportedly asked the US Treasury for a new coin worth seven and a half cents.",
+   "start": 27.52,
+   "end": 32.88,
+   "words": [
+    {
+     "w": "Through",
+     "t": 27.52,
+     "end": 27.84
+    },
+    {
+     "w": "him,",
+     "t": 27.84,
+     "end": 28.33
+    },
+    {
+     "w": "he",
+     "t": 28.33,
+     "end": 28.61
+    },
+    {
+     "w": "reportedly",
+     "t": 28.61,
+     "end": 29.13
+    },
+    {
+     "w": "asked",
+     "t": 29.13,
+     "end": 29.37
+    },
+    {
+     "w": "the",
+     "t": 29.37,
+     "end": 29.53
+    },
+    {
+     "w": "US",
+     "t": 29.53,
+     "end": 29.85
+    },
+    {
+     "w": "Treasury",
+     "t": 29.85,
+     "end": 30.41
+    },
+    {
+     "w": "for",
+     "t": 30.41,
+     "end": 30.57
+    },
+    {
+     "w": "a",
+     "t": 30.57,
+     "end": 30.73
+    },
+    {
+     "w": "new",
+     "t": 30.73,
+     "end": 30.89
+    },
+    {
+     "w": "coin",
+     "t": 30.89,
+     "end": 31.41
+    },
+    {
+     "w": "worth",
+     "t": 31.41,
+     "end": 31.73
+    },
+    {
+     "w": "seven",
+     "t": 31.73,
+     "end": 32.01
+    },
+    {
+     "w": "and",
+     "t": 32.01,
+     "end": 32.13
+    },
+    {
+     "w": "a",
+     "t": 32.13,
+     "end": 32.21
+    },
+    {
+     "w": "half",
+     "t": 32.21,
+     "end": 32.45
+    },
+    {
+     "w": "cents.",
+     "t": 32.45,
+     "end": 32.88
+    }
+   ]
+  }
+ ]
+}

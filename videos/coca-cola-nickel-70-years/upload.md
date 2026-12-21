@@ -27,3 +27,6 @@ If YouTube refuses the custom thumbnail: the frame at 1.0 s (the bottle with its
 
 ## Sources (summary)
 Wikipedia, "Fixed price of Coca-Cola"; The Coca-Cola Company, "The Asa Candler era" (1899 bottling contract); Coin World, Gerald Tebben, "The Coke coin"; Levy and Young (2004). Full list in `script.json`.
+
+## Voice
+One ElevenLabs take (Brian, eleven_v4), 2026-12-21, history id yvGxSd7tswGRsIxKfyhI: 582 characters, estimate about 0.45 credits per character (about 260 credits).

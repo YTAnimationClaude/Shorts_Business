@@ -45,7 +45,7 @@
     {
       "id": "reveal",
       "text": "Through him, he reportedly asked the US Treasury for a new coin worth seven and a half cents.",
-      "say": "Through him, he reportedly asked the US TREASURY for a new coin worth SEVEN and a HALF cents.",
+      "say": "Through him, he reportedly asked the U.S. TREASURY for a new coin worth SEVEN and a HALF cents.",
       "gap": 0
     }
   ],
@@ -77,5 +77,11 @@
       "url": "https://www.coinworld.com/voices/the_coke_coin.html",
       "checked": "From the idea card (Coin World, Gerald Tebben, 'The Coke coin'); told as 'reportedly'."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "yvGxSd7tswGRsIxKfyhI"
 }
