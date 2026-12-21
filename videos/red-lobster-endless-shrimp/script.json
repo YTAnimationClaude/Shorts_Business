@@ -72,5 +72,11 @@
       "url": "https://www.thaiunion.com/en/investor/financial-information",
       "checked": "Named on the idea card; Thai Union's own results PDF was not opened (fast flow, no web check)."
     }
-  ]
+  ],
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_v4",
+  "takes": 1,
+  "history_id": "H1w5oCQOV1rLZFY2cmGd"
 }

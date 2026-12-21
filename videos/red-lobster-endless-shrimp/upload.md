@@ -27,3 +27,6 @@ If YouTube refuses the custom thumbnail: the frame at 1.0 s (the $20 check besid
 
 ## Sources (summary)
 Fortune, "Red Lobster's unlimited shrimp fiasco" (May 21, 2024), citing Thai Union's results for the third quarter of 2023; Yahoo and Mental Floss summaries agree. Full list in `script.json`.
+
+## Voice
+One ElevenLabs take (Brian, eleven_v4), 2026-12-21, history id H1w5oCQOV1rLZFY2cmGd: 652 characters, estimate about 0.45 credits per character (about 293 credits).
