@@ -1,0 +1,76 @@
+{
+  "title": "Red Lobster made its $20 endless shrimp permanent",
+  "series": "The Scheme",
+  "idea": "red-lobster-endless-shrimp",
+  "headline": [
+    "RED LOBSTER",
+    "$20 ENDLESS SHRIMP"
+  ],
+  "reveal": "In just three months, the endless shrimp helped Red Lobster lose over $11 million (its operating loss in the third quarter of 2023, as its part-owner reported). It is the last thing said and the video ends on 'million'.",
+  "status": "Fast flow (owner's Keep on the Idea Board, 2026-12-06): one ElevenLabs take, scheduled at the next free slot.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Red Lobster made its $20 endless shrimp permanent.",
+      "say": "Red Lobster made its TWENTY-dollar endless shrimp PERMANENT."
+    },
+    {
+      "id": "how",
+      "text": "One price, and the shrimp keeps coming: plate after plate, as much as you can eat.",
+      "say": "One price, and the shrimp keeps COMING: plate after plate, as much as you can eat."
+    },
+    {
+      "id": "menu",
+      "text": "It used to be a once-a-year special. In 2023, it went on the menu for good.",
+      "say": "It used to be a once-a-YEAR special. In twenty twenty-three, it went on the menu for GOOD."
+    },
+    {
+      "id": "plan",
+      "text": "The idea: cheap shrimp brings you in, and you pay for drinks and the rest of the meal.",
+      "say": "The idea: cheap shrimp brings you IN, and you pay for drinks and the rest of the meal."
+    },
+    {
+      "id": "came",
+      "text": "More diners came for it than planned. They stayed longer, and kept ordering more.",
+      "say": "More diners came for it than PLANNED. They stayed longer, and kept ordering MORE."
+    },
+    {
+      "id": "plates",
+      "text": "Every plate meant more shrimp from the kitchen, and the bill still said $20.",
+      "say": "Every plate meant more shrimp from the kitchen, and the bill STILL said twenty dollars."
+    },
+    {
+      "id": "owner",
+      "text": "Then its part-owner, a giant seafood company, reported the result.",
+      "say": "Then its part-owner, a giant seafood company, reported the result."
+    },
+    {
+      "id": "reveal",
+      "text": "In just three months, the endless shrimp helped Red Lobster lose over $11 million.",
+      "say": "In just THREE months, the endless shrimp helped Red Lobster lose over ELEVEN MILLION dollars.",
+      "gap": 0
+    }
+  ],
+  "arithmetic": {
+    "price": "$20 Ultimate Endless Shrimp, made a permanent menu item in 2023 (before: a once-a-year, limited-time promotion).",
+    "quarter": "Thai Union's report on the third quarter of 2023 (July to September 2023 = three months): Red Lobster had an operating loss of over $11 million, to which the endless-shrimp promotion contributed. The video says 'helped Red Lobster lose over $11 million', never that the shrimp alone cost $11 million.",
+    "scale": "No quantity is drawn for the plates (the number of plates is not known): the stack only shows 'plate after plate'; the $20 check stays the same size throughout."
+  },
+  "careful": "Thai Union said the promotion contributed to the loss: the video says the shrimp 'helped Red Lobster lose over $11 million', never that it cost exactly $11 million on its own. No claim that the shrimp bankrupted Red Lobster (the 2024 bankruptcy filing blamed rents from a 2014 sale-leaseback and other factors; a lawsuit disputes Thai Union's role): the video keeps to the one deal and the one quarter and never mentions the bankruptcy. No MoviePass comparison. The $11 million must not appear in the title, headline, description, thumbnail or on screen before the last beat.",
+  "notes": "Fast flow (2026-12-06): numbers from the idea card (checked: search summaries of Fortune, Yahoo and Mental Floss agree on the 'over $11 million' operating loss in Q3 2023 reported by Thai Union; Thai Union's own results PDF not opened), not verified again on the web, as ideas/AUTOMATION.md build step 2 says. 'Part-owner': Thai Union held a minority stake in Red Lobster in 2023 (it announced its exit in January 2024). The 'idea' line (cheap shrimp brings you in, you pay for drinks and the rest of the meal) is the usual logic of a promotion priced to draw diners, told as the idea, not as a figure. Products are drawn as generic shapes (no logo, no Red Lobster artwork); Red Lobster is named as plain text. On screen: no source line, no small print; the loss appears only in the last beat.",
+  "sources": [
+    {
+      "claim": "Red Lobster made its $20 Ultimate Endless Shrimp, until then a once-a-year promotion, a permanent menu item in 2023; more guests came for it and ordered more than planned; Thai Union said the promotion contributed to Red Lobster's operating loss of over $11 million in the third quarter of 2023.",
+      "url": "https://fortune.com/2024/05/21/red-lobster-unlimited-shrimp-fiasco-bankruptcy/",
+      "checked": "From the idea card (Fortune, 'Red Lobster's unlimited shrimp fiasco', May 21, 2024, citing Thai Union's Q3 2023 results; Yahoo and Mental Floss summaries agree); not reopened in the fast flow."
+    },
+    {
+      "claim": "Thai Union's results for the third quarter of 2023 (the over $11 million operating loss at Red Lobster).",
+      "url": "https://www.thaiunion.com/en/investor/financial-information",
+      "checked": "Named on the idea card; Thai Union's own results PDF was not opened (fast flow, no web check)."
+    }
+  ]
+}
