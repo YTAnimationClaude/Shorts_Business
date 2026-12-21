@@ -1,0 +1,91 @@
+{
+  "title": "Nike hoped Michael Jordan's shoe would sell $3 million",
+  "series": "The Deal",
+  "idea": "jordan-nike-3-million",
+  "headline": [
+    "NIKE HOPED JORDAN'S SHOE",
+    "WOULD SELL $3 MILLION"
+  ],
+  "reveal": "In 2025 alone, Nike paid him an estimated $275 million, nearly three times his whole NBA career.",
+  "status": "Fast flow (2026-12-06): built automatically from the Keep on the Idea Board (automatic keep by the daily round), 2026-12-21.",
+  "target_wpm": 184,
+  "lead_in": 0.1,
+  "tail": 0.08,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Nike hoped Michael Jordan's shoe would sell $3 million.",
+      "say": "Nike HOPED Michael Jordan's shoe would sell three MILLION dollars."
+    },
+    {
+      "id": "deal",
+      "text": "In 1984, Nike signed the rookie for about $2.5 million over five years, plus a cut of every shoe sold.",
+      "say": "In nineteen eighty-four, Nike signed the ROOKIE for about two and a half million dollars over five years, plus a CUT of every shoe sold."
+    },
+    {
+      "id": "goal",
+      "text": "His agent says the goal was $3 million in sales by year four.",
+      "say": "His agent says the GOAL was three million dollars in sales by year FOUR."
+    },
+    {
+      "id": "first",
+      "text": "In its first year, Air Jordan brought in $126 million.",
+      "say": "In its FIRST year, Air Jordan brought in a hundred and twenty-six MILLION."
+    },
+    {
+      "id": "times",
+      "text": "That's 42 times the goal, in a quarter of the time.",
+      "say": "That's FORTY-TWO times the goal, in a QUARTER of the time."
+    },
+    {
+      "id": "today",
+      "text": "Today, Jordan Brand sells $7 billion a year, and he still gets his cut.",
+      "say": "Today, Jordan Brand sells seven BILLION dollars a year, and he still gets his CUT."
+    },
+    {
+      "id": "career",
+      "text": "In fifteen NBA seasons, his salary came to about $94 million.",
+      "say": "In fifteen NBA seasons, his SALARY came to about ninety-four million dollars."
+    },
+    {
+      "id": "reveal",
+      "text": "In 2025 alone, Nike paid him an estimated $275 million, nearly three times his whole NBA career.",
+      "say": "In twenty twenty-five ALONE, Nike paid him an estimated two hundred seventy-five MILLION dollars, nearly THREE times his whole NBA career.",
+      "gap": 0
+    }
+  ],
+  "careful": "Nike does not disclose Jordan's pay: the $275 million is Sportico's estimate of his 2025 Nike royalties, said 'an estimated'. $126 million and $7 billion are sales (revenue), said as 'brought in' and 'sells', never profit. The $3 million target is David Falk's version ('hoped to sell $3 million by year four'), said as 'His agent says'. Jordan Brand sales have fallen from $8.7 billion (FY2024): nothing says 'growing'. The royalty percentage (often given as about 5%) is not said or shown (5% of $7.0 billion would not match the $275 million estimate, which rests on a different base). The 1984 deal is given as about $2.5 million over five years with a royalty on Air Jordan sales. Career salary about $93.8 million over 15 seasons (13 Bulls, 2 Wizards), said 'about $94 million'. The $275 million and the 'nearly three times' are in no title, headline, description, thumbnail or on-screen text before the last beat: a '?' stands on the tag until then. No logo, no Jumpman, no swoosh, no likeness of Jordan: the sneaker is a generic red-and-white high-top, names are plain text.",
+  "sources": [
+    {
+      "claim": "In 1984 Nike signed rookie Michael Jordan to a five-year endorsement deal worth about $2.5 million, with a royalty on sales of his signature shoe.",
+      "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+      "checked": "From the idea card ('the 5-year/$2.5 million deal ... widely reported'). Fast flow: not researched further."
+    },
+    {
+      "claim": "Jordan's agent David Falk said Nike hoped to sell $3 million of Air Jordans by the end of the fourth year.",
+      "url": "https://en.wikipedia.org/wiki/The_Last_Dance_(miniseries)",
+      "checked": "From the idea card (Falk in ESPN's 'The Last Dance', 2020; re-checked 2026-11-26 as widely reported). Fast flow: not researched further."
+    },
+    {
+      "claim": "Air Jordan brought in about $126 million in its first year.",
+      "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+      "checked": "From the idea card (widely reported). Fast flow: not researched further."
+    },
+    {
+      "claim": "Jordan Brand revenue was $7.0 billion in Nike's fiscal 2026 (down from $8.7 billion in fiscal 2024).",
+      "url": "https://s1.q4cdn.com/806093406/files/doc_financials/2026/ar/Nike-Inc-2026-10K.pdf",
+      "checked": "From the idea card (checked 2026-11-22 against Nike's FY2026 10-K). Fast flow: not opened again."
+    },
+    {
+      "claim": "Michael Jordan's Nike royalties in 2025 are estimated at about $275 million.",
+      "url": "https://www.sportico.com/",
+      "checked": "From the idea card: a Sportico estimate, seen only through secondary sites; said 'an estimated'. Fast flow: not researched further."
+    },
+    {
+      "claim": "Michael Jordan's NBA salary over his career (15 seasons) totalled about $93.8 million.",
+      "url": "https://www.spotrac.com/redirect/player/2196/",
+      "checked": "From the idea card ('career salary given as $93-94 million', Spotrac). Fast flow: not researched further."
+    }
+  ],
+  "notes": "Arithmetic: $126 million / $3 million = 42 ('42 times the goal'); one year against the four years of the goal = a quarter of the time. $7,000 million / $126 million = 55.6. $275 million / $94 million = 2.93 ('nearly three times'). Fifteen seasons: 1984-93, 1995-98 with Chicago (13), 2001-03 with Washington (2). True scale on screen: the goal bar and the first-year bar are $3 million and $126 million in proportion (15 px and 640 px); on 'billion' the $126 million bar shrinks to 11.5 px next to the $7 billion bar (640 px); the reveal bars are $94 million and $275 million in proportion (219 px and 640 px). On screen (owner, 2026-11-22): no source line, no small print; the '?' stands on the tag until the reveal."
+}
